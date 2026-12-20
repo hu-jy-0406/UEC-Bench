@@ -259,3 +259,27 @@ def test_cost_estimates(monkeypatch):
     t = summarize_runs.totals(rows, model_config.resolve('paper-gemini'))
     assert t['estimated_usd'] == pytest.approx(0.10 + 0.75) and t['billed_usd'] is None
     assert set(t['pricing_basis']) == {'frontend', 'evaluation'}
+
+
+def test_summary_counts_every_response_once(tmp_path):
+    import summarize_runs
+    task = tmp_path / 'task'
+    call = task / 'prepare/case/entities/shots/Shot2_invalid_exact_once'
+    call.mkdir(parents=True)
+    done = lambda rid, n: json.dumps(dict(type='turn.completed', api_response_id=rid,
+                                          usage=dict(input_tokens=n, cached_input_tokens=0, output_tokens=1)))
+    (call / 'events.jsonl').write_text(done('r1', 10) + '\n')  # rejected reply: billed, only in its event log
+    retry = task / 'results/vl_review/call'
+    retry.mkdir(parents=True)
+    cut = json.dumps(dict(type='response.incomplete', api_response_id='r2',
+                          usage=dict(input_tokens=20, cached_input_tokens=5, output_tokens=2)))
+    (retry / 'events.jsonl.transport_failed1').write_text(cut + '\n')
+    (retry / 'events.jsonl').write_text(done('r3', 30) + '\n' + done('r3', 30) + '\n')  # repeated line counted once
+    no_id = json.dumps(dict(type='turn.completed', usage=dict(input_tokens=7, cached_input_tokens=0, output_tokens=0)))
+    cache = json.dumps(dict(type='turn.completed', kind='cache_creation',
+                            usage=dict(input_tokens=50, cached_input_tokens=0, output_tokens=0, cache_name='c/1')))
+    (retry / 'other').mkdir()
+    (retry / 'other/events.jsonl').write_text('\n'.join([no_id, no_id, cache, cache]) + '\n')
+    rows = summarize_runs.calls(task)
+    assert sorted((r['group'], r['input']) for r in rows) == [('evaluation', 7), ('evaluation', 7), ('evaluation', 20),
+                                                              ('evaluation', 30), ('evaluation', 50), ('frontend', 10)]

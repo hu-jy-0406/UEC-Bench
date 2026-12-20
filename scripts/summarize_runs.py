@@ -2,9 +2,9 @@
 """Summarize a runs folder of scripts/run_server_eval.py: mean scores per model, token usage and API cost.
 
 Scores come from each finished task's results/episode_scoring/result.json (UEC, V-L, V-V within-shot, cross-shot,
-overall). Usage is every model call recorded in a status.json of the task's prepared case (frontend) and results
-(evaluation stages), each response counted once. Cost: the billed amount when every call carries one (OpenRouter
-usage.cost_usd); otherwise an estimate at the list price of each stage group's model (scripts/model_config.py),
+overall). Usage is every API response recorded in the per-call event logs (events.jsonl) of the task's prepared case
+(frontend) and results (evaluation stages), each response counted once. Cost: the billed amount when every call
+carries one (OpenRouter usage.cost_usd); otherwise an estimate at the list price of each stage group's model (scripts/model_config.py),
 labelled as such, or no estimate for a model without a known price. The evaluator configuration comes from
 <runs>/evaluator_config.json. Writes <runs>/summary_scores.json.
 """
@@ -24,17 +24,23 @@ def read(path):
 
 
 def calls(task_dir):
+    """One row per API response, from the per-call event logs (events.jsonl, and the renamed logs of retried calls):
+    replies that failed validation or were cut off are billed too, and only these logs hold all of them."""
     seen, rows = set(), []
     for group, root in (('frontend', task_dir / 'prepare' / 'case'), ('evaluation', task_dir / 'results')):
         if not root.is_dir():
             continue
-        for status_path in sorted(root.rglob('status.json')):
-            try:
-                status = read(status_path)
-            except ValueError:
-                continue
-            for index, usage in enumerate(status.get('usage') or status.get('known_usage') or []):
-                key = usage.get('api_response_id') or f'{status_path}#{index}'
+        for log in sorted(root.rglob('events.jsonl*')):
+            for number, line in enumerate(log.read_text(errors='replace').splitlines()):
+                try:
+                    event = json.loads(line)
+                except ValueError:
+                    continue
+                usage = event.get('usage') if isinstance(event, dict) else None
+                if event.get('type') not in ('turn.completed', 'response.incomplete') or not isinstance(usage, dict):
+                    continue
+                key = (event.get('api_response_id') or (usage.get('cache_name') and f"cache:{usage['cache_name']}")
+                       or f'{log}#{number}')
                 if key in seen:
                     continue
                 seen.add(key)
