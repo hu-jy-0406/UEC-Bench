@@ -264,11 +264,15 @@ git clone https://github.com/hu-jy-0406/UEC-Bench.git &amp;&amp; cd UEC-Bench
 pip install -r requirements.txt
 bash scripts/setup_models.sh
 
-<span class="c"># evaluate: one sub-folder of videos per episode ID</span>
-export OPENROUTER_API_KEY=...          <span class="c"># or OPENAI_API_KEY with --provider openai</span>
+<span class="c"># evaluate: one sub-folder of videos per episode ID (paper configuration: GPT-6 Luna, low effort)</span>
+export OPENAI_API_KEY=...
 python evaluate.py --videos /path/to/videos --model-name "My Model" \
-    --runs runs/my_model --gpu 0 --slots-per-gpu 3</pre>
-    <p class="note" style="margin-top:12px">About USD 0.12 of API cost and about 15 minutes of wall time per episode with the paper&rsquo;s configuration (three episodes per GPU).</p>
+    --runs runs/my_model --gpu 0 --slots-per-gpu 3
+
+<span class="c"># other APIs and models: --provider openrouter | google | compatible, --model, --reasoning</span>
+python evaluate.py ... --preset paper-gemini        <span class="c"># the paper's Gemini configuration</span>
+python evaluate.py ... --provider compatible --base-url http://localhost:8000/v1 --model my-vlm</pre>
+    <p class="note" style="margin-top:12px">About USD 0.12 of API cost and about 15 minutes of wall time per episode with the paper&rsquo;s configuration (three episodes per GPU). Any model behind an OpenAI-compatible API can serve as the evaluator; its scores are comparable only with runs of the same configuration. The README explains the options and how APIs differ in structured-output support.</p>
   </div>
 </section>
 
