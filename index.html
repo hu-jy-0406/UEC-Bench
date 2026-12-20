@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UEC-Bench: Benchmarking Unspecified Entity Consistency in Multi-Shot Video Generation</title>
+<meta name="claude:search" content="Academic project page for a video generation benchmark paper. Visitors read the abstract, see the paper's figures, a results table for eight models and a human-agreement table, and copy install commands and a BibTeX citation. Clean white layout with blue, purple and red accents, like a typical research project website.">
+<meta name="description" content="UEC-Bench evaluates prompt alignment and the consistency of specified and unspecified entities within and across shots of multi-shot generated videos.">
+<meta property="og:title" content="UEC-Bench: Benchmarking Unspecified Entity Consistency in Multi-Shot Video Generation">
+<meta property="og:description" content="A benchmark and agent-based evaluator for entity consistency in multi-shot video generation, including entities no prompt mentions.">
+<meta property="og:image" content="https://hu-jy-0406.github.io/UEC-Bench/assets/teaser.png">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f2a44'/%3E%3Crect x='6' y='9' width='8' height='14' rx='2' fill='%2390b4e6'/%3E%3Crect x='18' y='9' width='8' height='14' rx='2' fill='none' stroke='%23f0a35e' stroke-width='2' stroke-dasharray='3 2'/%3E%3C/svg%3E">
+<style>
+:root{
+  --ink:#1b2233; --ink-2:#4a5368; --ink-3:#717a8f; --line:#e3e6ee; --bg:#ffffff; --bg-2:#f6f7fb;
+  --vp:#2a64ad; --vp-bg:#eaf2fc; --vv:#6c3fa3; --vv-bg:#f3edfb; --uec:#c0392b; --uec-bg:#fdeeec;
+  --unspec:#d9822b; --spec:#2e8b57; --radius:14px; --maxw:1060px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,"Noto Sans",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--vp);text-decoration:none} a:hover{text-decoration:underline}
+.wrap{max-width:var(--maxw);margin:0 auto;padding:0 24px}
+section{padding:56px 0} section.alt{background:var(--bg-2)}
+h2{font-size:1.75rem;line-height:1.25;margin:0 0 18px;letter-spacing:-.01em}
+h3{font-size:1.1rem;margin:0 0 6px}
+p{margin:0 0 14px}
+p,li,figcaption,.uec-line span,.note{text-wrap:pretty}
+.lead{color:var(--ink-2);max-width:820px}
+
+/* hero */
+header.hero{padding:64px 0 28px;text-align:center;background:radial-gradient(1200px 380px at 50% -40px,#eef3fb 0%,#ffffff 70%)}
+.badge{display:inline-flex;gap:8px;align-items:center;font-size:.88rem;font-weight:600;color:var(--ink-2);background:#fff;border:1px solid var(--line);border-radius:999px;padding:5px 14px;margin-bottom:22px}
+.badge i{width:8px;height:8px;border-radius:50%;background:var(--unspec);display:inline-block}
+h1{margin:0 auto;max-width:900px;font-size:clamp(2rem,4.4vw,3.15rem);line-height:1.12;letter-spacing:-.02em}
+h1 .name{background:linear-gradient(90deg,var(--vp),var(--vv) 55%,var(--uec));-webkit-background-clip:text;background-clip:text;color:transparent}
+.subtitle{display:block;font-size:clamp(1.1rem,2.2vw,1.45rem);font-weight:500;color:var(--ink-2);margin-top:10px;letter-spacing:0}
+.authors{margin:26px auto 6px;font-size:1.08rem;max-width:860px}
+.authors span{white-space:nowrap;margin:0 9px}
+.authors sup,.affils sup{color:var(--ink-3);font-size:.7em}
+.affils{color:var(--ink-2);font-size:.98rem}
+.affils span{margin:0 10px;white-space:nowrap}
+.buttons{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:26px 0 8px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;background:var(--ink);color:#fff;font-weight:600;font-size:.95rem;transition:transform .15s,background .15s}
+.btn:hover{background:#2d3854;text-decoration:none;transform:translateY(-1px)}
+.btn.light{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.btn.light:hover{background:var(--bg-2)}
+.btn svg{width:18px;height:18px;fill:currentColor}
+
+/* figures */
+figure{margin:0}
+.fig{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:14px;box-shadow:0 1px 2px rgba(20,30,60,.04),0 8px 28px rgba(20,30,60,.06)}
+.fig img{display:block;width:100%;height:auto;border-radius:6px}
+figcaption{color:var(--ink-2);font-size:.93rem;margin-top:12px;line-height:1.55}
+figcaption b{color:var(--ink)}
+.teaser{margin-top:34px}
+
+/* tiles */
+.tiles{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:8px}
+.tile{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:18px 16px}
+.tile .num{font-size:1.9rem;font-weight:700;letter-spacing:-.02em;line-height:1.1}
+.tile .lbl{color:var(--ink-2);font-size:.9rem;margin-top:6px;line-height:1.35}
+
+/* dimension cards */
+.dims{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:22px 0 10px}
+.dim{border-radius:var(--radius);padding:20px;border:1px solid}
+.dim.vp{background:var(--vp-bg);border-color:#c7dbf4}
+.dim.vv{background:var(--vv-bg);border-color:#ddd0f0}
+.dim .tag{font-size:.86rem;font-weight:700}
+.dim.vp .tag{color:var(--vp)} .dim.vv .tag{color:var(--vv)}
+.dim p{margin:6px 0 0;color:var(--ink-2);font-size:.95rem}
+.uec-line{display:flex;align-items:center;gap:14px;background:var(--uec-bg);border:1px solid #f3cdc8;border-radius:var(--radius);padding:14px 20px;margin-top:6px}
+.uec-line strong{color:var(--uec);font-size:1.1rem;white-space:nowrap}
+.uec-line span{color:var(--ink-2);font-size:.95rem}
+
+.two{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:34px;align-items:start}
+.two.agree{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}
+ul.points{margin:0;padding-left:20px} ul.points li{margin:0 0 9px;color:var(--ink-2)} ul.points li b{color:var(--ink)}
+
+/* tables */
+.tablewrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:#fff}
+table{border-collapse:collapse;width:100%;font-size:.95rem;font-variant-numeric:tabular-nums}
+th,td{padding:10px 14px;text-align:right;white-space:nowrap}
+th:first-child,td:first-child{text-align:left}
+thead th{font-size:.86rem;font-weight:600;color:var(--ink-2);border-bottom:1px solid var(--line);background:#fafbfd;vertical-align:bottom}
+thead tr.top th{border-bottom:none;padding-bottom:2px}
+tbody tr+tr td{border-top:1px solid #f0f1f5}
+tbody tr.group td{background:#fafbfd;color:var(--ink-3);font-size:.84rem;padding:7px 14px;border-top:1px solid var(--line)}
+td.uec{font-weight:700;background:#fff7f6}
+th.uec{color:var(--uec)}
+td b{color:var(--ink)}
+.note{color:var(--ink-3);font-size:.86rem;margin-top:10px}
+.check{color:var(--spec);font-weight:700}
+
+/* code */
+pre{background:#141a2b;color:#e6e9f2;border-radius:var(--radius);padding:18px 20px;overflow-x:auto;font:13.5px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;margin:0}
+pre .c{color:#8a93ab}
+.bibwrap{position:relative}
+#bib{white-space:pre-wrap;overflow-wrap:anywhere;padding-right:86px}
+.copy{position:absolute;top:12px;right:12px;background:#2a3350;color:#e6e9f2;border:1px solid #3a4566;border-radius:8px;padding:5px 12px;font:600 .8rem/1.4 inherit;cursor:pointer}
+.copy:hover{background:#34405f}
+
+footer{padding:34px 0 48px;color:var(--ink-3);font-size:.88rem;text-align:center;border-top:1px solid var(--line)}
+
+@media (max-width:900px){
+  .tiles{grid-template-columns:repeat(2,1fr)}
+  .dims,.two,.two.agree{grid-template-columns:minmax(0,1fr)}
+  section{padding:44px 0}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="badge"><i></i>Multi-shot video generation benchmark</div>
+    <h1><span class="name">UEC-Bench</span><span class="subtitle">Benchmarking Unspecified Entity Consistency in Multi-Shot Video Generation</span></h1>
+    <div class="authors">
+      <span>Jinyuan Hu<sup>1</sup></span><span>Yifan Shen<sup>1</sup></span><span>Yichang Jian<sup>2</sup></span><span>Peiyuan Zhu<sup>1</sup></span><span>Yuxin Wang<sup>3</sup></span><span>Guangyi Chen<sup>1,2</sup></span><span>Kun Zhang<sup>2,1</sup></span>
+    </div>
+    <div class="affils"><span><sup>1</sup>MBZUAI</span><span><sup>2</sup>Carnegie Mellon University</span><span><sup>3</sup>Wuhan University</span></div>
+    <div class="buttons">
+      <a class="btn" href="https://arxiv.org/abs/2611.39393"><svg viewBox="0 0 24 24"><path d="M6 2h9l5 5v15H6zM14 3.5V8h4.5z"/></svg>Paper</a>
+      <a class="btn" href="https://arxiv.org/pdf/2611.39393"><svg viewBox="0 0 24 24"><path d="M12 16l-5-5h3V4h4v7h3zM5 18h14v2H5z"/></svg>PDF</a>
+      <a class="btn" href="https://github.com/hu-jy-0406/UEC-Bench"><svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>Code</a>
+      <a class="btn light" href="https://github.com/hu-jy-0406/UEC-Bench/tree/main/data">Data</a>
+      <a class="btn light" href="#citation">BibTeX</a>
+    </div>
+    <figure class="fig teaser">
+      <img src="assets/teaser.webp" width="2055" height="827" alt="Three shots of a generated episode with their prompts, the entities found in them, and the issues UEC-Bench confirms, including a sofa no prompt mentions that turns from plain to patterned.">
+      <figcaption><b>UEC-Bench evaluates entities that no prompt mentions.</b> In this episode, Shot 5 violates a prompt requirement, and several entities change across shots. One of them is the unspecified sofa, which turns from plain to patterned in Shot 6. Prompt-centric evaluation checks only specified entities and misses this change; UEC-Bench scores prompt alignment, intra-shot consistency and inter-shot consistency over specified and unspecified entities alike and averages the three into the UEC score.</figcaption>
+    </figure>
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Abstract</h2>
+    <p class="lead">Generating coherent multi-shot videos requires more than following textual instructions: visual content must remain consistent across the whole sequence, even when it is not explicitly specified in the prompts. Yet, existing evaluations largely focus on prompt-specified content, and the consistency of unspecified entities that emerge during generation still lacks automatic, entity-level evaluation. In this paper, we introduce UEC-Bench (<b>U</b>nspecified <b>E</b>ntity <b>C</b>onsistency Benchmark), a benchmark for systematically evaluating entity consistency in multi-shot video generation, with a particular focus on entities beyond explicit prompt specifications. UEC-Bench evaluates both prompt-specified and unspecified entities, capturing whether generated videos faithfully follow textual constraints while preserving coherent entity identities, attributes, and relationships both within and across shots. To enable comprehensive evaluation, we develop an agent-based pipeline that first identifies the entities in the generated videos, including those unspecified in the prompts. It then detects two kinds of issues, video-prompt alignment issues and intra-video alignment issues, and scores them in three dimensions: prompt alignment for the former, and intra-shot and inter-shot consistency for the latter. Agent-based assessments are further cross-checked by a dedicated verifier, and the three dimensions are aggregated into a unified score. Using UEC-Bench, we systematically evaluate a diverse set of multi-shot video generation models, revealing unspecified entity consistency challenges that are overlooked by prompt-centric evaluation.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>The benchmark at a glance</h2>
+    <div class="tiles">
+      <div class="tile"><div class="num">200</div><div class="lbl">multi-shot episodes with 4, 6 or 8 shots</div></div>
+      <div class="tile"><div class="num">1,000</div><div class="lbl">shots, each with its own prompt</div></div>
+      <div class="tile"><div class="num">4,438</div><div class="lbl">specified entities in the contracts</div></div>
+      <div class="tile"><div class="num">8</div><div class="lbl">video generation models evaluated</div></div>
+      <div class="tile"><div class="num">0.75</div><div class="lbl">Spearman&rsquo;s &rho; with overall human ratings</div></div>
+    </div>
+
+    <h2 style="margin-top:44px">What UEC-Bench measures</h2>
+    <p class="lead">Every issue the evaluator confirms falls into one of two kinds. A video-prompt issue contradicts a requirement of the prompts. An intra-video issue is a change that nothing in the prompts explains, of an entity, a place or an action, whether the prompts mention it or not.</p>
+    <div class="dims">
+      <div class="dim vp"><div class="tag">Video-prompt</div><h3>Prompt alignment</h3><p>Each shot is compared with the requirements of its contract: who and what must appear, appearance, positions, motion, camera, the cut between shots.</p></div>
+      <div class="dim vv"><div class="tag">Intra-video</div><h3>Intra-shot consistency</h3><p>An entity, place or action changes within one shot without a cause, such as a face, a garment or an object that morphs.</p></div>
+      <div class="dim vv"><div class="tag">Intra-video</div><h3>Inter-shot consistency</h3><p>A recurring entity or place changes between shots without a cause, including the many entities no prompt mentions.</p></div>
+    </div>
+    <div class="uec-line"><strong>UEC score</strong><span>the mean of the three dimension scores. Each confirmed issue deducts by its severity and the verifier&rsquo;s confidence, an uncertain issue by a quarter of its severity weight, normalized per shot, so a longer episode does not score lower for its length alone.</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap two">
+    <div>
+      <h2>Contracts: what the prompts fix</h2>
+      <p class="lead">Each episode comes with prompts for generation and a contract for evaluation. The contract holds only what the prompts fix unambiguously.</p>
+      <ul class="points">
+        <li><b>Episode level.</b> Every entity the prompts name, described once for all shots, and the requirements that compare several shots.</li>
+        <li><b>Shot level.</b> One block per shot: its location, camera view and movement, the entities it must show, and their appearance, spatial and motion requirements.</li>
+        <li><b>Everything else is unspecified.</b> Entities the prompts never name are still checked for consistency, and they make up 18&ndash;36% of the entities the evaluator finds in a model&rsquo;s videos.</li>
+      </ul>
+    </div>
+    <figure class="fig">
+      <img src="assets/contract.webp" width="1365" height="1063" alt="Excerpt of a contract: episode-level entity descriptions and cross-shot requirements, and one block of requirements per shot.">
+      <figcaption><b>Excerpt of the contract for a four-shot episode with 17 entities.</b> The episode level describes each entity once and lists cross-shot requirements; the shot level has one block per shot that lists what the shot requires.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>An agent-based evaluator</h2>
+    <p class="lead">The evaluator works from keyframes of every shot. Detection and grounding models propose entity boxes, and vision-language agents do the judging, each step with its own narrow task.</p>
+    <figure class="fig">
+      <img src="assets/pipeline.webp" width="2043" height="910" alt="Pipeline: entity ledger, two detection branches for video-prompt and intra-video issues, a verifier, and scoring.">
+      <figcaption><b>Overview of the evaluation pipeline.</b> The evaluator builds an entity ledger, detects candidate issues for video-prompt and intra-video alignment in two branches, verifies each candidate, and turns the confirmed and uncertain issues into scores.</figcaption>
+    </figure>
+    <div class="dims" style="margin-top:24px">
+      <div class="dim vp" style="background:#fff;border-color:var(--line)"><div class="tag" style="color:var(--ink-2)">1 &middot; Entity ledger</div><p>Entities are detected and clustered in each shot, bound to the contract, and linked across shots, so specified and unspecified entities get one identity for the whole episode.</p></div>
+      <div class="dim vp" style="background:#fff;border-color:var(--line)"><div class="tag" style="color:var(--ink-2)">2 &middot; Two detection branches</div><p>One agent answers every requirement of the contract; others go through a checklist of within-shot and cross-shot changes and check the unspecified objects of each location.</p></div>
+      <div class="dim vp" style="background:#fff;border-color:var(--line)"><div class="tag" style="color:var(--ink-2)">3 &middot; Verify, then score</div><p>A verifier keeps, splits or merges candidates and confirms, rejects or leaves each one uncertain; a scoring agent rates the severity of what remains.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Results</h2>
+    <p class="lead">Eight models on the 200 episodes, all evaluated with the same configuration (GPT-6 Luna at low reasoning effort). Prompt alignment and cross-shot consistency separate the models most; models that follow the prompts well can still change unspecified entities between shots.</p>
+    <div class="tablewrap">
+      <table>
+        <thead>
+          <tr class="top"><th></th><th></th><th colspan="2" style="text-align:center">Intra-video</th><th></th><th colspan="2" style="text-align:center">Unspecified share</th></tr>
+          <tr><th>Model</th><th>Video-prompt</th><th>Intra-shot</th><th>Inter-shot</th><th class="uec">UEC</th><th>Entities</th><th>Issues</th></tr>
+        </thead>
+        <tbody>
+          <tr class="group"><td colspan="7">Baselines not designed for multi-shot generation</td></tr>
+          <tr><td>Wan2.1-T2V-1.3B</td><td>64.2</td><td>96.3</td><td>71.4</td><td class="uec">77.3</td><td>32.1%</td><td>24.3%</td></tr>
+          <tr><td>Wan2.2-T2V-A14B</td><td>82.6</td><td>98.0</td><td>75.7</td><td class="uec">85.4</td><td>35.7%</td><td>27.6%</td></tr>
+          <tr><td>LongLive-1.3B</td><td>37.3</td><td>87.1</td><td>88.6</td><td class="uec">71.0</td><td>28.4%</td><td>32.7%</td></tr>
+          <tr class="group"><td colspan="7">One-pass multi-shot methods (whole episode at once)</td></tr>
+          <tr><td>CineTrans-DiT-1.3B</td><td>21.7</td><td>95.0</td><td>85.5</td><td class="uec">67.4</td><td>17.8%</td><td>26.6%</td></tr>
+          <tr><td>MultiShotMaster-1.3B</td><td>55.1</td><td>97.4</td><td>90.4</td><td class="uec">81.0</td><td>34.6%</td><td>28.3%</td></tr>
+          <tr><td>HoloCine-A14B</td><td>65.7</td><td>96.8</td><td><b>96.4</b></td><td class="uec">86.3</td><td>24.3%</td><td>25.1%</td></tr>
+          <tr class="group"><td colspan="7">Autoregressive multi-shot methods (shot by shot)</td></tr>
+          <tr><td>ShotStream-1.3B</td><td>44.7</td><td><b>98.7</b></td><td>90.6</td><td class="uec">78.0</td><td>22.5%</td><td>34.9%</td></tr>
+          <tr><td>StoryMem-A14B</td><td><b>84.0</b></td><td>97.1</td><td>92.4</td><td class="uec"><b>91.2</b></td><td>31.8%</td><td>38.2%</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Scores are means over 200 episodes (0&ndash;100, higher is better). Unspecified share: unspecified entities among all entities, and confirmed intra-video issues with an unspecified subject entity among all confirmed intra-video issues.</p>
+
+    <figure class="fig" style="margin-top:34px">
+      <img src="assets/qualitative.webp" width="2055" height="1007" loading="lazy" alt="Keyframes of three models on one episode with the issues UEC-Bench confirmed and each video's scores.">
+      <figcaption><b>Issues confirmed by UEC-Bench for three models on one episode.</b> In episode #101 (Shots 2&ndash;4), Wan2.1 changes the washroom wall and mirror across shots (1, 2), CineTrans-DiT misses the over-the-shoulder view of Shot 3 and the cropped right-foreground figure of Shot 4 that the prompts require (3, 4), and StoryMem changes the glasses of the dark-shirted man, which no prompt mentions (5). Each row ends with the scores of its video.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap two agree">
+    <div>
+      <h2>Agreement with human ratings</h2>
+      <p class="lead">Ten raters scored 120 videos (24 episodes, five models) for consistency, five raters per video. UEC-Bench ranks the videos much like the raters do, and it ranks the models of an episode better than a vision-language model that rates each video directly. VBench and ViCLIP similarity scores do not follow the raters.</p>
+      <p class="note">Correlation with the mean human rating: Spearman&rsquo;s &rho; over all videos, and Kendall&rsquo;s &tau;<sub>b</sub> within each episode, averaged over episodes. Bold: best in each row.</p>
+    </div>
+    <div class="tablewrap">
+      <table>
+        <thead><tr><th>Method</th><th>Spearman&rsquo;s &rho;</th><th>Kendall&rsquo;s &tau;<sub>b</sub></th></tr></thead>
+        <tbody>
+          <tr><td>UEC-Bench (Luna, low)</td><td>0.75</td><td><b>0.68</b></td></tr>
+          <tr><td>UEC-Bench (Luna, medium)</td><td><b>0.76</b></td><td>0.67</td></tr>
+          <tr><td>UEC-Bench (Gemini, medium)</td><td>0.75</td><td>0.64</td></tr>
+          <tr><td>VBench</td><td>&minus;0.25</td><td>&minus;0.38</td></tr>
+          <tr><td>ViCLIP</td><td>0.15</td><td>0.17</td></tr>
+          <tr><td>Direct VLM rating (Luna, low)</td><td>0.68</td><td>0.49</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Evaluate your model</h2>
+    <p class="lead">Generate one video per episode from <code>data/prompts.jsonl</code> (one file per shot, or one episode video with its shot frame ranges), set an API key, and run one command. Rerunning resumes; a summary with scores and API cost is written at the end.</p>
+<pre><span class="c"># install (see README for the GPU stack), then fetch the pinned detectors</span>
+git clone https://github.com/hu-jy-0406/UEC-Bench.git &amp;&amp; cd UEC-Bench
+pip install -r requirements.txt
+bash scripts/setup_models.sh
+
+<span class="c"># evaluate: one sub-folder of videos per episode ID</span>
+export OPENROUTER_API_KEY=...          <span class="c"># or OPENAI_API_KEY with --provider openai</span>
+python evaluate.py --videos /path/to/videos --model-name "My Model" \
+    --runs runs/my_model --gpu 0 --slots-per-gpu 3</pre>
+    <p class="note" style="margin-top:12px">About USD 0.12 of API cost and about 15 minutes of wall time per episode with the paper&rsquo;s configuration (three episodes per GPU).</p>
+  </div>
+</section>
+
+<section class="alt" id="citation">
+  <div class="wrap">
+    <h2>Citation</h2>
+    <div class="bibwrap">
+      <button class="copy" type="button" onclick="copyBib(this)">Copy</button>
+<pre id="bib">@misc{hu2026uecbenchbenchmarkingunspecifiedentity,
+      title={UEC-Bench: Benchmarking Unspecified Entity Consistency in Multi-Shot Video Generation},
+      author={Jinyuan Hu and Yifan Shen and Yichang Jian and Peiyuan Zhu and Yuxin Wang and Guangyi Chen and Kun Zhang},
+      year={2026},
+      eprint={2611.39393},
+      archivePrefix={arXiv},
+      primaryClass={cs.CV},
+      url={https://arxiv.org/abs/2611.39393},
+}</pre>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">Code under the MIT license, benchmark data under CC BY-NC 4.0 &middot; <a href="https://github.com/hu-jy-0406/UEC-Bench">github.com/hu-jy-0406/UEC-Bench</a></div>
+</footer>
+
+<script>
+function copyBib(button){
+  var text=document.getElementById('bib').innerText;
+  var done=function(){button.textContent='Copied';setTimeout(function(){button.textContent='Copy';},1500);};
+  if(navigator.clipboard){navigator.clipboard.writeText(text).then(done);}
+  else{var t=document.createElement('textarea');t.value=text;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();done();}
+}
+</script>
+</body>
+</html>
