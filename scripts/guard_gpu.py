@@ -21,7 +21,7 @@ def main():
         raise SystemExit('Usage: guard_gpu.py INDEX UUID COMMAND [ARGS...]')
     index, uuid, cmd = int(sys.argv[1]), sys.argv[2], sys.argv[3:]
     if not gpu_platform.is_cuda():
-        raise SystemExit('scripts/guard_gpu.py is the CUDA guard; on ROCm use the cluster guard')
+        raise SystemExit('scripts/guard_gpu.py is the CUDA guard; on ROCm use scripts/guard_gpu_rocm.py')
     if not uuid.startswith('GPU-'):
         raise SystemExit('GPU UUID must start with GPU-')
     shared = os.environ.get('EECBENCH_ALLOW_SHARED_GPU') == '1'
