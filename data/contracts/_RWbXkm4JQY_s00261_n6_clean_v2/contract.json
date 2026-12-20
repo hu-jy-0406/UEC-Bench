@@ -1,0 +1,1175 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "_RWbXkm4JQY_s00261_n6_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Orange figure",
+   "description": "Elongated orange-red humanoid with a bulbous orange-red nose, heavy eyelids and a thick white foam-like head covering."
+  },
+  "1": {
+   "label": "character",
+   "name": "Scooter rider",
+   "description": "Scooter rider."
+  },
+  "2": {
+   "label": "character",
+   "name": "Pink balcony observer",
+   "description": "Round pink humanoid with tiny red scalp spikes, a red nose, protruding yellow teeth and large eyes."
+  },
+  "3": {
+   "label": "location",
+   "name": "Street",
+   "description": "Street of colorful buildings, overhead cables and a metal truss."
+  },
+  "4": {
+   "label": "location",
+   "name": "Observer's balcony",
+   "description": "Balcony of the pink observer."
+  },
+  "5": {
+   "label": "object",
+   "name": "Street buildings",
+   "description": "Colorful buildings, including rounded blue-purple buildings and colorful apartment facades; individual buildings are not distinguished."
+  },
+  "6": {
+   "label": "object",
+   "name": "Overhead cables",
+   "description": "Collective overhead cables, also called utility wires or utility cables."
+  },
+  "7": {
+   "label": "object",
+   "name": "Metal truss",
+   "description": "A metal truss."
+  },
+  "8": {
+   "label": "object",
+   "name": "Fire engine",
+   "description": "Red fire engine with cream fenders, a split blue-purple windshield, round lights and a black mirror support."
+  },
+  "9": {
+   "label": "object",
+   "name": "Front roof ladder",
+   "description": "The fire engine's front roof ladder, separate from its rear roof ladder."
+  },
+  "10": {
+   "label": "object",
+   "name": "Rear roof ladder",
+   "description": "The fire engine's separate rear roof ladder."
+  },
+  "11": {
+   "label": "object",
+   "name": "Saucepan",
+   "description": "Small metal saucepan."
+  },
+  "12": {
+   "label": "object",
+   "name": "Scooter",
+   "description": "Yellow scooter."
+  },
+  "13": {
+   "label": "object",
+   "name": "Sky",
+   "description": "The sky; its colour is stated separately for each shot."
+  },
+  "14": {
+   "label": "object",
+   "name": "Billboard",
+   "description": "A billboard."
+  },
+  "15": {
+   "label": "object",
+   "name": "Apartment balconies",
+   "description": "Balconies on the colorful apartment facades; individual balconies are not distinguished."
+  },
+  "16": {
+   "label": "object",
+   "name": "Balcony railings",
+   "description": "Pale green metal railings (rails), including a top rail."
+  },
+  "17": {
+   "label": "object",
+   "name": "Green door",
+   "description": "Green door."
+  },
+  "18": {
+   "label": "object",
+   "name": "Air conditioner",
+   "description": "An air conditioner."
+  },
+  "19": {
+   "label": "object",
+   "name": "Exterior pipes",
+   "description": "Collective exterior pipes."
+  },
+  "20": {
+   "label": "object",
+   "name": "Foreground pole",
+   "description": "Dark pole."
+  },
+  "21": {
+   "label": "object",
+   "name": "Vertical post",
+   "description": "A post."
+  },
+  "22": {
+   "label": "object",
+   "name": "Orange figure's shorts",
+   "description": "Dark-and-white striped shorts worn by the orange figure."
+  },
+  "23": {
+   "label": "object",
+   "name": "Pink observer's shorts",
+   "description": "Red shorts worn by the pink balcony observer."
+  },
+  "24": {
+   "label": "object",
+   "name": "Balcony paneled wall",
+   "description": "Muted paneled wall behind the pink observer on the balcony."
+  },
+  "25": {
+   "label": "object",
+   "name": "Scooter rider's purple clothing",
+   "description": "Purple clothing worn by the scooter rider."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "Low frontal view",
+    "camera_movement": "Gently reframes upward to keep the airborne figure in view",
+    "style": "vivid, rounded 3D animation"
+   },
+   "presence": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    22,
+    25
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      3
+     ],
+     "expected": "The street is sunlit.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      6
+     ],
+     "expected": "The cables are overhead.",
+     "predicate": "overhead",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0,
+      8
+     ],
+     "expected": "The figure is above the engine.",
+     "predicate": "above",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      0,
+      11
+     ],
+     "expected": "The figure keeps the saucepan in one hand.",
+     "predicate": "hold",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      9,
+      8
+     ],
+     "expected": "The front ladder is on the engine's front roof.",
+     "predicate": "roof_position",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      10,
+      8
+     ],
+     "expected": "The separate rear ladder is on the engine's rear roof.",
+     "predicate": "roof_position",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      1,
+      12
+     ],
+     "expected": "The rider is on the scooter.",
+     "predicate": "riding_position",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      0
+     ],
+     "expected": "The figure remains airborne, with no landing shown.",
+     "predicate": "airborne",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The figure rises.",
+     "predicate": "rise",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The figure tips head-down.",
+     "predicate": "tip",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The figure's legs spread.",
+     "predicate": "spread_legs",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-4",
+     "entities": [
+      8
+     ],
+     "expected": "The engine tilts with its cab dropping toward screen-left and its rear rising on screen-right.",
+     "predicate": "tilt",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-5",
+     "entities": [
+      9
+     ],
+     "expected": "The front roof ladder lifts diagonally.",
+     "predicate": "lift",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-6",
+     "entities": [
+      10
+     ],
+     "expected": "The rear roof ladder swings nearly upright.",
+     "predicate": "swing",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-7",
+     "entities": [
+      1,
+      12
+     ],
+     "expected": "The rider on the scooter moves toward the lower-left edge.",
+     "predicate": "travel",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [],
+   "shot_description": {
+    "camera_view": "Face fills the view, seen from beneath at an extreme low angle",
+    "camera_movement": null,
+    "style": "glossy, rounded 3D animation"
+   },
+   "presence": [
+    0,
+    11,
+    13
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      13
+     ],
+     "expected": "The sky is pale blue.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "The nose, eyelids and head covering catch pink and lavender highlights.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-3",
+     "entities": [
+      0
+     ],
+     "expected": "The opening mouth exposes the teeth.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-app-4",
+     "entities": [
+      0
+     ],
+     "expected": "The face displays an alarmed expression.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      0,
+      13
+     ],
+     "expected": "The sky forms the background behind the face.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      11
+     ],
+     "expected": "The saucepan stays near the upper-left edge.",
+     "predicate": "frame_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "The figure's arm is raised.",
+     "predicate": "arm_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      11,
+      0
+     ],
+     "expected": "The saucepan is beside the raised arm.",
+     "predicate": "beside_arm",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The eyelids open into wide eyes.",
+     "predicate": "open_eyes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The mouth gradually gapes.",
+     "predicate": "gape",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "Upward street view",
+    "camera_movement": null,
+    "style": "saturated 3D cartoon look"
+   },
+   "presence": [
+    0,
+    3,
+    5,
+    6,
+    8,
+    11,
+    13,
+    14,
+    22
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      13
+     ],
+     "expected": "The sky is pale.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      8
+     ],
+     "expected": "The engine's fender, side and mirror support are cropped large along the left edge.",
+     "predicate": "cropping",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      5,
+      13
+     ],
+     "expected": "Buildings border the sky.",
+     "predicate": "border",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      6,
+      13
+     ],
+     "expected": "Utility wires border the sky.",
+     "predicate": "border",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      14,
+      13
+     ],
+     "expected": "The billboard borders the sky.",
+     "predicate": "border",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "The figure is upside down.",
+     "predicate": "orientation",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      0
+     ],
+     "expected": "The figure's legs are spread.",
+     "predicate": "leg_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      0,
+      11
+     ],
+     "expected": "The figure holds the saucepan in one hand.",
+     "predicate": "hold",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-8",
+     "entities": [
+      0
+     ],
+     "expected": "The figure becomes smaller in the view.",
+     "predicate": "apparent_size_change",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-9",
+     "entities": [
+      0
+     ],
+     "expected": "The figure remains airborne while visible.",
+     "predicate": "airborne",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The figure comes into view from the top.",
+     "predicate": "enter_frame",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0,
+      13
+     ],
+     "expected": "The figure travels gradually lower and to its own right within the open sky.",
+     "predicate": "travel",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [],
+   "shot_description": {
+    "camera_view": "Very wide, canted view almost straight up",
+    "camera_movement": "Camera held steady",
+    "style": "animated"
+   },
+   "presence": [
+    0,
+    5,
+    6,
+    11,
+    13,
+    14,
+    15,
+    22
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      13
+     ],
+     "expected": "The sky is violet-blue.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      13
+     ],
+     "expected": "The sky dominates the view.",
+     "predicate": "frame_occupancy",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      5,
+      13
+     ],
+     "expected": "Apartment facades border the sky on the left.",
+     "predicate": "border_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      15,
+      13
+     ],
+     "expected": "Balconies border the sky on the left.",
+     "predicate": "border_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      6
+     ],
+     "expected": "The utility cables run diagonally across the view.",
+     "predicate": "diagonal_orientation",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      6
+     ],
+     "expected": "The utility cables are overhead.",
+     "predicate": "overhead",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      14,
+      13
+     ],
+     "expected": "The billboard borders the sky at the right.",
+     "predicate": "border_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      14
+     ],
+     "expected": "The billboard's underside is visible.",
+     "predicate": "visible_surface",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-8",
+     "entities": [
+      0,
+      13
+     ],
+     "expected": "The figure appears small against the sky.",
+     "predicate": "apparent_size",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-9",
+     "entities": [
+      0
+     ],
+     "expected": "The figure is head-down.",
+     "predicate": "orientation",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-10",
+     "entities": [
+      0
+     ],
+     "expected": "The figure's limbs are spread.",
+     "predicate": "limb_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-11",
+     "entities": [
+      11
+     ],
+     "expected": "The saucepan appears as a tiny shape.",
+     "predicate": "apparent_size",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-12",
+     "entities": [
+      11,
+      0
+     ],
+     "expected": "The saucepan is at the figure's hand.",
+     "predicate": "at_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-13",
+     "entities": [
+      0
+     ],
+     "expected": "The figure remains airborne.",
+     "predicate": "airborne",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-14",
+     "entities": [
+      6,
+      13
+     ],
+     "expected": "The utility cables border the sky.",
+     "predicate": "border",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The figure drifts diagonally from above-left of center toward the lower-right.",
+     "predicate": "drift",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The figure makes slight changes in body angle.",
+     "predicate": "angle_change",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      5
+     ],
+     "expected": "The surrounding apartment facades stay steady in the view.",
+     "predicate": "stationary",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      15
+     ],
+     "expected": "The surrounding apartment balconies stay steady in the view.",
+     "predicate": "stationary",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot5",
+   "locations": [
+    4
+   ],
+   "shot_description": {
+    "camera_view": "Canted passing view from beside the orange figure",
+    "camera_movement": null,
+    "style": "animated"
+   },
+   "presence": [
+    0,
+    2,
+    4,
+    11,
+    16,
+    17,
+    18,
+    19,
+    20,
+    22,
+    23,
+    24
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S5-app-1",
+     "entities": [
+      2
+     ],
+     "expected": "The observer's mouth is open.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S5-spa-1",
+     "entities": [
+      0,
+      22
+     ],
+     "expected": "The figure's back, shoulder and shorts dominate the right foreground.",
+     "predicate": "foreground_composition",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-2",
+     "entities": [
+      0,
+      11
+     ],
+     "expected": "The figure holds the saucepan raised behind its shoulder.",
+     "predicate": "hold_position",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-3",
+     "entities": [
+      2,
+      0
+     ],
+     "expected": "The observer is across the gap from the orange figure, at screen-left.",
+     "predicate": "across_gap",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-4",
+     "entities": [
+      2
+     ],
+     "expected": "The observer stands.",
+     "predicate": "standing_pose",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-5",
+     "entities": [
+      2,
+      16
+     ],
+     "expected": "The observer is at the balcony railings.",
+     "predicate": "at_railings",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-6",
+     "entities": [
+      17,
+      2
+     ],
+     "expected": "The door is behind the observer.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-7",
+     "entities": [
+      24,
+      2
+     ],
+     "expected": "The wall is behind the observer.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-8",
+     "entities": [
+      18,
+      2
+     ],
+     "expected": "The air conditioner is behind the observer.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-9",
+     "entities": [
+      19,
+      2
+     ],
+     "expected": "The exterior pipes are behind the observer.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-10",
+     "entities": [
+      20
+     ],
+     "expected": "The pole is in the foreground.",
+     "predicate": "depth_position",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-11",
+     "entities": [
+      4
+     ],
+     "expected": "The balcony slides gradually rightward in the composition, without requiring physical balcony movement.",
+     "predicate": "compositional_displacement",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-12",
+     "entities": [
+      20
+     ],
+     "expected": "The foreground pole slides gradually rightward in the composition, without requiring physical pole movement.",
+     "predicate": "compositional_displacement",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-13",
+     "entities": [
+      0,
+      4,
+      20
+     ],
+     "expected": "The orange figure passes without contacting the balcony or foreground pole.",
+     "predicate": "no_contact",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S5-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The figure extends its other hand open.",
+     "predicate": "extend_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The figure turns its head and upper body farther away from the viewer.",
+     "predicate": "turn_away",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-3",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "The orange figure passes the balcony.",
+     "predicate": "pass",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot6",
+   "locations": [
+    4
+   ],
+   "shot_description": {
+    "camera_view": "Canted medium-close composition",
+    "camera_movement": "Composition kept steady",
+    "style": "animated"
+   },
+   "presence": [
+    2,
+    4,
+    16,
+    17,
+    21,
+    23,
+    24
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S6-app-1",
+     "entities": [
+      2,
+      23
+     ],
+     "expected": "The body, scalp spikes and shorts catch warm pink light.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-app-2",
+     "entities": [
+      2,
+      23
+     ],
+     "expected": "The body, scalp spikes and shorts have cool violet shadows.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S6-spa-1",
+     "entities": [
+      2,
+      16
+     ],
+     "expected": "The observer stays behind the balcony rails.",
+     "predicate": "behind_rails",
+     "coordinate_frame": "camera",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S6-spa-2",
+     "entities": [
+      2,
+      17
+     ],
+     "expected": "The observer is in front of the door.",
+     "predicate": "in_front",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-spa-3",
+     "entities": [
+      2,
+      24
+     ],
+     "expected": "The observer is in front of the wall.",
+     "predicate": "in_front",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-spa-4",
+     "entities": [
+      17
+     ],
+     "expected": "The door is closed.",
+     "predicate": "closed",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-spa-5",
+     "entities": [
+      2,
+      16
+     ],
+     "expected": "The hand's grip on the top rail is at screen-right.",
+     "predicate": "grip_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-spa-6",
+     "entities": [
+      21
+     ],
+     "expected": "The post is vertical.",
+     "predicate": "orientation",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-spa-7",
+     "entities": [
+      21,
+      2
+     ],
+     "expected": "The post partly crosses and occludes the observer's face.",
+     "predicate": "partial_occlusion",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S6-mot-1",
+     "entities": [
+      2,
+      16
+     ],
+     "expected": "The observer's hand grips the top rail.",
+     "predicate": "grip",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-2",
+     "entities": [
+      2
+     ],
+     "expected": "The observer turns slightly from looking toward its own right toward a more frontal pose.",
+     "predicate": "turn",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-3",
+     "entities": [
+      2
+     ],
+     "expected": "The broad toothy mouth settles into a smaller open expression.",
+     "predicate": "mouth_change",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

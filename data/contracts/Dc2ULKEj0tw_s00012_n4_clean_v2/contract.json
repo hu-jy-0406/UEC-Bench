@@ -1,0 +1,768 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "Dc2ULKEj0tw_s00012_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Elderly man",
+   "description": "Elderly man with thinning gray hair."
+  },
+  "1": {
+   "label": "location",
+   "name": "Brick house",
+   "description": "A brick house, in cold daylight."
+  },
+  "2": {
+   "label": "location",
+   "name": "Garage",
+   "description": "A dark garage with a dark opening, a white garage frontage and a white garage panel."
+  },
+  "3": {
+   "label": "location",
+   "name": "Forecourt",
+   "description": "A damp forecourt."
+  },
+  "4": {
+   "label": "object",
+   "name": "Bay window",
+   "description": "White bay window."
+  },
+  "5": {
+   "label": "object",
+   "name": "High-rise skyline",
+   "description": "A hazy skyline of high-rise buildings (a collection of buildings)."
+  },
+  "6": {
+   "label": "object",
+   "name": "Roofs",
+   "description": "Roofs, described as a group; individual roofs are not specified."
+  },
+  "7": {
+   "label": "object",
+   "name": "Iron railings",
+   "description": "Iron railings, described as a group."
+  },
+  "8": {
+   "label": "object",
+   "name": "Walking cane",
+   "description": "Slender dark walking cane."
+  },
+  "9": {
+   "label": "object",
+   "name": "Narrow door",
+   "description": "Narrow white door."
+  },
+  "10": {
+   "label": "object",
+   "name": "Drone",
+   "description": "Small white drone with a white body, four black circular rotor guards, thin upright rods, a dark luminous front display with small face-like marks (two small yellow-green eyes and a short horizontal mouth) and circular icons (an information icon and a speech-bubble icon), and a red rectangular lower housing with a lower slot."
+  },
+  "11": {
+   "label": "object",
+   "name": "Projecting sheet",
+   "description": "Pale rectangular sheet."
+  },
+  "12": {
+   "label": "object",
+   "name": "Drainpipe",
+   "description": "Drainpipe."
+  },
+  "13": {
+   "label": "object",
+   "name": "Elderly man's glasses",
+   "description": "Metal-framed glasses worn by the elderly man."
+  },
+  "14": {
+   "label": "object",
+   "name": "Elderly man's cardigan",
+   "description": "Gray-beige cardigan worn by the elderly man over a dark sweater and white shirt."
+  },
+  "15": {
+   "label": "object",
+   "name": "Elderly man's sweater",
+   "description": "Dark sweater worn by the elderly man under the cardigan."
+  },
+  "16": {
+   "label": "object",
+   "name": "Elderly man's shirt",
+   "description": "White shirt worn by the elderly man, beneath the cardigan."
+  },
+  "17": {
+   "label": "object",
+   "name": "Elderly man's trousers",
+   "description": "Dark trousers worn by the elderly man."
+  },
+  "18": {
+   "label": "object",
+   "name": "Low boundary wall",
+   "description": "Low boundary wall."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "Wide exterior composition of the house",
+    "camera_movement": "Wide composition held steady",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      4,
+      1
+     ],
+     "expected": "The bay window belongs to the house.",
+     "predicate": "part_of",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      2,
+      1
+     ],
+     "expected": "The garage frontage adjoins the house.",
+     "predicate": "adjoining",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      2
+     ],
+     "expected": "The garage is open.",
+     "predicate": "open",
+     "coordinate_frame": "none",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      2
+     ],
+     "expected": "The garage is on the left.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      5,
+      6
+     ],
+     "expected": "The skyline rises behind the roofs.",
+     "predicate": "background_elevation",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      7,
+      3
+     ],
+     "expected": "The railings border the forecourt.",
+     "predicate": "border",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      14,
+      15,
+      16
+     ],
+     "expected": "The cardigan is worn over the sweater and shirt.",
+     "predicate": "clothing_layering",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-8",
+     "entities": [
+      0
+     ],
+     "expected": "The man is slightly stooped.",
+     "predicate": "posture",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-9",
+     "entities": [
+      10,
+      9
+     ],
+     "expected": "The drone stays near and beside the door.",
+     "predicate": "beside",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The man walks slowly toward his own right out of the garage.",
+     "predicate": "walk_out",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0,
+      8
+     ],
+     "expected": "The man uses the cane while walking.",
+     "predicate": "use_walking_cane",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      0,
+      10
+     ],
+     "expected": "The man approaches the drone.",
+     "predicate": "approach",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-4",
+     "entities": [
+      10
+     ],
+     "expected": "The drone remains suspended in a hover.",
+     "predicate": "hover",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "The drone fills the view, with the house softly blurred; the left foreground is soft",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    4,
+    10,
+    11,
+    14
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      10,
+      1
+     ],
+     "expected": "The drone is beside the house.",
+     "predicate": "beside",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      10
+     ],
+     "expected": "The rods are upright.",
+     "predicate": "rod_orientation",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      10
+     ],
+     "expected": "The display and its marks and icons are above the lower housing.",
+     "predicate": "display_above_housing",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      11,
+      10
+     ],
+     "expected": "The sheet projects from the drone's lower slot.",
+     "predicate": "projects_from_slot",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      10,
+      0
+     ],
+     "expected": "The drone remains in front of the man.",
+     "predicate": "in_front_of",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      1,
+      10
+     ],
+     "expected": "The house is behind the drone.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-7",
+     "entities": [
+      10,
+      4
+     ],
+     "expected": "The drone is beside the bay window.",
+     "predicate": "beside",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      0,
+      14
+     ],
+     "expected": "The man's cardigan enters the left foreground.",
+     "predicate": "enter_foreground",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      0,
+      10
+     ],
+     "expected": "The man approaches the drone.",
+     "predicate": "approach",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      10
+     ],
+     "expected": "The drone makes a small upward bob.",
+     "predicate": "upward_bob",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-4",
+     "entities": [
+      10
+     ],
+     "expected": "The drone makes a slight tilt.",
+     "predicate": "tilt",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-5",
+     "entities": [
+      10
+     ],
+     "expected": "The drone remains airborne in a hover.",
+     "predicate": "hover",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "View onto the elderly man, with his face kept in focus and the drone rendered as a large soft blur",
+    "camera_movement": "Holds on the man's response",
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    10,
+    13,
+    14,
+    15,
+    16
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "The man's brow is furrowed.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "The man's lips are slightly parted.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The man is outside the garage.",
+     "predicate": "outside",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      14,
+      15,
+      16
+     ],
+     "expected": "The cardigan is worn over the sweater and shirt.",
+     "predicate": "clothing_layering",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The garage opening forms a backdrop behind the man.",
+     "predicate": "backdrop",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      10
+     ],
+     "expected": "The drone is in the lower-right foreground.",
+     "predicate": "foreground_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      10
+     ],
+     "expected": "The drone appears large in the foreground.",
+     "predicate": "apparent_size",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      0,
+      10
+     ],
+     "expected": "The man watches the drone.",
+     "predicate": "gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      0,
+      10
+     ],
+     "expected": "The man and drone remain spatially separated.",
+     "predicate": "separation",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-8",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The garage panel forms a backdrop behind the man.",
+     "predicate": "backdrop",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      10
+     ],
+     "expected": "The drone hovers.",
+     "predicate": "hover",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The man leans a little.",
+     "predicate": "lean",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The man makes a small, low, outward arm gesture.",
+     "predicate": "arm_gesture",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "The man settles into an upright posture.",
+     "predicate": "settle_upright",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "Frontal view of the drone, with the white bay window, drainpipe and low boundary wall softly visible behind it",
+    "camera_movement": "Held steady view",
+    "style": null
+   },
+   "presence": [
+    1,
+    4,
+    10,
+    12,
+    18
+   ],
+   "absent": [
+    0
+   ],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      10
+     ],
+     "expected": "The drone faces forward toward the camera.",
+     "predicate": "orientation",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      10,
+      1
+     ],
+     "expected": "The drone is outside the house.",
+     "predicate": "outside",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      10
+     ],
+     "expected": "The rotor guards frame the drone's body.",
+     "predicate": "guards_frame_body",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      10
+     ],
+     "expected": "The rods rise above the body.",
+     "predicate": "rod_position",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      10
+     ],
+     "expected": "The housing hangs beneath the body.",
+     "predicate": "housing_position",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      10
+     ],
+     "expected": "The display is on the drone's front.",
+     "predicate": "display_position",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      10
+     ],
+     "expected": "The information and speech-bubble icons flank the displayed face.",
+     "predicate": "icons_flank_face",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-8",
+     "entities": [
+      4,
+      10
+     ],
+     "expected": "The bay window is behind the drone.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-9",
+     "entities": [
+      12,
+      10
+     ],
+     "expected": "The drainpipe is behind the drone.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-10",
+     "entities": [
+      18,
+      10
+     ],
+     "expected": "The boundary wall is behind the drone.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-11",
+     "entities": [
+      10
+     ],
+     "expected": "The displayed mouth is horizontal.",
+     "predicate": "display_mouth_orientation",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      10
+     ],
+     "expected": "The drone hovers with subtle drift.",
+     "predicate": "hover_with_drift",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": [
+  {
+   "id": "X-1",
+   "shot_ids": [
+    "Shot2",
+    "Shot3"
+   ],
+   "dimension": "spatial",
+   "entities": [
+    0,
+    10
+   ],
+   "expected": "Shot3 is a reverse view of Shot2.",
+   "predicate": "reverse_view_of",
+   "coordinate_frame": "camera",
+   "quantifier": "cross_shot"
+  }
+ ]
+}

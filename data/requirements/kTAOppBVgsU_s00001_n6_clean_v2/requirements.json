@@ -1,0 +1,5868 @@
+{
+  "schema_version": "episode_requirements_v1",
+  "episode_id": "kTAOppBVgsU_s00001_n6_clean_v2",
+  "source_contract": "data/contracts/kTAOppBVgsU_s00001_n6_clean_v2/contract_with_evidence.json",
+  "source_contract_sha256": "d3ab348753dbe960c478218545e6c602279a03d0ad4100eacb4fcf39b236ba31",
+  "model_contract_sha256": "2da83b099adfdca4ec6e4ddfae43d7ea89583669283fa441f7b2d6889e67827e",
+  "compiler": {
+    "episode_requirements.py": "bef238091e4db0317027eecafdf221128da6d88ffca624b817fd15c95767b4b6",
+    "vl_vv_branch_common.py": "fd4b96f8ccf12c7754f05eea44b2429700fc767982cfbfbdba11b764c679cacf",
+    "vl_vv_requirement_answers.py": "9387a348a74913a362c60a139a9cd477c4e3991aae870d431a57421c7fa266c3",
+    "episode_contract.py": "2eb6036da28bd4c53d960d1ebb27853ee25a4709d30e5f6f886e3f91e37b8058",
+    "run_vl_vv_detection.py": "1a1fef5ea0f2e6179d7928d56549c7c0eade1c1d536178d7a49851d0f7aee26c"
+  },
+  "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4",
+    "Shot5",
+    "Shot6"
+  ],
+  "template": [
+    {
+      "row_id": "EN:0@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "0",
+      "name": "Ponytailed woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-0",
+          "kind": "entity_description",
+          "text": "Woman with a fair face and light brown hair tied low in a ponytail."
+        },
+        {
+          "item_id": "S1-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Ponytailed woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "foreground_position",
+          "expected": "Her shoulder occupies the left foreground in an over-the-shoulder composition.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated",
+          "expected": "The Ponytailed woman stays seated.",
+          "quantifier": "throughout",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "1",
+      "name": "Blonde woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-1",
+          "kind": "entity_description",
+          "text": "Fair-skinned adult woman with side-parted, shoulder-length blonde hair in a bob."
+        },
+        {
+          "item_id": "S1-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S1-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "She maintains a restrained, serious expression.",
+          "quantifier": "throughout",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S1-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated",
+          "expected": "The Blonde woman stays seated.",
+          "quantifier": "throughout",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S1-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lower_gaze",
+          "expected": "She drops her gaze.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S1-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "tilt_head_down",
+          "expected": "She makes a small downward head tilt.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S1-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "move_lips",
+          "expected": "She makes slight lip movements.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "2",
+      "name": "Domestic kitchen",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-2",
+          "kind": "entity_description",
+          "text": "Domestic kitchen."
+        },
+        {
+          "item_id": "S1-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Domestic kitchen: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        },
+        {
+          "item_id": "S1-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The kitchen is softly lit.",
+          "quantifier": "throughout",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "3",
+      "name": "Decorative wall plate",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-3",
+          "kind": "entity_description",
+          "text": "Decorative wall plate."
+        },
+        {
+          "item_id": "S1-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Decorative wall plate: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:14@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "14",
+      "name": "Ponytailed woman's top",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-14",
+          "kind": "entity_description",
+          "text": "Loose top with pastel turquoise, lavender and pale-green geometric patterns, worn by the Ponytailed woman over her white turtleneck."
+        },
+        {
+          "item_id": "S1-pre-14",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Ponytailed woman's top: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "14"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:17@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "17",
+      "name": "Ponytailed woman's turtleneck",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-17",
+          "kind": "entity_description",
+          "text": "White turtleneck worn by the Ponytailed woman beneath the loose top."
+        },
+        {
+          "item_id": "S1-pre-17",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Ponytailed woman's turtleneck: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "17"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:18@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "18",
+      "name": "Blonde woman's drop earrings",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-18",
+          "kind": "entity_description",
+          "text": "Pearl-like drop earrings worn by the Blonde woman."
+        },
+        {
+          "item_id": "S1-pre-18",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman's drop earrings: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:19@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "19",
+      "name": "Blonde woman's necklace",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-19",
+          "kind": "entity_description",
+          "text": "Fine necklace worn by the Blonde woman."
+        },
+        {
+          "item_id": "S1-pre-19",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman's necklace: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "19"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:20@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "20",
+      "name": "Blonde woman's cardigan",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-20",
+          "kind": "entity_description",
+          "text": "Tan cardigan worn by the Blonde woman over a white tied-neck blouse."
+        },
+        {
+          "item_id": "S1-pre-20",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman's cardigan: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:21@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "21",
+      "name": "Blonde woman's blouse",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-21",
+          "kind": "entity_description",
+          "text": "White tied-neck blouse worn by the Blonde woman beneath the cardigan."
+        },
+        {
+          "item_id": "S1-pre-21",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman's blouse: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:22@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "22",
+      "name": "Kitchen wallpaper",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-22",
+          "kind": "entity_description",
+          "text": "Pale wallpaper with small floral and bird motifs, covering the kitchen walls."
+        },
+        {
+          "item_id": "S1-pre-22",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Kitchen wallpaper: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "22"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot1",
+      "kind": "relations",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "facing",
+          "expected": "The Blonde woman faces the Ponytailed woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "The wallpaper is behind the Blonde woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "22",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S1-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "The decorative wall plate is behind the Blonde woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "3",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S1-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "return_gaze",
+          "expected": "She looks back toward the Ponytailed woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot1",
+      "kind": "camera",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-cam-view",
+          "kind": "camera",
+          "text": "Medium close-up, over-the-shoulder composition, with the foreground shoulder blurred"
+        },
+        {
+          "item_id": "S1-cam-move",
+          "kind": "camera",
+          "text": "Framing held steady"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "0",
+      "name": "Ponytailed woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-0",
+          "kind": "entity_description",
+          "text": "Woman with a fair face and light brown hair tied low in a ponytail."
+        },
+        {
+          "item_id": "S2-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Ponytailed woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "She keeps her brows lifted.",
+          "quantifier": "throughout",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "She keeps her eyes wide.",
+          "quantifier": "throughout",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated",
+          "expected": "The Ponytailed woman remains seated.",
+          "quantifier": "throughout",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "forward_lean",
+          "expected": "She leans forward in her seated posture.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "move_lips",
+          "expected": "Her lips move.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "close_lips",
+          "expected": "She closes her lips.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "1",
+      "name": "Blonde woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-1",
+          "kind": "entity_description",
+          "text": "Fair-skinned adult woman with side-parted, shoulder-length blonde hair in a bob."
+        },
+        {
+          "item_id": "S2-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "foreground_position",
+          "expected": "The Blonde woman's shoulder occupies the right foreground.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-spa-10",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated",
+          "expected": "The Blonde woman remains seated.",
+          "quantifier": "throughout",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "2",
+      "name": "Domestic kitchen",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-2",
+          "kind": "entity_description",
+          "text": "Domestic kitchen."
+        },
+        {
+          "item_id": "S2-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Domestic kitchen: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "4",
+      "name": "Sink window",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-4",
+          "kind": "entity_description",
+          "text": "Kitchen window above the sink, with daylight coming through."
+        },
+        {
+          "item_id": "S2-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Sink window: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "5",
+      "name": "Window blind",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-5",
+          "kind": "entity_description",
+          "text": "Pale blind."
+        },
+        {
+          "item_id": "S2-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Window blind: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:6@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "6",
+      "name": "Kitchen sink",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-6",
+          "kind": "entity_description",
+          "text": "Kitchen sink."
+        },
+        {
+          "item_id": "S2-pre-6",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Kitchen sink: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:7@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "7",
+      "name": "White kitchen cabinets",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-7",
+          "kind": "entity_description",
+          "text": "White kitchen cabinets (also called cupboards)."
+        },
+        {
+          "item_id": "S2-pre-7",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "White kitchen cabinets: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:8@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "8",
+      "name": "Window pots",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-8",
+          "kind": "entity_description",
+          "text": "Collection of small pots at the window."
+        },
+        {
+          "item_id": "S2-pre-8",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Window pots: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:14@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "14",
+      "name": "Ponytailed woman's top",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-14",
+          "kind": "entity_description",
+          "text": "Loose top with pastel turquoise, lavender and pale-green geometric patterns, worn by the Ponytailed woman over her white turtleneck."
+        },
+        {
+          "item_id": "S2-pre-14",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Ponytailed woman's top: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "14"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:15@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "15",
+      "name": "Ponytailed woman's stud earrings",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-15",
+          "kind": "entity_description",
+          "text": "Small dark stud earrings worn by the Ponytailed woman."
+        },
+        {
+          "item_id": "S2-pre-15",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Ponytailed woman's stud earrings: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:16@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "16",
+      "name": "Ponytailed woman's pendant necklace",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-16",
+          "kind": "entity_description",
+          "text": "Pendant necklace worn by the Ponytailed woman."
+        },
+        {
+          "item_id": "S2-pre-16",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Ponytailed woman's pendant necklace: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "16"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:17@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "17",
+      "name": "Ponytailed woman's turtleneck",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-17",
+          "kind": "entity_description",
+          "text": "White turtleneck worn by the Ponytailed woman beneath the loose top."
+        },
+        {
+          "item_id": "S2-pre-17",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Ponytailed woman's turtleneck: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "17"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:20@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "20",
+      "name": "Blonde woman's cardigan",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-20",
+          "kind": "entity_description",
+          "text": "Tan cardigan worn by the Blonde woman over a white tied-neck blouse."
+        },
+        {
+          "item_id": "S2-pre-20",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman's cardigan: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:21@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "21",
+      "name": "Blonde woman's blouse",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-21",
+          "kind": "entity_description",
+          "text": "White tied-neck blouse worn by the Blonde woman beneath the cardigan."
+        },
+        {
+          "item_id": "S2-pre-21",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman's blouse: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot2",
+      "kind": "relations",
+      "shot_id": "Shot2",
+      "items": [
+        {
+          "item_id": "S2-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "gaze_target",
+          "expected": "The Ponytailed woman keeps watching the Blonde woman.",
+          "quantifier": "throughout",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "window_covering",
+          "expected": "The blind covers the window.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "5",
+            "4"
+          ]
+        },
+        {
+          "item_id": "S2-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "above",
+          "expected": "The window is above the sink.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "4",
+            "6"
+          ]
+        },
+        {
+          "item_id": "S2-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "at_window",
+          "expected": "The pots are at the window.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "8",
+            "4"
+          ]
+        },
+        {
+          "item_id": "S2-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "The cupboards are behind the Ponytailed woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "7",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "The window pots are behind the Ponytailed woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "8",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot2",
+      "kind": "camera",
+      "shot_id": "Shot2",
+      "items": [
+        {
+          "item_id": "S2-cam-view",
+          "kind": "camera",
+          "text": "Foreground shoulder rendered soft"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot1->Shot2",
+      "kind": "transition",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S2-cut",
+          "kind": "transition",
+          "text": "Shot1->Shot2: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "0",
+      "name": "Ponytailed woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-0",
+          "kind": "entity_description",
+          "text": "Woman with a fair face and light brown hair tied low in a ponytail."
+        },
+        {
+          "item_id": "S3-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Ponytailed woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated",
+          "expected": "The Ponytailed woman is seated.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "1",
+      "name": "Blonde woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-1",
+          "kind": "entity_description",
+          "text": "Fair-skinned adult woman with side-parted, shoulder-length blonde hair in a bob."
+        },
+        {
+          "item_id": "S3-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The shot ends on her intent gaze.",
+          "quantifier": "end",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated",
+          "expected": "The Blonde woman retains her seated position.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "draw_brow",
+          "expected": "She draws her brow slightly.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lower_chin",
+          "expected": "She lowers her chin.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lean_forward",
+          "expected": "She leans a little forward.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "move_lips",
+          "expected": "She moves her lips.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "2",
+      "name": "Domestic kitchen",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-2",
+          "kind": "entity_description",
+          "text": "Domestic kitchen."
+        },
+        {
+          "item_id": "S3-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Domestic kitchen: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "3",
+      "name": "Decorative wall plate",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-3",
+          "kind": "entity_description",
+          "text": "Decorative wall plate."
+        },
+        {
+          "item_id": "S3-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Decorative wall plate: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:14@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "14",
+      "name": "Ponytailed woman's top",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-14",
+          "kind": "entity_description",
+          "text": "Loose top with pastel turquoise, lavender and pale-green geometric patterns, worn by the Ponytailed woman over her white turtleneck."
+        },
+        {
+          "item_id": "S3-pre-14",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Ponytailed woman's top: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "14"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:17@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "17",
+      "name": "Ponytailed woman's turtleneck",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-17",
+          "kind": "entity_description",
+          "text": "White turtleneck worn by the Ponytailed woman beneath the loose top."
+        },
+        {
+          "item_id": "S3-pre-17",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Ponytailed woman's turtleneck: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "17"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:18@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "18",
+      "name": "Blonde woman's drop earrings",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-18",
+          "kind": "entity_description",
+          "text": "Pearl-like drop earrings worn by the Blonde woman."
+        },
+        {
+          "item_id": "S3-pre-18",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman's drop earrings: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:20@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "20",
+      "name": "Blonde woman's cardigan",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-20",
+          "kind": "entity_description",
+          "text": "Tan cardigan worn by the Blonde woman over a white tied-neck blouse."
+        },
+        {
+          "item_id": "S3-pre-20",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman's cardigan: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:21@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "21",
+      "name": "Blonde woman's blouse",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-21",
+          "kind": "entity_description",
+          "text": "White tied-neck blouse worn by the Blonde woman beneath the cardigan."
+        },
+        {
+          "item_id": "S3-pre-21",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman's blouse: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:22@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "22",
+      "name": "Kitchen wallpaper",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-22",
+          "kind": "entity_description",
+          "text": "Pale wallpaper with small floral and bird motifs, covering the kitchen walls."
+        },
+        {
+          "item_id": "S3-pre-22",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Kitchen wallpaper: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "22"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot3",
+      "kind": "relations",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "over_shoulder_composition",
+          "expected": "The Blonde woman is viewed over the Ponytailed woman's shoulder at screen-left.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "The wallpaper is behind the Blonde woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "22",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "The wall plate is behind the Blonde woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "3",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "gaze_target",
+          "expected": "The Blonde woman fixes her eyes on the Ponytailed woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot3",
+      "kind": "camera",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-cam-view",
+          "kind": "camera",
+          "text": "Over-the-shoulder medium close-up, with the foreground shoulder blurred"
+        },
+        {
+          "item_id": "S3-cam-move",
+          "kind": "camera",
+          "text": "Steady camera"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot2->Shot3",
+      "kind": "transition",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S3-cut",
+          "kind": "transition",
+          "text": "Shot2->Shot3: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "0",
+      "name": "Ponytailed woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-0",
+          "kind": "entity_description",
+          "text": "Woman with a fair face and light brown hair tied low in a ponytail."
+        },
+        {
+          "item_id": "S4-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Ponytailed woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Her lips begin closed.",
+          "quantifier": "start",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Her lips remain gently pressed together during the downward-looking action.",
+          "quantifier": "exists",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-app-3",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Daylight from the sink window softly outlines her ponytailed hair.",
+          "quantifier": "exists",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated",
+          "expected": "The Ponytailed woman keeps her seated posture.",
+          "quantifier": "throughout",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "forward_lean",
+          "expected": "She keeps her forward-leaning posture.",
+          "quantifier": "throughout",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "downward_gaze",
+          "expected": "She ends holding a downward gaze.",
+          "quantifier": "end",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lower_eyes",
+          "expected": "She lowers her eyes.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "dip_head",
+          "expected": "She dips her head slightly.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "1",
+      "name": "Blonde woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-1",
+          "kind": "entity_description",
+          "text": "Fair-skinned adult woman with side-parted, shoulder-length blonde hair in a bob."
+        },
+        {
+          "item_id": "S4-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S4-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "screen_position",
+          "expected": "The Blonde woman's shoulder remains at screen-right.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S4-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated",
+          "expected": "The Blonde woman retains her seated position.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "2",
+      "name": "Domestic kitchen",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-2",
+          "kind": "entity_description",
+          "text": "Domestic kitchen."
+        },
+        {
+          "item_id": "S4-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Domestic kitchen: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "4",
+      "name": "Sink window",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-4",
+          "kind": "entity_description",
+          "text": "Kitchen window above the sink, with daylight coming through."
+        },
+        {
+          "item_id": "S4-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Sink window: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "5",
+      "name": "Window blind",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-5",
+          "kind": "entity_description",
+          "text": "Pale blind."
+        },
+        {
+          "item_id": "S4-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Window blind: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:6@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "6",
+      "name": "Kitchen sink",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-6",
+          "kind": "entity_description",
+          "text": "Kitchen sink."
+        },
+        {
+          "item_id": "S4-pre-6",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Kitchen sink: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:7@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "7",
+      "name": "White kitchen cabinets",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-7",
+          "kind": "entity_description",
+          "text": "White kitchen cabinets (also called cupboards)."
+        },
+        {
+          "item_id": "S4-pre-7",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "White kitchen cabinets: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:8@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "8",
+      "name": "Window pots",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-8",
+          "kind": "entity_description",
+          "text": "Collection of small pots at the window."
+        },
+        {
+          "item_id": "S4-pre-8",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Window pots: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:14@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "14",
+      "name": "Ponytailed woman's top",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-14",
+          "kind": "entity_description",
+          "text": "Loose top with pastel turquoise, lavender and pale-green geometric patterns, worn by the Ponytailed woman over her white turtleneck."
+        },
+        {
+          "item_id": "S4-pre-14",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Ponytailed woman's top: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "14"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:17@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "17",
+      "name": "Ponytailed woman's turtleneck",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-17",
+          "kind": "entity_description",
+          "text": "White turtleneck worn by the Ponytailed woman beneath the loose top."
+        },
+        {
+          "item_id": "S4-pre-17",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Ponytailed woman's turtleneck: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "17"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:20@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "20",
+      "name": "Blonde woman's cardigan",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-20",
+          "kind": "entity_description",
+          "text": "Tan cardigan worn by the Blonde woman over a white tied-neck blouse."
+        },
+        {
+          "item_id": "S4-pre-20",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman's cardigan: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:21@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "21",
+      "name": "Blonde woman's blouse",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-21",
+          "kind": "entity_description",
+          "text": "White tied-neck blouse worn by the Blonde woman beneath the cardigan."
+        },
+        {
+          "item_id": "S4-pre-21",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman's blouse: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot4",
+      "kind": "relations",
+      "shot_id": "Shot4",
+      "items": [
+        {
+          "item_id": "S4-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "gaze_target",
+          "expected": "The Ponytailed woman begins looking at the Blonde woman.",
+          "quantifier": "start",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S4-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "window_covering",
+          "expected": "The blind covers the sink window.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "5",
+            "4"
+          ]
+        },
+        {
+          "item_id": "S4-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "above",
+          "expected": "The window remains above the sink.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "4",
+            "6"
+          ]
+        },
+        {
+          "item_id": "S4-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "at_window",
+          "expected": "The retained pots are at the window.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "8",
+            "4"
+          ]
+        },
+        {
+          "item_id": "S4-spa-10",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "The retained cupboards are behind the Ponytailed woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "7",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-spa-11",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "The retained window pots are behind the Ponytailed woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "8",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot4",
+      "kind": "camera",
+      "shot_id": "Shot4",
+      "items": [
+        {
+          "item_id": "S4-cam-view",
+          "kind": "camera",
+          "text": "Close framing, with the foreground shoulder blurred"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot3->Shot4",
+      "kind": "transition",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S4-cut",
+          "kind": "transition",
+          "text": "Shot3->Shot4: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "0",
+      "name": "Ponytailed woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-0",
+          "kind": "entity_description",
+          "text": "Woman with a fair face and light brown hair tied low in a ponytail."
+        },
+        {
+          "item_id": "S5-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Ponytailed woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S5-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "foreground_position",
+          "expected": "Her ponytail and shoulder occupy the left foreground.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S5-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated",
+          "expected": "The Ponytailed woman retains her seated position.",
+          "quantifier": "throughout",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S5-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "dip_head",
+          "expected": "The Ponytailed woman dips her head subtly.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S5-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "shift_head",
+          "expected": "The Ponytailed woman shifts her head subtly.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "1",
+      "name": "Blonde woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-1",
+          "kind": "entity_description",
+          "text": "Fair-skinned adult woman with side-parted, shoulder-length blonde hair in a bob."
+        },
+        {
+          "item_id": "S5-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S5-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Her lips are slightly parted.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S5-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The Blonde woman retains a restrained expression.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S5-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated",
+          "expected": "The Blonde woman remains seated.",
+          "quantifier": "throughout",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S5-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "small_mouth_changes",
+          "expected": "She makes only small mouth changes.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S5-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "small_head_angle_changes",
+          "expected": "She makes only small head-angle changes.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "2",
+      "name": "Domestic kitchen",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-2",
+          "kind": "entity_description",
+          "text": "Domestic kitchen."
+        },
+        {
+          "item_id": "S5-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Domestic kitchen: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:14@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "14",
+      "name": "Ponytailed woman's top",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-14",
+          "kind": "entity_description",
+          "text": "Loose top with pastel turquoise, lavender and pale-green geometric patterns, worn by the Ponytailed woman over her white turtleneck."
+        },
+        {
+          "item_id": "S5-pre-14",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Ponytailed woman's top: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "14"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:17@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "17",
+      "name": "Ponytailed woman's turtleneck",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-17",
+          "kind": "entity_description",
+          "text": "White turtleneck worn by the Ponytailed woman beneath the loose top."
+        },
+        {
+          "item_id": "S5-pre-17",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Ponytailed woman's turtleneck: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "17"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:19@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "19",
+      "name": "Blonde woman's necklace",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-19",
+          "kind": "entity_description",
+          "text": "Fine necklace worn by the Blonde woman."
+        },
+        {
+          "item_id": "S5-pre-19",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman's necklace: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "19"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:20@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "20",
+      "name": "Blonde woman's cardigan",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-20",
+          "kind": "entity_description",
+          "text": "Tan cardigan worn by the Blonde woman over a white tied-neck blouse."
+        },
+        {
+          "item_id": "S5-pre-20",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman's cardigan: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:21@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "21",
+      "name": "Blonde woman's blouse",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-21",
+          "kind": "entity_description",
+          "text": "White tied-neck blouse worn by the Blonde woman beneath the cardigan."
+        },
+        {
+          "item_id": "S5-pre-21",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman's blouse: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:22@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "22",
+      "name": "Kitchen wallpaper",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-22",
+          "kind": "entity_description",
+          "text": "Pale wallpaper with small floral and bird motifs, covering the kitchen walls."
+        },
+        {
+          "item_id": "S5-pre-22",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Kitchen wallpaper: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "22"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot5",
+      "kind": "relations",
+      "shot_id": "Shot5",
+      "items": [
+        {
+          "item_id": "S5-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "backdrop",
+          "expected": "The wallpaper is behind the Blonde woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "22",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S5-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "gaze_target",
+          "expected": "The Blonde woman watches the Ponytailed woman steadily.",
+          "quantifier": "throughout",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S5-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "opposing_positions",
+          "expected": "The two women retain opposing seated positions.",
+          "quantifier": "throughout",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot5",
+      "kind": "camera",
+      "shot_id": "Shot5",
+      "items": [
+        {
+          "item_id": "S5-cam-view",
+          "kind": "camera",
+          "text": "Foreground ponytail and shoulder blurred; the Blonde woman's face in focus"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot4->Shot5",
+      "kind": "transition",
+      "shot_id": "Shot5",
+      "from_shot": "Shot4",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S5-cut",
+          "kind": "transition",
+          "text": "Shot4->Shot5: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "0",
+      "name": "Ponytailed woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-0",
+          "kind": "entity_description",
+          "text": "Woman with a fair face and light brown hair tied low in a ponytail."
+        },
+        {
+          "item_id": "S6-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Ponytailed woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S6-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "She has a small closed-mouth smile.",
+          "quantifier": "exists",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S6-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated",
+          "expected": "The Ponytailed woman stays seated.",
+          "quantifier": "throughout",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S6-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "move_lips",
+          "expected": "The Ponytailed woman moves her lips.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S6-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "tip_head",
+          "expected": "She tips her head slightly; the direction is unspecified.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S6-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "flick_eyes_up",
+          "expected": "She flicks her eyes upward.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "1",
+      "name": "Blonde woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-1",
+          "kind": "entity_description",
+          "text": "Fair-skinned adult woman with side-parted, shoulder-length blonde hair in a bob."
+        },
+        {
+          "item_id": "S6-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S6-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "screen_position",
+          "expected": "The Blonde woman's shoulder is at the far right edge.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S6-spa-13",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated",
+          "expected": "The Blonde woman stays seated.",
+          "quantifier": "throughout",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "2",
+      "name": "Domestic kitchen",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-2",
+          "kind": "entity_description",
+          "text": "Domestic kitchen."
+        },
+        {
+          "item_id": "S6-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Domestic kitchen: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "4",
+      "name": "Sink window",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-4",
+          "kind": "entity_description",
+          "text": "Kitchen window above the sink, with daylight coming through."
+        },
+        {
+          "item_id": "S6-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Sink window: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "5",
+      "name": "Window blind",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-5",
+          "kind": "entity_description",
+          "text": "Pale blind."
+        },
+        {
+          "item_id": "S6-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Window blind: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:6@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "6",
+      "name": "Kitchen sink",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-6",
+          "kind": "entity_description",
+          "text": "Kitchen sink."
+        },
+        {
+          "item_id": "S6-pre-6",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Kitchen sink: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:7@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "7",
+      "name": "White kitchen cabinets",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-7",
+          "kind": "entity_description",
+          "text": "White kitchen cabinets (also called cupboards)."
+        },
+        {
+          "item_id": "S6-pre-7",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "White kitchen cabinets: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:9@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "9",
+      "name": "Kitchen table",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-9",
+          "kind": "entity_description",
+          "text": "Kitchen table."
+        },
+        {
+          "item_id": "S6-pre-9",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Kitchen table: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:10@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "10",
+      "name": "Pale chair",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-10",
+          "kind": "entity_description",
+          "text": "Pale chair."
+        },
+        {
+          "item_id": "S6-pre-10",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Pale chair: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:11@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "11",
+      "name": "Paper towel roll",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-11",
+          "kind": "entity_description",
+          "text": "Paper towel roll."
+        },
+        {
+          "item_id": "S6-pre-11",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Paper towel roll: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:12@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "12",
+      "name": "Kitchen counter",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-12",
+          "kind": "entity_description",
+          "text": "Kitchen counter."
+        },
+        {
+          "item_id": "S6-pre-12",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Kitchen counter: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:13@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "13",
+      "name": "Small household items",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-13",
+          "kind": "entity_description",
+          "text": "Collection of a few small household items; no exact count is specified."
+        },
+        {
+          "item_id": "S6-pre-13",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Small household items: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "13"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:14@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "14",
+      "name": "Ponytailed woman's top",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-14",
+          "kind": "entity_description",
+          "text": "Loose top with pastel turquoise, lavender and pale-green geometric patterns, worn by the Ponytailed woman over her white turtleneck."
+        },
+        {
+          "item_id": "S6-pre-14",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Ponytailed woman's top: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "14"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:16@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "16",
+      "name": "Ponytailed woman's pendant necklace",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-16",
+          "kind": "entity_description",
+          "text": "Pendant necklace worn by the Ponytailed woman."
+        },
+        {
+          "item_id": "S6-pre-16",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Ponytailed woman's pendant necklace: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "16"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:17@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "17",
+      "name": "Ponytailed woman's turtleneck",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-17",
+          "kind": "entity_description",
+          "text": "White turtleneck worn by the Ponytailed woman beneath the loose top."
+        },
+        {
+          "item_id": "S6-pre-17",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Ponytailed woman's turtleneck: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "17"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:20@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "20",
+      "name": "Blonde woman's cardigan",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-20",
+          "kind": "entity_description",
+          "text": "Tan cardigan worn by the Blonde woman over a white tied-neck blouse."
+        },
+        {
+          "item_id": "S6-pre-20",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman's cardigan: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:21@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "21",
+      "name": "Blonde woman's blouse",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-21",
+          "kind": "entity_description",
+          "text": "White tied-neck blouse worn by the Blonde woman beneath the cardigan."
+        },
+        {
+          "item_id": "S6-pre-21",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman's blouse: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot6",
+      "kind": "relations",
+      "shot_id": "Shot6",
+      "items": [
+        {
+          "item_id": "S6-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "chair_support",
+          "expected": "The pale chair supports the seated Ponytailed woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "10"
+          ]
+        },
+        {
+          "item_id": "S6-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "at_table",
+          "expected": "The Ponytailed woman is seated at the kitchen table.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "9"
+          ]
+        },
+        {
+          "item_id": "S6-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "The cabinets are behind the Ponytailed woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "7",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S6-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "window_covering",
+          "expected": "The window has the pale blind.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "5",
+            "4"
+          ]
+        },
+        {
+          "item_id": "S6-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "above",
+          "expected": "The window is above the sink.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "4",
+            "6"
+          ]
+        },
+        {
+          "item_id": "S6-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "The window is behind the Ponytailed woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "4",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S6-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "on_counter",
+          "expected": "The paper towel roll rests on the counter.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "11",
+            "12"
+          ]
+        },
+        {
+          "item_id": "S6-spa-10",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "The paper towel roll is behind the Ponytailed woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "11",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S6-spa-11",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "along_near_edge",
+          "expected": "The household items rest along the near table edge.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "13",
+            "9"
+          ]
+        },
+        {
+          "item_id": "S6-spa-12",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "gaze_target",
+          "expected": "She looks toward the Blonde woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot6",
+      "kind": "camera",
+      "shot_id": "Shot6",
+      "items": [
+        {
+          "item_id": "S6-cam-view",
+          "kind": "camera",
+          "text": "Wider medium view that widens to include the table and more of the kitchen"
+        },
+        {
+          "item_id": "S6-cam-move",
+          "kind": "camera",
+          "text": "View held steady"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot5->Shot6",
+      "kind": "transition",
+      "shot_id": "Shot6",
+      "from_shot": "Shot5",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S6-cut",
+          "kind": "transition",
+          "text": "Shot5->Shot6: cut"
+        }
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement_id": "S1-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Ponytailed woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-0",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "text": "Woman with a fair face and light brown hair tied low in a ponytail."
+    },
+    {
+      "requirement_id": "S1-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "foreground_position",
+      "expected": "Her shoulder occupies the left foreground in an over-the-shoulder composition.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "seated",
+      "expected": "The Ponytailed woman stays seated.",
+      "quantifier": "throughout",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-1",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "text": "Fair-skinned adult woman with side-parted, shoulder-length blonde hair in a bob."
+    },
+    {
+      "requirement_id": "S1-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "predicate": null,
+      "expected": "She maintains a restrained, serious expression.",
+      "quantifier": "throughout",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S1-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "predicate": "seated",
+      "expected": "The Blonde woman stays seated.",
+      "quantifier": "throughout",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "predicate": "lower_gaze",
+      "expected": "She drops her gaze.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "predicate": "tilt_head_down",
+      "expected": "She makes a small downward head tilt.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "predicate": "move_lips",
+      "expected": "She makes slight lip movements.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Domestic kitchen: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-2",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "2"
+      ],
+      "text": "Domestic kitchen."
+    },
+    {
+      "requirement_id": "S1-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot1",
+      "entities": [
+        "2"
+      ],
+      "predicate": null,
+      "expected": "The kitchen is softly lit.",
+      "quantifier": "throughout",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S1-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Decorative wall plate: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-3",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "3"
+      ],
+      "text": "Decorative wall plate."
+    },
+    {
+      "requirement_id": "S1-pre-14",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "14"
+      ],
+      "predicate": "present",
+      "expected": "Ponytailed woman's top: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-14",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "14"
+      ],
+      "text": "Loose top with pastel turquoise, lavender and pale-green geometric patterns, worn by the Ponytailed woman over her white turtleneck."
+    },
+    {
+      "requirement_id": "S1-pre-17",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "17"
+      ],
+      "predicate": "present",
+      "expected": "Ponytailed woman's turtleneck: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-17",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "17"
+      ],
+      "text": "White turtleneck worn by the Ponytailed woman beneath the loose top."
+    },
+    {
+      "requirement_id": "S1-pre-18",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "18"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman's drop earrings: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-18",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "18"
+      ],
+      "text": "Pearl-like drop earrings worn by the Blonde woman."
+    },
+    {
+      "requirement_id": "S1-pre-19",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "19"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman's necklace: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-19",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "19"
+      ],
+      "text": "Fine necklace worn by the Blonde woman."
+    },
+    {
+      "requirement_id": "S1-pre-20",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "20"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman's cardigan: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-20",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "20"
+      ],
+      "text": "Tan cardigan worn by the Blonde woman over a white tied-neck blouse."
+    },
+    {
+      "requirement_id": "S1-pre-21",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "21"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman's blouse: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-21",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "21"
+      ],
+      "text": "White tied-neck blouse worn by the Blonde woman beneath the cardigan."
+    },
+    {
+      "requirement_id": "S1-pre-22",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "22"
+      ],
+      "predicate": "present",
+      "expected": "Kitchen wallpaper: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-22",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "22"
+      ],
+      "text": "Pale wallpaper with small floral and bird motifs, covering the kitchen walls."
+    },
+    {
+      "requirement_id": "S1-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "1",
+        "0"
+      ],
+      "predicate": "facing",
+      "expected": "The Blonde woman faces the Ponytailed woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "22",
+        "1"
+      ],
+      "predicate": "behind",
+      "expected": "The wallpaper is behind the Blonde woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S1-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "3",
+        "1"
+      ],
+      "predicate": "behind",
+      "expected": "The decorative wall plate is behind the Blonde woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S1-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "1",
+        "0"
+      ],
+      "predicate": "return_gaze",
+      "expected": "She looks back toward the Ponytailed woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot1",
+      "entities": [],
+      "text": "Medium close-up, over-the-shoulder composition, with the foreground shoulder blurred"
+    },
+    {
+      "requirement_id": "S1-cam-move",
+      "kind": "camera_movement",
+      "shot_id": "Shot1",
+      "entities": [],
+      "text": "Framing held steady"
+    },
+    {
+      "requirement_id": "S2-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Ponytailed woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-0",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "text": "Woman with a fair face and light brown hair tied low in a ponytail."
+    },
+    {
+      "requirement_id": "S2-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": null,
+      "expected": "She keeps her brows lifted.",
+      "quantifier": "throughout",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S2-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": null,
+      "expected": "She keeps her eyes wide.",
+      "quantifier": "throughout",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S2-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "seated",
+      "expected": "The Ponytailed woman remains seated.",
+      "quantifier": "throughout",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "forward_lean",
+      "expected": "She leans forward in her seated posture.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "move_lips",
+      "expected": "Her lips move.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "close_lips",
+      "expected": "She closes her lips.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-1",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "text": "Fair-skinned adult woman with side-parted, shoulder-length blonde hair in a bob."
+    },
+    {
+      "requirement_id": "S2-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "foreground_position",
+      "expected": "The Blonde woman's shoulder occupies the right foreground.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-spa-10",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "seated",
+      "expected": "The Blonde woman remains seated.",
+      "quantifier": "throughout",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Domestic kitchen: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-2",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "2"
+      ],
+      "text": "Domestic kitchen."
+    },
+    {
+      "requirement_id": "S2-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Sink window: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-4",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "4"
+      ],
+      "text": "Kitchen window above the sink, with daylight coming through."
+    },
+    {
+      "requirement_id": "S2-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Window blind: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-5",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "5"
+      ],
+      "text": "Pale blind."
+    },
+    {
+      "requirement_id": "S2-pre-6",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "6"
+      ],
+      "predicate": "present",
+      "expected": "Kitchen sink: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-6",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "6"
+      ],
+      "text": "Kitchen sink."
+    },
+    {
+      "requirement_id": "S2-pre-7",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "7"
+      ],
+      "predicate": "present",
+      "expected": "White kitchen cabinets: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-7",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "7"
+      ],
+      "text": "White kitchen cabinets (also called cupboards)."
+    },
+    {
+      "requirement_id": "S2-pre-8",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "8"
+      ],
+      "predicate": "present",
+      "expected": "Window pots: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-8",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "8"
+      ],
+      "text": "Collection of small pots at the window."
+    },
+    {
+      "requirement_id": "S2-pre-14",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "14"
+      ],
+      "predicate": "present",
+      "expected": "Ponytailed woman's top: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-14",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "14"
+      ],
+      "text": "Loose top with pastel turquoise, lavender and pale-green geometric patterns, worn by the Ponytailed woman over her white turtleneck."
+    },
+    {
+      "requirement_id": "S2-pre-15",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "15"
+      ],
+      "predicate": "present",
+      "expected": "Ponytailed woman's stud earrings: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-15",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "15"
+      ],
+      "text": "Small dark stud earrings worn by the Ponytailed woman."
+    },
+    {
+      "requirement_id": "S2-pre-16",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "16"
+      ],
+      "predicate": "present",
+      "expected": "Ponytailed woman's pendant necklace: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-16",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "16"
+      ],
+      "text": "Pendant necklace worn by the Ponytailed woman."
+    },
+    {
+      "requirement_id": "S2-pre-17",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "17"
+      ],
+      "predicate": "present",
+      "expected": "Ponytailed woman's turtleneck: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-17",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "17"
+      ],
+      "text": "White turtleneck worn by the Ponytailed woman beneath the loose top."
+    },
+    {
+      "requirement_id": "S2-pre-20",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "20"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman's cardigan: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-20",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "20"
+      ],
+      "text": "Tan cardigan worn by the Blonde woman over a white tied-neck blouse."
+    },
+    {
+      "requirement_id": "S2-pre-21",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "21"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman's blouse: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-21",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "21"
+      ],
+      "text": "White tied-neck blouse worn by the Blonde woman beneath the cardigan."
+    },
+    {
+      "requirement_id": "S2-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0",
+        "1"
+      ],
+      "predicate": "gaze_target",
+      "expected": "The Ponytailed woman keeps watching the Blonde woman.",
+      "quantifier": "throughout",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "5",
+        "4"
+      ],
+      "predicate": "window_covering",
+      "expected": "The blind covers the window.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "4",
+        "6"
+      ],
+      "predicate": "above",
+      "expected": "The window is above the sink.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "8",
+        "4"
+      ],
+      "predicate": "at_window",
+      "expected": "The pots are at the window.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "7",
+        "0"
+      ],
+      "predicate": "behind",
+      "expected": "The cupboards are behind the Ponytailed woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S2-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "8",
+        "0"
+      ],
+      "predicate": "behind",
+      "expected": "The window pots are behind the Ponytailed woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S2-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot2",
+      "entities": [],
+      "text": "Foreground shoulder rendered soft"
+    },
+    {
+      "requirement_id": "S2-cut",
+      "kind": "cut",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "entities": [],
+      "text": "Shot1->Shot2: cut"
+    },
+    {
+      "requirement_id": "S3-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Ponytailed woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-0",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "text": "Woman with a fair face and light brown hair tied low in a ponytail."
+    },
+    {
+      "requirement_id": "S3-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "seated",
+      "expected": "The Ponytailed woman is seated.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-1",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "text": "Fair-skinned adult woman with side-parted, shoulder-length blonde hair in a bob."
+    },
+    {
+      "requirement_id": "S3-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": null,
+      "expected": "The shot ends on her intent gaze.",
+      "quantifier": "end",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S3-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "seated",
+      "expected": "The Blonde woman retains her seated position.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "draw_brow",
+      "expected": "She draws her brow slightly.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "lower_chin",
+      "expected": "She lowers her chin.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "lean_forward",
+      "expected": "She leans a little forward.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "move_lips",
+      "expected": "She moves her lips.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Domestic kitchen: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-2",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "2"
+      ],
+      "text": "Domestic kitchen."
+    },
+    {
+      "requirement_id": "S3-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Decorative wall plate: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-3",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "3"
+      ],
+      "text": "Decorative wall plate."
+    },
+    {
+      "requirement_id": "S3-pre-14",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "14"
+      ],
+      "predicate": "present",
+      "expected": "Ponytailed woman's top: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-14",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "14"
+      ],
+      "text": "Loose top with pastel turquoise, lavender and pale-green geometric patterns, worn by the Ponytailed woman over her white turtleneck."
+    },
+    {
+      "requirement_id": "S3-pre-17",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "17"
+      ],
+      "predicate": "present",
+      "expected": "Ponytailed woman's turtleneck: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-17",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "17"
+      ],
+      "text": "White turtleneck worn by the Ponytailed woman beneath the loose top."
+    },
+    {
+      "requirement_id": "S3-pre-18",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "18"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman's drop earrings: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-18",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "18"
+      ],
+      "text": "Pearl-like drop earrings worn by the Blonde woman."
+    },
+    {
+      "requirement_id": "S3-pre-20",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "20"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman's cardigan: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-20",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "20"
+      ],
+      "text": "Tan cardigan worn by the Blonde woman over a white tied-neck blouse."
+    },
+    {
+      "requirement_id": "S3-pre-21",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "21"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman's blouse: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-21",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "21"
+      ],
+      "text": "White tied-neck blouse worn by the Blonde woman beneath the cardigan."
+    },
+    {
+      "requirement_id": "S3-pre-22",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "22"
+      ],
+      "predicate": "present",
+      "expected": "Kitchen wallpaper: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-22",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "22"
+      ],
+      "text": "Pale wallpaper with small floral and bird motifs, covering the kitchen walls."
+    },
+    {
+      "requirement_id": "S3-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "1"
+      ],
+      "predicate": "over_shoulder_composition",
+      "expected": "The Blonde woman is viewed over the Ponytailed woman's shoulder at screen-left.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "22",
+        "1"
+      ],
+      "predicate": "behind",
+      "expected": "The wallpaper is behind the Blonde woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S3-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "3",
+        "1"
+      ],
+      "predicate": "behind",
+      "expected": "The wall plate is behind the Blonde woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S3-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "1",
+        "0"
+      ],
+      "predicate": "gaze_target",
+      "expected": "The Blonde woman fixes her eyes on the Ponytailed woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot3",
+      "entities": [],
+      "text": "Over-the-shoulder medium close-up, with the foreground shoulder blurred"
+    },
+    {
+      "requirement_id": "S3-cam-move",
+      "kind": "camera_movement",
+      "shot_id": "Shot3",
+      "entities": [],
+      "text": "Steady camera"
+    },
+    {
+      "requirement_id": "S3-cut",
+      "kind": "cut",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "entities": [],
+      "text": "Shot2->Shot3: cut"
+    },
+    {
+      "requirement_id": "S4-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Ponytailed woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-0",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "text": "Woman with a fair face and light brown hair tied low in a ponytail."
+    },
+    {
+      "requirement_id": "S4-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": null,
+      "expected": "Her lips begin closed.",
+      "quantifier": "start",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S4-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": null,
+      "expected": "Her lips remain gently pressed together during the downward-looking action.",
+      "quantifier": "exists",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S4-app-3",
+      "kind": "appearance",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": null,
+      "expected": "Daylight from the sink window softly outlines her ponytailed hair.",
+      "quantifier": "exists",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S4-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "seated",
+      "expected": "The Ponytailed woman keeps her seated posture.",
+      "quantifier": "throughout",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "forward_lean",
+      "expected": "She keeps her forward-leaning posture.",
+      "quantifier": "throughout",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "downward_gaze",
+      "expected": "She ends holding a downward gaze.",
+      "quantifier": "end",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "lower_eyes",
+      "expected": "She lowers her eyes.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "dip_head",
+      "expected": "She dips her head slightly.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-1",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "text": "Fair-skinned adult woman with side-parted, shoulder-length blonde hair in a bob."
+    },
+    {
+      "requirement_id": "S4-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": "screen_position",
+      "expected": "The Blonde woman's shoulder remains at screen-right.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": "seated",
+      "expected": "The Blonde woman retains her seated position.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Domestic kitchen: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-2",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "2"
+      ],
+      "text": "Domestic kitchen."
+    },
+    {
+      "requirement_id": "S4-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Sink window: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-4",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "4"
+      ],
+      "text": "Kitchen window above the sink, with daylight coming through."
+    },
+    {
+      "requirement_id": "S4-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Window blind: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-5",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "5"
+      ],
+      "text": "Pale blind."
+    },
+    {
+      "requirement_id": "S4-pre-6",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "6"
+      ],
+      "predicate": "present",
+      "expected": "Kitchen sink: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-6",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "6"
+      ],
+      "text": "Kitchen sink."
+    },
+    {
+      "requirement_id": "S4-pre-7",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "7"
+      ],
+      "predicate": "present",
+      "expected": "White kitchen cabinets: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-7",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "7"
+      ],
+      "text": "White kitchen cabinets (also called cupboards)."
+    },
+    {
+      "requirement_id": "S4-pre-8",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "8"
+      ],
+      "predicate": "present",
+      "expected": "Window pots: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-8",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "8"
+      ],
+      "text": "Collection of small pots at the window."
+    },
+    {
+      "requirement_id": "S4-pre-14",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "14"
+      ],
+      "predicate": "present",
+      "expected": "Ponytailed woman's top: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-14",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "14"
+      ],
+      "text": "Loose top with pastel turquoise, lavender and pale-green geometric patterns, worn by the Ponytailed woman over her white turtleneck."
+    },
+    {
+      "requirement_id": "S4-pre-17",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "17"
+      ],
+      "predicate": "present",
+      "expected": "Ponytailed woman's turtleneck: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-17",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "17"
+      ],
+      "text": "White turtleneck worn by the Ponytailed woman beneath the loose top."
+    },
+    {
+      "requirement_id": "S4-pre-20",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "20"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman's cardigan: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-20",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "20"
+      ],
+      "text": "Tan cardigan worn by the Blonde woman over a white tied-neck blouse."
+    },
+    {
+      "requirement_id": "S4-pre-21",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "21"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman's blouse: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-21",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "21"
+      ],
+      "text": "White tied-neck blouse worn by the Blonde woman beneath the cardigan."
+    },
+    {
+      "requirement_id": "S4-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "0",
+        "1"
+      ],
+      "predicate": "gaze_target",
+      "expected": "The Ponytailed woman begins looking at the Blonde woman.",
+      "quantifier": "start",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "5",
+        "4"
+      ],
+      "predicate": "window_covering",
+      "expected": "The blind covers the sink window.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "4",
+        "6"
+      ],
+      "predicate": "above",
+      "expected": "The window remains above the sink.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "8",
+        "4"
+      ],
+      "predicate": "at_window",
+      "expected": "The retained pots are at the window.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-spa-10",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "7",
+        "0"
+      ],
+      "predicate": "behind",
+      "expected": "The retained cupboards are behind the Ponytailed woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S4-spa-11",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "8",
+        "0"
+      ],
+      "predicate": "behind",
+      "expected": "The retained window pots are behind the Ponytailed woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S4-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot4",
+      "entities": [],
+      "text": "Close framing, with the foreground shoulder blurred"
+    },
+    {
+      "requirement_id": "S4-cut",
+      "kind": "cut",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "entities": [],
+      "text": "Shot3->Shot4: cut"
+    },
+    {
+      "requirement_id": "S5-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Ponytailed woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-0",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "0"
+      ],
+      "text": "Woman with a fair face and light brown hair tied low in a ponytail."
+    },
+    {
+      "requirement_id": "S5-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "0"
+      ],
+      "predicate": "foreground_position",
+      "expected": "Her ponytail and shoulder occupy the left foreground.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S5-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "0"
+      ],
+      "predicate": "seated",
+      "expected": "The Ponytailed woman retains her seated position.",
+      "quantifier": "throughout",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S5-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot5",
+      "entities": [
+        "0"
+      ],
+      "predicate": "dip_head",
+      "expected": "The Ponytailed woman dips her head subtly.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S5-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot5",
+      "entities": [
+        "0"
+      ],
+      "predicate": "shift_head",
+      "expected": "The Ponytailed woman shifts her head subtly.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S5-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-1",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "1"
+      ],
+      "text": "Fair-skinned adult woman with side-parted, shoulder-length blonde hair in a bob."
+    },
+    {
+      "requirement_id": "S5-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot5",
+      "entities": [
+        "1"
+      ],
+      "predicate": null,
+      "expected": "Her lips are slightly parted.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S5-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot5",
+      "entities": [
+        "1"
+      ],
+      "predicate": null,
+      "expected": "The Blonde woman retains a restrained expression.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S5-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "1"
+      ],
+      "predicate": "seated",
+      "expected": "The Blonde woman remains seated.",
+      "quantifier": "throughout",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S5-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot5",
+      "entities": [
+        "1"
+      ],
+      "predicate": "small_mouth_changes",
+      "expected": "She makes only small mouth changes.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S5-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot5",
+      "entities": [
+        "1"
+      ],
+      "predicate": "small_head_angle_changes",
+      "expected": "She makes only small head-angle changes.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S5-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Domestic kitchen: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-2",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "2"
+      ],
+      "text": "Domestic kitchen."
+    },
+    {
+      "requirement_id": "S5-pre-14",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "14"
+      ],
+      "predicate": "present",
+      "expected": "Ponytailed woman's top: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-14",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "14"
+      ],
+      "text": "Loose top with pastel turquoise, lavender and pale-green geometric patterns, worn by the Ponytailed woman over her white turtleneck."
+    },
+    {
+      "requirement_id": "S5-pre-17",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "17"
+      ],
+      "predicate": "present",
+      "expected": "Ponytailed woman's turtleneck: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-17",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "17"
+      ],
+      "text": "White turtleneck worn by the Ponytailed woman beneath the loose top."
+    },
+    {
+      "requirement_id": "S5-pre-19",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "19"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman's necklace: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-19",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "19"
+      ],
+      "text": "Fine necklace worn by the Blonde woman."
+    },
+    {
+      "requirement_id": "S5-pre-20",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "20"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman's cardigan: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-20",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "20"
+      ],
+      "text": "Tan cardigan worn by the Blonde woman over a white tied-neck blouse."
+    },
+    {
+      "requirement_id": "S5-pre-21",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "21"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman's blouse: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-21",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "21"
+      ],
+      "text": "White tied-neck blouse worn by the Blonde woman beneath the cardigan."
+    },
+    {
+      "requirement_id": "S5-pre-22",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "22"
+      ],
+      "predicate": "present",
+      "expected": "Kitchen wallpaper: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-22",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "22"
+      ],
+      "text": "Pale wallpaper with small floral and bird motifs, covering the kitchen walls."
+    },
+    {
+      "requirement_id": "S5-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "22",
+        "1"
+      ],
+      "predicate": "backdrop",
+      "expected": "The wallpaper is behind the Blonde woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S5-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "1",
+        "0"
+      ],
+      "predicate": "gaze_target",
+      "expected": "The Blonde woman watches the Ponytailed woman steadily.",
+      "quantifier": "throughout",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S5-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "0",
+        "1"
+      ],
+      "predicate": "opposing_positions",
+      "expected": "The two women retain opposing seated positions.",
+      "quantifier": "throughout",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S5-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot5",
+      "entities": [],
+      "text": "Foreground ponytail and shoulder blurred; the Blonde woman's face in focus"
+    },
+    {
+      "requirement_id": "S5-cut",
+      "kind": "cut",
+      "shot_id": "Shot5",
+      "from_shot": "Shot4",
+      "entities": [],
+      "text": "Shot4->Shot5: cut"
+    },
+    {
+      "requirement_id": "S6-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Ponytailed woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-0",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "0"
+      ],
+      "text": "Woman with a fair face and light brown hair tied low in a ponytail."
+    },
+    {
+      "requirement_id": "S6-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot6",
+      "entities": [
+        "0"
+      ],
+      "predicate": null,
+      "expected": "She has a small closed-mouth smile.",
+      "quantifier": "exists",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S6-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "0"
+      ],
+      "predicate": "seated",
+      "expected": "The Ponytailed woman stays seated.",
+      "quantifier": "throughout",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S6-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot6",
+      "entities": [
+        "0"
+      ],
+      "predicate": "move_lips",
+      "expected": "The Ponytailed woman moves her lips.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot6",
+      "entities": [
+        "0"
+      ],
+      "predicate": "tip_head",
+      "expected": "She tips her head slightly; the direction is unspecified.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot6",
+      "entities": [
+        "0"
+      ],
+      "predicate": "flick_eyes_up",
+      "expected": "She flicks her eyes upward.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-1",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "1"
+      ],
+      "text": "Fair-skinned adult woman with side-parted, shoulder-length blonde hair in a bob."
+    },
+    {
+      "requirement_id": "S6-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "1"
+      ],
+      "predicate": "screen_position",
+      "expected": "The Blonde woman's shoulder is at the far right edge.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S6-spa-13",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "1"
+      ],
+      "predicate": "seated",
+      "expected": "The Blonde woman stays seated.",
+      "quantifier": "throughout",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S6-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Domestic kitchen: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-2",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "2"
+      ],
+      "text": "Domestic kitchen."
+    },
+    {
+      "requirement_id": "S6-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Sink window: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-4",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "4"
+      ],
+      "text": "Kitchen window above the sink, with daylight coming through."
+    },
+    {
+      "requirement_id": "S6-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Window blind: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-5",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "5"
+      ],
+      "text": "Pale blind."
+    },
+    {
+      "requirement_id": "S6-pre-6",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "6"
+      ],
+      "predicate": "present",
+      "expected": "Kitchen sink: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-6",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "6"
+      ],
+      "text": "Kitchen sink."
+    },
+    {
+      "requirement_id": "S6-pre-7",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "7"
+      ],
+      "predicate": "present",
+      "expected": "White kitchen cabinets: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-7",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "7"
+      ],
+      "text": "White kitchen cabinets (also called cupboards)."
+    },
+    {
+      "requirement_id": "S6-pre-9",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "9"
+      ],
+      "predicate": "present",
+      "expected": "Kitchen table: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-9",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "9"
+      ],
+      "text": "Kitchen table."
+    },
+    {
+      "requirement_id": "S6-pre-10",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "10"
+      ],
+      "predicate": "present",
+      "expected": "Pale chair: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-10",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "10"
+      ],
+      "text": "Pale chair."
+    },
+    {
+      "requirement_id": "S6-pre-11",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "11"
+      ],
+      "predicate": "present",
+      "expected": "Paper towel roll: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-11",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "11"
+      ],
+      "text": "Paper towel roll."
+    },
+    {
+      "requirement_id": "S6-pre-12",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "12"
+      ],
+      "predicate": "present",
+      "expected": "Kitchen counter: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-12",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "12"
+      ],
+      "text": "Kitchen counter."
+    },
+    {
+      "requirement_id": "S6-pre-13",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "13"
+      ],
+      "predicate": "present",
+      "expected": "Small household items: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-13",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "13"
+      ],
+      "text": "Collection of a few small household items; no exact count is specified."
+    },
+    {
+      "requirement_id": "S6-pre-14",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "14"
+      ],
+      "predicate": "present",
+      "expected": "Ponytailed woman's top: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-14",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "14"
+      ],
+      "text": "Loose top with pastel turquoise, lavender and pale-green geometric patterns, worn by the Ponytailed woman over her white turtleneck."
+    },
+    {
+      "requirement_id": "S6-pre-16",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "16"
+      ],
+      "predicate": "present",
+      "expected": "Ponytailed woman's pendant necklace: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-16",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "16"
+      ],
+      "text": "Pendant necklace worn by the Ponytailed woman."
+    },
+    {
+      "requirement_id": "S6-pre-17",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "17"
+      ],
+      "predicate": "present",
+      "expected": "Ponytailed woman's turtleneck: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-17",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "17"
+      ],
+      "text": "White turtleneck worn by the Ponytailed woman beneath the loose top."
+    },
+    {
+      "requirement_id": "S6-pre-20",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "20"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman's cardigan: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-20",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "20"
+      ],
+      "text": "Tan cardigan worn by the Blonde woman over a white tied-neck blouse."
+    },
+    {
+      "requirement_id": "S6-pre-21",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "21"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman's blouse: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-21",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "21"
+      ],
+      "text": "White tied-neck blouse worn by the Blonde woman beneath the cardigan."
+    },
+    {
+      "requirement_id": "S6-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "0",
+        "10"
+      ],
+      "predicate": "chair_support",
+      "expected": "The pale chair supports the seated Ponytailed woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "0",
+        "9"
+      ],
+      "predicate": "at_table",
+      "expected": "The Ponytailed woman is seated at the kitchen table.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "7",
+        "0"
+      ],
+      "predicate": "behind",
+      "expected": "The cabinets are behind the Ponytailed woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S6-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "5",
+        "4"
+      ],
+      "predicate": "window_covering",
+      "expected": "The window has the pale blind.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "4",
+        "6"
+      ],
+      "predicate": "above",
+      "expected": "The window is above the sink.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S6-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "4",
+        "0"
+      ],
+      "predicate": "behind",
+      "expected": "The window is behind the Ponytailed woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S6-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "11",
+        "12"
+      ],
+      "predicate": "on_counter",
+      "expected": "The paper towel roll rests on the counter.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-spa-10",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "11",
+        "0"
+      ],
+      "predicate": "behind",
+      "expected": "The paper towel roll is behind the Ponytailed woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S6-spa-11",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "13",
+        "9"
+      ],
+      "predicate": "along_near_edge",
+      "expected": "The household items rest along the near table edge.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S6-spa-12",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "0",
+        "1"
+      ],
+      "predicate": "gaze_target",
+      "expected": "She looks toward the Blonde woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot6",
+      "entities": [],
+      "text": "Wider medium view that widens to include the table and more of the kitchen"
+    },
+    {
+      "requirement_id": "S6-cam-move",
+      "kind": "camera_movement",
+      "shot_id": "Shot6",
+      "entities": [],
+      "text": "View held steady"
+    },
+    {
+      "requirement_id": "S6-cut",
+      "kind": "cut",
+      "shot_id": "Shot6",
+      "from_shot": "Shot5",
+      "entities": [],
+      "text": "Shot5->Shot6: cut"
+    }
+  ],
+  "prompt_registry_sha256": "dd1a0fb30604f17d5330c70c2e770d9a5b9dad50859da5a8ae25c241440e5c05",
+  "narrative_sha256": "38ee95dd4597e65d76956db13f16b9f52a753983ff1eb57605654642b8b3d49e"
+}

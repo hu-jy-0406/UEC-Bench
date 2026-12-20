@@ -1,0 +1,826 @@
+{
+  "schema_version": "prompt_registry_v1",
+  "source": "contract.shots.presence",
+  "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4"
+  ],
+  "mapping": {
+    "method": "shot_id_exact"
+  },
+  "entities": [
+    {
+      "prompt_entity_id": "0",
+      "contract_entity_id": "0",
+      "name": "Man in dark cap",
+      "description": "A light-skinned adult man with short stubble.",
+      "contract_category": "characters",
+      "evidence": [
+        {
+          "fact_id": "Shot2",
+          "quote": "Man in dark cap"
+        },
+        {
+          "fact_id": "Shot3",
+          "quote": "Man in dark cap"
+        },
+        {
+          "fact_id": "Shot4",
+          "quote": "Man in dark cap"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "1",
+      "contract_entity_id": "1",
+      "name": "Domestic dining interior",
+      "description": "A dim domestic dining area with low, cool illumination and deep shadows, the same dim interior in all four shots.",
+      "contract_category": "places",
+      "evidence": [
+        {
+          "fact_id": "Shot1",
+          "quote": "Domestic dining interior"
+        },
+        {
+          "fact_id": "Shot2",
+          "quote": "Domestic dining interior"
+        },
+        {
+          "fact_id": "Shot3",
+          "quote": "Domestic dining interior"
+        },
+        {
+          "fact_id": "Shot4",
+          "quote": "Domestic dining interior"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "2",
+      "contract_entity_id": "2",
+      "name": "Rounded dining table",
+      "description": "A wooden dining table with a rounded, heavily grained tabletop and a curved edge.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot1",
+          "quote": "Rounded dining table"
+        },
+        {
+          "fact_id": "Shot3",
+          "quote": "Rounded dining table"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "3",
+      "contract_entity_id": "3",
+      "name": "Two tabletop specks",
+      "description": "Two tiny dark specks.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot1",
+          "quote": "Two tabletop specks"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "4",
+      "contract_entity_id": "4",
+      "name": "Baby doll",
+      "description": "A doll with a bald, pale, molded head, rounded cheeks, dark eyes, and a pale blue-gray fabric torso.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot1",
+          "quote": "Baby doll"
+        },
+        {
+          "fact_id": "Shot3",
+          "quote": "Baby doll"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "5",
+      "contract_entity_id": "5",
+      "name": "Handheld flashlight",
+      "description": "A small, dark handheld flashlight, lit, with a glowing cool blue-white lens and a strap.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot2",
+          "quote": "Handheld flashlight"
+        },
+        {
+          "fact_id": "Shot3",
+          "quote": "Handheld flashlight"
+        },
+        {
+          "fact_id": "Shot4",
+          "quote": "Handheld flashlight"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "6",
+      "contract_entity_id": "6",
+      "name": "White-framed double doors",
+      "description": "A set of double doors with white frames.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot2",
+          "quote": "White-framed double doors"
+        },
+        {
+          "fact_id": "Shot4",
+          "quote": "White-framed double doors"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "7",
+      "contract_entity_id": "7",
+      "name": "Door blinds",
+      "description": "Blinds that cover the white-framed double doors.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot2",
+          "quote": "Door blinds"
+        },
+        {
+          "fact_id": "Shot4",
+          "quote": "Door blinds"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "8",
+      "contract_entity_id": "8",
+      "name": "Kitchen cabinet",
+      "description": "A pale kitchen cabinet.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot2",
+          "quote": "Kitchen cabinet"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "9",
+      "contract_entity_id": "9",
+      "name": "Dining chairs",
+      "description": "A group of wooden dining chairs.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot2",
+          "quote": "Dining chairs"
+        },
+        {
+          "fact_id": "Shot3",
+          "quote": "Dining chairs"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "10",
+      "contract_entity_id": "10",
+      "name": "Narrow framed wall picture",
+      "description": "A narrow, vertical picture in a frame, hung on a wall.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot2",
+          "quote": "Narrow framed wall picture"
+        },
+        {
+          "fact_id": "Shot4",
+          "quote": "Narrow framed wall picture"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "11",
+      "contract_entity_id": "11",
+      "name": "Pleated-shade lamp",
+      "description": "A lamp with a pleated cream shade and a tall brown base.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot2",
+          "quote": "Pleated-shade lamp"
+        },
+        {
+          "fact_id": "Shot3",
+          "quote": "Pleated-shade lamp"
+        },
+        {
+          "fact_id": "Shot4",
+          "quote": "Pleated-shade lamp"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "12",
+      "contract_entity_id": "12",
+      "name": "Wooden staircase",
+      "description": "A wooden staircase.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot3",
+          "quote": "Wooden staircase"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "13",
+      "contract_entity_id": "13",
+      "name": "Side table",
+      "description": "A side table.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot3",
+          "quote": "Side table"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "14",
+      "contract_entity_id": "14",
+      "name": "Doll's red chair",
+      "description": "A small red wooden chair.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot3",
+          "quote": "Doll's red chair"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "15",
+      "contract_entity_id": "15",
+      "name": "White interior doors",
+      "description": "White interior doors.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot3",
+          "quote": "White interior doors"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "16",
+      "contract_entity_id": "16",
+      "name": "Man's cap",
+      "description": "Dark baseball cap worn by the man.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot2",
+          "quote": "Man's cap"
+        },
+        {
+          "fact_id": "Shot3",
+          "quote": "Man's cap"
+        },
+        {
+          "fact_id": "Shot4",
+          "quote": "Man's cap"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "17",
+      "contract_entity_id": "17",
+      "name": "Man's jacket",
+      "description": "Open dark jacket worn by the man.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot2",
+          "quote": "Man's jacket"
+        },
+        {
+          "fact_id": "Shot4",
+          "quote": "Man's jacket"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "18",
+      "contract_entity_id": "18",
+      "name": "Man's shirt",
+      "description": "Light, partly unbuttoned open-neck shirt worn by the man.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot2",
+          "quote": "Man's shirt"
+        },
+        {
+          "fact_id": "Shot4",
+          "quote": "Man's shirt"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "19",
+      "contract_entity_id": "19",
+      "name": "Man's trousers",
+      "description": "Brown trousers worn by the man.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot2",
+          "quote": "Man's trousers"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "20",
+      "contract_entity_id": "20",
+      "name": "Room wall",
+      "description": "Wall of the room on the right of the view, on which the narrow picture hangs.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot2",
+          "quote": "Room wall"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    }
+  ]
+}

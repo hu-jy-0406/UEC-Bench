@@ -1,0 +1,3598 @@
+{
+  "schema_version": "episode_requirements_v1",
+  "episode_id": "vIWf8xecx68_s00008_n4_clean_v2",
+  "source_contract": "data/contracts/vIWf8xecx68_s00008_n4_clean_v2/contract_with_evidence.json",
+  "source_contract_sha256": "ec20764a354b24efe318b1e9dd49782841d9e3a2b6654162a6195f5a99379e43",
+  "model_contract_sha256": "20b3c030367ad75ed108720ef9ff0d9d9261bfc7f26165cd41a0c1d374fc15f7",
+  "compiler": {
+    "episode_requirements.py": "bef238091e4db0317027eecafdf221128da6d88ffca624b817fd15c95767b4b6",
+    "vl_vv_branch_common.py": "fd4b96f8ccf12c7754f05eea44b2429700fc767982cfbfbdba11b764c679cacf",
+    "vl_vv_requirement_answers.py": "9387a348a74913a362c60a139a9cd477c4e3991aae870d431a57421c7fa266c3",
+    "episode_contract.py": "2eb6036da28bd4c53d960d1ebb27853ee25a4709d30e5f6f886e3f91e37b8058",
+    "run_vl_vv_detection.py": "1a1fef5ea0f2e6179d7928d56549c7c0eade1c1d536178d7a49851d0f7aee26c"
+  },
+  "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4"
+  ],
+  "template": [
+    {
+      "row_id": "EN:2@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "2",
+      "name": "Hoop grounds",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-2",
+          "kind": "entity_description",
+          "text": "Nighttime setting around the basketball hoop."
+        },
+        {
+          "item_id": "S1-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Hoop grounds: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        },
+        {
+          "item_id": "S1-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The view begins in near darkness.",
+          "quantifier": "start",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "2"
+          ]
+        },
+        {
+          "item_id": "S1-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The foreground becomes illuminated.",
+          "quantifier": "exists",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "2"
+          ]
+        },
+        {
+          "item_id": "S1-app-4",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The illuminated grounds are unoccupied.",
+          "quantifier": "exists",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "4",
+      "name": "Basketball hoop",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-4",
+          "kind": "entity_description",
+          "text": "Basketball hoop with a pale backboard with red markings, a red rim and a pale net, on a curved silver pole."
+        },
+        {
+          "item_id": "S1-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Basketball hoop: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        },
+        {
+          "item_id": "S1-app-3",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The hoop is illuminated.",
+          "quantifier": "exists",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "4"
+          ]
+        },
+        {
+          "item_id": "S1-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "screen_position",
+          "expected": "The hoop is at the right edge.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "5",
+      "name": "Backboard",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-5",
+          "kind": "entity_description",
+          "text": "Pale backboard with red markings."
+        },
+        {
+          "item_id": "S1-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Backboard: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        },
+        {
+          "item_id": "S1-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "cropped",
+          "expected": "The backboard is partly cropped.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:6@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "6",
+      "name": "Rim",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-6",
+          "kind": "entity_description",
+          "text": "Red rim."
+        },
+        {
+          "item_id": "S1-pre-6",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Rim: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:7@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "7",
+      "name": "Net",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-7",
+          "kind": "entity_description",
+          "text": "Pale net."
+        },
+        {
+          "item_id": "S1-pre-7",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Net: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:8@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "8",
+      "name": "Hoop pole",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-8",
+          "kind": "entity_description",
+          "text": "Curved silver pole supporting the basketball hoop."
+        },
+        {
+          "item_id": "S1-pre-8",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Hoop pole: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:9@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "9",
+      "name": "Shrubs",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-9",
+          "kind": "entity_description",
+          "text": "Dense shrubs."
+        },
+        {
+          "item_id": "S1-pre-9",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Shrubs: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:10@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "10",
+      "name": "Tree trunks",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-10",
+          "kind": "entity_description",
+          "text": "Slender tree trunks."
+        },
+        {
+          "item_id": "S1-pre-10",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Tree trunks: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:11@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "11",
+      "name": "Pole shadow",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-11",
+          "kind": "entity_description",
+          "text": "Long diagonal shadow thrown by the hoop pole."
+        },
+        {
+          "item_id": "S1-pre-11",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Pole shadow: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "11"
+          ]
+        },
+        {
+          "item_id": "S1-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "orientation",
+          "expected": "The shadow runs diagonally across the view.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:12@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "12",
+      "name": "Low vegetation",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-12",
+          "kind": "entity_description",
+          "text": "Low-growing vegetation."
+        },
+        {
+          "item_id": "S1-pre-12",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Low vegetation: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "12"
+          ]
+        },
+        {
+          "item_id": "S1-app-5",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The low vegetation becomes illuminated.",
+          "quantifier": "exists",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:29@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "29",
+      "name": "Bare earth",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-29",
+          "kind": "entity_description",
+          "text": "Uneven bare earth."
+        },
+        {
+          "item_id": "S1-pre-29",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Bare earth: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "29"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:30@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "30",
+      "name": "Sparse grass",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-30",
+          "kind": "entity_description",
+          "text": "Sparse grass."
+        },
+        {
+          "item_id": "S1-pre-30",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Sparse grass: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "30"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:31@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "31",
+      "name": "Pavement strip",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-31",
+          "kind": "entity_description",
+          "text": "Narrow strip of pavement."
+        },
+        {
+          "item_id": "S1-pre-31",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Pavement strip: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "31"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot1",
+      "kind": "relations",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "supported_by",
+          "expected": "The hoop assembly is mounted on the pole.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "4",
+            "8"
+          ]
+        },
+        {
+          "item_id": "S1-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beyond",
+          "expected": "The tree trunks are beyond the pavement strip.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "10",
+            "31"
+          ]
+        },
+        {
+          "item_id": "S1-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "shadow_projection",
+          "expected": "The pole casts its shadow across the dirt.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "11",
+            "8",
+            "29"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot1",
+      "kind": "camera",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-cam-view",
+          "kind": "camera",
+          "text": "Wide view"
+        },
+        {
+          "item_id": "S1-cam-move",
+          "kind": "camera",
+          "text": "Hold the view steady for the rest of the five seconds"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "0",
+      "name": "Dark-haired driver",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-0",
+          "kind": "entity_description",
+          "text": "Light-skinned young man with tousled short dark hair."
+        },
+        {
+          "item_id": "S2-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Dark-haired driver: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The driver's brow is furrowed.",
+          "quantifier": "exists",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The driver's lips are slightly parted.",
+          "quantifier": "exists",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "foreground",
+          "expected": "The driver is in the foreground.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "profile_orientation",
+          "expected": "The driver is in left-facing profile.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "arm_reach",
+          "expected": "One of the driver's arms reaches forward.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "restrained_pose",
+          "expected": "The driver sustains a restrained pose.",
+          "quantifier": "throughout",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "1",
+      "name": "Curly-haired passenger",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-1",
+          "kind": "entity_description",
+          "text": "Light-skinned young man with medium-length brown curls and light facial hair."
+        },
+        {
+          "item_id": "S2-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Curly-haired passenger: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hand_pose",
+          "expected": "The passenger rests a hand near his mouth.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "hand_shift",
+          "expected": "The passenger subtly shifts that hand toward his chin.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "restrained_pose",
+          "expected": "The passenger sustains a restrained pose, allowing the specified subtle hand shift.",
+          "quantifier": "throughout",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:13@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "13",
+      "name": "Red convertible",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-13",
+          "kind": "entity_description",
+          "text": "Red convertible with the roof down and an open, pale gray cabin."
+        },
+        {
+          "item_id": "S2-pre-13",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Red convertible: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "13"
+          ]
+        },
+        {
+          "item_id": "S2-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "roof_state",
+          "expected": "The convertible roof is down.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "13"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:14@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "14",
+      "name": "Cabin seats",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-14",
+          "kind": "entity_description",
+          "text": "Convertible seats with gray upholstery; the seats are pale gray."
+        },
+        {
+          "item_id": "S2-pre-14",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Cabin seats: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "14"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:15@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "15",
+      "name": "Door edge",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-15",
+          "kind": "entity_description",
+          "text": "Dark red door edge of the convertible."
+        },
+        {
+          "item_id": "S2-pre-15",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Door edge: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:16@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "16",
+      "name": "Exterior lights",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-16",
+          "kind": "entity_description",
+          "text": "Exterior lights."
+        },
+        {
+          "item_id": "S2-pre-16",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Exterior lights: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "16"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:26@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "26",
+      "name": "Dark-haired driver's shirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-26",
+          "kind": "entity_description",
+          "text": "Black sleeveless shirt worn by the dark-haired driver."
+        },
+        {
+          "item_id": "S2-pre-26",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Dark-haired driver's shirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "26"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:27@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "27",
+      "name": "Curly-haired passenger's jacket",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-27",
+          "kind": "entity_description",
+          "text": "Black jacket worn over a dark graphic shirt by the curly-haired passenger."
+        },
+        {
+          "item_id": "S2-pre-27",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Curly-haired passenger's jacket: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "27"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:28@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "28",
+      "name": "Curly-haired passenger's shirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-28",
+          "kind": "entity_description",
+          "text": "Dark graphic shirt worn under a black jacket by the curly-haired passenger."
+        },
+        {
+          "item_id": "S2-pre-28",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Curly-haired passenger's shirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "28"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot2",
+      "kind": "relations",
+      "shot_id": "Shot2",
+      "items": [
+        {
+          "item_id": "S2-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated_in",
+          "expected": "The driver sits in the convertible.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "13"
+          ]
+        },
+        {
+          "item_id": "S2-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "relative_depth",
+          "expected": "The passenger is farther back than the foreground driver.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "1",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "occupant",
+          "expected": "The passenger is inside the convertible.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "13"
+          ]
+        },
+        {
+          "item_id": "S2-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "surrounding_composition",
+          "expected": "Seat upholstery surrounds the two occupants in the view.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "14",
+            "0",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "surrounding_composition",
+          "expected": "The door edge forms part of the surroundings of the two occupants in the view.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "15",
+            "0",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-spa-10",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "surrounding_composition",
+          "expected": "Exterior lights surround the two occupants in the view.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "16",
+            "0",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot2",
+      "kind": "camera",
+      "shot_id": "Shot2",
+      "items": [
+        {
+          "item_id": "S2-cam-view",
+          "kind": "camera",
+          "text": "Side view of the convertible occupants; the exterior lights are blurred."
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot1->Shot2",
+      "kind": "transition",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S2-cut",
+          "kind": "transition",
+          "text": "Shot1->Shot2: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "0",
+      "name": "Dark-haired driver",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-0",
+          "kind": "entity_description",
+          "text": "Light-skinned young man with tousled short dark hair."
+        },
+        {
+          "item_id": "S3-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Dark-haired driver: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "screen_position",
+          "expected": "The driver is on image right.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "look_direction",
+          "expected": "The driver looks outward toward image right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "1",
+      "name": "Curly-haired passenger",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-1",
+          "kind": "entity_description",
+          "text": "Light-skinned young man with medium-length brown curls and light facial hair."
+        },
+        {
+          "item_id": "S3-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Curly-haired passenger: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-app-3",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The passenger's face is deeply shadowed.",
+          "quantifier": "exists",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated",
+          "expected": "The passenger is seated.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "screen_position",
+          "expected": "The passenger is on image left.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "head_raise",
+          "expected": "The passenger raises his head from a forward bend.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "hand_lower",
+          "expected": "The passenger lowers his hand from his face.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "forward_lean",
+          "expected": "The passenger leans forward again.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "3",
+      "name": "Street beside the convertible",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-3",
+          "kind": "entity_description",
+          "text": "Nighttime street setting with a dark street background."
+        },
+        {
+          "item_id": "S3-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Street beside the convertible: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:13@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "13",
+      "name": "Red convertible",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-13",
+          "kind": "entity_description",
+          "text": "Red convertible with the roof down and an open, pale gray cabin."
+        },
+        {
+          "item_id": "S3-pre-13",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Red convertible: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "13"
+          ]
+        },
+        {
+          "item_id": "S3-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "roof_state",
+          "expected": "The convertible cabin is open.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "13"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:14@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "14",
+      "name": "Cabin seats",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-14",
+          "kind": "entity_description",
+          "text": "Convertible seats with gray upholstery; the seats are pale gray."
+        },
+        {
+          "item_id": "S3-pre-14",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Cabin seats: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "14"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:17@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "17",
+      "name": "Windshield",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-17",
+          "kind": "entity_description",
+          "text": "Windshield of the convertible."
+        },
+        {
+          "item_id": "S3-pre-17",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Windshield: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "17"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:18@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "18",
+      "name": "Hood",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-18",
+          "kind": "entity_description",
+          "text": "Red hood of the convertible."
+        },
+        {
+          "item_id": "S3-pre-18",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Hood: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "18"
+          ]
+        },
+        {
+          "item_id": "S3-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "foreground_position",
+          "expected": "The hood fills the lower foreground.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:19@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "19",
+      "name": "Steering wheel",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-19",
+          "kind": "entity_description",
+          "text": "Steering wheel of the convertible."
+        },
+        {
+          "item_id": "S3-pre-19",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Steering wheel: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "19"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:20@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "20",
+      "name": "Cabin lights",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-20",
+          "kind": "entity_description",
+          "text": "Two small glowing cabin lights."
+        },
+        {
+          "item_id": "S3-pre-20",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Cabin lights: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:21@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "21",
+      "name": "Hanging ornament",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-21",
+          "kind": "entity_description",
+          "text": "Small hanging ornament."
+        },
+        {
+          "item_id": "S3-pre-21",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Hanging ornament: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:22@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "22",
+      "name": "Mirror",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-22",
+          "kind": "entity_description",
+          "text": "Mirror of the convertible."
+        },
+        {
+          "item_id": "S3-pre-22",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Mirror: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "22"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:32@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "32",
+      "name": "Brick wall",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-32",
+          "kind": "entity_description",
+          "text": "Lit brick wall behind the open cabin."
+        },
+        {
+          "item_id": "S3-pre-32",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Brick wall: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "32"
+          ]
+        },
+        {
+          "item_id": "S3-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The wall is brick.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "32"
+          ]
+        },
+        {
+          "item_id": "S3-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The wall is lit.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "32"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot3",
+      "kind": "relations",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "background_relation",
+          "expected": "The wall is behind the convertible's open cabin.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "32",
+            "13"
+          ]
+        },
+        {
+          "item_id": "S3-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hand_pose",
+          "expected": "The driver keeps a hand draped over the top of the steering wheel.",
+          "quantifier": "throughout",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "19"
+          ]
+        },
+        {
+          "item_id": "S3-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hanging_beneath",
+          "expected": "The ornament hangs beneath the mirror.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "21",
+            "22"
+          ]
+        },
+        {
+          "item_id": "S3-mot-5",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "turn_toward",
+          "expected": "The driver turns toward the passenger.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot3",
+      "kind": "camera",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-cam-view",
+          "kind": "camera",
+          "text": "Viewed straight through the windshield of the convertible"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot2->Shot3",
+      "kind": "transition",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S3-cut",
+          "kind": "transition",
+          "text": "Shot2->Shot3: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "0",
+      "name": "Dark-haired driver",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-0",
+          "kind": "entity_description",
+          "text": "Light-skinned young man with tousled short dark hair."
+        },
+        {
+          "item_id": "S4-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Dark-haired driver: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-mot-7",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "arm_draw_in",
+          "expected": "The driver draws his forward-reaching arm inward.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "1",
+      "name": "Curly-haired passenger",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-1",
+          "kind": "entity_description",
+          "text": "Light-skinned young man with medium-length brown curls and light facial hair."
+        },
+        {
+          "item_id": "S4-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Curly-haired passenger: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S4-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "rising_destination",
+          "expected": "The passenger rises into the close left foreground.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S4-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "leftward_shift",
+          "expected": "The passenger shifts toward the left edge.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "3",
+      "name": "Street beside the convertible",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-3",
+          "kind": "entity_description",
+          "text": "Nighttime street setting with a dark street background."
+        },
+        {
+          "item_id": "S4-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Street beside the convertible: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:13@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "13",
+      "name": "Red convertible",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-13",
+          "kind": "entity_description",
+          "text": "Red convertible with the roof down and an open, pale gray cabin."
+        },
+        {
+          "item_id": "S4-pre-13",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Red convertible: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "13"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:23@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "23",
+      "name": "Curb",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-23",
+          "kind": "entity_description",
+          "text": "Nighttime curb."
+        },
+        {
+          "item_id": "S4-pre-23",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Curb: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "23"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:24@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "24",
+      "name": "Passenger seat",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-24",
+          "kind": "entity_description",
+          "text": "Passenger seat of the convertible."
+        },
+        {
+          "item_id": "S4-pre-24",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Passenger seat: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "24"
+          ]
+        },
+        {
+          "item_id": "S4-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "near_side",
+          "expected": "The passenger seat is on the near side of the view.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "24"
+          ]
+        },
+        {
+          "item_id": "S4-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "unoccupied",
+          "expected": "The passenger seat is empty.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "24"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:25@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "25",
+      "name": "Rear seats",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-25",
+          "kind": "entity_description",
+          "text": "Rear seats of the convertible."
+        },
+        {
+          "item_id": "S4-pre-25",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Rear seats: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "25"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot4",
+      "kind": "relations",
+      "shot_id": "Shot4",
+      "items": [
+        {
+          "item_id": "S4-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beside",
+          "expected": "The convertible is beside the curb.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "13",
+            "23"
+          ]
+        },
+        {
+          "item_id": "S4-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "remain_seated",
+          "expected": "The driver stays seated in the convertible.",
+          "quantifier": "throughout",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "13"
+          ]
+        },
+        {
+          "item_id": "S4-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "across_cabin",
+          "expected": "The driver is across the cabin from the passenger on the near side.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "1",
+            "13"
+          ]
+        },
+        {
+          "item_id": "S4-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "below_background",
+          "expected": "The passenger seat remains visible beneath the street background.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "24",
+            "3"
+          ]
+        },
+        {
+          "item_id": "S4-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "below_background",
+          "expected": "The rear seats remain visible beneath the street background.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "25",
+            "3"
+          ]
+        },
+        {
+          "item_id": "S4-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "rising",
+          "expected": "The passenger is already rising from the near-side passenger seat at the start.",
+          "quantifier": "start",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "24"
+          ]
+        },
+        {
+          "item_id": "S4-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "complete_standing",
+          "expected": "The passenger finishes getting up to stand beside the car.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "13"
+          ]
+        },
+        {
+          "item_id": "S4-mot-5",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "turn_back",
+          "expected": "The passenger turns back toward the driver.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-mot-6",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "head_turn",
+          "expected": "The driver turns his head toward the passenger.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot4",
+      "kind": "camera",
+      "shot_id": "Shot4",
+      "items": [
+        {
+          "item_id": "S4-cam-view",
+          "kind": "camera",
+          "text": "From above the passenger side of the convertible; the exit framed at upper-body level without emphasizing the door or footwork"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot3->Shot4",
+      "kind": "transition",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S4-cut",
+          "kind": "transition",
+          "text": "Shot3->Shot4: cut"
+        }
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement_id": "S1-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Hoop grounds: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-2",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "2"
+      ],
+      "text": "Nighttime setting around the basketball hoop."
+    },
+    {
+      "requirement_id": "S1-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot1",
+      "entities": [
+        "2"
+      ],
+      "predicate": null,
+      "expected": "The view begins in near darkness.",
+      "quantifier": "start",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S1-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot1",
+      "entities": [
+        "2"
+      ],
+      "predicate": null,
+      "expected": "The foreground becomes illuminated.",
+      "quantifier": "exists",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S1-app-4",
+      "kind": "appearance",
+      "shot_id": "Shot1",
+      "entities": [
+        "2"
+      ],
+      "predicate": null,
+      "expected": "The illuminated grounds are unoccupied.",
+      "quantifier": "exists",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S1-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Basketball hoop: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-4",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "text": "Basketball hoop with a pale backboard with red markings, a red rim and a pale net, on a curved silver pole."
+    },
+    {
+      "requirement_id": "S1-app-3",
+      "kind": "appearance",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "predicate": null,
+      "expected": "The hoop is illuminated.",
+      "quantifier": "exists",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S1-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "predicate": "screen_position",
+      "expected": "The hoop is at the right edge.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Backboard: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-5",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "text": "Pale backboard with red markings."
+    },
+    {
+      "requirement_id": "S1-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "predicate": "cropped",
+      "expected": "The backboard is partly cropped.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-pre-6",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "6"
+      ],
+      "predicate": "present",
+      "expected": "Rim: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-6",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "6"
+      ],
+      "text": "Red rim."
+    },
+    {
+      "requirement_id": "S1-pre-7",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "7"
+      ],
+      "predicate": "present",
+      "expected": "Net: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-7",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "7"
+      ],
+      "text": "Pale net."
+    },
+    {
+      "requirement_id": "S1-pre-8",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "8"
+      ],
+      "predicate": "present",
+      "expected": "Hoop pole: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-8",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "8"
+      ],
+      "text": "Curved silver pole supporting the basketball hoop."
+    },
+    {
+      "requirement_id": "S1-pre-9",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "9"
+      ],
+      "predicate": "present",
+      "expected": "Shrubs: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-9",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "9"
+      ],
+      "text": "Dense shrubs."
+    },
+    {
+      "requirement_id": "S1-pre-10",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "10"
+      ],
+      "predicate": "present",
+      "expected": "Tree trunks: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-10",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "10"
+      ],
+      "text": "Slender tree trunks."
+    },
+    {
+      "requirement_id": "S1-pre-11",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "11"
+      ],
+      "predicate": "present",
+      "expected": "Pole shadow: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-11",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "11"
+      ],
+      "text": "Long diagonal shadow thrown by the hoop pole."
+    },
+    {
+      "requirement_id": "S1-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "11"
+      ],
+      "predicate": "orientation",
+      "expected": "The shadow runs diagonally across the view.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-pre-12",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "12"
+      ],
+      "predicate": "present",
+      "expected": "Low vegetation: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-12",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "12"
+      ],
+      "text": "Low-growing vegetation."
+    },
+    {
+      "requirement_id": "S1-app-5",
+      "kind": "appearance",
+      "shot_id": "Shot1",
+      "entities": [
+        "12"
+      ],
+      "predicate": null,
+      "expected": "The low vegetation becomes illuminated.",
+      "quantifier": "exists",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S1-pre-29",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "29"
+      ],
+      "predicate": "present",
+      "expected": "Bare earth: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-29",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "29"
+      ],
+      "text": "Uneven bare earth."
+    },
+    {
+      "requirement_id": "S1-pre-30",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "30"
+      ],
+      "predicate": "present",
+      "expected": "Sparse grass: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-30",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "30"
+      ],
+      "text": "Sparse grass."
+    },
+    {
+      "requirement_id": "S1-pre-31",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "31"
+      ],
+      "predicate": "present",
+      "expected": "Pavement strip: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-31",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "31"
+      ],
+      "text": "Narrow strip of pavement."
+    },
+    {
+      "requirement_id": "S1-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "4",
+        "8"
+      ],
+      "predicate": "supported_by",
+      "expected": "The hoop assembly is mounted on the pole.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "10",
+        "31"
+      ],
+      "predicate": "beyond",
+      "expected": "The tree trunks are beyond the pavement strip.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S1-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "11",
+        "8",
+        "29"
+      ],
+      "predicate": "shadow_projection",
+      "expected": "The pole casts its shadow across the dirt.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot1",
+      "entities": [],
+      "text": "Wide view"
+    },
+    {
+      "requirement_id": "S1-cam-move",
+      "kind": "camera_movement",
+      "shot_id": "Shot1",
+      "entities": [],
+      "text": "Hold the view steady for the rest of the five seconds"
+    },
+    {
+      "requirement_id": "S2-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Dark-haired driver: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-0",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "text": "Light-skinned young man with tousled short dark hair."
+    },
+    {
+      "requirement_id": "S2-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": null,
+      "expected": "The driver's brow is furrowed.",
+      "quantifier": "exists",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S2-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": null,
+      "expected": "The driver's lips are slightly parted.",
+      "quantifier": "exists",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S2-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "foreground",
+      "expected": "The driver is in the foreground.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S2-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "profile_orientation",
+      "expected": "The driver is in left-facing profile.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "arm_reach",
+      "expected": "One of the driver's arms reaches forward.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "restrained_pose",
+      "expected": "The driver sustains a restrained pose.",
+      "quantifier": "throughout",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Curly-haired passenger: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-1",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "text": "Light-skinned young man with medium-length brown curls and light facial hair."
+    },
+    {
+      "requirement_id": "S2-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "hand_pose",
+      "expected": "The passenger rests a hand near his mouth.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "hand_shift",
+      "expected": "The passenger subtly shifts that hand toward his chin.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "restrained_pose",
+      "expected": "The passenger sustains a restrained pose, allowing the specified subtle hand shift.",
+      "quantifier": "throughout",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-pre-13",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "13"
+      ],
+      "predicate": "present",
+      "expected": "Red convertible: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-13",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "13"
+      ],
+      "text": "Red convertible with the roof down and an open, pale gray cabin."
+    },
+    {
+      "requirement_id": "S2-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "13"
+      ],
+      "predicate": "roof_state",
+      "expected": "The convertible roof is down.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-pre-14",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "14"
+      ],
+      "predicate": "present",
+      "expected": "Cabin seats: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-14",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "14"
+      ],
+      "text": "Convertible seats with gray upholstery; the seats are pale gray."
+    },
+    {
+      "requirement_id": "S2-pre-15",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "15"
+      ],
+      "predicate": "present",
+      "expected": "Door edge: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-15",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "15"
+      ],
+      "text": "Dark red door edge of the convertible."
+    },
+    {
+      "requirement_id": "S2-pre-16",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "16"
+      ],
+      "predicate": "present",
+      "expected": "Exterior lights: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-16",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "16"
+      ],
+      "text": "Exterior lights."
+    },
+    {
+      "requirement_id": "S2-pre-26",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "26"
+      ],
+      "predicate": "present",
+      "expected": "Dark-haired driver's shirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-26",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "26"
+      ],
+      "text": "Black sleeveless shirt worn by the dark-haired driver."
+    },
+    {
+      "requirement_id": "S2-pre-27",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "27"
+      ],
+      "predicate": "present",
+      "expected": "Curly-haired passenger's jacket: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-27",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "27"
+      ],
+      "text": "Black jacket worn over a dark graphic shirt by the curly-haired passenger."
+    },
+    {
+      "requirement_id": "S2-pre-28",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "28"
+      ],
+      "predicate": "present",
+      "expected": "Curly-haired passenger's shirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-28",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "28"
+      ],
+      "text": "Dark graphic shirt worn under a black jacket by the curly-haired passenger."
+    },
+    {
+      "requirement_id": "S2-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0",
+        "13"
+      ],
+      "predicate": "seated_in",
+      "expected": "The driver sits in the convertible.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1",
+        "0"
+      ],
+      "predicate": "relative_depth",
+      "expected": "The passenger is farther back than the foreground driver.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S2-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1",
+        "13"
+      ],
+      "predicate": "occupant",
+      "expected": "The passenger is inside the convertible.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "14",
+        "0",
+        "1"
+      ],
+      "predicate": "surrounding_composition",
+      "expected": "Seat upholstery surrounds the two occupants in the view.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "15",
+        "0",
+        "1"
+      ],
+      "predicate": "surrounding_composition",
+      "expected": "The door edge forms part of the surroundings of the two occupants in the view.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-spa-10",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "16",
+        "0",
+        "1"
+      ],
+      "predicate": "surrounding_composition",
+      "expected": "Exterior lights surround the two occupants in the view.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot2",
+      "entities": [],
+      "text": "Side view of the convertible occupants; the exterior lights are blurred."
+    },
+    {
+      "requirement_id": "S2-cut",
+      "kind": "cut",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "entities": [],
+      "text": "Shot1->Shot2: cut"
+    },
+    {
+      "requirement_id": "S3-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Dark-haired driver: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-0",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "text": "Light-skinned young man with tousled short dark hair."
+    },
+    {
+      "requirement_id": "S3-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "screen_position",
+      "expected": "The driver is on image right.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "look_direction",
+      "expected": "The driver looks outward toward image right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Curly-haired passenger: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-1",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "text": "Light-skinned young man with medium-length brown curls and light facial hair."
+    },
+    {
+      "requirement_id": "S3-app-3",
+      "kind": "appearance",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": null,
+      "expected": "The passenger's face is deeply shadowed.",
+      "quantifier": "exists",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S3-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "seated",
+      "expected": "The passenger is seated.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "screen_position",
+      "expected": "The passenger is on image left.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "head_raise",
+      "expected": "The passenger raises his head from a forward bend.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "hand_lower",
+      "expected": "The passenger lowers his hand from his face.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "forward_lean",
+      "expected": "The passenger leans forward again.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Street beside the convertible: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-3",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "3"
+      ],
+      "text": "Nighttime street setting with a dark street background."
+    },
+    {
+      "requirement_id": "S3-pre-13",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "13"
+      ],
+      "predicate": "present",
+      "expected": "Red convertible: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-13",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "13"
+      ],
+      "text": "Red convertible with the roof down and an open, pale gray cabin."
+    },
+    {
+      "requirement_id": "S3-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "13"
+      ],
+      "predicate": "roof_state",
+      "expected": "The convertible cabin is open.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-pre-14",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "14"
+      ],
+      "predicate": "present",
+      "expected": "Cabin seats: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-14",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "14"
+      ],
+      "text": "Convertible seats with gray upholstery; the seats are pale gray."
+    },
+    {
+      "requirement_id": "S3-pre-17",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "17"
+      ],
+      "predicate": "present",
+      "expected": "Windshield: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-17",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "17"
+      ],
+      "text": "Windshield of the convertible."
+    },
+    {
+      "requirement_id": "S3-pre-18",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "18"
+      ],
+      "predicate": "present",
+      "expected": "Hood: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-18",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "18"
+      ],
+      "text": "Red hood of the convertible."
+    },
+    {
+      "requirement_id": "S3-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "18"
+      ],
+      "predicate": "foreground_position",
+      "expected": "The hood fills the lower foreground.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-pre-19",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "19"
+      ],
+      "predicate": "present",
+      "expected": "Steering wheel: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-19",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "19"
+      ],
+      "text": "Steering wheel of the convertible."
+    },
+    {
+      "requirement_id": "S3-pre-20",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "20"
+      ],
+      "predicate": "present",
+      "expected": "Cabin lights: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-20",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "20"
+      ],
+      "text": "Two small glowing cabin lights."
+    },
+    {
+      "requirement_id": "S3-pre-21",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "21"
+      ],
+      "predicate": "present",
+      "expected": "Hanging ornament: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-21",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "21"
+      ],
+      "text": "Small hanging ornament."
+    },
+    {
+      "requirement_id": "S3-pre-22",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "22"
+      ],
+      "predicate": "present",
+      "expected": "Mirror: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-22",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "22"
+      ],
+      "text": "Mirror of the convertible."
+    },
+    {
+      "requirement_id": "S3-pre-32",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "32"
+      ],
+      "predicate": "present",
+      "expected": "Brick wall: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-32",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "32"
+      ],
+      "text": "Lit brick wall behind the open cabin."
+    },
+    {
+      "requirement_id": "S3-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot3",
+      "entities": [
+        "32"
+      ],
+      "predicate": null,
+      "expected": "The wall is brick.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S3-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot3",
+      "entities": [
+        "32"
+      ],
+      "predicate": null,
+      "expected": "The wall is lit.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S3-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "32",
+        "13"
+      ],
+      "predicate": "background_relation",
+      "expected": "The wall is behind the convertible's open cabin.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S3-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "19"
+      ],
+      "predicate": "hand_pose",
+      "expected": "The driver keeps a hand draped over the top of the steering wheel.",
+      "quantifier": "throughout",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "21",
+        "22"
+      ],
+      "predicate": "hanging_beneath",
+      "expected": "The ornament hangs beneath the mirror.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-5",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "1"
+      ],
+      "predicate": "turn_toward",
+      "expected": "The driver turns toward the passenger.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot3",
+      "entities": [],
+      "text": "Viewed straight through the windshield of the convertible"
+    },
+    {
+      "requirement_id": "S3-cut",
+      "kind": "cut",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "entities": [],
+      "text": "Shot2->Shot3: cut"
+    },
+    {
+      "requirement_id": "S4-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Dark-haired driver: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-0",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "text": "Light-skinned young man with tousled short dark hair."
+    },
+    {
+      "requirement_id": "S4-mot-7",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "arm_draw_in",
+      "expected": "The driver draws his forward-reaching arm inward.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Curly-haired passenger: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-1",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "text": "Light-skinned young man with medium-length brown curls and light facial hair."
+    },
+    {
+      "requirement_id": "S4-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": "rising_destination",
+      "expected": "The passenger rises into the close left foreground.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": "leftward_shift",
+      "expected": "The passenger shifts toward the left edge.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Street beside the convertible: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-3",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "3"
+      ],
+      "text": "Nighttime street setting with a dark street background."
+    },
+    {
+      "requirement_id": "S4-pre-13",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "13"
+      ],
+      "predicate": "present",
+      "expected": "Red convertible: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-13",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "13"
+      ],
+      "text": "Red convertible with the roof down and an open, pale gray cabin."
+    },
+    {
+      "requirement_id": "S4-pre-23",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "23"
+      ],
+      "predicate": "present",
+      "expected": "Curb: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-23",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "23"
+      ],
+      "text": "Nighttime curb."
+    },
+    {
+      "requirement_id": "S4-pre-24",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "24"
+      ],
+      "predicate": "present",
+      "expected": "Passenger seat: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-24",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "24"
+      ],
+      "text": "Passenger seat of the convertible."
+    },
+    {
+      "requirement_id": "S4-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "24"
+      ],
+      "predicate": "near_side",
+      "expected": "The passenger seat is on the near side of the view.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S4-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "24"
+      ],
+      "predicate": "unoccupied",
+      "expected": "The passenger seat is empty.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-pre-25",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "25"
+      ],
+      "predicate": "present",
+      "expected": "Rear seats: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-25",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "25"
+      ],
+      "text": "Rear seats of the convertible."
+    },
+    {
+      "requirement_id": "S4-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "13",
+        "23"
+      ],
+      "predicate": "beside",
+      "expected": "The convertible is beside the curb.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "0",
+        "13"
+      ],
+      "predicate": "remain_seated",
+      "expected": "The driver stays seated in the convertible.",
+      "quantifier": "throughout",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "0",
+        "1",
+        "13"
+      ],
+      "predicate": "across_cabin",
+      "expected": "The driver is across the cabin from the passenger on the near side.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "24",
+        "3"
+      ],
+      "predicate": "below_background",
+      "expected": "The passenger seat remains visible beneath the street background.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "25",
+        "3"
+      ],
+      "predicate": "below_background",
+      "expected": "The rear seats remain visible beneath the street background.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "1",
+        "24"
+      ],
+      "predicate": "rising",
+      "expected": "The passenger is already rising from the near-side passenger seat at the start.",
+      "quantifier": "start",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "1",
+        "13"
+      ],
+      "predicate": "complete_standing",
+      "expected": "The passenger finishes getting up to stand beside the car.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-mot-5",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "1",
+        "0"
+      ],
+      "predicate": "turn_back",
+      "expected": "The passenger turns back toward the driver.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-mot-6",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "0",
+        "1"
+      ],
+      "predicate": "head_turn",
+      "expected": "The driver turns his head toward the passenger.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot4",
+      "entities": [],
+      "text": "From above the passenger side of the convertible; the exit framed at upper-body level without emphasizing the door or footwork"
+    },
+    {
+      "requirement_id": "S4-cut",
+      "kind": "cut",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "entities": [],
+      "text": "Shot3->Shot4: cut"
+    }
+  ],
+  "prompt_registry_sha256": "55cda6a0dac577603343414e91392415cfb417f73adabee6ea5d8da4f7deef53",
+  "narrative_sha256": "c095948cb54b60301052bdd1de942ad74c5b520256803fc51306906daf83ffee"
+}

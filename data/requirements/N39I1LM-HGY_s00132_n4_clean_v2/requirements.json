@@ -1,0 +1,3384 @@
+{
+  "schema_version": "episode_requirements_v1",
+  "episode_id": "N39I1LM-HGY_s00132_n4_clean_v2",
+  "source_contract": "data/contracts/N39I1LM-HGY_s00132_n4_clean_v2/contract_with_evidence.json",
+  "source_contract_sha256": "df948b2603244e936ddb0b82df5df3e815a5ee3c745df6cbfe730d9fef7f58aa",
+  "model_contract_sha256": "fe10bd4d8289d093654abe072ebc241777f73bef40dbe6276e1d034d584f4493",
+  "compiler": {
+    "episode_requirements.py": "bef238091e4db0317027eecafdf221128da6d88ffca624b817fd15c95767b4b6",
+    "vl_vv_branch_common.py": "fd4b96f8ccf12c7754f05eea44b2429700fc767982cfbfbdba11b764c679cacf",
+    "vl_vv_requirement_answers.py": "9387a348a74913a362c60a139a9cd477c4e3991aae870d431a57421c7fa266c3",
+    "episode_contract.py": "2eb6036da28bd4c53d960d1ebb27853ee25a4709d30e5f6f886e3f91e37b8058",
+    "run_vl_vv_detection.py": "1a1fef5ea0f2e6179d7928d56549c7c0eade1c1d536178d7a49851d0f7aee26c"
+  },
+  "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4"
+  ],
+  "template": [
+    {
+      "row_id": "EN:0@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "0",
+      "name": "Turquoise-top woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-0",
+          "kind": "entity_description",
+          "text": "Barefoot woman with tousled shoulder-length brown hair."
+        },
+        {
+          "item_id": "S1-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Turquoise-top woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "gaze_ahead",
+          "expected": "She looks ahead.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "walk",
+          "expected": "The woman walks toward the foreground across the sand.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lower_hand",
+          "expected": "She lowers her left hand.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "open_arms",
+          "expected": "She opens her arms outward while walking.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "settle_arms",
+          "expected": "She lets her arms settle.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-mot-5",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "hair_stirs",
+          "expected": "Her hair stirs in the breeze.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "2",
+      "name": "Sandy beach",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-2",
+          "kind": "entity_description",
+          "text": "Sandy beach."
+        },
+        {
+          "item_id": "S1-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Sandy beach: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        },
+        {
+          "item_id": "S1-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The beach is sunlit.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "4",
+      "name": "Sea",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-4",
+          "kind": "entity_description",
+          "text": "Blue sea."
+        },
+        {
+          "item_id": "S1-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Sea: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "5",
+      "name": "Shoreline surf",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-5",
+          "kind": "entity_description",
+          "text": "Foamy shoreline surf."
+        },
+        {
+          "item_id": "S1-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Shoreline surf: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:6@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "6",
+      "name": "Pair of athletic shoes",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-6",
+          "kind": "entity_description",
+          "text": "Two gray athletic shoes with blue accents and laces."
+        },
+        {
+          "item_id": "S1-pre-6",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Pair of athletic shoes: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:7@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "7",
+      "name": "Phone",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-7",
+          "kind": "entity_description",
+          "text": "Small dark phone."
+        },
+        {
+          "item_id": "S1-pre-7",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Phone: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:15@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "15",
+      "name": "Turquoise-top woman's top",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-15",
+          "kind": "entity_description",
+          "text": "Loose wide-neck turquoise top marked with darker patches, worn by the Turquoise-top woman."
+        },
+        {
+          "item_id": "S1-pre-15",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Turquoise-top woman's top: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:16@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "16",
+      "name": "Turquoise-top woman's trousers",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-16",
+          "kind": "entity_description",
+          "text": "Dark ankle-length trousers worn by the Turquoise-top woman."
+        },
+        {
+          "item_id": "S1-pre-16",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Turquoise-top woman's trousers: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "16"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:18@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "18",
+      "name": "Beach sand",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-18",
+          "kind": "entity_description",
+          "text": "Sand of the beach, marked with footprints."
+        },
+        {
+          "item_id": "S1-pre-18",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Beach sand: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "18"
+          ]
+        },
+        {
+          "item_id": "S1-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The sand is marked by footprints.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot1",
+      "kind": "relations",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "The sea is behind the woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "4",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "The shoreline is behind the woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "5",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "suspended_from_hand",
+          "expected": "The shoes dangle by their laces from her right hand.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "6",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "held_in_hand",
+          "expected": "The phone is held in her left hand.",
+          "quantifier": "start",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "7",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "gaze",
+          "expected": "Initially she glances at the phone.",
+          "quantifier": "start",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot1",
+      "kind": "camera",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-cam-view",
+          "kind": "camera",
+          "text": "Begins with the woman's whole figure visible; as she approaches she fills more of the frame."
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "0",
+      "name": "Turquoise-top woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-0",
+          "kind": "entity_description",
+          "text": "Barefoot woman with tousled shoulder-length brown hair."
+        },
+        {
+          "item_id": "S2-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Turquoise-top woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "back_visible",
+          "expected": "The Turquoise-top woman's back is visible.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "1",
+      "name": "White-robed woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-1",
+          "kind": "entity_description",
+          "text": "Older barefoot woman with light blond-gray (pale) hair swept back."
+        },
+        {
+          "item_id": "S2-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "White-robed woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "She smiles.",
+          "quantifier": "exists",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "standing",
+          "expected": "The White-robed woman stands.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "thumb_pose",
+          "expected": "She holds her right thumb outward.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "little_finger_pose",
+          "expected": "She holds her right little finger outward.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "tilt_head",
+          "expected": "She tilts her head.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "2",
+      "name": "Sandy beach",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-2",
+          "kind": "entity_description",
+          "text": "Sandy beach."
+        },
+        {
+          "item_id": "S2-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Sandy beach: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:6@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "6",
+      "name": "Pair of athletic shoes",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-6",
+          "kind": "entity_description",
+          "text": "Two gray athletic shoes with blue accents and laces."
+        },
+        {
+          "item_id": "S2-pre-6",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Pair of athletic shoes: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "6"
+          ]
+        },
+        {
+          "item_id": "S2-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "swing",
+          "expected": "The shoes swing.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:8@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "8",
+      "name": "Tall palms",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-8",
+          "kind": "entity_description",
+          "text": "Tall palms."
+        },
+        {
+          "item_id": "S2-pre-8",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Tall palms: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:9@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "9",
+      "name": "Blue sky",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-9",
+          "kind": "entity_description",
+          "text": "Blue sky."
+        },
+        {
+          "item_id": "S2-pre-9",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blue sky: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:10@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "10",
+      "name": "Multicolored umbrella",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-10",
+          "kind": "entity_description",
+          "text": "Colorful multicolored umbrella."
+        },
+        {
+          "item_id": "S2-pre-10",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Multicolored umbrella: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "10"
+          ]
+        },
+        {
+          "item_id": "S2-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "screen_position",
+          "expected": "The umbrella is on the left.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:11@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "11",
+      "name": "Striped chairs",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-11",
+          "kind": "entity_description",
+          "text": "Striped chairs."
+        },
+        {
+          "item_id": "S2-pre-11",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Striped chairs: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "11"
+          ]
+        },
+        {
+          "item_id": "S2-spa-10",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "screen_position",
+          "expected": "The striped chairs are on the left.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:12@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "12",
+      "name": "Low pale chair",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-12",
+          "kind": "entity_description",
+          "text": "Low pale chair."
+        },
+        {
+          "item_id": "S2-pre-12",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Low pale chair: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "12"
+          ]
+        },
+        {
+          "item_id": "S2-spa-12",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "screen_position",
+          "expected": "The low pale chair is on the right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:13@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "13",
+      "name": "Gray fabric",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-13",
+          "kind": "entity_description",
+          "text": "Gray fabric."
+        },
+        {
+          "item_id": "S2-pre-13",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Gray fabric: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "13"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:15@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "15",
+      "name": "Turquoise-top woman's top",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-15",
+          "kind": "entity_description",
+          "text": "Loose wide-neck turquoise top marked with darker patches, worn by the Turquoise-top woman."
+        },
+        {
+          "item_id": "S2-pre-15",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Turquoise-top woman's top: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:17@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "17",
+      "name": "White-robed woman's bathrobe",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-17",
+          "kind": "entity_description",
+          "text": "Knee-length white bathrobe tied at the waist, with a broad collar and a loose sleeve, worn by the White-robed woman."
+        },
+        {
+          "item_id": "S2-pre-17",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "White-robed woman's bathrobe: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "17"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot2",
+      "kind": "relations",
+      "shot_id": "Shot2",
+      "items": [
+        {
+          "item_id": "S2-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "suspended_from_hand",
+          "expected": "The shoes hang from the Turquoise-top woman's right hand.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "6",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "ahead",
+          "expected": "The White-robed woman is ahead of the approaching woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "left_hand_position",
+          "expected": "She keeps her left hand at her robe pocket.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "17"
+          ]
+        },
+        {
+          "item_id": "S2-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "against_sky",
+          "expected": "The palms punctuate the visible sky.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "8",
+            "9"
+          ]
+        },
+        {
+          "item_id": "S2-spa-11",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "at_base",
+          "expected": "The fabric is at the low chair's base.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "13",
+            "12"
+          ]
+        },
+        {
+          "item_id": "S2-spa-13",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "separated_without_contact",
+          "expected": "The women remain spatially separated without physical contact.",
+          "quantifier": "throughout",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "approach",
+          "expected": "The Turquoise-top woman approaches the White-robed woman from the left foreground.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "extend_arm",
+          "expected": "She extends her right arm toward the approaching woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot2",
+      "kind": "camera",
+      "shot_id": "Shot2",
+      "items": [
+        {
+          "item_id": "S2-cam-view",
+          "kind": "camera",
+          "text": "The beach is seen facing inland."
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot1->Shot2",
+      "kind": "transition",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S2-cut",
+          "kind": "transition",
+          "text": "Shot1->Shot2: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "0",
+      "name": "Turquoise-top woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-0",
+          "kind": "entity_description",
+          "text": "Barefoot woman with tousled shoulder-length brown hair."
+        },
+        {
+          "item_id": "S3-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Turquoise-top woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Her brows are slightly drawn.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Her lips are pressed.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "turn_head_to_glance",
+          "expected": "She turns her head to glance toward screen left.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "hair_lifts",
+          "expected": "Wind lifts strands of her hair.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "1",
+      "name": "White-robed woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-1",
+          "kind": "entity_description",
+          "text": "Older barefoot woman with light blond-gray (pale) hair swept back."
+        },
+        {
+          "item_id": "S3-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "White-robed woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "arm_composition",
+          "expected": "Her outstretched arm and hand enter the composition from the right edge.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "thumb_pose",
+          "expected": "Her thumb is extended.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "little_finger_pose",
+          "expected": "Her little finger is extended.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "middle_finger_pose",
+          "expected": "Her middle fingers are curled.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "2",
+      "name": "Sandy beach",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-2",
+          "kind": "entity_description",
+          "text": "Sandy beach."
+        },
+        {
+          "item_id": "S3-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Sandy beach: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "3",
+      "name": "Distant headland",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-3",
+          "kind": "entity_description",
+          "text": "Headland topped with trees."
+        },
+        {
+          "item_id": "S3-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Distant headland: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        },
+        {
+          "item_id": "S3-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "distance_and_depth",
+          "expected": "The headland is distant in the background.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "5",
+      "name": "Shoreline surf",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-5",
+          "kind": "entity_description",
+          "text": "Foamy shoreline surf."
+        },
+        {
+          "item_id": "S3-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Shoreline surf: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:14@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "14",
+      "name": "Headland trees",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-14",
+          "kind": "entity_description",
+          "text": "Trees."
+        },
+        {
+          "item_id": "S3-pre-14",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Headland trees: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "14"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:15@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "15",
+      "name": "Turquoise-top woman's top",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-15",
+          "kind": "entity_description",
+          "text": "Loose wide-neck turquoise top marked with darker patches, worn by the Turquoise-top woman."
+        },
+        {
+          "item_id": "S3-pre-15",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Turquoise-top woman's top: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:17@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "17",
+      "name": "White-robed woman's bathrobe",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-17",
+          "kind": "entity_description",
+          "text": "Knee-length white bathrobe tied at the waist, with a broad collar and a loose sleeve, worn by the White-robed woman."
+        },
+        {
+          "item_id": "S3-pre-17",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "White-robed woman's bathrobe: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "17"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:18@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "18",
+      "name": "Beach sand",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-18",
+          "kind": "entity_description",
+          "text": "Sand of the beach, marked with footprints."
+        },
+        {
+          "item_id": "S3-pre-18",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Beach sand: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot3",
+      "kind": "relations",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "background",
+          "expected": "The surf is behind the Turquoise-top woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "5",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "background",
+          "expected": "Beach sand forms part of the background behind the Turquoise-top woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "18",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "facing_hand",
+          "expected": "The Turquoise-top woman faces the White-robed woman's outstretched hand.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "visible_extent",
+          "expected": "Only her extended arm including the described hand and a sliver of robe are visible.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1",
+            "17"
+          ]
+        },
+        {
+          "item_id": "S3-spa-10",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "atop",
+          "expected": "Trees top the headland.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "14",
+            "3"
+          ]
+        },
+        {
+          "item_id": "S3-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "look_back",
+          "expected": "She looks back toward the White-robed woman's hand at screen right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot3",
+      "kind": "camera",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-cam-view",
+          "kind": "camera",
+          "text": "Waist-up view, with the surf and sand background softly blurred and the distant headland soft."
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot2->Shot3",
+      "kind": "transition",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S3-cut",
+          "kind": "transition",
+          "text": "Shot2->Shot3: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "1",
+      "name": "White-robed woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-1",
+          "kind": "entity_description",
+          "text": "Older barefoot woman with light blond-gray (pale) hair swept back."
+        },
+        {
+          "item_id": "S4-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "White-robed woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S4-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "She sustains a small smile throughout the shot.",
+          "quantifier": "throughout",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S4-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Her hair is swept back with loose strands.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S4-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "extended_arm",
+          "expected": "Her right arm remains extended toward screen left through the shot.",
+          "quantifier": "throughout",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S4-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hand_out_of_frame",
+          "expected": "Her extended right hand is beyond the frame.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S4-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "head_tilt",
+          "expected": "She holds a gentle head tilt.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S4-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "slight_adjustments",
+          "expected": "She makes only slight adjustments to her held pose and expression.",
+          "quantifier": "throughout",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S4-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "hair_blows",
+          "expected": "Loose strands of her hair blow across her forehead.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "2",
+      "name": "Sandy beach",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-2",
+          "kind": "entity_description",
+          "text": "Sandy beach."
+        },
+        {
+          "item_id": "S4-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Sandy beach: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        },
+        {
+          "item_id": "S4-app-5",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The beach is sunny.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:8@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "8",
+      "name": "Tall palms",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-8",
+          "kind": "entity_description",
+          "text": "Tall palms."
+        },
+        {
+          "item_id": "S4-pre-8",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Tall palms: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:10@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "10",
+      "name": "Multicolored umbrella",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-10",
+          "kind": "entity_description",
+          "text": "Colorful multicolored umbrella."
+        },
+        {
+          "item_id": "S4-pre-10",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Multicolored umbrella: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:11@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "11",
+      "name": "Striped chairs",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-11",
+          "kind": "entity_description",
+          "text": "Striped chairs."
+        },
+        {
+          "item_id": "S4-pre-11",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Striped chairs: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:17@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "17",
+      "name": "White-robed woman's bathrobe",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-17",
+          "kind": "entity_description",
+          "text": "Knee-length white bathrobe tied at the waist, with a broad collar and a loose sleeve, worn by the White-robed woman."
+        },
+        {
+          "item_id": "S4-pre-17",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "White-robed woman's bathrobe: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "17"
+          ]
+        },
+        {
+          "item_id": "S4-app-3",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Her bathrobe collar catches the light.",
+          "quantifier": "exists",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "17"
+          ]
+        },
+        {
+          "item_id": "S4-app-4",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Her loose sleeve catches the light.",
+          "quantifier": "exists",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "17"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot4",
+      "kind": "relations",
+      "shot_id": "Shot4",
+      "items": [
+        {
+          "item_id": "S4-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "The umbrella is behind her.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "10",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S4-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "The striped chairs are behind her.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "11",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S4-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "The palms are behind her.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "8",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot4",
+      "kind": "camera",
+      "shot_id": "Shot4",
+      "items": [
+        {
+          "item_id": "S4-cam-view",
+          "kind": "camera",
+          "text": "Close upper-body view, with the umbrella, striped chairs and tall palms in the background softly blurred."
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot3->Shot4",
+      "kind": "transition",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S4-cut",
+          "kind": "transition",
+          "text": "Shot3->Shot4: cut"
+        }
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement_id": "S1-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Turquoise-top woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-0",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "text": "Barefoot woman with tousled shoulder-length brown hair."
+    },
+    {
+      "requirement_id": "S1-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "gaze_ahead",
+      "expected": "She looks ahead.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "walk",
+      "expected": "The woman walks toward the foreground across the sand.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S1-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "lower_hand",
+      "expected": "She lowers her left hand.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "open_arms",
+      "expected": "She opens her arms outward while walking.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "settle_arms",
+      "expected": "She lets her arms settle.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-mot-5",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "hair_stirs",
+      "expected": "Her hair stirs in the breeze.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Sandy beach: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-2",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "2"
+      ],
+      "text": "Sandy beach."
+    },
+    {
+      "requirement_id": "S1-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot1",
+      "entities": [
+        "2"
+      ],
+      "predicate": null,
+      "expected": "The beach is sunlit.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S1-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Sea: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-4",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "text": "Blue sea."
+    },
+    {
+      "requirement_id": "S1-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Shoreline surf: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-5",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "text": "Foamy shoreline surf."
+    },
+    {
+      "requirement_id": "S1-pre-6",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "6"
+      ],
+      "predicate": "present",
+      "expected": "Pair of athletic shoes: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-6",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "6"
+      ],
+      "text": "Two gray athletic shoes with blue accents and laces."
+    },
+    {
+      "requirement_id": "S1-pre-7",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "7"
+      ],
+      "predicate": "present",
+      "expected": "Phone: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-7",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "7"
+      ],
+      "text": "Small dark phone."
+    },
+    {
+      "requirement_id": "S1-pre-15",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "15"
+      ],
+      "predicate": "present",
+      "expected": "Turquoise-top woman's top: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-15",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "15"
+      ],
+      "text": "Loose wide-neck turquoise top marked with darker patches, worn by the Turquoise-top woman."
+    },
+    {
+      "requirement_id": "S1-pre-16",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "16"
+      ],
+      "predicate": "present",
+      "expected": "Turquoise-top woman's trousers: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-16",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "16"
+      ],
+      "text": "Dark ankle-length trousers worn by the Turquoise-top woman."
+    },
+    {
+      "requirement_id": "S1-pre-18",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "18"
+      ],
+      "predicate": "present",
+      "expected": "Beach sand: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-18",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "18"
+      ],
+      "text": "Sand of the beach, marked with footprints."
+    },
+    {
+      "requirement_id": "S1-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot1",
+      "entities": [
+        "18"
+      ],
+      "predicate": null,
+      "expected": "The sand is marked by footprints.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S1-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "4",
+        "0"
+      ],
+      "predicate": "behind",
+      "expected": "The sea is behind the woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S1-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "5",
+        "0"
+      ],
+      "predicate": "behind",
+      "expected": "The shoreline is behind the woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S1-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "6",
+        "0"
+      ],
+      "predicate": "suspended_from_hand",
+      "expected": "The shoes dangle by their laces from her right hand.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "7",
+        "0"
+      ],
+      "predicate": "held_in_hand",
+      "expected": "The phone is held in her left hand.",
+      "quantifier": "start",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0",
+        "7"
+      ],
+      "predicate": "gaze",
+      "expected": "Initially she glances at the phone.",
+      "quantifier": "start",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot1",
+      "entities": [],
+      "text": "Begins with the woman's whole figure visible; as she approaches she fills more of the frame."
+    },
+    {
+      "requirement_id": "S2-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Turquoise-top woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-0",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "text": "Barefoot woman with tousled shoulder-length brown hair."
+    },
+    {
+      "requirement_id": "S2-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "back_visible",
+      "expected": "The Turquoise-top woman's back is visible.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S2-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "White-robed woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-1",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "text": "Older barefoot woman with light blond-gray (pale) hair swept back."
+    },
+    {
+      "requirement_id": "S2-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": null,
+      "expected": "She smiles.",
+      "quantifier": "exists",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S2-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "standing",
+      "expected": "The White-robed woman stands.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "thumb_pose",
+      "expected": "She holds her right thumb outward.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "little_finger_pose",
+      "expected": "She holds her right little finger outward.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "tilt_head",
+      "expected": "She tilts her head.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Sandy beach: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-2",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "2"
+      ],
+      "text": "Sandy beach."
+    },
+    {
+      "requirement_id": "S2-pre-6",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "6"
+      ],
+      "predicate": "present",
+      "expected": "Pair of athletic shoes: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-6",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "6"
+      ],
+      "text": "Two gray athletic shoes with blue accents and laces."
+    },
+    {
+      "requirement_id": "S2-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "6"
+      ],
+      "predicate": "swing",
+      "expected": "The shoes swing.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-pre-8",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "8"
+      ],
+      "predicate": "present",
+      "expected": "Tall palms: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-8",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "8"
+      ],
+      "text": "Tall palms."
+    },
+    {
+      "requirement_id": "S2-pre-9",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "9"
+      ],
+      "predicate": "present",
+      "expected": "Blue sky: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-9",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "9"
+      ],
+      "text": "Blue sky."
+    },
+    {
+      "requirement_id": "S2-pre-10",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "10"
+      ],
+      "predicate": "present",
+      "expected": "Multicolored umbrella: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-10",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "10"
+      ],
+      "text": "Colorful multicolored umbrella."
+    },
+    {
+      "requirement_id": "S2-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "10"
+      ],
+      "predicate": "screen_position",
+      "expected": "The umbrella is on the left.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-pre-11",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "11"
+      ],
+      "predicate": "present",
+      "expected": "Striped chairs: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-11",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "11"
+      ],
+      "text": "Striped chairs."
+    },
+    {
+      "requirement_id": "S2-spa-10",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "11"
+      ],
+      "predicate": "screen_position",
+      "expected": "The striped chairs are on the left.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-pre-12",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "12"
+      ],
+      "predicate": "present",
+      "expected": "Low pale chair: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-12",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "12"
+      ],
+      "text": "Low pale chair."
+    },
+    {
+      "requirement_id": "S2-spa-12",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "12"
+      ],
+      "predicate": "screen_position",
+      "expected": "The low pale chair is on the right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-pre-13",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "13"
+      ],
+      "predicate": "present",
+      "expected": "Gray fabric: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-13",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "13"
+      ],
+      "text": "Gray fabric."
+    },
+    {
+      "requirement_id": "S2-pre-15",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "15"
+      ],
+      "predicate": "present",
+      "expected": "Turquoise-top woman's top: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-15",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "15"
+      ],
+      "text": "Loose wide-neck turquoise top marked with darker patches, worn by the Turquoise-top woman."
+    },
+    {
+      "requirement_id": "S2-pre-17",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "17"
+      ],
+      "predicate": "present",
+      "expected": "White-robed woman's bathrobe: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-17",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "17"
+      ],
+      "text": "Knee-length white bathrobe tied at the waist, with a broad collar and a loose sleeve, worn by the White-robed woman."
+    },
+    {
+      "requirement_id": "S2-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "6",
+        "0"
+      ],
+      "predicate": "suspended_from_hand",
+      "expected": "The shoes hang from the Turquoise-top woman's right hand.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1",
+        "0"
+      ],
+      "predicate": "ahead",
+      "expected": "The White-robed woman is ahead of the approaching woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1",
+        "17"
+      ],
+      "predicate": "left_hand_position",
+      "expected": "She keeps her left hand at her robe pocket.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "8",
+        "9"
+      ],
+      "predicate": "against_sky",
+      "expected": "The palms punctuate the visible sky.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-spa-11",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "13",
+        "12"
+      ],
+      "predicate": "at_base",
+      "expected": "The fabric is at the low chair's base.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-13",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0",
+        "1"
+      ],
+      "predicate": "separated_without_contact",
+      "expected": "The women remain spatially separated without physical contact.",
+      "quantifier": "throughout",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "0",
+        "1"
+      ],
+      "predicate": "approach",
+      "expected": "The Turquoise-top woman approaches the White-robed woman from the left foreground.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "1",
+        "0"
+      ],
+      "predicate": "extend_arm",
+      "expected": "She extends her right arm toward the approaching woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot2",
+      "entities": [],
+      "text": "The beach is seen facing inland."
+    },
+    {
+      "requirement_id": "S2-cut",
+      "kind": "cut",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "entities": [],
+      "text": "Shot1->Shot2: cut"
+    },
+    {
+      "requirement_id": "S3-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Turquoise-top woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-0",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "text": "Barefoot woman with tousled shoulder-length brown hair."
+    },
+    {
+      "requirement_id": "S3-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": null,
+      "expected": "Her brows are slightly drawn.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S3-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": null,
+      "expected": "Her lips are pressed.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S3-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "turn_head_to_glance",
+      "expected": "She turns her head to glance toward screen left.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "hair_lifts",
+      "expected": "Wind lifts strands of her hair.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "White-robed woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-1",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "text": "Older barefoot woman with light blond-gray (pale) hair swept back."
+    },
+    {
+      "requirement_id": "S3-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "arm_composition",
+      "expected": "Her outstretched arm and hand enter the composition from the right edge.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "thumb_pose",
+      "expected": "Her thumb is extended.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "little_finger_pose",
+      "expected": "Her little finger is extended.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "middle_finger_pose",
+      "expected": "Her middle fingers are curled.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Sandy beach: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-2",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "2"
+      ],
+      "text": "Sandy beach."
+    },
+    {
+      "requirement_id": "S3-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Distant headland: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-3",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "3"
+      ],
+      "text": "Headland topped with trees."
+    },
+    {
+      "requirement_id": "S3-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "3"
+      ],
+      "predicate": "distance_and_depth",
+      "expected": "The headland is distant in the background.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S3-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Shoreline surf: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-5",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "5"
+      ],
+      "text": "Foamy shoreline surf."
+    },
+    {
+      "requirement_id": "S3-pre-14",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "14"
+      ],
+      "predicate": "present",
+      "expected": "Headland trees: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-14",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "14"
+      ],
+      "text": "Trees."
+    },
+    {
+      "requirement_id": "S3-pre-15",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "15"
+      ],
+      "predicate": "present",
+      "expected": "Turquoise-top woman's top: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-15",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "15"
+      ],
+      "text": "Loose wide-neck turquoise top marked with darker patches, worn by the Turquoise-top woman."
+    },
+    {
+      "requirement_id": "S3-pre-17",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "17"
+      ],
+      "predicate": "present",
+      "expected": "White-robed woman's bathrobe: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-17",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "17"
+      ],
+      "text": "Knee-length white bathrobe tied at the waist, with a broad collar and a loose sleeve, worn by the White-robed woman."
+    },
+    {
+      "requirement_id": "S3-pre-18",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "18"
+      ],
+      "predicate": "present",
+      "expected": "Beach sand: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-18",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "18"
+      ],
+      "text": "Sand of the beach, marked with footprints."
+    },
+    {
+      "requirement_id": "S3-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "5",
+        "0"
+      ],
+      "predicate": "background",
+      "expected": "The surf is behind the Turquoise-top woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S3-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "18",
+        "0"
+      ],
+      "predicate": "background",
+      "expected": "Beach sand forms part of the background behind the Turquoise-top woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S3-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "1"
+      ],
+      "predicate": "facing_hand",
+      "expected": "The Turquoise-top woman faces the White-robed woman's outstretched hand.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "1",
+        "17"
+      ],
+      "predicate": "visible_extent",
+      "expected": "Only her extended arm including the described hand and a sliver of robe are visible.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-spa-10",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "14",
+        "3"
+      ],
+      "predicate": "atop",
+      "expected": "Trees top the headland.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "1"
+      ],
+      "predicate": "look_back",
+      "expected": "She looks back toward the White-robed woman's hand at screen right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot3",
+      "entities": [],
+      "text": "Waist-up view, with the surf and sand background softly blurred and the distant headland soft."
+    },
+    {
+      "requirement_id": "S3-cut",
+      "kind": "cut",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "entities": [],
+      "text": "Shot2->Shot3: cut"
+    },
+    {
+      "requirement_id": "S4-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "White-robed woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-1",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "text": "Older barefoot woman with light blond-gray (pale) hair swept back."
+    },
+    {
+      "requirement_id": "S4-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": null,
+      "expected": "She sustains a small smile throughout the shot.",
+      "quantifier": "throughout",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S4-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": null,
+      "expected": "Her hair is swept back with loose strands.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S4-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": "extended_arm",
+      "expected": "Her right arm remains extended toward screen left through the shot.",
+      "quantifier": "throughout",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": "hand_out_of_frame",
+      "expected": "Her extended right hand is beyond the frame.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": "head_tilt",
+      "expected": "She holds a gentle head tilt.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": "slight_adjustments",
+      "expected": "She makes only slight adjustments to her held pose and expression.",
+      "quantifier": "throughout",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": "hair_blows",
+      "expected": "Loose strands of her hair blow across her forehead.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Sandy beach: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-2",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "2"
+      ],
+      "text": "Sandy beach."
+    },
+    {
+      "requirement_id": "S4-app-5",
+      "kind": "appearance",
+      "shot_id": "Shot4",
+      "entities": [
+        "2"
+      ],
+      "predicate": null,
+      "expected": "The beach is sunny.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S4-pre-8",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "8"
+      ],
+      "predicate": "present",
+      "expected": "Tall palms: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-8",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "8"
+      ],
+      "text": "Tall palms."
+    },
+    {
+      "requirement_id": "S4-pre-10",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "10"
+      ],
+      "predicate": "present",
+      "expected": "Multicolored umbrella: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-10",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "10"
+      ],
+      "text": "Colorful multicolored umbrella."
+    },
+    {
+      "requirement_id": "S4-pre-11",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "11"
+      ],
+      "predicate": "present",
+      "expected": "Striped chairs: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-11",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "11"
+      ],
+      "text": "Striped chairs."
+    },
+    {
+      "requirement_id": "S4-pre-17",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "17"
+      ],
+      "predicate": "present",
+      "expected": "White-robed woman's bathrobe: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-17",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "17"
+      ],
+      "text": "Knee-length white bathrobe tied at the waist, with a broad collar and a loose sleeve, worn by the White-robed woman."
+    },
+    {
+      "requirement_id": "S4-app-3",
+      "kind": "appearance",
+      "shot_id": "Shot4",
+      "entities": [
+        "17"
+      ],
+      "predicate": null,
+      "expected": "Her bathrobe collar catches the light.",
+      "quantifier": "exists",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S4-app-4",
+      "kind": "appearance",
+      "shot_id": "Shot4",
+      "entities": [
+        "17"
+      ],
+      "predicate": null,
+      "expected": "Her loose sleeve catches the light.",
+      "quantifier": "exists",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S4-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "10",
+        "1"
+      ],
+      "predicate": "behind",
+      "expected": "The umbrella is behind her.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S4-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "11",
+        "1"
+      ],
+      "predicate": "behind",
+      "expected": "The striped chairs are behind her.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S4-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "8",
+        "1"
+      ],
+      "predicate": "behind",
+      "expected": "The palms are behind her.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S4-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot4",
+      "entities": [],
+      "text": "Close upper-body view, with the umbrella, striped chairs and tall palms in the background softly blurred."
+    },
+    {
+      "requirement_id": "S4-cut",
+      "kind": "cut",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "entities": [],
+      "text": "Shot3->Shot4: cut"
+    }
+  ],
+  "prompt_registry_sha256": "ee1fac9068a5bd8aa2ed37b9171eba42f74f08459d755e13bb36a3a0e01f647f",
+  "narrative_sha256": "5dd9a630fbe24f6a10da97f0e48a34e9d7e52252a94758994baa77b91ba2c610"
+}

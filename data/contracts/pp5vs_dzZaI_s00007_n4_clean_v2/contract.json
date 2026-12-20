@@ -1,0 +1,768 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "pp5vs_dzZaI_s00007_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Woman",
+   "description": "A woman with light skin and shoulder-length dark reddish-brown (brown) hair."
+  },
+  "1": {
+   "label": "location",
+   "name": "Porch exterior",
+   "description": "A nighttime exterior beside a porch, with a cool, muted, dim look."
+  },
+  "2": {
+   "label": "location",
+   "name": "Dark yard",
+   "description": "A dark yard."
+  },
+  "3": {
+   "label": "object",
+   "name": "White porch railing",
+   "description": "A white porch railing with broad rails."
+  },
+  "4": {
+   "label": "object",
+   "name": "Railing balusters",
+   "description": "The closely spaced, vertical balusters of the white porch railing."
+  },
+  "5": {
+   "label": "object",
+   "name": "Railing posts",
+   "description": "The square posts of the white porch railing."
+  },
+  "6": {
+   "label": "object",
+   "name": "Streetlights",
+   "description": "Spaced streetlights casting cold-toned light."
+  },
+  "7": {
+   "label": "object",
+   "name": "Bare roadside trees",
+   "description": "Bare trees."
+  },
+  "8": {
+   "label": "object",
+   "name": "Railing base",
+   "description": "A dark gridded base of the porch railing."
+  },
+  "9": {
+   "label": "object",
+   "name": "Left tree trunk",
+   "description": "A thick tree trunk."
+  },
+  "10": {
+   "label": "object",
+   "name": "Scattered leaves",
+   "description": "Scattered leaves."
+  },
+  "11": {
+   "label": "object",
+   "name": "Large roadside tree",
+   "description": "A large tree."
+  },
+  "12": {
+   "label": "object",
+   "name": "Post-mounted box",
+   "description": "A dark box mounted on a post."
+  },
+  "13": {
+   "label": "object",
+   "name": "Parked vehicle",
+   "description": "A parked vehicle."
+  },
+  "14": {
+   "label": "object",
+   "name": "Box support post",
+   "description": "The post on which the box is mounted."
+  },
+  "15": {
+   "label": "object",
+   "name": "Woman's hooded coat",
+   "description": "Tan hooded coat with pale textured lining around the hood, worn by the woman."
+  },
+  "16": {
+   "label": "object",
+   "name": "Woman's high-neck top",
+   "description": "Light-colored high-neck top worn beneath the coat by the woman."
+  },
+  "17": {
+   "label": "object",
+   "name": "Road",
+   "description": "Road lit by spaced streetlights and edged by bare trees; dim."
+  },
+  "18": {
+   "label": "object",
+   "name": "Dim path",
+   "description": "A dim path."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "Close view at a three-quarter angle.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    15,
+    17
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0,
+      15
+     ],
+     "expected": "Her hood is lowered.",
+     "predicate": "hood_lowered",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The woman is beside the porch railing.",
+     "predicate": "beside",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "She is in the left foreground.",
+     "predicate": "foreground_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "She is standing.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "She is seen close from behind at a three-quarter angle.",
+     "predicate": "initial_view",
+     "coordinate_frame": "camera",
+     "quantifier": "start"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      0
+     ],
+     "expected": "She holds a backward glance toward the camera side.",
+     "predicate": "backward_glance",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      3,
+      4
+     ],
+     "expected": "The railing has closely spaced balusters.",
+     "predicate": "baluster_spacing",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-8",
+     "entities": [
+      2,
+      0
+     ],
+     "expected": "The yard lies beyond the woman.",
+     "predicate": "beyond",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-9",
+     "entities": [
+      2,
+      17
+     ],
+     "expected": "The yard leads to the road.",
+     "predicate": "leads_to",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-10",
+     "entities": [
+      6
+     ],
+     "expected": "The streetlights are spaced apart.",
+     "predicate": "spaced",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-11",
+     "entities": [
+      17,
+      7
+     ],
+     "expected": "The trees edge the road.",
+     "predicate": "edged_by",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "She slowly turns away until the back of her head is visible.",
+     "predicate": "turn_away",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    3,
+    8,
+    9,
+    10,
+    15,
+    16,
+    18
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "Her face stays deeply shadowed.",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S2-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "Faint light catches the edges of her hair.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The woman is along the porch.",
+     "predicate": "along_porch",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      0,
+      16,
+      15
+     ],
+     "expected": "Her top shows beneath the coat.",
+     "predicate": "top_visible_beneath_coat",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "She remains close in the foreground.",
+     "predicate": "close_foreground",
+     "coordinate_frame": "camera",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      3
+     ],
+     "expected": "The railing recedes on the right.",
+     "predicate": "recedes_right",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      3,
+      8
+     ],
+     "expected": "The railing is above its base.",
+     "predicate": "above_base",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      9
+     ],
+     "expected": "The tree trunk borders the left of the image.",
+     "predicate": "left_border",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-7",
+     "entities": [
+      18,
+      0
+     ],
+     "expected": "The path is behind the woman.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-8",
+     "entities": [
+      10,
+      0
+     ],
+     "expected": "The leaves are behind the woman.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-9",
+     "entities": [
+      10
+     ],
+     "expected": "The leaves are scattered.",
+     "predicate": "scattered",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-10",
+     "entities": [
+      0
+     ],
+     "expected": "The profile from which she turns faces screen-right.",
+     "predicate": "right_facing_profile",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "She turns from profile toward a near-frontal view.",
+     "predicate": "turn_toward_front",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "She makes small natural head shifts.",
+     "predicate": "head_shifts",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "She makes small natural upper-body shifts.",
+     "predicate": "upper_body_shifts",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "Rear view.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The woman is seen from behind with her back kept turned.",
+     "predicate": "rear_view",
+     "coordinate_frame": "camera",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The woman is beside the railing.",
+     "predicate": "beside",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0,
+      17
+     ],
+     "expected": "The woman faces the road.",
+     "predicate": "faces",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      0,
+      15
+     ],
+     "expected": "Her hair falls above the hood lining.",
+     "predicate": "hair_above_lining",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "Her drift opens the view across the yard.",
+     "predicate": "opens_yard_view",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      3
+     ],
+     "expected": "The railing leads away on the left.",
+     "predicate": "recedes_left",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      12,
+      14
+     ],
+     "expected": "The box is mounted on its supporting post.",
+     "predicate": "post_mounted",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-8",
+     "entities": [
+      11,
+      17
+     ],
+     "expected": "The tree stands near the road.",
+     "predicate": "near_road",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-9",
+     "entities": [
+      12,
+      17
+     ],
+     "expected": "The box stands near the road.",
+     "predicate": "near_road",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-10",
+     "entities": [
+      13,
+      17
+     ],
+     "expected": "The vehicle is at the road.",
+     "predicate": "road_position",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-11",
+     "entities": [
+      13
+     ],
+     "expected": "The vehicle is parked.",
+     "predicate": "parked",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-12",
+     "entities": [
+      13,
+      6
+     ],
+     "expected": "The vehicle sits beneath the streetlights.",
+     "predicate": "beneath_lights",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-13",
+     "entities": [
+      6
+     ],
+     "expected": "The streetlights form a receding line.",
+     "predicate": "receding_line",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "Her head drifts toward the left edge.",
+     "predicate": "head_drift",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "Her shoulders drift toward the left edge.",
+     "predicate": "shoulder_drift",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "tight side view",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    3,
+    4,
+    15,
+    16
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "Her face is shadowed.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "She holds a right-facing profile.",
+     "predicate": "right_profile",
+     "coordinate_frame": "screen",
+     "quantifier": "start"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      0,
+      3,
+      4
+     ],
+     "expected": "The woman is shown against the railing, whose rails and balusters fill the background.",
+     "predicate": "railing_background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      3,
+      4
+     ],
+     "expected": "The railing's balusters are vertical.",
+     "predicate": "vertical_balusters",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "Her hair partly obscures her face.",
+     "predicate": "hair_occludes_face",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      0,
+      15
+     ],
+     "expected": "Her hood lining shows at her neck.",
+     "predicate": "lining_at_neck",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      0,
+      16
+     ],
+     "expected": "Her top shows at her neck.",
+     "predicate": "top_at_neck",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      0
+     ],
+     "expected": "Her face angles toward her own left during the downward shift.",
+     "predicate": "face_angles_left",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "She turns toward a more frontal angle.",
+     "predicate": "turn_toward_front",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "She lowers her eyes.",
+     "predicate": "lower_eyes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "She shifts downward toward the lower right of the composition.",
+     "predicate": "downward_right_shift",
+     "coordinate_frame": "screen",
+     "quantifier": "end"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

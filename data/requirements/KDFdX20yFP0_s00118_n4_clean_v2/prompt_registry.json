@@ -1,0 +1,779 @@
+{
+  "schema_version": "prompt_registry_v1",
+  "source": "contract.shots.presence",
+  "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4"
+  ],
+  "mapping": {
+    "method": "shot_id_exact"
+  },
+  "entities": [
+    {
+      "prompt_entity_id": "0",
+      "contract_entity_id": "0",
+      "name": "Blonde woman",
+      "description": "A woman with large eyes, pale pink skin, a swept-up blonde forelock and curled side hair, and slender bare lower legs.",
+      "contract_category": "characters",
+      "evidence": [
+        {
+          "fact_id": "Shot1",
+          "quote": "Blonde woman"
+        },
+        {
+          "fact_id": "Shot2",
+          "quote": "Blonde woman"
+        },
+        {
+          "fact_id": "Shot3",
+          "quote": "Blonde woman"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "1",
+      "contract_entity_id": "1",
+      "name": "Television shop display",
+      "description": "A dim, dark television shop window and storefront at night, identified as TV DEPOT, with a dark shop display.",
+      "contract_category": "places",
+      "evidence": [
+        {
+          "fact_id": "Shot1",
+          "quote": "Television shop display"
+        },
+        {
+          "fact_id": "Shot3",
+          "quote": "Television shop display"
+        },
+        {
+          "fact_id": "Shot4",
+          "quote": "Television shop display"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "2",
+      "contract_entity_id": "2",
+      "name": "Amber-window facade exterior",
+      "description": "An exterior setting before a dark facade whose windows are amber-lit.",
+      "contract_category": "places",
+      "evidence": [
+        {
+          "fact_id": "Shot2",
+          "quote": "Amber-window facade exterior"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "3",
+      "contract_entity_id": "3",
+      "name": "Shop window glass",
+      "description": "The reflective glass of the television shop window.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot1",
+          "quote": "Shop window glass"
+        },
+        {
+          "fact_id": "Shot3",
+          "quote": "Shop window glass"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "4",
+      "contract_entity_id": "4",
+      "name": "Red umbrella",
+      "description": "The woman's red umbrella, closed and folded, with a narrow folded canopy.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot1",
+          "quote": "Red umbrella"
+        },
+        {
+          "fact_id": "Shot2",
+          "quote": "Red umbrella"
+        },
+        {
+          "fact_id": "Shot3",
+          "quote": "Red umbrella"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "5",
+      "contract_entity_id": "5",
+      "name": "Shop televisions",
+      "description": "Seven gray CRT televisions.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot1",
+          "quote": "Shop televisions"
+        },
+        {
+          "fact_id": "Shot3",
+          "quote": "Shop televisions"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "6",
+      "contract_entity_id": "6",
+      "name": "Breaking news globe graphics",
+      "description": "Gold globe graphics reading “BREAKING NEWS” shown on the television screens.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot1",
+          "quote": "Breaking news globe graphics"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "7",
+      "contract_entity_id": "7",
+      "name": "Taxi killer silhouette graphic",
+      "description": "A screen graphic of a black anonymous silhouette with the headline “TAXI KILLER STRIKES AGAIN!”",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot1",
+          "quote": "Taxi killer silhouette graphic"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "8",
+      "contract_entity_id": "8",
+      "name": "Amber-lit windows",
+      "description": "The amber-lit windows of the dark facade.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot2",
+          "quote": "Amber-lit windows"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "9",
+      "contract_entity_id": "9",
+      "name": "Rain",
+      "description": "Falling rain in the exterior views.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot2",
+          "quote": "Rain"
+        },
+        {
+          "fact_id": "Shot3",
+          "quote": "Rain"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "10",
+      "contract_entity_id": "10",
+      "name": "Sale placard",
+      "description": "A red placard reading “SALE!”",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot3",
+          "quote": "Sale placard"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "11",
+      "contract_entity_id": "11",
+      "name": "Live vehicle graphic",
+      "description": "A television image of a yellow vehicle with a small red “LIVE” label.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot3",
+          "quote": "Live vehicle graphic"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "12",
+      "contract_entity_id": "12",
+      "name": "Latest victims graphic",
+      "description": "A pale blue television graphic headed “LATEST VICTIMS” in large red capital letters, with fifteen black-and-white (monochrome) cartoon head portraits, each with different exaggerated facial hair or hairstyle.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot3",
+          "quote": "Latest victims graphic"
+        },
+        {
+          "fact_id": "Shot4",
+          "quote": "Latest victims graphic"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "13",
+      "contract_entity_id": "13",
+      "name": "Upper television",
+      "description": "The upper television of the shop display, a CRT set with a chunky gray casing.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot4",
+          "quote": "Upper television"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "14",
+      "contract_entity_id": "14",
+      "name": "Neighboring televisions",
+      "description": "Televisions neighboring the upper television in the shop display, carrying the same “LATEST VICTIMS” headline.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot4",
+          "quote": "Neighboring televisions"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "15",
+      "contract_entity_id": "15",
+      "name": "Blonde woman's outfit",
+      "description": "Fitted dark outfit with pale neckline trim, ending in a knee-length skirt, worn by the blonde woman.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot1",
+          "quote": "Blonde woman's outfit"
+        },
+        {
+          "fact_id": "Shot2",
+          "quote": "Blonde woman's outfit"
+        },
+        {
+          "fact_id": "Shot3",
+          "quote": "Blonde woman's outfit"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "16",
+      "contract_entity_id": "16",
+      "name": "Blonde woman's belt",
+      "description": "Brown belt worn by the blonde woman.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot1",
+          "quote": "Blonde woman's belt"
+        },
+        {
+          "fact_id": "Shot2",
+          "quote": "Blonde woman's belt"
+        },
+        {
+          "fact_id": "Shot3",
+          "quote": "Blonde woman's belt"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "17",
+      "contract_entity_id": "17",
+      "name": "Blonde woman's heels",
+      "description": "Dark heels worn by the blonde woman.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot1",
+          "quote": "Blonde woman's heels"
+        },
+        {
+          "fact_id": "Shot2",
+          "quote": "Blonde woman's heels"
+        },
+        {
+          "fact_id": "Shot3",
+          "quote": "Blonde woman's heels"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "18",
+      "contract_entity_id": "18",
+      "name": "Facade pavement",
+      "description": "Wet pavement before the dark facade.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot2",
+          "quote": "Facade pavement"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "19",
+      "contract_entity_id": "19",
+      "name": "Shop pavement",
+      "description": "Reflective, rain-wet pavement outside the television shop.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot3",
+          "quote": "Shop pavement"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    }
+  ]
+}

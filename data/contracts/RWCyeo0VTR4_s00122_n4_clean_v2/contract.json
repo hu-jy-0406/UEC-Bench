@@ -1,0 +1,592 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "RWCyeo0VTR4_s00122_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Curly-haired man",
+   "description": "Man with dark brown skin, dense upright black curls and a short beard fuller at the chin."
+  },
+  "1": {
+   "label": "character",
+   "name": "Bald man with clerical collar",
+   "description": "Man with dark brown skin, a bald head and short graying chin stubble."
+  },
+  "2": {
+   "label": "location",
+   "name": "Window-side interior",
+   "description": "A dim window-side interior at night with warm light; faces are edged with teal light."
+  },
+  "3": {
+   "label": "object",
+   "name": "Pale window framing",
+   "description": "Pale framing of the window, including a pale window upright."
+  },
+  "4": {
+   "label": "object",
+   "name": "Colored window lights",
+   "description": "Colored window lights that appear as circles of light."
+  },
+  "5": {
+   "label": "object",
+   "name": "Curly-haired man's suit jacket",
+   "description": "Dark suit jacket worn by the curly-haired man."
+  },
+  "6": {
+   "label": "object",
+   "name": "Curly-haired man's shirt",
+   "description": "Pale open-collar shirt worn by the curly-haired man."
+  },
+  "7": {
+   "label": "object",
+   "name": "Bald man's jacket",
+   "description": "Black jacket worn by the bald man."
+  },
+  "8": {
+   "label": "object",
+   "name": "Bald man's shirt",
+   "description": "Black shirt worn by the bald man."
+  },
+  "9": {
+   "label": "object",
+   "name": "Bald man's clerical collar",
+   "description": "White rectangular clerical collar worn by the bald man."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "close-up; pale window framing and soft amber and colored light circles remain blurred behind him.",
+    "camera_movement": "close-up framing is held for the shot",
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "His brow is furrowed.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "His lips are pressed together.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-app-3",
+     "entities": [
+      4
+     ],
+     "expected": "The lights include amber and other colors.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "His head stays bowed.",
+     "predicate": "head_posture",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "His eyes stay directed down.",
+     "predicate": "gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      3,
+      0
+     ],
+     "expected": "The window framing is behind the man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      4,
+      0
+     ],
+     "expected": "The light circles are behind the man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "He makes only slight natural facial shifts.",
+     "predicate": "facial_shifts",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He makes only slight natural head shifts.",
+     "predicate": "head_shifts",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Blurred teal and red nighttime lights sit behind his shoulder; the colored window lights are softly blurred.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8,
+    9
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "His gaze is sober.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-2",
+     "entities": [
+      4
+     ],
+     "expected": "The lights include teal and red.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      1
+     ],
+     "expected": "He is seated.",
+     "predicate": "seated",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      1
+     ],
+     "expected": "His gaze is directed slightly toward screen right.",
+     "predicate": "gaze_direction",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      3,
+      1
+     ],
+     "expected": "The window upright is behind his shoulder.",
+     "predicate": "behind_shoulder",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      4,
+      1
+     ],
+     "expected": "The lights are behind his shoulder.",
+     "predicate": "behind_shoulder",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "He closes his eyes.",
+     "predicate": "close_eyes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "He purses his lips.",
+     "predicate": "purse_lips",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "He opens his eyes.",
+     "predicate": "open_eyes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "He parts his lips slightly.",
+     "predicate": "part_lips",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-5",
+     "entities": [
+      1
+     ],
+     "expected": "His movement is restrained.",
+     "predicate": "movement_amplitude",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "close-up, against blurred amber and teal window lights.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    4,
+    5,
+    6
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "His settled expression is furrowed.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-app-2",
+     "entities": [
+      4
+     ],
+     "expected": "The window lights include amber and teal.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "His face begins angled down toward screen right.",
+     "predicate": "initial_face_orientation",
+     "coordinate_frame": "screen",
+     "quantifier": "start"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "He settles into a downward gaze.",
+     "predicate": "settled_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "He ends in a bowed posture.",
+     "predicate": "final_posture",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "His face fills the right side of the image.",
+     "predicate": "screen_composition",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      4,
+      0
+     ],
+     "expected": "The window lights form the background behind his face.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "He shifts his eyes farther sideways.",
+     "predicate": "shift_eyes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He lifts his brow slightly.",
+     "predicate": "lift_brow",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "He lowers his head and settles.",
+     "predicate": "lower_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "His gesture is restrained.",
+     "predicate": "movement_amplitude",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Softly blurred red, teal and pale lights beyond the pale window frame.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    3,
+    4,
+    7,
+    8,
+    9
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "His lips start slightly parted.",
+     "quantifier": "start"
+    },
+    {
+     "id": "S4-app-2",
+     "entities": [
+      1
+     ],
+     "expected": "His lips are closed at the end.",
+     "quantifier": "end"
+    },
+    {
+     "id": "S4-app-3",
+     "entities": [
+      4
+     ],
+     "expected": "The lights include red, teal and pale lights.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      1,
+      3
+     ],
+     "expected": "He is beside the window.",
+     "predicate": "beside_window",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      1,
+      9
+     ],
+     "expected": "His collar is beneath his face.",
+     "predicate": "collar_position",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      1
+     ],
+     "expected": "He starts upright.",
+     "predicate": "initial_posture",
+     "coordinate_frame": "entity",
+     "quantifier": "start"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "His eyes are down at the end.",
+     "predicate": "final_eyes",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      4,
+      3
+     ],
+     "expected": "The lights are beyond the window frame.",
+     "predicate": "beyond_frame",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "He closes his eyes.",
+     "predicate": "close_eyes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "He lowers his chin.",
+     "predicate": "lower_chin",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "He angles his head down toward screen right.",
+     "predicate": "angle_head",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "His shoulders shift slightly as he settles.",
+     "predicate": "shift_shoulders",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-5",
+     "entities": [
+      1
+     ],
+     "expected": "His facial movements are restrained.",
+     "predicate": "movement_amplitude",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

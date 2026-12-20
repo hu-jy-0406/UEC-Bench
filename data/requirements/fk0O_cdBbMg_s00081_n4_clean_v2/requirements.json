@@ -1,0 +1,4450 @@
+{
+  "schema_version": "episode_requirements_v1",
+  "episode_id": "fk0O_cdBbMg_s00081_n4_clean_v2",
+  "source_contract": "data/contracts/fk0O_cdBbMg_s00081_n4_clean_v2/contract_with_evidence.json",
+  "source_contract_sha256": "47c0d16b59bf78d61668506a61f625b26198837342f05d60f34ccfbc66204172",
+  "model_contract_sha256": "a8eed3859ad6ff796c478bc684761a3e17cdedb7ab1c09101a0c31472832a203",
+  "compiler": {
+    "episode_requirements.py": "bef238091e4db0317027eecafdf221128da6d88ffca624b817fd15c95767b4b6",
+    "vl_vv_branch_common.py": "fd4b96f8ccf12c7754f05eea44b2429700fc767982cfbfbdba11b764c679cacf",
+    "vl_vv_requirement_answers.py": "9387a348a74913a362c60a139a9cd477c4e3991aae870d431a57421c7fa266c3",
+    "episode_contract.py": "2eb6036da28bd4c53d960d1ebb27853ee25a4709d30e5f6f886e3f91e37b8058",
+    "run_vl_vv_detection.py": "1a1fef5ea0f2e6179d7928d56549c7c0eade1c1d536178d7a49851d0f7aee26c"
+  },
+  "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4"
+  ],
+  "template": [
+    {
+      "row_id": "EN:0@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "0",
+      "name": "Mint-blouse woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-0",
+          "kind": "entity_description",
+          "text": "Woman with dark hair pulled back."
+        },
+        {
+          "item_id": "S1-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Mint-blouse woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "straighten",
+          "expected": "The woman straightens.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-mot-5",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "turn_left",
+          "expected": "The woman turns toward her own left.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "1",
+      "name": "Blue-bandana man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-1",
+          "kind": "entity_description",
+          "text": "Man with short dark hair and stubble."
+        },
+        {
+          "item_id": "S1-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blue-bandana man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S1-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated",
+          "expected": "The man is seated.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S1-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "gaze_down",
+          "expected": "The man looks down.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S1-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "tighten_eyes",
+          "expected": "The man's eyes tighten.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S1-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "turn_mouth_down",
+          "expected": "The man's mouth turns downward.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:8@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "8",
+      "name": "Wooden shelter",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-8",
+          "kind": "entity_description",
+          "text": "Rustic outdoor wooden shelter."
+        },
+        {
+          "item_id": "S1-pre-8",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Wooden shelter: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8"
+          ]
+        },
+        {
+          "item_id": "S1-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The shelter is sunlit.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:9@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "9",
+      "name": "Pale timber brace",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-9",
+          "kind": "entity_description",
+          "text": "Pale diagonal timber brace."
+        },
+        {
+          "item_id": "S1-pre-9",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Pale timber brace: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "9"
+          ]
+        },
+        {
+          "item_id": "S1-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "diagonal",
+          "expected": "The brace runs diagonally.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:18@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "18",
+      "name": "Mint-blouse woman's blouse",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-18",
+          "kind": "entity_description",
+          "text": "Mint blouse worn by the woman."
+        },
+        {
+          "item_id": "S1-pre-18",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Mint-blouse woman's blouse: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:19@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "19",
+      "name": "Mint-blouse woman's glasses",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-19",
+          "kind": "entity_description",
+          "text": "Thin metal glasses worn by the woman."
+        },
+        {
+          "item_id": "S1-pre-19",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Mint-blouse woman's glasses: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "19"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:20@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "20",
+      "name": "Blue-bandana man's bandana",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-20",
+          "kind": "entity_description",
+          "text": "Navy patterned bandana worn by the man."
+        },
+        {
+          "item_id": "S1-pre-20",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blue-bandana man's bandana: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:21@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "21",
+      "name": "Blue-bandana man's overshirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-21",
+          "kind": "entity_description",
+          "text": "Olive overshirt worn by the man."
+        },
+        {
+          "item_id": "S1-pre-21",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blue-bandana man's overshirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:22@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "22",
+      "name": "Blue-bandana man's T-shirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-22",
+          "kind": "entity_description",
+          "text": "Bright blue T-shirt worn by the man."
+        },
+        {
+          "item_id": "S1-pre-22",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blue-bandana man's T-shirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "22"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:30@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "30",
+      "name": "Shelter walls",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-30",
+          "kind": "entity_description",
+          "text": "Rough plank walls of the shelter."
+        },
+        {
+          "item_id": "S1-pre-30",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Shelter walls: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "30"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot1",
+      "kind": "relations",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "arm_behind",
+          "expected": "The woman's arm extends behind the man.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S1-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "bend_close",
+          "expected": "The woman bends close beside the man.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot1",
+      "kind": "camera",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-cam-view",
+          "kind": "camera",
+          "text": "Tight framing on their faces at the start"
+        },
+        {
+          "item_id": "S1-cam-move",
+          "kind": "camera",
+          "text": "Reframes upward"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "0",
+      "name": "Mint-blouse woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-0",
+          "kind": "entity_description",
+          "text": "Woman with dark hair pulled back."
+        },
+        {
+          "item_id": "S2-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Mint-blouse woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "standing",
+          "expected": "The woman stands.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "1",
+      "name": "Blue-bandana man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-1",
+          "kind": "entity_description",
+          "text": "Man with short dark hair and stubble."
+        },
+        {
+          "item_id": "S2-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blue-bandana man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated",
+          "expected": "The Blue-bandana man sits.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "2",
+      "name": "Red-bandana man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-2",
+          "kind": "entity_description",
+          "text": "Man."
+        },
+        {
+          "item_id": "S2-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Red-bandana man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "3",
+      "name": "Black-clad man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-3",
+          "kind": "entity_description",
+          "text": "Man dressed in black, with black hair."
+        },
+        {
+          "item_id": "S2-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Black-clad man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        },
+        {
+          "item_id": "S2-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "standing",
+          "expected": "The Black-clad man stands.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "3"
+          ]
+        },
+        {
+          "item_id": "S2-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "bend_forward",
+          "expected": "The Black-clad man bends forward.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "4",
+      "name": "Burgundy-shirted spectators",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-4",
+          "kind": "entity_description",
+          "text": "Collective of spectators."
+        },
+        {
+          "item_id": "S2-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Burgundy-shirted spectators: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "5",
+      "name": "Blue-shirted spectators",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-5",
+          "kind": "entity_description",
+          "text": "Collective of spectators."
+        },
+        {
+          "item_id": "S2-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blue-shirted spectators: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:6@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "6",
+      "name": "Red-and-cream costumed figures",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-6",
+          "kind": "entity_description",
+          "text": "Collective of figures wearing red-and-cream costumes."
+        },
+        {
+          "item_id": "S2-pre-6",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Red-and-cream costumed figures: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "6"
+          ]
+        },
+        {
+          "item_id": "S2-spa-12",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "right_edge",
+          "expected": "The costumed figures are at the right edge of the image.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:8@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "8",
+      "name": "Wooden shelter",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-8",
+          "kind": "entity_description",
+          "text": "Rustic outdoor wooden shelter."
+        },
+        {
+          "item_id": "S2-pre-8",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Wooden shelter: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8"
+          ]
+        },
+        {
+          "item_id": "S2-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "outdoor",
+          "expected": "The shelter is outdoors.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:10@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "10",
+      "name": "Raised platform",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-10",
+          "kind": "entity_description",
+          "text": "Raised platform of the wooden shelter."
+        },
+        {
+          "item_id": "S2-pre-10",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Raised platform: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:11@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "11",
+      "name": "Wooden table",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-11",
+          "kind": "entity_description",
+          "text": "Small, weathered wooden table."
+        },
+        {
+          "item_id": "S2-pre-11",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Wooden table: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:12@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "12",
+      "name": "Bright green handheld object",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-12",
+          "kind": "entity_description",
+          "text": "Bright green handheld object with a cylindrical body, a projecting tube and a loop handle."
+        },
+        {
+          "item_id": "S2-pre-12",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Bright green handheld object: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:13@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "13",
+      "name": "Rough posts",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-13",
+          "kind": "entity_description",
+          "text": "Collective of rough posts of the shelter."
+        },
+        {
+          "item_id": "S2-pre-13",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Rough posts: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "13"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:14@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "14",
+      "name": "Woven screening",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-14",
+          "kind": "entity_description",
+          "text": "Woven screening."
+        },
+        {
+          "item_id": "S2-pre-14",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Woven screening: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "14"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:15@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "15",
+      "name": "Hanging fabric",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-15",
+          "kind": "entity_description",
+          "text": "Hanging fabric."
+        },
+        {
+          "item_id": "S2-pre-15",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Hanging fabric: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "15"
+          ]
+        },
+        {
+          "item_id": "S2-spa-13",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hanging",
+          "expected": "The fabric hangs.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:16@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "16",
+      "name": "Corrugated roof",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-16",
+          "kind": "entity_description",
+          "text": "Corrugated roof of the shelter."
+        },
+        {
+          "item_id": "S2-pre-16",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Corrugated roof: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "16"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:17@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "17",
+      "name": "Greenery",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-17",
+          "kind": "entity_description",
+          "text": "Collective greenery."
+        },
+        {
+          "item_id": "S2-pre-17",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Greenery: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "17"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:18@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "18",
+      "name": "Mint-blouse woman's blouse",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-18",
+          "kind": "entity_description",
+          "text": "Mint blouse worn by the woman."
+        },
+        {
+          "item_id": "S2-pre-18",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Mint-blouse woman's blouse: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:20@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "20",
+      "name": "Blue-bandana man's bandana",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-20",
+          "kind": "entity_description",
+          "text": "Navy patterned bandana worn by the man."
+        },
+        {
+          "item_id": "S2-pre-20",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blue-bandana man's bandana: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:23@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "23",
+      "name": "Red-bandana man's bandana",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-23",
+          "kind": "entity_description",
+          "text": "Bandana worn by the man."
+        },
+        {
+          "item_id": "S2-pre-23",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Red-bandana man's bandana: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "23"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:24@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "24",
+      "name": "Red-bandana man's jacket",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-24",
+          "kind": "entity_description",
+          "text": "Camouflage jacket worn by the man."
+        },
+        {
+          "item_id": "S2-pre-24",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Red-bandana man's jacket: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "24"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:25@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "25",
+      "name": "Red-bandana man's shirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-25",
+          "kind": "entity_description",
+          "text": "Burgundy shirt with yellow lettering worn by the man."
+        },
+        {
+          "item_id": "S2-pre-25",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Red-bandana man's shirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "25"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:26@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "26",
+      "name": "Black-clad man's headband",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-26",
+          "kind": "entity_description",
+          "text": "Green patterned headband worn by the man."
+        },
+        {
+          "item_id": "S2-pre-26",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Black-clad man's headband: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "26"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:27@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "27",
+      "name": "Burgundy-shirted spectators' shirts",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-27",
+          "kind": "entity_description",
+          "text": "Burgundy shirts worn by the spectators."
+        },
+        {
+          "item_id": "S2-pre-27",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Burgundy-shirted spectators' shirts: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "27"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:28@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "28",
+      "name": "Blue-shirted spectators' shirts",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-28",
+          "kind": "entity_description",
+          "text": "Blue shirts worn by the spectators."
+        },
+        {
+          "item_id": "S2-pre-28",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blue-shirted spectators' shirts: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "28"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot2",
+      "kind": "relations",
+      "shot_id": "Shot2",
+      "items": [
+        {
+          "item_id": "S2-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "raised_platform",
+          "expected": "The shelter has a raised platform.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "10",
+            "8"
+          ]
+        },
+        {
+          "item_id": "S2-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "crowded_with_spectators",
+          "expected": "Spectators crowd the platform.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "10",
+            "4",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S2-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "right_of_table",
+          "expected": "The Blue-bandana man is at the right of the table in the frontal view.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1",
+            "11"
+          ]
+        },
+        {
+          "item_id": "S2-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "opposite_across_table",
+          "expected": "The Blue-bandana man and Red-bandana man are opposite one another at the table.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "2",
+            "11"
+          ]
+        },
+        {
+          "item_id": "S2-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "between",
+          "expected": "The Black-clad man is between the Blue-bandana and Red-bandana men.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "3",
+            "1",
+            "2"
+          ]
+        },
+        {
+          "item_id": "S2-spa-10",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind_group",
+          "expected": "The woman stands behind the men in the table grouping.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "item_id": "S2-spa-11",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "surround_group",
+          "expected": "The spectators are around the central table group.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "4",
+            "5",
+            "0",
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "item_id": "S2-spa-14",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "frame_gathering",
+          "expected": "Posts, screening, hanging fabric, roof and greenery visually frame the gathering.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "13",
+            "14",
+            "15",
+            "16",
+            "17",
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6"
+          ]
+        },
+        {
+          "item_id": "S2-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lower_toward_table",
+          "expected": "The Black-clad man lowers the handheld object toward the tabletop; contact is not specified.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "3",
+            "12",
+            "11"
+          ]
+        },
+        {
+          "item_id": "S2-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lean",
+          "expected": "The burgundy- and blue-shirted spectators lean.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "4",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S2-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "gesture",
+          "expected": "The burgundy- and blue-shirted spectators gesture.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "4",
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot2",
+      "kind": "camera",
+      "shot_id": "Shot2",
+      "items": [
+        {
+          "item_id": "S2-cam-view",
+          "kind": "camera",
+          "text": "Wide frontal view of the shelter and its raised platform"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot1->Shot2",
+      "kind": "transition",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S2-cut",
+          "kind": "transition",
+          "text": "Shot1->Shot2: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "0",
+      "name": "Mint-blouse woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-0",
+          "kind": "entity_description",
+          "text": "Woman with dark hair pulled back."
+        },
+        {
+          "item_id": "S3-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Mint-blouse woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "1",
+      "name": "Blue-bandana man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-1",
+          "kind": "entity_description",
+          "text": "Man with short dark hair and stubble."
+        },
+        {
+          "item_id": "S3-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blue-bandana man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The man's brows are pinched, including during his head shift.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The man's eyes are tightly narrowed, including during his head shift.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-app-3",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The man's mouth is downturned, including during his head shift.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated",
+          "expected": "The man sits.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "head_shift_down",
+          "expected": "The man makes a small downward head shift.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:7@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "7",
+      "name": "Bespectacled brown-haired spectator",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-7",
+          "kind": "entity_description",
+          "text": "Spectator with brown hair."
+        },
+        {
+          "item_id": "S3-pre-7",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Bespectacled brown-haired spectator: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:8@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "8",
+      "name": "Wooden shelter",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-8",
+          "kind": "entity_description",
+          "text": "Rustic outdoor wooden shelter."
+        },
+        {
+          "item_id": "S3-pre-8",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Wooden shelter: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:9@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "9",
+      "name": "Pale timber brace",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-9",
+          "kind": "entity_description",
+          "text": "Pale diagonal timber brace."
+        },
+        {
+          "item_id": "S3-pre-9",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Pale timber brace: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:15@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "15",
+      "name": "Hanging fabric",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-15",
+          "kind": "entity_description",
+          "text": "Hanging fabric."
+        },
+        {
+          "item_id": "S3-pre-15",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Hanging fabric: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "15"
+          ]
+        },
+        {
+          "item_id": "S3-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hanging",
+          "expected": "The fabric hangs.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:18@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "18",
+      "name": "Mint-blouse woman's blouse",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-18",
+          "kind": "entity_description",
+          "text": "Mint blouse worn by the woman."
+        },
+        {
+          "item_id": "S3-pre-18",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Mint-blouse woman's blouse: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:20@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "20",
+      "name": "Blue-bandana man's bandana",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-20",
+          "kind": "entity_description",
+          "text": "Navy patterned bandana worn by the man."
+        },
+        {
+          "item_id": "S3-pre-20",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blue-bandana man's bandana: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:21@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "21",
+      "name": "Blue-bandana man's overshirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-21",
+          "kind": "entity_description",
+          "text": "Olive overshirt worn by the man."
+        },
+        {
+          "item_id": "S3-pre-21",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blue-bandana man's overshirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "21"
+          ]
+        },
+        {
+          "item_id": "S3-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "overshirt_open",
+          "expected": "The man's overshirt hangs open.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:22@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "22",
+      "name": "Blue-bandana man's T-shirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-22",
+          "kind": "entity_description",
+          "text": "Bright blue T-shirt worn by the man."
+        },
+        {
+          "item_id": "S3-pre-22",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blue-bandana man's T-shirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "22"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:29@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "29",
+      "name": "Bespectacled spectator's glasses",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-29",
+          "kind": "entity_description",
+          "text": "Glasses worn by the spectator."
+        },
+        {
+          "item_id": "S3-pre-29",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Bespectacled spectator's glasses: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "29"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:30@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "30",
+      "name": "Shelter walls",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-30",
+          "kind": "entity_description",
+          "text": "Rough plank walls of the shelter."
+        },
+        {
+          "item_id": "S3-pre-30",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Shelter walls: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "30"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot3",
+      "kind": "relations",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "arm_behind_shoulders",
+          "expected": "The woman's arm extends behind the man's shoulders.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "remain_behind_pair",
+          "expected": "The boards, brace, hanging fabric and spectator remain behind the woman and man when visible.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "30",
+            "9",
+            "15",
+            "7",
+            "0",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lean_close",
+          "expected": "The woman leans close to the man's head.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "straighten_beside",
+          "expected": "The woman straightens beside the man.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot3",
+      "kind": "camera",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-cam-view",
+          "kind": "camera",
+          "text": "Positioned beside the Blue-bandana man"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot2->Shot3",
+      "kind": "transition",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S3-cut",
+          "kind": "transition",
+          "text": "Shot2->Shot3: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "0",
+      "name": "Mint-blouse woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-0",
+          "kind": "entity_description",
+          "text": "Woman with dark hair pulled back."
+        },
+        {
+          "item_id": "S4-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Mint-blouse woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "partly_visible",
+          "expected": "The woman is only partly visible.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "upper_right",
+          "expected": "The woman appears at the upper right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "1",
+      "name": "Blue-bandana man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-1",
+          "kind": "entity_description",
+          "text": "Man with short dark hair and stubble."
+        },
+        {
+          "item_id": "S4-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blue-bandana man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S4-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "profile_view",
+          "expected": "The Blue-bandana man is shown in profile.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S4-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "right_foreground",
+          "expected": "His profile fills the right foreground.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S4-mot-7",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "open_mouth",
+          "expected": "The Blue-bandana man's mouth opens.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "2",
+      "name": "Red-bandana man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-2",
+          "kind": "entity_description",
+          "text": "Man."
+        },
+        {
+          "item_id": "S4-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Red-bandana man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        },
+        {
+          "item_id": "S4-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The Red-bandana man's mouth is wide open.",
+          "quantifier": "exists",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "2"
+          ]
+        },
+        {
+          "item_id": "S4-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "rise",
+          "expected": "The Red-bandana man rises.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "3",
+      "name": "Black-clad man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-3",
+          "kind": "entity_description",
+          "text": "Man dressed in black, with black hair."
+        },
+        {
+          "item_id": "S4-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Black-clad man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        },
+        {
+          "item_id": "S4-mot-5",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lean_close",
+          "expected": "The Black-clad man leans close.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "4",
+      "name": "Burgundy-shirted spectators",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-4",
+          "kind": "entity_description",
+          "text": "Collective of spectators."
+        },
+        {
+          "item_id": "S4-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Burgundy-shirted spectators: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        },
+        {
+          "item_id": "S4-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "raise_hands",
+          "expected": "The spectators raise their hands.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "4"
+          ]
+        },
+        {
+          "item_id": "S4-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "gesture_with_hands",
+          "expected": "The spectators gesture with their hands.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:8@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "8",
+      "name": "Wooden shelter",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-8",
+          "kind": "entity_description",
+          "text": "Rustic outdoor wooden shelter."
+        },
+        {
+          "item_id": "S4-pre-8",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Wooden shelter: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:12@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "12",
+      "name": "Bright green handheld object",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-12",
+          "kind": "entity_description",
+          "text": "Bright green handheld object with a cylindrical body, a projecting tube and a loop handle."
+        },
+        {
+          "item_id": "S4-pre-12",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Bright green handheld object: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "12"
+          ]
+        },
+        {
+          "item_id": "S4-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "upright",
+          "expected": "The object is upright at the end.",
+          "quantifier": "end",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "12"
+          ]
+        },
+        {
+          "item_id": "S4-mot-6",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "tilt_more_upright",
+          "expected": "The object tilts into a more upright position.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:14@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "14",
+      "name": "Woven screening",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-14",
+          "kind": "entity_description",
+          "text": "Woven screening."
+        },
+        {
+          "item_id": "S4-pre-14",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Woven screening: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "14"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:18@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "18",
+      "name": "Mint-blouse woman's blouse",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-18",
+          "kind": "entity_description",
+          "text": "Mint blouse worn by the woman."
+        },
+        {
+          "item_id": "S4-pre-18",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Mint-blouse woman's blouse: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:20@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "20",
+      "name": "Blue-bandana man's bandana",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-20",
+          "kind": "entity_description",
+          "text": "Navy patterned bandana worn by the man."
+        },
+        {
+          "item_id": "S4-pre-20",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blue-bandana man's bandana: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:23@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "23",
+      "name": "Red-bandana man's bandana",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-23",
+          "kind": "entity_description",
+          "text": "Bandana worn by the man."
+        },
+        {
+          "item_id": "S4-pre-23",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Red-bandana man's bandana: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "23"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:24@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "24",
+      "name": "Red-bandana man's jacket",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-24",
+          "kind": "entity_description",
+          "text": "Camouflage jacket worn by the man."
+        },
+        {
+          "item_id": "S4-pre-24",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Red-bandana man's jacket: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "24"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:27@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "27",
+      "name": "Burgundy-shirted spectators' shirts",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-27",
+          "kind": "entity_description",
+          "text": "Burgundy shirts worn by the spectators."
+        },
+        {
+          "item_id": "S4-pre-27",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Burgundy-shirted spectators' shirts: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "27"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot4",
+      "kind": "relations",
+      "shot_id": "Shot4",
+      "items": [
+        {
+          "item_id": "S4-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "in_front_of_chest",
+          "expected": "The handheld object is in front of the Blue-bandana man's chest.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "12",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S4-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "grip_loop",
+          "expected": "The Blue-bandana man's hand grips the object's loop handle.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "12"
+          ]
+        },
+        {
+          "item_id": "S4-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "screening_backdrop",
+          "expected": "The woman appears against the woven screening.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0",
+            "14"
+          ]
+        },
+        {
+          "item_id": "S4-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lean_toward",
+          "expected": "The Red-bandana man leans toward the Blue-bandana man.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "2",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot4",
+      "kind": "camera",
+      "shot_id": "Shot4",
+      "items": [
+        {
+          "item_id": "S4-cam-view",
+          "kind": "camera",
+          "text": "From the opposite side of the gathering"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot3->Shot4",
+      "kind": "transition",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S4-cut",
+          "kind": "transition",
+          "text": "Shot3->Shot4: cut"
+        }
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement_id": "S1-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Mint-blouse woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-0",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "text": "Woman with dark hair pulled back."
+    },
+    {
+      "requirement_id": "S1-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "straighten",
+      "expected": "The woman straightens.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-mot-5",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "turn_left",
+      "expected": "The woman turns toward her own left.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Blue-bandana man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-1",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "text": "Man with short dark hair and stubble."
+    },
+    {
+      "requirement_id": "S1-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "predicate": "seated",
+      "expected": "The man is seated.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "predicate": "gaze_down",
+      "expected": "The man looks down.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "predicate": "tighten_eyes",
+      "expected": "The man's eyes tighten.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "predicate": "turn_mouth_down",
+      "expected": "The man's mouth turns downward.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-pre-8",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "8"
+      ],
+      "predicate": "present",
+      "expected": "Wooden shelter: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-8",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "8"
+      ],
+      "text": "Rustic outdoor wooden shelter."
+    },
+    {
+      "requirement_id": "S1-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot1",
+      "entities": [
+        "8"
+      ],
+      "predicate": null,
+      "expected": "The shelter is sunlit.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S1-pre-9",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "9"
+      ],
+      "predicate": "present",
+      "expected": "Pale timber brace: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-9",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "9"
+      ],
+      "text": "Pale diagonal timber brace."
+    },
+    {
+      "requirement_id": "S1-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "9"
+      ],
+      "predicate": "diagonal",
+      "expected": "The brace runs diagonally.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-pre-18",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "18"
+      ],
+      "predicate": "present",
+      "expected": "Mint-blouse woman's blouse: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-18",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "18"
+      ],
+      "text": "Mint blouse worn by the woman."
+    },
+    {
+      "requirement_id": "S1-pre-19",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "19"
+      ],
+      "predicate": "present",
+      "expected": "Mint-blouse woman's glasses: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-19",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "19"
+      ],
+      "text": "Thin metal glasses worn by the woman."
+    },
+    {
+      "requirement_id": "S1-pre-20",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "20"
+      ],
+      "predicate": "present",
+      "expected": "Blue-bandana man's bandana: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-20",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "20"
+      ],
+      "text": "Navy patterned bandana worn by the man."
+    },
+    {
+      "requirement_id": "S1-pre-21",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "21"
+      ],
+      "predicate": "present",
+      "expected": "Blue-bandana man's overshirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-21",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "21"
+      ],
+      "text": "Olive overshirt worn by the man."
+    },
+    {
+      "requirement_id": "S1-pre-22",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "22"
+      ],
+      "predicate": "present",
+      "expected": "Blue-bandana man's T-shirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-22",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "22"
+      ],
+      "text": "Bright blue T-shirt worn by the man."
+    },
+    {
+      "requirement_id": "S1-pre-30",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "30"
+      ],
+      "predicate": "present",
+      "expected": "Shelter walls: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-30",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "30"
+      ],
+      "text": "Rough plank walls of the shelter."
+    },
+    {
+      "requirement_id": "S1-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0",
+        "1"
+      ],
+      "predicate": "arm_behind",
+      "expected": "The woman's arm extends behind the man.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "0",
+        "1"
+      ],
+      "predicate": "bend_close",
+      "expected": "The woman bends close beside the man.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot1",
+      "entities": [],
+      "text": "Tight framing on their faces at the start"
+    },
+    {
+      "requirement_id": "S1-cam-move",
+      "kind": "camera_movement",
+      "shot_id": "Shot1",
+      "entities": [],
+      "text": "Reframes upward"
+    },
+    {
+      "requirement_id": "S2-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Mint-blouse woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-0",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "text": "Woman with dark hair pulled back."
+    },
+    {
+      "requirement_id": "S2-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "standing",
+      "expected": "The woman stands.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Blue-bandana man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-1",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "text": "Man with short dark hair and stubble."
+    },
+    {
+      "requirement_id": "S2-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "seated",
+      "expected": "The Blue-bandana man sits.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Red-bandana man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-2",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "2"
+      ],
+      "text": "Man."
+    },
+    {
+      "requirement_id": "S2-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Black-clad man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-3",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "3"
+      ],
+      "text": "Man dressed in black, with black hair."
+    },
+    {
+      "requirement_id": "S2-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "3"
+      ],
+      "predicate": "standing",
+      "expected": "The Black-clad man stands.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "3"
+      ],
+      "predicate": "bend_forward",
+      "expected": "The Black-clad man bends forward.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Burgundy-shirted spectators: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-4",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "4"
+      ],
+      "text": "Collective of spectators."
+    },
+    {
+      "requirement_id": "S2-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Blue-shirted spectators: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-5",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "5"
+      ],
+      "text": "Collective of spectators."
+    },
+    {
+      "requirement_id": "S2-pre-6",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "6"
+      ],
+      "predicate": "present",
+      "expected": "Red-and-cream costumed figures: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-6",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "6"
+      ],
+      "text": "Collective of figures wearing red-and-cream costumes."
+    },
+    {
+      "requirement_id": "S2-spa-12",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "6"
+      ],
+      "predicate": "right_edge",
+      "expected": "The costumed figures are at the right edge of the image.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-pre-8",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "8"
+      ],
+      "predicate": "present",
+      "expected": "Wooden shelter: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-8",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "8"
+      ],
+      "text": "Rustic outdoor wooden shelter."
+    },
+    {
+      "requirement_id": "S2-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "8"
+      ],
+      "predicate": "outdoor",
+      "expected": "The shelter is outdoors.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-pre-10",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "10"
+      ],
+      "predicate": "present",
+      "expected": "Raised platform: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-10",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "10"
+      ],
+      "text": "Raised platform of the wooden shelter."
+    },
+    {
+      "requirement_id": "S2-pre-11",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "11"
+      ],
+      "predicate": "present",
+      "expected": "Wooden table: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-11",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "11"
+      ],
+      "text": "Small, weathered wooden table."
+    },
+    {
+      "requirement_id": "S2-pre-12",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "12"
+      ],
+      "predicate": "present",
+      "expected": "Bright green handheld object: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-12",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "12"
+      ],
+      "text": "Bright green handheld object with a cylindrical body, a projecting tube and a loop handle."
+    },
+    {
+      "requirement_id": "S2-pre-13",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "13"
+      ],
+      "predicate": "present",
+      "expected": "Rough posts: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-13",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "13"
+      ],
+      "text": "Collective of rough posts of the shelter."
+    },
+    {
+      "requirement_id": "S2-pre-14",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "14"
+      ],
+      "predicate": "present",
+      "expected": "Woven screening: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-14",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "14"
+      ],
+      "text": "Woven screening."
+    },
+    {
+      "requirement_id": "S2-pre-15",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "15"
+      ],
+      "predicate": "present",
+      "expected": "Hanging fabric: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-15",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "15"
+      ],
+      "text": "Hanging fabric."
+    },
+    {
+      "requirement_id": "S2-spa-13",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "15"
+      ],
+      "predicate": "hanging",
+      "expected": "The fabric hangs.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-pre-16",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "16"
+      ],
+      "predicate": "present",
+      "expected": "Corrugated roof: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-16",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "16"
+      ],
+      "text": "Corrugated roof of the shelter."
+    },
+    {
+      "requirement_id": "S2-pre-17",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "17"
+      ],
+      "predicate": "present",
+      "expected": "Greenery: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-17",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "17"
+      ],
+      "text": "Collective greenery."
+    },
+    {
+      "requirement_id": "S2-pre-18",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "18"
+      ],
+      "predicate": "present",
+      "expected": "Mint-blouse woman's blouse: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-18",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "18"
+      ],
+      "text": "Mint blouse worn by the woman."
+    },
+    {
+      "requirement_id": "S2-pre-20",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "20"
+      ],
+      "predicate": "present",
+      "expected": "Blue-bandana man's bandana: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-20",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "20"
+      ],
+      "text": "Navy patterned bandana worn by the man."
+    },
+    {
+      "requirement_id": "S2-pre-23",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "23"
+      ],
+      "predicate": "present",
+      "expected": "Red-bandana man's bandana: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-23",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "23"
+      ],
+      "text": "Bandana worn by the man."
+    },
+    {
+      "requirement_id": "S2-pre-24",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "24"
+      ],
+      "predicate": "present",
+      "expected": "Red-bandana man's jacket: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-24",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "24"
+      ],
+      "text": "Camouflage jacket worn by the man."
+    },
+    {
+      "requirement_id": "S2-pre-25",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "25"
+      ],
+      "predicate": "present",
+      "expected": "Red-bandana man's shirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-25",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "25"
+      ],
+      "text": "Burgundy shirt with yellow lettering worn by the man."
+    },
+    {
+      "requirement_id": "S2-pre-26",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "26"
+      ],
+      "predicate": "present",
+      "expected": "Black-clad man's headband: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-26",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "26"
+      ],
+      "text": "Green patterned headband worn by the man."
+    },
+    {
+      "requirement_id": "S2-pre-27",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "27"
+      ],
+      "predicate": "present",
+      "expected": "Burgundy-shirted spectators' shirts: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-27",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "27"
+      ],
+      "text": "Burgundy shirts worn by the spectators."
+    },
+    {
+      "requirement_id": "S2-pre-28",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "28"
+      ],
+      "predicate": "present",
+      "expected": "Blue-shirted spectators' shirts: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-28",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "28"
+      ],
+      "text": "Blue shirts worn by the spectators."
+    },
+    {
+      "requirement_id": "S2-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "10",
+        "8"
+      ],
+      "predicate": "raised_platform",
+      "expected": "The shelter has a raised platform.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "10",
+        "4",
+        "5"
+      ],
+      "predicate": "crowded_with_spectators",
+      "expected": "Spectators crowd the platform.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1",
+        "11"
+      ],
+      "predicate": "right_of_table",
+      "expected": "The Blue-bandana man is at the right of the table in the frontal view.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1",
+        "2",
+        "11"
+      ],
+      "predicate": "opposite_across_table",
+      "expected": "The Blue-bandana man and Red-bandana man are opposite one another at the table.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "3",
+        "1",
+        "2"
+      ],
+      "predicate": "between",
+      "expected": "The Black-clad man is between the Blue-bandana and Red-bandana men.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-10",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "predicate": "behind_group",
+      "expected": "The woman stands behind the men in the table grouping.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S2-spa-11",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "4",
+        "5",
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "predicate": "surround_group",
+      "expected": "The spectators are around the central table group.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-spa-14",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "predicate": "frame_gathering",
+      "expected": "Posts, screening, hanging fabric, roof and greenery visually frame the gathering.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "3",
+        "12",
+        "11"
+      ],
+      "predicate": "lower_toward_table",
+      "expected": "The Black-clad man lowers the handheld object toward the tabletop; contact is not specified.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "4",
+        "5"
+      ],
+      "predicate": "lean",
+      "expected": "The burgundy- and blue-shirted spectators lean.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "4",
+        "5"
+      ],
+      "predicate": "gesture",
+      "expected": "The burgundy- and blue-shirted spectators gesture.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot2",
+      "entities": [],
+      "text": "Wide frontal view of the shelter and its raised platform"
+    },
+    {
+      "requirement_id": "S2-cut",
+      "kind": "cut",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "entities": [],
+      "text": "Shot1->Shot2: cut"
+    },
+    {
+      "requirement_id": "S3-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Mint-blouse woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-0",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "text": "Woman with dark hair pulled back."
+    },
+    {
+      "requirement_id": "S3-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Blue-bandana man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-1",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "text": "Man with short dark hair and stubble."
+    },
+    {
+      "requirement_id": "S3-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": null,
+      "expected": "The man's brows are pinched, including during his head shift.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S3-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": null,
+      "expected": "The man's eyes are tightly narrowed, including during his head shift.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S3-app-3",
+      "kind": "appearance",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": null,
+      "expected": "The man's mouth is downturned, including during his head shift.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S3-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "seated",
+      "expected": "The man sits.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "head_shift_down",
+      "expected": "The man makes a small downward head shift.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-pre-7",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "7"
+      ],
+      "predicate": "present",
+      "expected": "Bespectacled brown-haired spectator: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-7",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "7"
+      ],
+      "text": "Spectator with brown hair."
+    },
+    {
+      "requirement_id": "S3-pre-8",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "8"
+      ],
+      "predicate": "present",
+      "expected": "Wooden shelter: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-8",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "8"
+      ],
+      "text": "Rustic outdoor wooden shelter."
+    },
+    {
+      "requirement_id": "S3-pre-9",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "9"
+      ],
+      "predicate": "present",
+      "expected": "Pale timber brace: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-9",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "9"
+      ],
+      "text": "Pale diagonal timber brace."
+    },
+    {
+      "requirement_id": "S3-pre-15",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "15"
+      ],
+      "predicate": "present",
+      "expected": "Hanging fabric: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-15",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "15"
+      ],
+      "text": "Hanging fabric."
+    },
+    {
+      "requirement_id": "S3-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "15"
+      ],
+      "predicate": "hanging",
+      "expected": "The fabric hangs.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-pre-18",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "18"
+      ],
+      "predicate": "present",
+      "expected": "Mint-blouse woman's blouse: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-18",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "18"
+      ],
+      "text": "Mint blouse worn by the woman."
+    },
+    {
+      "requirement_id": "S3-pre-20",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "20"
+      ],
+      "predicate": "present",
+      "expected": "Blue-bandana man's bandana: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-20",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "20"
+      ],
+      "text": "Navy patterned bandana worn by the man."
+    },
+    {
+      "requirement_id": "S3-pre-21",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "21"
+      ],
+      "predicate": "present",
+      "expected": "Blue-bandana man's overshirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-21",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "21"
+      ],
+      "text": "Olive overshirt worn by the man."
+    },
+    {
+      "requirement_id": "S3-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "21"
+      ],
+      "predicate": "overshirt_open",
+      "expected": "The man's overshirt hangs open.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-pre-22",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "22"
+      ],
+      "predicate": "present",
+      "expected": "Blue-bandana man's T-shirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-22",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "22"
+      ],
+      "text": "Bright blue T-shirt worn by the man."
+    },
+    {
+      "requirement_id": "S3-pre-29",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "29"
+      ],
+      "predicate": "present",
+      "expected": "Bespectacled spectator's glasses: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-29",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "29"
+      ],
+      "text": "Glasses worn by the spectator."
+    },
+    {
+      "requirement_id": "S3-pre-30",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "30"
+      ],
+      "predicate": "present",
+      "expected": "Shelter walls: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-30",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "30"
+      ],
+      "text": "Rough plank walls of the shelter."
+    },
+    {
+      "requirement_id": "S3-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "1"
+      ],
+      "predicate": "arm_behind_shoulders",
+      "expected": "The woman's arm extends behind the man's shoulders.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "30",
+        "9",
+        "15",
+        "7",
+        "0",
+        "1"
+      ],
+      "predicate": "remain_behind_pair",
+      "expected": "The boards, brace, hanging fabric and spectator remain behind the woman and man when visible.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S3-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "1"
+      ],
+      "predicate": "lean_close",
+      "expected": "The woman leans close to the man's head.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "1"
+      ],
+      "predicate": "straighten_beside",
+      "expected": "The woman straightens beside the man.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot3",
+      "entities": [],
+      "text": "Positioned beside the Blue-bandana man"
+    },
+    {
+      "requirement_id": "S3-cut",
+      "kind": "cut",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "entities": [],
+      "text": "Shot2->Shot3: cut"
+    },
+    {
+      "requirement_id": "S4-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Mint-blouse woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-0",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "text": "Woman with dark hair pulled back."
+    },
+    {
+      "requirement_id": "S4-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "partly_visible",
+      "expected": "The woman is only partly visible.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S4-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "upper_right",
+      "expected": "The woman appears at the upper right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Blue-bandana man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-1",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "text": "Man with short dark hair and stubble."
+    },
+    {
+      "requirement_id": "S4-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": "profile_view",
+      "expected": "The Blue-bandana man is shown in profile.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S4-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": "right_foreground",
+      "expected": "His profile fills the right foreground.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-mot-7",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": "open_mouth",
+      "expected": "The Blue-bandana man's mouth opens.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Red-bandana man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-2",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "2"
+      ],
+      "text": "Man."
+    },
+    {
+      "requirement_id": "S4-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot4",
+      "entities": [
+        "2"
+      ],
+      "predicate": null,
+      "expected": "The Red-bandana man's mouth is wide open.",
+      "quantifier": "exists",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S4-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "2"
+      ],
+      "predicate": "rise",
+      "expected": "The Red-bandana man rises.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Black-clad man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-3",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "3"
+      ],
+      "text": "Man dressed in black, with black hair."
+    },
+    {
+      "requirement_id": "S4-mot-5",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "3"
+      ],
+      "predicate": "lean_close",
+      "expected": "The Black-clad man leans close.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Burgundy-shirted spectators: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-4",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "4"
+      ],
+      "text": "Collective of spectators."
+    },
+    {
+      "requirement_id": "S4-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "4"
+      ],
+      "predicate": "raise_hands",
+      "expected": "The spectators raise their hands.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "4"
+      ],
+      "predicate": "gesture_with_hands",
+      "expected": "The spectators gesture with their hands.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-pre-8",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "8"
+      ],
+      "predicate": "present",
+      "expected": "Wooden shelter: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-8",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "8"
+      ],
+      "text": "Rustic outdoor wooden shelter."
+    },
+    {
+      "requirement_id": "S4-pre-12",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "12"
+      ],
+      "predicate": "present",
+      "expected": "Bright green handheld object: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-12",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "12"
+      ],
+      "text": "Bright green handheld object with a cylindrical body, a projecting tube and a loop handle."
+    },
+    {
+      "requirement_id": "S4-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "12"
+      ],
+      "predicate": "upright",
+      "expected": "The object is upright at the end.",
+      "quantifier": "end",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-mot-6",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "12"
+      ],
+      "predicate": "tilt_more_upright",
+      "expected": "The object tilts into a more upright position.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-pre-14",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "14"
+      ],
+      "predicate": "present",
+      "expected": "Woven screening: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-14",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "14"
+      ],
+      "text": "Woven screening."
+    },
+    {
+      "requirement_id": "S4-pre-18",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "18"
+      ],
+      "predicate": "present",
+      "expected": "Mint-blouse woman's blouse: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-18",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "18"
+      ],
+      "text": "Mint blouse worn by the woman."
+    },
+    {
+      "requirement_id": "S4-pre-20",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "20"
+      ],
+      "predicate": "present",
+      "expected": "Blue-bandana man's bandana: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-20",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "20"
+      ],
+      "text": "Navy patterned bandana worn by the man."
+    },
+    {
+      "requirement_id": "S4-pre-23",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "23"
+      ],
+      "predicate": "present",
+      "expected": "Red-bandana man's bandana: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-23",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "23"
+      ],
+      "text": "Bandana worn by the man."
+    },
+    {
+      "requirement_id": "S4-pre-24",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "24"
+      ],
+      "predicate": "present",
+      "expected": "Red-bandana man's jacket: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-24",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "24"
+      ],
+      "text": "Camouflage jacket worn by the man."
+    },
+    {
+      "requirement_id": "S4-pre-27",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "27"
+      ],
+      "predicate": "present",
+      "expected": "Burgundy-shirted spectators' shirts: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-27",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "27"
+      ],
+      "text": "Burgundy shirts worn by the spectators."
+    },
+    {
+      "requirement_id": "S4-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "12",
+        "1"
+      ],
+      "predicate": "in_front_of_chest",
+      "expected": "The handheld object is in front of the Blue-bandana man's chest.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "1",
+        "12"
+      ],
+      "predicate": "grip_loop",
+      "expected": "The Blue-bandana man's hand grips the object's loop handle.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "0",
+        "14"
+      ],
+      "predicate": "screening_backdrop",
+      "expected": "The woman appears against the woven screening.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S4-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "2",
+        "1"
+      ],
+      "predicate": "lean_toward",
+      "expected": "The Red-bandana man leans toward the Blue-bandana man.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot4",
+      "entities": [],
+      "text": "From the opposite side of the gathering"
+    },
+    {
+      "requirement_id": "S4-cut",
+      "kind": "cut",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "entities": [],
+      "text": "Shot3->Shot4: cut"
+    }
+  ],
+  "prompt_registry_sha256": "159938ca411bee197d23dfbccd92d1a70ff4b8a327b49261d4f86d8cbee0802c",
+  "narrative_sha256": "ccfbd73a99d1b8d21c74f64eb2b4dc0fa9ddd4b640326684ef624a3acc9d8a7b"
+}

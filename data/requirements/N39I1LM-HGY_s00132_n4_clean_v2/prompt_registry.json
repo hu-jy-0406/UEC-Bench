@@ -1,0 +1,748 @@
+{
+  "schema_version": "prompt_registry_v1",
+  "source": "contract.shots.presence",
+  "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4"
+  ],
+  "mapping": {
+    "method": "shot_id_exact"
+  },
+  "entities": [
+    {
+      "prompt_entity_id": "0",
+      "contract_entity_id": "0",
+      "name": "Turquoise-top woman",
+      "description": "Barefoot woman with tousled shoulder-length brown hair.",
+      "contract_category": "characters",
+      "evidence": [
+        {
+          "fact_id": "Shot1",
+          "quote": "Turquoise-top woman"
+        },
+        {
+          "fact_id": "Shot2",
+          "quote": "Turquoise-top woman"
+        },
+        {
+          "fact_id": "Shot3",
+          "quote": "Turquoise-top woman"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "1",
+      "contract_entity_id": "1",
+      "name": "White-robed woman",
+      "description": "Older barefoot woman with light blond-gray (pale) hair swept back.",
+      "contract_category": "characters",
+      "evidence": [
+        {
+          "fact_id": "Shot2",
+          "quote": "White-robed woman"
+        },
+        {
+          "fact_id": "Shot3",
+          "quote": "White-robed woman"
+        },
+        {
+          "fact_id": "Shot4",
+          "quote": "White-robed woman"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "2",
+      "contract_entity_id": "2",
+      "name": "Sandy beach",
+      "description": "Sandy beach.",
+      "contract_category": "places",
+      "evidence": [
+        {
+          "fact_id": "Shot1",
+          "quote": "Sandy beach"
+        },
+        {
+          "fact_id": "Shot2",
+          "quote": "Sandy beach"
+        },
+        {
+          "fact_id": "Shot3",
+          "quote": "Sandy beach"
+        },
+        {
+          "fact_id": "Shot4",
+          "quote": "Sandy beach"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "3",
+      "contract_entity_id": "3",
+      "name": "Distant headland",
+      "description": "Headland topped with trees.",
+      "contract_category": "places",
+      "evidence": [
+        {
+          "fact_id": "Shot3",
+          "quote": "Distant headland"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "4",
+      "contract_entity_id": "4",
+      "name": "Sea",
+      "description": "Blue sea.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot1",
+          "quote": "Sea"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "5",
+      "contract_entity_id": "5",
+      "name": "Shoreline surf",
+      "description": "Foamy shoreline surf.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot1",
+          "quote": "Shoreline surf"
+        },
+        {
+          "fact_id": "Shot3",
+          "quote": "Shoreline surf"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "6",
+      "contract_entity_id": "6",
+      "name": "Pair of athletic shoes",
+      "description": "Two gray athletic shoes with blue accents and laces.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot1",
+          "quote": "Pair of athletic shoes"
+        },
+        {
+          "fact_id": "Shot2",
+          "quote": "Pair of athletic shoes"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "7",
+      "contract_entity_id": "7",
+      "name": "Phone",
+      "description": "Small dark phone.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot1",
+          "quote": "Phone"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "8",
+      "contract_entity_id": "8",
+      "name": "Tall palms",
+      "description": "Tall palms.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot2",
+          "quote": "Tall palms"
+        },
+        {
+          "fact_id": "Shot4",
+          "quote": "Tall palms"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "9",
+      "contract_entity_id": "9",
+      "name": "Blue sky",
+      "description": "Blue sky.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot2",
+          "quote": "Blue sky"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "10",
+      "contract_entity_id": "10",
+      "name": "Multicolored umbrella",
+      "description": "Colorful multicolored umbrella.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot2",
+          "quote": "Multicolored umbrella"
+        },
+        {
+          "fact_id": "Shot4",
+          "quote": "Multicolored umbrella"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "11",
+      "contract_entity_id": "11",
+      "name": "Striped chairs",
+      "description": "Striped chairs.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot2",
+          "quote": "Striped chairs"
+        },
+        {
+          "fact_id": "Shot4",
+          "quote": "Striped chairs"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "12",
+      "contract_entity_id": "12",
+      "name": "Low pale chair",
+      "description": "Low pale chair.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot2",
+          "quote": "Low pale chair"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "13",
+      "contract_entity_id": "13",
+      "name": "Gray fabric",
+      "description": "Gray fabric.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot2",
+          "quote": "Gray fabric"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "14",
+      "contract_entity_id": "14",
+      "name": "Headland trees",
+      "description": "Trees.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot3",
+          "quote": "Headland trees"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "15",
+      "contract_entity_id": "15",
+      "name": "Turquoise-top woman's top",
+      "description": "Loose wide-neck turquoise top marked with darker patches, worn by the Turquoise-top woman.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot1",
+          "quote": "Turquoise-top woman's top"
+        },
+        {
+          "fact_id": "Shot2",
+          "quote": "Turquoise-top woman's top"
+        },
+        {
+          "fact_id": "Shot3",
+          "quote": "Turquoise-top woman's top"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "16",
+      "contract_entity_id": "16",
+      "name": "Turquoise-top woman's trousers",
+      "description": "Dark ankle-length trousers worn by the Turquoise-top woman.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot1",
+          "quote": "Turquoise-top woman's trousers"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "17",
+      "contract_entity_id": "17",
+      "name": "White-robed woman's bathrobe",
+      "description": "Knee-length white bathrobe tied at the waist, with a broad collar and a loose sleeve, worn by the White-robed woman.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot2",
+          "quote": "White-robed woman's bathrobe"
+        },
+        {
+          "fact_id": "Shot3",
+          "quote": "White-robed woman's bathrobe"
+        },
+        {
+          "fact_id": "Shot4",
+          "quote": "White-robed woman's bathrobe"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        }
+      ]
+    },
+    {
+      "prompt_entity_id": "18",
+      "contract_entity_id": "18",
+      "name": "Beach sand",
+      "description": "Sand of the beach, marked with footprints.",
+      "contract_category": "objects",
+      "evidence": [
+        {
+          "fact_id": "Shot1",
+          "quote": "Beach sand"
+        },
+        {
+          "fact_id": "Shot3",
+          "quote": "Beach sand"
+        }
+      ],
+      "schedule": [
+        {
+          "shot_id": "Shot1",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot2",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot3",
+          "expectation": "required",
+          "reason": "Listed in contract shots[].presence."
+        },
+        {
+          "shot_id": "Shot4",
+          "expectation": "not_required",
+          "reason": "Not listed in contract shots[].presence."
+        }
+      ]
+    }
+  ]
+}

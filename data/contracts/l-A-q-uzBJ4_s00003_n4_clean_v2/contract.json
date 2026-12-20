@@ -1,0 +1,1011 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "l-A-q-uzBJ4_s00003_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Younger man",
+   "description": "Man with short dark hair."
+  },
+  "1": {
+   "label": "character",
+   "name": "Bespectacled man",
+   "description": "Man with dark hair graying at the sides and thick eyebrows."
+  },
+  "2": {
+   "label": "location",
+   "name": "Domestic hallway",
+   "description": "Pale green domestic hallway."
+  },
+  "3": {
+   "label": "object",
+   "name": "Paneled doors",
+   "description": "Group of cream paneled doors."
+  },
+  "4": {
+   "label": "object",
+   "name": "Circular framed picture",
+   "description": "Small framed circular picture."
+  },
+  "5": {
+   "label": "object",
+   "name": "Arched display",
+   "description": "Cream arched display alcove, also described as cream arched display shelves."
+  },
+  "6": {
+   "label": "object",
+   "name": "Small ornaments",
+   "description": "Collection of small ornaments."
+  },
+  "7": {
+   "label": "object",
+   "name": "Alternate-view framed picture",
+   "description": "Framed wall picture."
+  },
+  "8": {
+   "label": "object",
+   "name": "Younger man's outer shirt",
+   "description": "Open cream vertically striped short-sleeved shirt worn by the Younger man over a blue shirt."
+  },
+  "9": {
+   "label": "object",
+   "name": "Younger man's blue shirt",
+   "description": "Blue shirt with contrasting neck trim worn by the Younger man beneath the outer shirt."
+  },
+  "10": {
+   "label": "object",
+   "name": "Bespectacled man's glasses",
+   "description": "Thin rectangular glasses worn by the Bespectacled man."
+  },
+  "11": {
+   "label": "object",
+   "name": "Bespectacled man's dress shirt",
+   "description": "White short-sleeved dress shirt worn by the Bespectacled man."
+  },
+  "12": {
+   "label": "object",
+   "name": "Bespectacled man's tie",
+   "description": "Purple-gray patterned tie worn by the Bespectacled man."
+  },
+  "13": {
+   "label": "object",
+   "name": "Hallway walls",
+   "description": "Pale green walls."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Chest-up two-shot",
+    "camera_movement": "Hold the shot steady",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The Bespectacled man's mouth is slightly open as he turns toward the Younger man.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-app-2",
+     "entities": [
+      2
+     ],
+     "expected": "The hallway is softly lit.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The Younger man is on the left.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      1
+     ],
+     "expected": "The Bespectacled man is on the right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      8,
+      9
+     ],
+     "expected": "The cream shirt is worn over the blue shirt.",
+     "predicate": "shirt_layering",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      3,
+      0,
+      1
+     ],
+     "expected": "The doors are behind the men.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      4,
+      0,
+      1
+     ],
+     "expected": "The circular picture is behind the men.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      0
+     ],
+     "expected": "The Younger man initially looks toward screen right.",
+     "predicate": "gaze",
+     "coordinate_frame": "screen",
+     "quantifier": "start"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      1
+     ],
+     "expected": "The Bespectacled man initially looks toward screen right.",
+     "predicate": "gaze",
+     "coordinate_frame": "screen",
+     "quantifier": "start"
+    },
+    {
+     "id": "S1-spa-8",
+     "entities": [
+      1
+     ],
+     "expected": "The Bespectacled man looks down.",
+     "predicate": "gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The Younger man turns toward the Bespectacled man.",
+     "predicate": "turn_toward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The Younger man drops his gaze.",
+     "predicate": "lower_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "The Bespectacled man purses his lips.",
+     "predicate": "purse_lips",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-4",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The Bespectacled man turns toward the Younger man.",
+     "predicate": "turn_toward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Medium view, over-the-shoulder composition looking past the Bespectacled man's shoulder toward the Younger man",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "The Younger man holds a tight-lipped expression.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The Younger man is at center-left.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      1
+     ],
+     "expected": "The Bespectacled man's white-shirted shoulder is on the right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      6,
+      5
+     ],
+     "expected": "The ornaments are in the display alcove.",
+     "predicate": "displayed_in",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      7,
+      2
+     ],
+     "expected": "The picture is on a hallway wall.",
+     "predicate": "wall_placement",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "The Younger man's arms are initially lowered.",
+     "predicate": "arm_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "start"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      0
+     ],
+     "expected": "His arms remain crossed while he opens his mouth and lowers his head.",
+     "predicate": "maintain_arm_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-7",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The Bespectacled man is beside the Younger man.",
+     "predicate": "beside",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The Younger man folds his arms across his torso.",
+     "predicate": "fold_arms",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The Younger man slightly opens his mouth.",
+     "predicate": "open_mouth",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The Younger man lowers his head.",
+     "predicate": "lower_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "The Bespectacled man makes a small head turn.",
+     "predicate": "turn_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Front view",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "The Bespectacled man has a small smile while looking right again.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "The Younger man's mouth is open as he lifts his chin.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-app-3",
+     "entities": [
+      0
+     ],
+     "expected": "The Younger man's eyelids are partly lowered as he lifts his chin.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The Younger man is on the left.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The men remain close together, with the Younger man beside the Bespectacled man.",
+     "predicate": "close_beside",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      3,
+      0,
+      1
+     ],
+     "expected": "The doors are behind both men.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      4,
+      0,
+      1
+     ],
+     "expected": "The circular picture is behind both men.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "The Younger man looks down.",
+     "predicate": "gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The Younger man stands.",
+     "predicate": "stand",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The Bespectacled man shifts his gaze from screen right toward the Younger man.",
+     "predicate": "shift_gaze",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "The Bespectacled man raises his eyebrows.",
+     "predicate": "raise_eyebrows",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "The Bespectacled man widens his eyes.",
+     "predicate": "widen_eyes",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-5",
+     "entities": [
+      1
+     ],
+     "expected": "The Bespectacled man redirects his gaze to screen right.",
+     "predicate": "redirect_gaze",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-6",
+     "entities": [
+      0
+     ],
+     "expected": "The Younger man lifts his chin slightly.",
+     "predicate": "lift_chin",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-7",
+     "entities": [
+      0
+     ],
+     "expected": "The Younger man's body remains largely still.",
+     "predicate": "largely_still",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-mot-8",
+     "entities": [
+      1
+     ],
+     "expected": "The Bespectacled man's body remains largely still.",
+     "predicate": "largely_still",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Alternate hallway view",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "The Younger man begins with his mouth slightly open.",
+     "quantifier": "start"
+    },
+    {
+     "id": "S4-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "The Younger man begins with his eyes partly closed.",
+     "quantifier": "start"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The Younger man is at center-left.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      1
+     ],
+     "expected": "The Bespectacled man is on the right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      1
+     ],
+     "expected": "The Bespectacled man is close to the camera in the foreground.",
+     "predicate": "foreground_position",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "The Younger man's arms are already lowered at the start.",
+     "predicate": "arm_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "start"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "The Younger man looks down with his head dipped.",
+     "predicate": "gaze_down",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      0
+     ],
+     "expected": "The Younger man looks forward again.",
+     "predicate": "gaze_forward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The Younger man dips his head.",
+     "predicate": "dip_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The Younger man raises his chin.",
+     "predicate": "raise_chin",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The Bespectacled man subtly turns his head toward the Younger man.",
+     "predicate": "turn_head_toward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      2
+     ],
+     "expected": "The surrounding hallway remains still.",
+     "predicate": "stationary_surroundings",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    }
+   ]
+  }
+ ],
+ "cross_shot": [
+  {
+   "id": "X-1",
+   "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3"
+   ],
+   "dimension": "appearance",
+   "entities": [
+    0
+   ],
+   "expected": "The Younger man's established dark hair color remains unchanged in Shot2 and Shot3, where visible.",
+   "quantifier": "cross_shot"
+  },
+  {
+   "id": "X-2",
+   "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3"
+   ],
+   "dimension": "appearance",
+   "entities": [
+    1
+   ],
+   "expected": "The Bespectacled man's established dark hair color remains unchanged in Shot2 and Shot3, where visible.",
+   "quantifier": "cross_shot"
+  },
+  {
+   "id": "X-3",
+   "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3"
+   ],
+   "dimension": "appearance",
+   "entities": [
+    0
+   ],
+   "expected": "The Younger man's established short hair length remains unchanged in Shot2 and Shot3, where visible.",
+   "quantifier": "cross_shot"
+  },
+  {
+   "id": "X-4",
+   "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3"
+   ],
+   "dimension": "appearance",
+   "entities": [
+    1
+   ],
+   "expected": "The Bespectacled man's established graying at the sides of his hair remains unchanged in Shot2 and Shot3, where visible.",
+   "quantifier": "cross_shot"
+  },
+  {
+   "id": "X-5",
+   "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3"
+   ],
+   "dimension": "appearance",
+   "entities": [
+    10
+   ],
+   "expected": "The Bespectacled man's established rectangular glasses shape remains unchanged in Shot2 and Shot3, where visible.",
+   "quantifier": "cross_shot"
+  },
+  {
+   "id": "X-6",
+   "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4"
+   ],
+   "dimension": "appearance",
+   "entities": [
+    8
+   ],
+   "expected": "The Younger man's established open outer shirt is retained in Shot2, Shot3 and Shot4, where visible.",
+   "quantifier": "cross_shot"
+  },
+  {
+   "id": "X-7",
+   "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4"
+   ],
+   "dimension": "appearance",
+   "entities": [
+    11
+   ],
+   "expected": "The Bespectacled man's established dress-shirt type is retained in Shot2, Shot3 and Shot4, where visible.",
+   "quantifier": "cross_shot"
+  },
+  {
+   "id": "X-8",
+   "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3"
+   ],
+   "dimension": "appearance",
+   "entities": [
+    10
+   ],
+   "expected": "The Bespectacled man's established thin glasses remain unchanged in thickness in Shot2 and Shot3, where visible.",
+   "quantifier": "cross_shot"
+  },
+  {
+   "id": "X-9",
+   "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4"
+   ],
+   "dimension": "appearance",
+   "entities": [
+    8
+   ],
+   "expected": "The Younger man's established cream outer-shirt color is retained in Shot2, Shot3 and Shot4, where visible.",
+   "quantifier": "cross_shot"
+  },
+  {
+   "id": "X-10",
+   "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4"
+   ],
+   "dimension": "appearance",
+   "entities": [
+    8
+   ],
+   "expected": "The Younger man's established vertical outer-shirt stripes are retained in Shot2, Shot3 and Shot4, where visible.",
+   "quantifier": "cross_shot"
+  },
+  {
+   "id": "X-11",
+   "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4"
+   ],
+   "dimension": "appearance",
+   "entities": [
+    8
+   ],
+   "expected": "The Younger man's established short outer-shirt sleeves are retained in Shot2, Shot3 and Shot4, where visible.",
+   "quantifier": "cross_shot"
+  },
+  {
+   "id": "X-12",
+   "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4"
+   ],
+   "dimension": "spatial",
+   "entities": [
+    8,
+    9
+   ],
+   "expected": "The Younger man's established cream-shirt-over-blue-shirt layering is retained in Shot2, Shot3 and Shot4, where visible.",
+   "predicate": "preserve_shirt_layering",
+   "coordinate_frame": "entity",
+   "quantifier": "cross_shot"
+  },
+  {
+   "id": "X-13",
+   "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4"
+   ],
+   "dimension": "appearance",
+   "entities": [
+    9
+   ],
+   "expected": "The Younger man's established blue inner-shirt color is retained in Shot2, Shot3 and Shot4, where visible.",
+   "quantifier": "cross_shot"
+  },
+  {
+   "id": "X-14",
+   "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4"
+   ],
+   "dimension": "appearance",
+   "entities": [
+    9
+   ],
+   "expected": "The Younger man's established contrasting blue-shirt neck trim is retained in Shot2, Shot3 and Shot4, where visible.",
+   "quantifier": "cross_shot"
+  },
+  {
+   "id": "X-15",
+   "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4"
+   ],
+   "dimension": "appearance",
+   "entities": [
+    11
+   ],
+   "expected": "The Bespectacled man's established white shirt color is retained in Shot2, Shot3 and Shot4, where visible.",
+   "quantifier": "cross_shot"
+  },
+  {
+   "id": "X-16",
+   "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4"
+   ],
+   "dimension": "appearance",
+   "entities": [
+    11
+   ],
+   "expected": "The Bespectacled man's established short dress-shirt sleeves are retained in Shot2, Shot3 and Shot4, where visible.",
+   "quantifier": "cross_shot"
+  },
+  {
+   "id": "X-17",
+   "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4"
+   ],
+   "dimension": "appearance",
+   "entities": [
+    12
+   ],
+   "expected": "The Bespectacled man's established purple-gray tie color is retained in Shot2, Shot3 and Shot4, where visible.",
+   "quantifier": "cross_shot"
+  },
+  {
+   "id": "X-18",
+   "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4"
+   ],
+   "dimension": "appearance",
+   "entities": [
+    12
+   ],
+   "expected": "The Bespectacled man's established tie pattern is retained in Shot2, Shot3 and Shot4, where visible.",
+   "quantifier": "cross_shot"
+  }
+ ]
+}

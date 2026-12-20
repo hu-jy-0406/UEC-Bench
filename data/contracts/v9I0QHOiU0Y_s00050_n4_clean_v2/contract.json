@@ -1,0 +1,798 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "v9I0QHOiU0Y_s00050_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Dark-haired woman",
+   "description": "Woman with long straight center-parted dark hair and dark eyebrows."
+  },
+  "1": {
+   "label": "character",
+   "name": "Gray-shirted man",
+   "description": "Man with short dark hair, a light mustache and faint stubble."
+  },
+  "2": {
+   "label": "character",
+   "name": "Foreground patrons",
+   "description": "Collection of patrons."
+  },
+  "3": {
+   "label": "location",
+   "name": "Pub",
+   "description": "Dim, warmly lit pub."
+  },
+  "4": {
+   "label": "object",
+   "name": "Pub window",
+   "description": "Large street-facing pub window."
+  },
+  "5": {
+   "label": "object",
+   "name": "Pub table",
+   "description": "Pale rectangular pub table."
+  },
+  "6": {
+   "label": "object",
+   "name": "Brown bottles",
+   "description": "Brown bottles with pale labels."
+  },
+  "7": {
+   "label": "object",
+   "name": "Drinking glasses",
+   "description": "Drinking glasses."
+  },
+  "8": {
+   "label": "object",
+   "name": "Exterior brickwork",
+   "description": "Exterior brickwork."
+  },
+  "9": {
+   "label": "object",
+   "name": "Wooden furnishings",
+   "description": "Dark wooden furnishings."
+  },
+  "10": {
+   "label": "object",
+   "name": "Left-edge silhouette",
+   "description": "Dark silhouette."
+  },
+  "11": {
+   "label": "object",
+   "name": "Window sill",
+   "description": "Window sill."
+  },
+  "12": {
+   "label": "object",
+   "name": "Fringed lampshades",
+   "description": "Collection of warm fringed lampshades that glow."
+  },
+  "13": {
+   "label": "object",
+   "name": "Brown caddy",
+   "description": "Small brown caddy."
+  },
+  "14": {
+   "label": "object",
+   "name": "Red flowers",
+   "description": "Collection of red flowers."
+  },
+  "15": {
+   "label": "object",
+   "name": "Handheld phone",
+   "description": "Handheld phone with a lit screen."
+  },
+  "16": {
+   "label": "object",
+   "name": "Dark-haired woman's hooded layer",
+   "description": "Olive hooded layer worn by the dark-haired woman over her top."
+  },
+  "17": {
+   "label": "object",
+   "name": "Dark-haired woman's top",
+   "description": "Dark high-neck top worn by the dark-haired woman."
+  },
+  "18": {
+   "label": "object",
+   "name": "Gray-shirted man's shirt",
+   "description": "Loose gray long-sleeved crew-neck shirt worn by the gray-shirted man."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "Medium close view, with the face kept in focus; the seated person at the right edge is heavily blurred; the exterior brickwork beyond the window is soft.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    16,
+    17
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "She leans forward at the table.",
+     "predicate": "forward_lean_at_table",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "She faces the seated person.",
+     "predicate": "facing",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      1
+     ],
+     "expected": "The person is seated.",
+     "predicate": "seated",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "The person is at the right edge.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "Her moving hands are near the table edge.",
+     "predicate": "hands_near_edge",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      6
+     ],
+     "expected": "The bottle is low in the foreground.",
+     "predicate": "foreground_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      7
+     ],
+     "expected": "The drinking glass is low in the foreground.",
+     "predicate": "foreground_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-8",
+     "entities": [
+      8,
+      4
+     ],
+     "expected": "The exterior brickwork is beyond the window.",
+     "predicate": "outside_window",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-9",
+     "entities": [
+      5,
+      4
+     ],
+     "expected": "The table setting is beside the window.",
+     "predicate": "beside_window",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "Her lips move subtly.",
+     "predicate": "lip_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "Her hands make a small movement.",
+     "predicate": "hand_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "She lowers her gaze.",
+     "predicate": "lower_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "A soft dark silhouette along the left edge.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    3,
+    5,
+    6,
+    9,
+    10,
+    18
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      1,
+      5
+     ],
+     "expected": "The man is at the same pub table.",
+     "predicate": "at_table",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      9,
+      1
+     ],
+     "expected": "The furnishings are behind the man.",
+     "predicate": "behind_man",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      6
+     ],
+     "expected": "The bottle is in the lower foreground.",
+     "predicate": "foreground_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      10
+     ],
+     "expected": "The silhouette lies along the left edge.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      1
+     ],
+     "expected": "The man is seated.",
+     "predicate": "seated",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "He shifts slightly in his seat.",
+     "predicate": "shift_in_seat",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "He glances down.",
+     "predicate": "downward_glance",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "The gray-shirted man turns his eyes toward his own left.",
+     "predicate": "turn_eyes_left",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "The gray-shirted man turns his head toward his own left.",
+     "predicate": "turn_head_left",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-5",
+     "entities": [
+      1
+     ],
+     "expected": "He makes another downward gaze movement.",
+     "predicate": "lower_gaze_again",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-6",
+     "entities": [
+      1
+     ],
+     "expected": "His mouth changes shape subtly.",
+     "predicate": "mouth_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    11,
+    16,
+    17
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "Her eyebrows are slightly raised while she looks screen right.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-app-2",
+     "entities": [
+      8
+     ],
+     "expected": "The exterior brickwork is softly lit.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "She is still leaning forward at the table.",
+     "predicate": "forward_lean_at_table",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      5,
+      4
+     ],
+     "expected": "The table is beside the window.",
+     "predicate": "beside_window",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      11,
+      0
+     ],
+     "expected": "The window sill frames her head and shoulders.",
+     "predicate": "frames_upper_body",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      8,
+      0
+     ],
+     "expected": "The brickwork frames her head and shoulders.",
+     "predicate": "frames_upper_body",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      8,
+      4
+     ],
+     "expected": "The brickwork is outside the window.",
+     "predicate": "outside_window",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      6
+     ],
+     "expected": "The bottle neck sits low in the image.",
+     "predicate": "low_in_image",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      7
+     ],
+     "expected": "The glass sits low in the image.",
+     "predicate": "low_in_image",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-8",
+     "entities": [
+      0
+     ],
+     "expected": "She looks toward screen right.",
+     "predicate": "gaze_right",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "Her lips move with restrained facial movement while she looks toward screen right.",
+     "predicate": "lip_movement",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "She lifts her chin a little.",
+     "predicate": "chin_lift",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "She lets her gaze fall toward the table.",
+     "predicate": "lower_gaze_to_table",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "Wide view; the patrons in the foreground are blurred.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    12,
+    13,
+    14,
+    15,
+    18
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The woman remains seated on the left.",
+     "predicate": "seated_left",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      1
+     ],
+     "expected": "The man remains seated on the right.",
+     "predicate": "seated_right",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "The woman is seated at the pub table.",
+     "predicate": "at_table",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      1,
+      5
+     ],
+     "expected": "The man is seated at the pub table.",
+     "predicate": "at_table",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      5,
+      4
+     ],
+     "expected": "The table is beside the window.",
+     "predicate": "beside_window",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      4
+     ],
+     "expected": "The window faces the street.",
+     "predicate": "street_facing",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      2
+     ],
+     "expected": "The patrons frame the foreground.",
+     "predicate": "foreground_framing",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-8",
+     "entities": [
+      12
+     ],
+     "expected": "The lampshades are above the right side.",
+     "predicate": "upper_right_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-9",
+     "entities": [
+      6,
+      0,
+      1
+     ],
+     "expected": "The bottles sit between the woman and man.",
+     "predicate": "between_pair",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-10",
+     "entities": [
+      7,
+      0,
+      1
+     ],
+     "expected": "The glasses sit between the woman and man.",
+     "predicate": "between_pair",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-11",
+     "entities": [
+      13,
+      0,
+      1
+     ],
+     "expected": "The caddy sits between the woman and man.",
+     "predicate": "between_pair",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-12",
+     "entities": [
+      14,
+      0,
+      1
+     ],
+     "expected": "The flowers sit between the woman and man.",
+     "predicate": "between_pair",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-13",
+     "entities": [
+      0
+     ],
+     "expected": "The woman stays leaned forward.",
+     "predicate": "forward_lean",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-14",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The woman watches the man.",
+     "predicate": "watching_man",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-15",
+     "entities": [
+      1,
+      15
+     ],
+     "expected": "The man already holds the phone at the shot's start.",
+     "predicate": "holding_phone",
+     "coordinate_frame": "entity",
+     "quantifier": "start"
+    },
+    {
+     "id": "S4-spa-16",
+     "entities": [
+      1,
+      15,
+      5
+     ],
+     "expected": "The phone-holding hand is near the table during the lift.",
+     "predicate": "phone_hand_near_table",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      1,
+      15
+     ],
+     "expected": "The man looks down at the phone screen.",
+     "predicate": "look_down_at_screen",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The man looks back toward the woman.",
+     "predicate": "look_back_at_woman",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      1,
+      15
+     ],
+     "expected": "The man makes a small lift of the hand holding the phone.",
+     "predicate": "small_phone_hand_lift",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

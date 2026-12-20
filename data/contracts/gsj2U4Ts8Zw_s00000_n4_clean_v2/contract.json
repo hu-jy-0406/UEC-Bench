@@ -1,0 +1,866 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "gsj2U4Ts8Zw_s00000_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Armored robot",
+   "description": "Enormous, towering armored robot with battered silver and dark armor that forms a sharp, layered face with glowing orange-red eyes and massive curved shoulders."
+  },
+  "1": {
+   "label": "character",
+   "name": "Long-haired woman",
+   "description": "Woman with long dark hair."
+  },
+  "2": {
+   "label": "character",
+   "name": "Black-shirted man",
+   "description": "Short-haired young man."
+  },
+  "3": {
+   "label": "character",
+   "name": "Curly-haired man",
+   "description": "Curly-haired man."
+  },
+  "4": {
+   "label": "location",
+   "name": "Industrial hall",
+   "description": "Dim, hazy industrial hall washed with teal light from its windows."
+  },
+  "5": {
+   "label": "object",
+   "name": "Robot-side railing",
+   "description": "Corroded metal railing."
+  },
+  "6": {
+   "label": "object",
+   "name": "Onlookers' background windows",
+   "description": "Bright gridded windows."
+  },
+  "7": {
+   "label": "object",
+   "name": "Background machinery",
+   "description": "Dark machinery."
+  },
+  "8": {
+   "label": "object",
+   "name": "Industrial staircase",
+   "description": "An industrial staircase."
+  },
+  "9": {
+   "label": "object",
+   "name": "Staircase handrails",
+   "description": "Rust-streaked handrails."
+  },
+  "10": {
+   "label": "object",
+   "name": "Staircase balusters",
+   "description": "Peeling, closely spaced metal balusters."
+  },
+  "11": {
+   "label": "object",
+   "name": "Tall staircase-view window",
+   "description": "A tall gridded window that glows."
+  },
+  "12": {
+   "label": "object",
+   "name": "Foreground structure",
+   "description": "A thick dark structure."
+  },
+  "13": {
+   "label": "object",
+   "name": "Hall walkways",
+   "description": "Rusted walkways of the hall."
+  },
+  "14": {
+   "label": "object",
+   "name": "Hall columns",
+   "description": "Heavy columns of the hall."
+  },
+  "15": {
+   "label": "object",
+   "name": "Hall pipes",
+   "description": "Pale pipes of the hall."
+  },
+  "16": {
+   "label": "object",
+   "name": "Elevated railing",
+   "description": "An elevated railing."
+  },
+  "17": {
+   "label": "object",
+   "name": "Sweeping metallic form",
+   "description": "A massive metallic form."
+  },
+  "18": {
+   "label": "object",
+   "name": "Dust burst",
+   "description": "A pale burst of dust."
+  },
+  "19": {
+   "label": "object",
+   "name": "Small fragments",
+   "description": "Small fragments."
+  },
+  "20": {
+   "label": "object",
+   "name": "Airborne-scene windows",
+   "description": "Streaked windows."
+  },
+  "21": {
+   "label": "object",
+   "name": "Long-haired woman's jacket",
+   "description": "Fitted gray-green jacket worn by the long-haired woman over a pale top."
+  },
+  "22": {
+   "label": "object",
+   "name": "Long-haired woman's top",
+   "description": "Pale top worn by the long-haired woman under her jacket."
+  },
+  "23": {
+   "label": "object",
+   "name": "Black-shirted man's shirt",
+   "description": "Plain black shirt worn by the black-shirted man."
+  },
+  "24": {
+   "label": "object",
+   "name": "Black-shirted man's trousers",
+   "description": "Dark blue trousers worn by the black-shirted man."
+  },
+  "25": {
+   "label": "object",
+   "name": "Curly-haired man's hoodie",
+   "description": "Open gray hoodie worn by the curly-haired man over a pale shirt."
+  },
+  "26": {
+   "label": "object",
+   "name": "Curly-haired man's shirt",
+   "description": "Pale shirt with a dark V neckline worn by the curly-haired man beneath his hoodie."
+  },
+  "27": {
+   "label": "object",
+   "name": "Hall's arched steel roof",
+   "description": "Arched steel roof of the industrial hall."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    4
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    21,
+    22,
+    23,
+    24
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "The robot leans close behind the railing.",
+     "predicate": "leans_close_behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      1
+     ],
+     "expected": "The woman stands.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      1
+     ],
+     "expected": "The woman is at the right of the frame.",
+     "predicate": "screen_right",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "The woman's back faces the viewer.",
+     "predicate": "back_to_camera",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The woman faces the robot.",
+     "predicate": "faces_robot",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      0
+     ],
+     "expected": "The robot's looming face is prominent in the composition.",
+     "predicate": "prominent_face",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      5
+     ],
+     "expected": "The railing is prominent in the composition.",
+     "predicate": "prominent",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-8",
+     "entities": [
+      2
+     ],
+     "expected": "The man reaches the left foreground.",
+     "predicate": "left_foreground",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      2
+     ],
+     "expected": "The man crosses the near foreground from screen-right to screen-left.",
+     "predicate": "crosses_right_to_left",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      2,
+      0
+     ],
+     "expected": "The man lifts an open palm toward the robot.",
+     "predicate": "lifts_open_palm",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    4
+   ],
+   "shot_description": {
+    "camera_view": "Medium two-shot.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    21,
+    23,
+    25,
+    26
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "The woman's lips are parted.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-2",
+     "entities": [
+      3
+     ],
+     "expected": "The Curly-haired man's lips are parted.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-3",
+     "entities": [
+      3
+     ],
+     "expected": "The Curly-haired man's eyes are wide.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-4",
+     "entities": [
+      3
+     ],
+     "expected": "The Curly-haired man's brows are raised.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      1
+     ],
+     "expected": "The woman stands.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      3
+     ],
+     "expected": "The Curly-haired man stands.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      1,
+      3
+     ],
+     "expected": "The woman and Curly-haired man are side by side.",
+     "predicate": "side_by_side",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      6,
+      1,
+      3
+     ],
+     "expected": "The windows are behind the two onlookers.",
+     "predicate": "background_windows",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      7,
+      1,
+      3
+     ],
+     "expected": "The machinery is behind the two onlookers.",
+     "predicate": "background_machinery",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      1,
+      21
+     ],
+     "expected": "Her hair falls over her jacket.",
+     "predicate": "hair_over_jacket",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-7",
+     "entities": [
+      2
+     ],
+     "expected": "The passing man's hands are extended.",
+     "predicate": "hands_extended",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-8",
+     "entities": [
+      2,
+      1
+     ],
+     "expected": "The passing man blocks the woman's face.",
+     "predicate": "occludes_face",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-9",
+     "entities": [
+      2,
+      3
+     ],
+     "expected": "The passing man blocks the Curly-haired man's face.",
+     "predicate": "occludes_face",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-10",
+     "entities": [
+      1,
+      2
+     ],
+     "expected": "The woman's face is also revealed unobstructed by the passing man.",
+     "predicate": "face_revealed",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-11",
+     "entities": [
+      3,
+      2
+     ],
+     "expected": "The Curly-haired man's face is also revealed unobstructed by the passing man.",
+     "predicate": "face_revealed",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-12",
+     "entities": [
+      1
+     ],
+     "expected": "The woman watches toward frame-left.",
+     "predicate": "watches_screen_left",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-13",
+     "entities": [
+      3
+     ],
+     "expected": "The Curly-haired man watches toward frame-left.",
+     "predicate": "watches_screen_left",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-14",
+     "entities": [
+      2
+     ],
+     "expected": "The passing man's extended hands are open.",
+     "predicate": "hands_open",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      2
+     ],
+     "expected": "The man passes very close across the foreground from screen-right to screen-left.",
+     "predicate": "passes_right_to_left",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    4
+   ],
+   "shot_description": {
+    "camera_view": "Low vantage beside the industrial staircase.",
+    "camera_movement": "The camera follows the Black-shirted man's descent; the view moves laterally past a thick dark foreground structure.",
+    "style": null
+   },
+   "presence": [
+    2,
+    4,
+    8,
+    9,
+    10,
+    11,
+    12,
+    23,
+    24,
+    27
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      2
+     ],
+     "expected": "The man looks to his own left.",
+     "predicate": "looks_left",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      2
+     ],
+     "expected": "Both of the man's palms are open.",
+     "predicate": "both_palms_open",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      2
+     ],
+     "expected": "The man keeps both palms raised in front of himself.",
+     "predicate": "palms_raised_in_front",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      10
+     ],
+     "expected": "The balusters are closely spaced.",
+     "predicate": "closely_spaced",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      9,
+      2,
+      23,
+      24
+     ],
+     "expected": "The handrails frame the man's clothing in the composition.",
+     "predicate": "frames_clothing",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      10,
+      2,
+      23,
+      24
+     ],
+     "expected": "The balusters frame the man's clothing in the composition.",
+     "predicate": "frames_clothing",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      11,
+      27
+     ],
+     "expected": "The window is beneath the hall roof.",
+     "predicate": "beneath_roof",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-8",
+     "entities": [
+      12
+     ],
+     "expected": "The structure occupies the foreground.",
+     "predicate": "foreground",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-9",
+     "entities": [
+      12,
+      2
+     ],
+     "expected": "The foreground structure obscures the man.",
+     "predicate": "occludes_man",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-10",
+     "entities": [
+      2,
+      12
+     ],
+     "expected": "The man is also visible clear of the foreground structure's occlusion.",
+     "predicate": "revealed_from_occlusion",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      2,
+      8
+     ],
+     "expected": "The man cautiously descends the staircase; completion is not required.",
+     "predicate": "cautious_descent",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      2
+     ],
+     "expected": "The man changes his hand gestures.",
+     "predicate": "changes_hand_gestures",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    4
+   ],
+   "shot_description": {
+    "camera_view": "Strongly tilted low view looking up; motion blur is retained.",
+    "camera_movement": "The camera follows the man's airborne passage with a rapid, rolling pan.",
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    4,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    23
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      2
+     ],
+     "expected": "The man stands.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      2,
+      16
+     ],
+     "expected": "The man is behind the elevated railing.",
+     "predicate": "behind_railing",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      16
+     ],
+     "expected": "The railing is elevated.",
+     "predicate": "elevated",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      2
+     ],
+     "expected": "The standing man has one hand raised.",
+     "predicate": "one_hand_raised",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      18,
+      13
+     ],
+     "expected": "The dust burst is near the walkway.",
+     "predicate": "near_walkway",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      19,
+      13
+     ],
+     "expected": "The fragments are near the walkway.",
+     "predicate": "near_walkway",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      2
+     ],
+     "expected": "The man is airborne.",
+     "predicate": "airborne",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-8",
+     "entities": [
+      2
+     ],
+     "expected": "The airborne man's arms are spread.",
+     "predicate": "arms_spread",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-9",
+     "entities": [
+      2
+     ],
+     "expected": "The airborne man's legs are spread.",
+     "predicate": "legs_spread",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-10",
+     "entities": [
+      2,
+      0
+     ],
+     "expected": "The airborne man is beside the robot.",
+     "predicate": "beside_robot",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-11",
+     "entities": [
+      2
+     ],
+     "expected": "The man's head reaches a downward-pointing orientation during the tumble.",
+     "predicate": "head_downward",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-12",
+     "entities": [
+      2
+     ],
+     "expected": "The man is still airborne at the end of the shot.",
+     "predicate": "ends_airborne",
+     "coordinate_frame": "world",
+     "quantifier": "end"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      17
+     ],
+     "expected": "The metallic form sweeps across the upper foreground.",
+     "predicate": "sweeps_upper_foreground",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      18
+     ],
+     "expected": "Dust appears in a burst.",
+     "predicate": "bursts",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      2
+     ],
+     "expected": "The man tumbles through the air.",
+     "predicate": "airborne_tumble",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      2
+     ],
+     "expected": "No landing by the man is depicted.",
+     "predicate": "no_landing_depicted",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-mot-5",
+     "entities": [
+      2
+     ],
+     "expected": "No physical contact mechanism causing the man's airborne passage is depicted.",
+     "predicate": "no_contact_mechanism_depicted",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

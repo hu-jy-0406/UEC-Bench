@@ -1,0 +1,964 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "X0Homm3KnQU_s00110_n6_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Plaid-shirt man",
+   "description": "Man with short dark hair and a neatly trimmed beard with gray."
+  },
+  "1": {
+   "label": "location",
+   "name": "Woodland sitting place",
+   "description": "A sunlit woodland sitting place in dappled woodland daylight, on a slope."
+  },
+  "2": {
+   "label": "object",
+   "name": "Black notebook",
+   "description": "Notebook with a black cover and cream ruled pages."
+  },
+  "3": {
+   "label": "object",
+   "name": "Dark backpack",
+   "description": "Dark backpack."
+  },
+  "4": {
+   "label": "object",
+   "name": "Woodland tree trunks",
+   "description": "Woodland tree trunks, described as a group."
+  },
+  "5": {
+   "label": "object",
+   "name": "Pale purple ribbon",
+   "description": "Pale purple ribbon."
+  },
+  "6": {
+   "label": "object",
+   "name": "Scattered woodland branches",
+   "description": "Scattered fallen branches, described as a group."
+  },
+  "7": {
+   "label": "object",
+   "name": "Dark diagonal framing branch",
+   "description": "A single dark branch."
+  },
+  "8": {
+   "label": "object",
+   "name": "Plaid-shirt man's shirt",
+   "description": "Open red and blue-gray plaid shirt worn by the man."
+  },
+  "9": {
+   "label": "object",
+   "name": "Plaid-shirt man's T-shirt",
+   "description": "White T-shirt worn by the man."
+  },
+  "10": {
+   "label": "object",
+   "name": "Plaid-shirt man's wristwatch",
+   "description": "Dark wristwatch worn by the man."
+  },
+  "11": {
+   "label": "object",
+   "name": "Plaid-shirt man's trousers",
+   "description": "Gray trousers with turned cuffs, worn by the man."
+  },
+  "12": {
+   "label": "object",
+   "name": "Plaid-shirt man's boots",
+   "description": "Brown lace-up boots worn by the man."
+  },
+  "13": {
+   "label": "object",
+   "name": "Leaf-covered ground",
+   "description": "Brown leaf litter covering the woodland slope."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "Medium view with the background tree trunks and leaf litter softly blurred",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    8,
+    9,
+    10,
+    13
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "He keeps his brow furrowed.",
+     "quantifier": "throughout"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The man sits.",
+     "predicate": "seated",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "He keeps his attention directed down at the notebook.",
+     "predicate": "gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      2
+     ],
+     "expected": "The notebook is open.",
+     "predicate": "open",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      2,
+      3
+     ],
+     "expected": "The notebook is held over the backpack.",
+     "predicate": "above",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      3,
+      0
+     ],
+     "expected": "The backpack is in his lap.",
+     "predicate": "in_lap",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      4,
+      0
+     ],
+     "expected": "Tree trunks are behind him.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      13,
+      0
+     ],
+     "expected": "Leaf litter is behind him.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "His right fingertips lightly touch the pages.",
+     "predicate": "touch",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "His right fingertips withdraw from the pages.",
+     "predicate": "withdraw",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "His other hand steadies the black cover.",
+     "predicate": "steady",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "Tight diagonal view in which the notebook paper fills the image; the woodland background is softly blurred",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    5,
+    8
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      2
+     ],
+     "expected": "The left page is blank.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-2",
+     "entities": [
+      2
+     ],
+     "expected": "The right page bears several paragraphs of handwriting.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-3",
+     "entities": [
+      2
+     ],
+     "expected": "The writing begins 'I shouldn't be alive!'",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-4",
+     "entities": [
+      2
+     ],
+     "expected": "The written entry mentions a destroyed campsite.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-5",
+     "entities": [
+      2
+     ],
+     "expected": "The right page's handwriting is uneven.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-6",
+     "entities": [
+      2
+     ],
+     "expected": "The right page's handwriting is dark.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-7",
+     "entities": [
+      2
+     ],
+     "expected": "The written entry mentions a backpack.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-8",
+     "entities": [
+      2
+     ],
+     "expected": "The written entry mentions food.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-9",
+     "entities": [
+      2
+     ],
+     "expected": "The written entry mentions water.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-10",
+     "entities": [
+      2
+     ],
+     "expected": "The written entry mentions heading northwest.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      2,
+      0
+     ],
+     "expected": "The notebook is in the man's hands.",
+     "predicate": "held",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      1,
+      2
+     ],
+     "expected": "The woodland is beyond the notebook.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      5,
+      2
+     ],
+     "expected": "The ribbon curves beyond the page edge.",
+     "predicate": "curves_beyond_edge",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      2
+     ],
+     "expected": "The same notebook spread remains open.",
+     "predicate": "same_spread_open",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "One hand steadies the notebook's upper edge.",
+     "predicate": "steady_upper_edge",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The lower index finger shifts gently over blank lines beneath the writing.",
+     "predicate": "shift_index_finger",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    8,
+    9
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "His brow remains drawn.",
+     "quantifier": "throughout"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The man looks attentively at the notebook.",
+     "predicate": "study_pages",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      2
+     ],
+     "expected": "The notebook is open.",
+     "predicate": "open",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      2,
+      3
+     ],
+     "expected": "The notebook is over the backpack.",
+     "predicate": "above",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      3,
+      0
+     ],
+     "expected": "The backpack is in his lap.",
+     "predicate": "in_lap",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "His shoulders are slightly hunched.",
+     "predicate": "hunched_shoulders",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      0
+     ],
+     "expected": "He glances toward screen left.",
+     "predicate": "glance_left",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "He keeps the notebook supported in his hands.",
+     "predicate": "supported_in_hands",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-8",
+     "entities": [
+      4,
+      0
+     ],
+     "expected": "The trunks are behind him.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-9",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man is seated at the same woodland sitting place.",
+     "predicate": "seated",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "He lifts his head.",
+     "predicate": "lift_head",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "He lowers his eyes back to the pages.",
+     "predicate": "lower_eyes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "High, wide angle",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    11,
+    12,
+    13
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      0,
+      1,
+      13
+     ],
+     "expected": "The man sits on the woodland slope.",
+     "predicate": "seated_on_slope",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "He is left of image center.",
+     "predicate": "left_of_center",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "His legs extend in a loose V.",
+     "predicate": "leg_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      3,
+      0
+     ],
+     "expected": "The backpack rests between his thighs.",
+     "predicate": "between_thighs",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      2
+     ],
+     "expected": "The notebook is open.",
+     "predicate": "open",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      2,
+      3
+     ],
+     "expected": "The notebook is above the backpack.",
+     "predicate": "above",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      6
+     ],
+     "expected": "The branches are scattered.",
+     "predicate": "scattered",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-8",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "He keeps hold of the notebook.",
+     "predicate": "retain_hold",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "He lifts his gaze from the pages.",
+     "predicate": "lift_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He turns toward screen right.",
+     "predicate": "turn_right",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "He lets his free hand come to rest beside his leg.",
+     "predicate": "rest_free_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot5",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "Chest-up view with softly blurred trunks",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    4,
+    7,
+    8
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S5-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "His mouth is slightly parted.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "His brows are tense.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S5-spa-1",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "He holds the notebook close against his lower chest.",
+     "predicate": "against_lower_chest",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-2",
+     "entities": [
+      2
+     ],
+     "expected": "The notebook is open.",
+     "predicate": "open",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "He looks high toward screen right.",
+     "predicate": "gaze_high_right",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "He ends looking toward screen left.",
+     "predicate": "gaze_left",
+     "coordinate_frame": "screen",
+     "quantifier": "end"
+    },
+    {
+     "id": "S5-spa-5",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "His hands remain on the notebook throughout the scan.",
+     "predicate": "hands_on_notebook",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S5-spa-6",
+     "entities": [
+      7
+     ],
+     "expected": "The branch is diagonal in the image.",
+     "predicate": "diagonal",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-7",
+     "entities": [
+      4,
+      7,
+      0
+     ],
+     "expected": "The trunks and branch frame his face and shoulders.",
+     "predicate": "frame_reader",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S5-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "He turns through a forward-facing position.",
+     "predicate": "turn_through_forward",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot6",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "High wide view",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    8,
+    12,
+    13
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S6-spa-1",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "He remains seated in the same place on the slope.",
+     "predicate": "remain_seated",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S6-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "His legs are extended.",
+     "predicate": "legs_extended",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-3",
+     "entities": [
+      3,
+      0
+     ],
+     "expected": "The backpack is between his thighs.",
+     "predicate": "between_thighs",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "He looks outward.",
+     "predicate": "outward_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-5",
+     "entities": [
+      0,
+      4,
+      6
+     ],
+     "expected": "He is among the trunks and fallen branches.",
+     "predicate": "among_trunks_branches",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-6",
+     "entities": [
+      6
+     ],
+     "expected": "The branches are fallen.",
+     "predicate": "fallen",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S6-mot-1",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "He drops his gaze to the notebook.",
+     "predicate": "drop_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-2",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "He brings the notebook's covers closer together, without a required complete closure.",
+     "predicate": "bring_covers_closer",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-3",
+     "entities": [
+      0,
+      2,
+      3
+     ],
+     "expected": "He lowers the notebook toward the backpack's top; insertion is not required.",
+     "predicate": "lower_toward_backpack",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "He leans forward.",
+     "predicate": "lean_forward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-5",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "He finishes with both hands working at the bag's upper edge.",
+     "predicate": "work_at_bag_edge",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

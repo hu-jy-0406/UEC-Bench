@@ -1,0 +1,985 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "WMS6lHfpVV4_s00116_n6_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Bloodstained shirt man",
+   "description": "An adult man with tousled dark hair, short facial hair and a sweaty face. His right hand is blood-covered and his forearm is blood-smeared."
+  },
+  "1": {
+   "label": "character",
+   "name": "Off-white T-shirt man",
+   "description": "An adult man with short wavy dark hair and light stubble."
+  },
+  "2": {
+   "label": "character",
+   "name": "Cropped foreground person",
+   "description": "A person seen only as a cropped, light-clothed torso and a hip."
+  },
+  "3": {
+   "label": "location",
+   "name": "Equipment room",
+   "description": "A dim equipment room lit with a greenish cast."
+  },
+  "4": {
+   "label": "object",
+   "name": "Dark pistol",
+   "description": "A dark pistol."
+  },
+  "5": {
+   "label": "object",
+   "name": "Diagram board",
+   "description": "A diagram board bearing colored diagrams with red and blue markings."
+  },
+  "6": {
+   "label": "object",
+   "name": "Diagonal hoses",
+   "description": "Hoses that run diagonally."
+  },
+  "7": {
+   "label": "object",
+   "name": "Brown vertical panel",
+   "description": "A brown vertical panel."
+  },
+  "8": {
+   "label": "object",
+   "name": "Metal cylinders",
+   "description": "Metal cylinders."
+  },
+  "9": {
+   "label": "object",
+   "name": "Looped hoses",
+   "description": "Hoses that form loops."
+  },
+  "10": {
+   "label": "object",
+   "name": "Tubular equipment frames",
+   "description": "Tubular equipment frames."
+  },
+  "11": {
+   "label": "object",
+   "name": "Hanging cables",
+   "description": "Hanging cables."
+  },
+  "12": {
+   "label": "object",
+   "name": "Round-meter instrument",
+   "description": "An instrument with a round meter."
+  },
+  "13": {
+   "label": "object",
+   "name": "Bloodstained shirt man's shirt",
+   "description": "White button-down shirt worn open by the Bloodstained shirt man, with the sleeves rolled above the forearm; a broad dark red bloodstain covers it."
+  },
+  "14": {
+   "label": "object",
+   "name": "Bloodstained shirt man's underlying top",
+   "description": "Top worn under the shirt by the Bloodstained shirt man; a broad dark red bloodstain covers it."
+  },
+  "15": {
+   "label": "object",
+   "name": "Bloodstained shirt man's trousers",
+   "description": "Light trousers worn by the Bloodstained shirt man."
+  },
+  "16": {
+   "label": "object",
+   "name": "Off-white T-shirt man's T-shirt",
+   "description": "Slightly dirty off-white crew-neck T-shirt worn by the Off-white T-shirt man, with a soiled cream-colored neckline."
+  },
+  "17": {
+   "label": "object",
+   "name": "Equipment room gray walls",
+   "description": "Gray walls of the equipment room."
+  },
+  "18": {
+   "label": "object",
+   "name": "Cropped foreground person's trousers",
+   "description": "Trousers worn by the cropped foreground person."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "Pistol rendered softer (soft focus).",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    3,
+    4,
+    5,
+    6,
+    13
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "Man maintains an extended pistol aim toward screen right.",
+     "predicate": "extended_aim_right",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "His face is prominent in the image.",
+     "predicate": "face_prominent",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      4
+     ],
+     "expected": "Pistol occupies the near foreground.",
+     "predicate": "near_foreground",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      5,
+      0
+     ],
+     "expected": "Diagram board is behind the man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      6,
+      0
+     ],
+     "expected": "Hoses are behind the man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      6
+     ],
+     "expected": "Hoses run diagonally.",
+     "predicate": "diagonal",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "Man holds the pistol in his right hand.",
+     "predicate": "right_hand_grip",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "Man makes only small eye adjustments.",
+     "predicate": "small_eye_adjustments",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "Man makes only small mouth adjustments.",
+     "predicate": "small_mouth_adjustments",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      4
+     ],
+     "expected": "Pistol does not fire.",
+     "predicate": "does_not_fire",
+     "coordinate_frame": "none",
+     "quantifier": "throughout"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    3,
+    7,
+    16,
+    17
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "Lips are parted.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      7
+     ],
+     "expected": "Panel is vertical.",
+     "predicate": "vertical",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      1,
+      17
+     ],
+     "expected": "Man is against the equipment-room wall.",
+     "predicate": "against_wall",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      1
+     ],
+     "expected": "Man faces screen left.",
+     "predicate": "faces_left",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "Right arm remains extended beyond the left edge.",
+     "predicate": "arm_extended",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      1
+     ],
+     "expected": "Man retains a guarded posture.",
+     "predicate": "guarded_posture",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      1,
+      7
+     ],
+     "expected": "Man is against the panel.",
+     "predicate": "against_panel",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-7",
+     "entities": [
+      1
+     ],
+     "expected": "Man stands.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "Eyelids shift subtly.",
+     "predicate": "eyelid_shifts",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "Lips shift subtly.",
+     "predicate": "lip_shifts",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "Posture remains nearly still.",
+     "predicate": "nearly_still",
+     "coordinate_frame": "none",
+     "quantifier": "throughout"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "Low, wider view of the equipment room; the cropped foreground torso and hip are blurred.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    8,
+    9,
+    13,
+    14,
+    15,
+    18
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "Man leans sideways.",
+     "predicate": "leans_sideways",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0,
+      8
+     ],
+     "expected": "Man is beside the metal cylinders.",
+     "predicate": "beside_cylinders",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      5,
+      0
+     ],
+     "expected": "Diagram board is behind the man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      2
+     ],
+     "expected": "Cropped torso and hip fill the right foreground.",
+     "predicate": "cropped_right_foreground",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      0,
+      9
+     ],
+     "expected": "Man is beside the looped hoses.",
+     "predicate": "beside_hoses",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "Man bends his raised right elbow with a restrained gesture.",
+     "predicate": "bends_elbow",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "Man brings the pistol lower toward face and upper-chest height with a restrained gesture.",
+     "predicate": "lowers_pistol",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      4
+     ],
+     "expected": "Pistol barrel rotates downward.",
+     "predicate": "barrel_rotates_down",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "Man opens his mouth.",
+     "predicate": "mouth_opens",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-5",
+     "entities": [
+      4
+     ],
+     "expected": "Pistol remains unfired.",
+     "predicate": "does_not_fire",
+     "coordinate_frame": "none",
+     "quantifier": "throughout"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "Face and shoulders fill the view.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    3,
+    7,
+    16,
+    17
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "Hair is short.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-app-2",
+     "entities": [
+      1
+     ],
+     "expected": "Man has light stubble.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-app-3",
+     "entities": [
+      16
+     ],
+     "expected": "Shirt neckline is cream-colored.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-app-4",
+     "entities": [
+      16
+     ],
+     "expected": "Shirt neckline is soiled.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-app-5",
+     "entities": [
+      1
+     ],
+     "expected": "Hair is wavy.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      1,
+      17
+     ],
+     "expected": "Man is against the gray wall.",
+     "predicate": "against_wall",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      1
+     ],
+     "expected": "Man watches toward screen left.",
+     "predicate": "gaze_left",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      1,
+      7
+     ],
+     "expected": "Man is against the brown panel.",
+     "predicate": "against_panel",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "Man makes a small head adjustment.",
+     "predicate": "head_adjustment",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "Man makes several restrained mouth movements.",
+     "predicate": "mouth_movements",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "Man lifts his eyebrows.",
+     "predicate": "eyebrow_lift",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "Man opens his mouth more noticeably.",
+     "predicate": "mouth_opens_more",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot5",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "Over-the-shoulder vantage looking past a blurred shoulder and pistol hand.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    3,
+    4,
+    10,
+    11,
+    12,
+    13,
+    16,
+    17
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S5-spa-1",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "Bloodstained shirt man's shoulder and pistol hand are nearer the camera than the Off-white T-shirt man, who is seen past them.",
+     "predicate": "look_past_foreground_man",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-2",
+     "entities": [
+      4,
+      1
+     ],
+     "expected": "Pistol remains directed at the Off-white T-shirt man.",
+     "predicate": "aimed_at_man",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S5-spa-3",
+     "entities": [
+      4
+     ],
+     "expected": "Pistol is in the left foreground.",
+     "predicate": "left_foreground",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-4",
+     "entities": [
+      11
+     ],
+     "expected": "Cables hang.",
+     "predicate": "hanging",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-5",
+     "entities": [
+      17,
+      1
+     ],
+     "expected": "Gray walls are behind the Off-white T-shirt man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-6",
+     "entities": [
+      10,
+      1
+     ],
+     "expected": "Equipment frames are behind the Off-white T-shirt man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-7",
+     "entities": [
+      11,
+      1
+     ],
+     "expected": "Cables are behind the Off-white T-shirt man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-8",
+     "entities": [
+      12,
+      1
+     ],
+     "expected": "Round-meter instrument is behind the Off-white T-shirt man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-9",
+     "entities": [
+      1
+     ],
+     "expected": "Man holds his right hand up.",
+     "predicate": "hand_raised",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-10",
+     "entities": [
+      1
+     ],
+     "expected": "Thumb is extended on the raised right hand.",
+     "predicate": "thumb_extended",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-11",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "Off-white T-shirt man keeps his gaze toward the armed Bloodstained shirt man.",
+     "predicate": "gaze_at_armed_man",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S5-spa-12",
+     "entities": [
+      1
+     ],
+     "expected": "Index finger is extended on the raised right hand.",
+     "predicate": "index_finger_extended",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S5-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "Man lowers his right hand.",
+     "predicate": "lowers_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "Man sweeps his right arm across his torso toward screen right.",
+     "predicate": "arm_sweep",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "Right arm is reaching beyond the frame at the end.",
+     "predicate": "reaches_out_of_frame",
+     "coordinate_frame": "screen",
+     "quantifier": "end"
+    },
+    {
+     "id": "S5-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "No contact from the reach is shown.",
+     "predicate": "no_contact_shown",
+     "coordinate_frame": "none",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S5-mot-5",
+     "entities": [
+      1
+     ],
+     "expected": "No acquisition from the reach is shown.",
+     "predicate": "no_acquisition_shown",
+     "coordinate_frame": "none",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S5-mot-6",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "Off-white T-shirt man's hand gesture is toward the armed man.",
+     "predicate": "gesture_toward_armed_man",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot6",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    3,
+    4,
+    5,
+    6,
+    13
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S6-spa-1",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "Man is beside the Diagram board.",
+     "predicate": "beside_board",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-spa-2",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "Man maintains an extended pistol-aiming pose toward screen right.",
+     "predicate": "extended_aim_right",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S6-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "Forearm spans the lower image beneath his face.",
+     "predicate": "forearm_composition",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-spa-4",
+     "entities": [
+      6,
+      0
+     ],
+     "expected": "Hoses are behind the man.",
+     "predicate": "hoses_behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-spa-5",
+     "entities": [
+      6
+     ],
+     "expected": "Hoses run diagonally.",
+     "predicate": "diagonal",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-spa-6",
+     "entities": [
+      5,
+      0
+     ],
+     "expected": "Board's diagrams are behind the man.",
+     "predicate": "diagrams_behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S6-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "Man shifts his eyes.",
+     "predicate": "eye_shift",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "Man turns his head slightly toward screen left.",
+     "predicate": "head_turn_left",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "Man parts his lips.",
+     "predicate": "parts_lips",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-4",
+     "entities": [
+      4
+     ],
+     "expected": "Pistol remains unfired.",
+     "predicate": "does_not_fire",
+     "coordinate_frame": "none",
+     "quantifier": "throughout"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

@@ -1,0 +1,3177 @@
+{
+  "schema_version": "episode_requirements_v1",
+  "episode_id": "S1sbKYDgyWA_s00013_n4_clean_v2",
+  "source_contract": "data/contracts/S1sbKYDgyWA_s00013_n4_clean_v2/contract_with_evidence.json",
+  "source_contract_sha256": "9c65e96c057e8de510f7abb49af777b6dd82a5a38a5b5a9c26999e36bdae3efa",
+  "model_contract_sha256": "4101bc7621ef69c122b4590dfae7478de2930a05d590952f2d55c19c070fe6aa",
+  "compiler": {
+    "episode_requirements.py": "bef238091e4db0317027eecafdf221128da6d88ffca624b817fd15c95767b4b6",
+    "vl_vv_branch_common.py": "fd4b96f8ccf12c7754f05eea44b2429700fc767982cfbfbdba11b764c679cacf",
+    "vl_vv_requirement_answers.py": "9387a348a74913a362c60a139a9cd477c4e3991aae870d431a57421c7fa266c3",
+    "episode_contract.py": "2eb6036da28bd4c53d960d1ebb27853ee25a4709d30e5f6f886e3f91e37b8058",
+    "run_vl_vv_detection.py": "1a1fef5ea0f2e6179d7928d56549c7c0eade1c1d536178d7a49851d0f7aee26c"
+  },
+  "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4"
+  ],
+  "template": [
+    {
+      "row_id": "EN:0@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "0",
+      "name": "Gray-sweater man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-0",
+          "kind": "entity_description",
+          "text": "A light-skinned man with tousled dark hair."
+        },
+        {
+          "item_id": "S1-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Gray-sweater man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hands_near_abdomen",
+          "expected": "His hands are near his abdomen.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "1",
+      "name": "Gray-vest man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-1",
+          "kind": "entity_description",
+          "text": "A lean dark-skinned man."
+        },
+        {
+          "item_id": "S1-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Gray-vest man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S1-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "right_foreground",
+          "expected": "The gray-vest man is in the right foreground.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S1-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "adjust_stance",
+          "expected": "The gray-vest man makes a small stance adjustment.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S1-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "dip_gaze",
+          "expected": "The gray-vest man dips his gaze.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "2",
+      "name": "Black-hooded man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-2",
+          "kind": "entity_description",
+          "text": "A muscular man."
+        },
+        {
+          "item_id": "S1-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Black-hooded man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        },
+        {
+          "item_id": "S1-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hands_together_at_chest",
+          "expected": "He holds his hands together at his chest.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "4",
+      "name": "Institutional washroom",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-4",
+          "kind": "entity_description",
+          "text": "The same dim, hazy institutional washroom across all four shots, with beige tiles."
+        },
+        {
+          "item_id": "S1-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Institutional washroom: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        },
+        {
+          "item_id": "S1-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "narrow_aisle",
+          "expected": "The washroom aisle is narrow.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "5",
+      "name": "Washbasin rows",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-5",
+          "kind": "entity_description",
+          "text": "Parallel rows of white washbasins."
+        },
+        {
+          "item_id": "S1-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Washbasin rows: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        },
+        {
+          "item_id": "S1-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "parallel_rows",
+          "expected": "The washbasins form parallel rows.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:6@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "6",
+      "name": "Washroom mirrors",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-6",
+          "kind": "entity_description",
+          "text": "Rectangular mirrors."
+        },
+        {
+          "item_id": "S1-pre-6",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Washroom mirrors: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:7@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "7",
+      "name": "Fluorescent lights",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-7",
+          "kind": "entity_description",
+          "text": "Cold fluorescent lights."
+        },
+        {
+          "item_id": "S1-pre-7",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Fluorescent lights: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:13@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "13",
+      "name": "Gray-sweater man's sweater",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-13",
+          "kind": "entity_description",
+          "text": "Gray sweater worn by the gray-sweater man."
+        },
+        {
+          "item_id": "S1-pre-13",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Gray-sweater man's sweater: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "13"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:14@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "14",
+      "name": "Gray-sweater man's trousers",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-14",
+          "kind": "entity_description",
+          "text": "Dark trousers worn by the gray-sweater man."
+        },
+        {
+          "item_id": "S1-pre-14",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Gray-sweater man's trousers: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "14"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:15@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "15",
+      "name": "Gray-vest man's head covering",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-15",
+          "kind": "entity_description",
+          "text": "Black head covering worn by the gray-vest man."
+        },
+        {
+          "item_id": "S1-pre-15",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Gray-vest man's head covering: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:16@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "16",
+      "name": "Gray-vest man's vest",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-16",
+          "kind": "entity_description",
+          "text": "Open light-gray sleeveless hooded vest worn by the gray-vest man."
+        },
+        {
+          "item_id": "S1-pre-16",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Gray-vest man's vest: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "16"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:18@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "18",
+      "name": "Gray-vest man's trousers",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-18",
+          "kind": "entity_description",
+          "text": "Red trousers worn by the gray-vest man."
+        },
+        {
+          "item_id": "S1-pre-18",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Gray-vest man's trousers: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:19@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "19",
+      "name": "Black-hooded man's hood",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-19",
+          "kind": "entity_description",
+          "text": "Black hood worn by the black-hooded man."
+        },
+        {
+          "item_id": "S1-pre-19",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Black-hooded man's hood: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "19"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:20@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "20",
+      "name": "Black-hooded man's outfit",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-20",
+          "kind": "entity_description",
+          "text": "Sleeveless black outfit with red shoulder accents worn by the black-hooded man."
+        },
+        {
+          "item_id": "S1-pre-20",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Black-hooded man's outfit: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:21@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "21",
+      "name": "Black-hooded man's wristbands",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-21",
+          "kind": "entity_description",
+          "text": "Dark wristbands worn by the black-hooded man."
+        },
+        {
+          "item_id": "S1-pre-21",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Black-hooded man's wristbands: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot1",
+      "kind": "relations",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "stand_along_aisle",
+          "expected": "The three specified men stand along the washroom aisle.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0",
+            "1",
+            "2",
+            "4"
+          ]
+        },
+        {
+          "item_id": "S1-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "at_left_sinks",
+          "expected": "The gray-sweater man is at the left sinks.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S1-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "farther_down_aisle",
+          "expected": "The black-hooded man is farther down the aisle.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "2",
+            "4"
+          ]
+        },
+        {
+          "item_id": "S1-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "turn_toward",
+          "expected": "The gray-sweater man turns toward the gray-vest man.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot1",
+      "kind": "camera",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-cam-view",
+          "kind": "camera",
+          "text": "Wide composition"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "1",
+      "name": "Gray-vest man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-1",
+          "kind": "entity_description",
+          "text": "A lean dark-skinned man."
+        },
+        {
+          "item_id": "S2-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Gray-vest man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "He maintains an intent expression.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "arms_low",
+          "expected": "His arms hang low.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "look_left",
+          "expected": "He maintains his look toward frame-left.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "shift_weight",
+          "expected": "He shifts his weight slightly.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "move_mouth",
+          "expected": "He moves his mouth.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "4",
+      "name": "Institutional washroom",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-4",
+          "kind": "entity_description",
+          "text": "The same dim, hazy institutional washroom across all four shots, with beige tiles."
+        },
+        {
+          "item_id": "S2-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Institutional washroom: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:8@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "8",
+      "name": "Exposed conduit",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-8",
+          "kind": "entity_description",
+          "text": "Exposed conduit."
+        },
+        {
+          "item_id": "S2-pre-8",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Exposed conduit: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:9@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "9",
+      "name": "Washroom door",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-9",
+          "kind": "entity_description",
+          "text": "The washroom door."
+        },
+        {
+          "item_id": "S2-pre-9",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Washroom door: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "9"
+          ]
+        },
+        {
+          "item_id": "S2-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "left_position",
+          "expected": "The door is at frame-left.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "9"
+          ]
+        },
+        {
+          "item_id": "S2-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "swing_toward_closed",
+          "expected": "The door slowly swings toward closed, without requiring full closure.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:10@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "10",
+      "name": "White urinal",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-10",
+          "kind": "entity_description",
+          "text": "A white urinal."
+        },
+        {
+          "item_id": "S2-pre-10",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "White urinal: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "10"
+          ]
+        },
+        {
+          "item_id": "S2-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "edge_at_right",
+          "expected": "The urinal's edge is visible at frame-right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:15@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "15",
+      "name": "Gray-vest man's head covering",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-15",
+          "kind": "entity_description",
+          "text": "Black head covering worn by the gray-vest man."
+        },
+        {
+          "item_id": "S2-pre-15",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Gray-vest man's head covering: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:16@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "16",
+      "name": "Gray-vest man's vest",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-16",
+          "kind": "entity_description",
+          "text": "Open light-gray sleeveless hooded vest worn by the gray-vest man."
+        },
+        {
+          "item_id": "S2-pre-16",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Gray-vest man's vest: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "16"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:17@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "17",
+      "name": "Gray-vest man's tank top",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-17",
+          "kind": "entity_description",
+          "text": "White tank top worn by the gray-vest man beneath the vest."
+        },
+        {
+          "item_id": "S2-pre-17",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Gray-vest man's tank top: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "17"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:18@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "18",
+      "name": "Gray-vest man's trousers",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-18",
+          "kind": "entity_description",
+          "text": "Red trousers worn by the gray-vest man."
+        },
+        {
+          "item_id": "S2-pre-18",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Gray-vest man's trousers: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:25@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "25",
+      "name": "Washroom tiled walls",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-25",
+          "kind": "entity_description",
+          "text": "Tiled wall of the washroom."
+        },
+        {
+          "item_id": "S2-pre-25",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Washroom tiled walls: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "25"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot2",
+      "kind": "relations",
+      "shot_id": "Shot2",
+      "items": [
+        {
+          "item_id": "S2-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "stand_near_entrance_corner",
+          "expected": "The gray-vest man stands near the washroom's entrance corner.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1",
+            "4"
+          ]
+        },
+        {
+          "item_id": "S2-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "tank_top_beneath_vest",
+          "expected": "His tank top is visible beneath his vest.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "17",
+            "16"
+          ]
+        },
+        {
+          "item_id": "S2-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "covering_behind_neck",
+          "expected": "His head covering trails behind his neck.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "15"
+          ]
+        },
+        {
+          "item_id": "S2-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "runs_down_wall",
+          "expected": "The conduit runs down the wall.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "8",
+            "25"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot1->Shot2",
+      "kind": "transition",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S2-cut",
+          "kind": "transition",
+          "text": "Shot1->Shot2: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "0",
+      "name": "Gray-sweater man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-0",
+          "kind": "entity_description",
+          "text": "A light-skinned man with tousled dark hair."
+        },
+        {
+          "item_id": "S3-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Gray-sweater man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "left_foreground",
+          "expected": "The gray-sweater man fills the left foreground.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "profile_view",
+          "expected": "The gray-sweater man is seen in profile.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-mot-5",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "duck",
+          "expected": "The gray-sweater man ducks.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "2",
+      "name": "Black-hooded man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-2",
+          "kind": "entity_description",
+          "text": "A muscular man."
+        },
+        {
+          "item_id": "S3-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Black-hooded man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        },
+        {
+          "item_id": "S3-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lower_clasped_hands",
+          "expected": "The black-hooded man lowers his clasped hands from his chest.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "4",
+      "name": "Institutional washroom",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-4",
+          "kind": "entity_description",
+          "text": "The same dim, hazy institutional washroom across all four shots, with beige tiles."
+        },
+        {
+          "item_id": "S3-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Institutional washroom: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "5",
+      "name": "Washbasin rows",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-5",
+          "kind": "entity_description",
+          "text": "Parallel rows of white washbasins."
+        },
+        {
+          "item_id": "S3-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Washbasin rows: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:6@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "6",
+      "name": "Washroom mirrors",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-6",
+          "kind": "entity_description",
+          "text": "Rectangular mirrors."
+        },
+        {
+          "item_id": "S3-pre-6",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Washroom mirrors: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:13@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "13",
+      "name": "Gray-sweater man's sweater",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-13",
+          "kind": "entity_description",
+          "text": "Gray sweater worn by the gray-sweater man."
+        },
+        {
+          "item_id": "S3-pre-13",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Gray-sweater man's sweater: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "13"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:19@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "19",
+      "name": "Black-hooded man's hood",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-19",
+          "kind": "entity_description",
+          "text": "Black hood worn by the black-hooded man."
+        },
+        {
+          "item_id": "S3-pre-19",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Black-hooded man's hood: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "19"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot3",
+      "kind": "relations",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "face_other_man",
+          "expected": "The black-hooded man faces the gray-sweater man.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "2",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beside_right_sinks",
+          "expected": "The black-hooded man is beside the right-hand sinks.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "2",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S3-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beside_mirrors",
+          "expected": "The black-hooded man is beside the mirrors.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "2",
+            "6"
+          ]
+        },
+        {
+          "item_id": "S3-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "raised_arm_struggle",
+          "expected": "The men remain engaged in the raised-arm struggle at the shot's end.",
+          "quantifier": "end",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "2"
+          ]
+        },
+        {
+          "item_id": "S3-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "tiled_washroom_behind_men",
+          "expected": "The tiled washroom is visible behind the two men at the shot's end.",
+          "quantifier": "end",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "4",
+            "0",
+            "2"
+          ]
+        },
+        {
+          "item_id": "S3-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "turn_toward",
+          "expected": "The gray-sweater man turns toward the black-hooded man.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "2"
+          ]
+        },
+        {
+          "item_id": "S3-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "close_distance",
+          "expected": "The black-hooded man closes the distance to the gray-sweater man.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "2",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "arm_across_toward_head",
+          "expected": "The black-hooded man's arm comes across toward the gray-sweater man's head; contact with the head is not required.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "2",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-mot-6",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "raise_both_forearms_against_arm",
+          "expected": "The gray-sweater man brings both forearms up against the black-hooded man's extended arm.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot3",
+      "kind": "camera",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-cam-view",
+          "kind": "camera",
+          "text": "Framing in which the two men's upper bodies fill the view"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot2->Shot3",
+      "kind": "transition",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S3-cut",
+          "kind": "transition",
+          "text": "Shot2->Shot3: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "3",
+      "name": "Bearded plaid-shirt man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-3",
+          "kind": "entity_description",
+          "text": "An older dark-skinned man with short hair and a graying beard."
+        },
+        {
+          "item_id": "S4-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Bearded plaid-shirt man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        },
+        {
+          "item_id": "S4-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hands_at_waistband",
+          "expected": "Both hands are at his waistband during his movement.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "3"
+          ]
+        },
+        {
+          "item_id": "S4-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "look_left_front",
+          "expected": "The bearded plaid-shirt man looks toward his own left and front.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "3"
+          ]
+        },
+        {
+          "item_id": "S4-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "move_left",
+          "expected": "He moves a short distance toward his own left.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "3"
+          ]
+        },
+        {
+          "item_id": "S4-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "move_slowly",
+          "expected": "The bearded man's small movement is slow.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "4",
+      "name": "Institutional washroom",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-4",
+          "kind": "entity_description",
+          "text": "The same dim, hazy institutional washroom across all four shots, with beige tiles."
+        },
+        {
+          "item_id": "S4-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Institutional washroom: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:11@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "11",
+      "name": "Numbered plumbing fixtures",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-11",
+          "kind": "entity_description",
+          "text": "A group of numbered plumbing fixtures."
+        },
+        {
+          "item_id": "S4-pre-11",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Numbered plumbing fixtures: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:12@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "12",
+      "name": "Right partition",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-12",
+          "kind": "entity_description",
+          "text": "A partition of the washroom."
+        },
+        {
+          "item_id": "S4-pre-12",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Right partition: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "12"
+          ]
+        },
+        {
+          "item_id": "S4-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "right_position",
+          "expected": "The partition is at the right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:22@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "22",
+      "name": "Bearded man's plaid shirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-22",
+          "kind": "entity_description",
+          "text": "Open dark red plaid shirt worn by the bearded plaid-shirt man, over a pale undershirt."
+        },
+        {
+          "item_id": "S4-pre-22",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Bearded man's plaid shirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "22"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:23@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "23",
+      "name": "Bearded man's undershirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-23",
+          "kind": "entity_description",
+          "text": "Pale undershirt worn by the bearded plaid-shirt man beneath the plaid shirt."
+        },
+        {
+          "item_id": "S4-pre-23",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Bearded man's undershirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "23"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:24@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "24",
+      "name": "Bearded man's trousers",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-24",
+          "kind": "entity_description",
+          "text": "Gray trousers worn by the bearded plaid-shirt man."
+        },
+        {
+          "item_id": "S4-pre-24",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Bearded man's trousers: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "24"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot4",
+      "kind": "relations",
+      "shot_id": "Shot4",
+      "items": [
+        {
+          "item_id": "S4-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beside_fixtures",
+          "expected": "The bearded man is beside the numbered plumbing fixtures.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "3",
+            "11"
+          ]
+        },
+        {
+          "item_id": "S4-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "shirt_over_undershirt",
+          "expected": "His plaid shirt is worn over his undershirt.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "22",
+            "23"
+          ]
+        },
+        {
+          "item_id": "S4-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "tiles_behind_man",
+          "expected": "The numbered tiles are behind the bearded man.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "4",
+            "3"
+          ]
+        },
+        {
+          "item_id": "S4-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "come_into_view",
+          "expected": "The bearded man comes into view from the right partition.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "3",
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot4",
+      "kind": "camera",
+      "shot_id": "Shot4",
+      "items": [
+        {
+          "item_id": "S4-cam-move",
+          "kind": "camera",
+          "text": "Gentle leftward following pan that keeps his upper body in view"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot3->Shot4",
+      "kind": "transition",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S4-cut",
+          "kind": "transition",
+          "text": "Shot3->Shot4: cut"
+        }
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement_id": "S1-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Gray-sweater man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-0",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "text": "A light-skinned man with tousled dark hair."
+    },
+    {
+      "requirement_id": "S1-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "hands_near_abdomen",
+      "expected": "His hands are near his abdomen.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Gray-vest man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-1",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "text": "A lean dark-skinned man."
+    },
+    {
+      "requirement_id": "S1-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "predicate": "right_foreground",
+      "expected": "The gray-vest man is in the right foreground.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "predicate": "adjust_stance",
+      "expected": "The gray-vest man makes a small stance adjustment.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "predicate": "dip_gaze",
+      "expected": "The gray-vest man dips his gaze.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Black-hooded man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-2",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "2"
+      ],
+      "text": "A muscular man."
+    },
+    {
+      "requirement_id": "S1-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "2"
+      ],
+      "predicate": "hands_together_at_chest",
+      "expected": "He holds his hands together at his chest.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Institutional washroom: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-4",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "text": "The same dim, hazy institutional washroom across all four shots, with beige tiles."
+    },
+    {
+      "requirement_id": "S1-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "predicate": "narrow_aisle",
+      "expected": "The washroom aisle is narrow.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Washbasin rows: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-5",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "text": "Parallel rows of white washbasins."
+    },
+    {
+      "requirement_id": "S1-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "predicate": "parallel_rows",
+      "expected": "The washbasins form parallel rows.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-pre-6",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "6"
+      ],
+      "predicate": "present",
+      "expected": "Washroom mirrors: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-6",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "6"
+      ],
+      "text": "Rectangular mirrors."
+    },
+    {
+      "requirement_id": "S1-pre-7",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "7"
+      ],
+      "predicate": "present",
+      "expected": "Fluorescent lights: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-7",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "7"
+      ],
+      "text": "Cold fluorescent lights."
+    },
+    {
+      "requirement_id": "S1-pre-13",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "13"
+      ],
+      "predicate": "present",
+      "expected": "Gray-sweater man's sweater: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-13",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "13"
+      ],
+      "text": "Gray sweater worn by the gray-sweater man."
+    },
+    {
+      "requirement_id": "S1-pre-14",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "14"
+      ],
+      "predicate": "present",
+      "expected": "Gray-sweater man's trousers: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-14",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "14"
+      ],
+      "text": "Dark trousers worn by the gray-sweater man."
+    },
+    {
+      "requirement_id": "S1-pre-15",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "15"
+      ],
+      "predicate": "present",
+      "expected": "Gray-vest man's head covering: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-15",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "15"
+      ],
+      "text": "Black head covering worn by the gray-vest man."
+    },
+    {
+      "requirement_id": "S1-pre-16",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "16"
+      ],
+      "predicate": "present",
+      "expected": "Gray-vest man's vest: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-16",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "16"
+      ],
+      "text": "Open light-gray sleeveless hooded vest worn by the gray-vest man."
+    },
+    {
+      "requirement_id": "S1-pre-18",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "18"
+      ],
+      "predicate": "present",
+      "expected": "Gray-vest man's trousers: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-18",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "18"
+      ],
+      "text": "Red trousers worn by the gray-vest man."
+    },
+    {
+      "requirement_id": "S1-pre-19",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "19"
+      ],
+      "predicate": "present",
+      "expected": "Black-hooded man's hood: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-19",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "19"
+      ],
+      "text": "Black hood worn by the black-hooded man."
+    },
+    {
+      "requirement_id": "S1-pre-20",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "20"
+      ],
+      "predicate": "present",
+      "expected": "Black-hooded man's outfit: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-20",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "20"
+      ],
+      "text": "Sleeveless black outfit with red shoulder accents worn by the black-hooded man."
+    },
+    {
+      "requirement_id": "S1-pre-21",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "21"
+      ],
+      "predicate": "present",
+      "expected": "Black-hooded man's wristbands: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-21",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "21"
+      ],
+      "text": "Dark wristbands worn by the black-hooded man."
+    },
+    {
+      "requirement_id": "S1-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "predicate": "stand_along_aisle",
+      "expected": "The three specified men stand along the washroom aisle.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0",
+        "5"
+      ],
+      "predicate": "at_left_sinks",
+      "expected": "The gray-sweater man is at the left sinks.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "2",
+        "4"
+      ],
+      "predicate": "farther_down_aisle",
+      "expected": "The black-hooded man is farther down the aisle.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S1-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "0",
+        "1"
+      ],
+      "predicate": "turn_toward",
+      "expected": "The gray-sweater man turns toward the gray-vest man.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot1",
+      "entities": [],
+      "text": "Wide composition"
+    },
+    {
+      "requirement_id": "S2-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Gray-vest man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-1",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "text": "A lean dark-skinned man."
+    },
+    {
+      "requirement_id": "S2-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": null,
+      "expected": "He maintains an intent expression.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S2-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "arms_low",
+      "expected": "His arms hang low.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "look_left",
+      "expected": "He maintains his look toward frame-left.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "shift_weight",
+      "expected": "He shifts his weight slightly.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "move_mouth",
+      "expected": "He moves his mouth.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Institutional washroom: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-4",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "4"
+      ],
+      "text": "The same dim, hazy institutional washroom across all four shots, with beige tiles."
+    },
+    {
+      "requirement_id": "S2-pre-8",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "8"
+      ],
+      "predicate": "present",
+      "expected": "Exposed conduit: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-8",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "8"
+      ],
+      "text": "Exposed conduit."
+    },
+    {
+      "requirement_id": "S2-pre-9",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "9"
+      ],
+      "predicate": "present",
+      "expected": "Washroom door: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-9",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "9"
+      ],
+      "text": "The washroom door."
+    },
+    {
+      "requirement_id": "S2-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "9"
+      ],
+      "predicate": "left_position",
+      "expected": "The door is at frame-left.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "9"
+      ],
+      "predicate": "swing_toward_closed",
+      "expected": "The door slowly swings toward closed, without requiring full closure.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-pre-10",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "10"
+      ],
+      "predicate": "present",
+      "expected": "White urinal: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-10",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "10"
+      ],
+      "text": "A white urinal."
+    },
+    {
+      "requirement_id": "S2-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "10"
+      ],
+      "predicate": "edge_at_right",
+      "expected": "The urinal's edge is visible at frame-right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-pre-15",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "15"
+      ],
+      "predicate": "present",
+      "expected": "Gray-vest man's head covering: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-15",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "15"
+      ],
+      "text": "Black head covering worn by the gray-vest man."
+    },
+    {
+      "requirement_id": "S2-pre-16",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "16"
+      ],
+      "predicate": "present",
+      "expected": "Gray-vest man's vest: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-16",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "16"
+      ],
+      "text": "Open light-gray sleeveless hooded vest worn by the gray-vest man."
+    },
+    {
+      "requirement_id": "S2-pre-17",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "17"
+      ],
+      "predicate": "present",
+      "expected": "Gray-vest man's tank top: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-17",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "17"
+      ],
+      "text": "White tank top worn by the gray-vest man beneath the vest."
+    },
+    {
+      "requirement_id": "S2-pre-18",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "18"
+      ],
+      "predicate": "present",
+      "expected": "Gray-vest man's trousers: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-18",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "18"
+      ],
+      "text": "Red trousers worn by the gray-vest man."
+    },
+    {
+      "requirement_id": "S2-pre-25",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "25"
+      ],
+      "predicate": "present",
+      "expected": "Washroom tiled walls: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-25",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "25"
+      ],
+      "text": "Tiled wall of the washroom."
+    },
+    {
+      "requirement_id": "S2-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1",
+        "4"
+      ],
+      "predicate": "stand_near_entrance_corner",
+      "expected": "The gray-vest man stands near the washroom's entrance corner.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "17",
+        "16"
+      ],
+      "predicate": "tank_top_beneath_vest",
+      "expected": "His tank top is visible beneath his vest.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1",
+        "15"
+      ],
+      "predicate": "covering_behind_neck",
+      "expected": "His head covering trails behind his neck.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "8",
+        "25"
+      ],
+      "predicate": "runs_down_wall",
+      "expected": "The conduit runs down the wall.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-cut",
+      "kind": "cut",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "entities": [],
+      "text": "Shot1->Shot2: cut"
+    },
+    {
+      "requirement_id": "S3-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Gray-sweater man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-0",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "text": "A light-skinned man with tousled dark hair."
+    },
+    {
+      "requirement_id": "S3-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "left_foreground",
+      "expected": "The gray-sweater man fills the left foreground.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "profile_view",
+      "expected": "The gray-sweater man is seen in profile.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S3-mot-5",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "duck",
+      "expected": "The gray-sweater man ducks.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Black-hooded man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-2",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "2"
+      ],
+      "text": "A muscular man."
+    },
+    {
+      "requirement_id": "S3-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "2"
+      ],
+      "predicate": "lower_clasped_hands",
+      "expected": "The black-hooded man lowers his clasped hands from his chest.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Institutional washroom: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-4",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "4"
+      ],
+      "text": "The same dim, hazy institutional washroom across all four shots, with beige tiles."
+    },
+    {
+      "requirement_id": "S3-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Washbasin rows: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-5",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "5"
+      ],
+      "text": "Parallel rows of white washbasins."
+    },
+    {
+      "requirement_id": "S3-pre-6",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "6"
+      ],
+      "predicate": "present",
+      "expected": "Washroom mirrors: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-6",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "6"
+      ],
+      "text": "Rectangular mirrors."
+    },
+    {
+      "requirement_id": "S3-pre-13",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "13"
+      ],
+      "predicate": "present",
+      "expected": "Gray-sweater man's sweater: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-13",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "13"
+      ],
+      "text": "Gray sweater worn by the gray-sweater man."
+    },
+    {
+      "requirement_id": "S3-pre-19",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "19"
+      ],
+      "predicate": "present",
+      "expected": "Black-hooded man's hood: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-19",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "19"
+      ],
+      "text": "Black hood worn by the black-hooded man."
+    },
+    {
+      "requirement_id": "S3-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "2",
+        "0"
+      ],
+      "predicate": "face_other_man",
+      "expected": "The black-hooded man faces the gray-sweater man.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "2",
+        "5"
+      ],
+      "predicate": "beside_right_sinks",
+      "expected": "The black-hooded man is beside the right-hand sinks.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "2",
+        "6"
+      ],
+      "predicate": "beside_mirrors",
+      "expected": "The black-hooded man is beside the mirrors.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "2"
+      ],
+      "predicate": "raised_arm_struggle",
+      "expected": "The men remain engaged in the raised-arm struggle at the shot's end.",
+      "quantifier": "end",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "4",
+        "0",
+        "2"
+      ],
+      "predicate": "tiled_washroom_behind_men",
+      "expected": "The tiled washroom is visible behind the two men at the shot's end.",
+      "quantifier": "end",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S3-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "2"
+      ],
+      "predicate": "turn_toward",
+      "expected": "The gray-sweater man turns toward the black-hooded man.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "2",
+        "0"
+      ],
+      "predicate": "close_distance",
+      "expected": "The black-hooded man closes the distance to the gray-sweater man.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "2",
+        "0"
+      ],
+      "predicate": "arm_across_toward_head",
+      "expected": "The black-hooded man's arm comes across toward the gray-sweater man's head; contact with the head is not required.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-6",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "2"
+      ],
+      "predicate": "raise_both_forearms_against_arm",
+      "expected": "The gray-sweater man brings both forearms up against the black-hooded man's extended arm.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot3",
+      "entities": [],
+      "text": "Framing in which the two men's upper bodies fill the view"
+    },
+    {
+      "requirement_id": "S3-cut",
+      "kind": "cut",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "entities": [],
+      "text": "Shot2->Shot3: cut"
+    },
+    {
+      "requirement_id": "S4-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Bearded plaid-shirt man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-3",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "3"
+      ],
+      "text": "An older dark-skinned man with short hair and a graying beard."
+    },
+    {
+      "requirement_id": "S4-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "3"
+      ],
+      "predicate": "hands_at_waistband",
+      "expected": "Both hands are at his waistband during his movement.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "3"
+      ],
+      "predicate": "look_left_front",
+      "expected": "The bearded plaid-shirt man looks toward his own left and front.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "3"
+      ],
+      "predicate": "move_left",
+      "expected": "He moves a short distance toward his own left.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "3"
+      ],
+      "predicate": "move_slowly",
+      "expected": "The bearded man's small movement is slow.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Institutional washroom: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-4",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "4"
+      ],
+      "text": "The same dim, hazy institutional washroom across all four shots, with beige tiles."
+    },
+    {
+      "requirement_id": "S4-pre-11",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "11"
+      ],
+      "predicate": "present",
+      "expected": "Numbered plumbing fixtures: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-11",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "11"
+      ],
+      "text": "A group of numbered plumbing fixtures."
+    },
+    {
+      "requirement_id": "S4-pre-12",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "12"
+      ],
+      "predicate": "present",
+      "expected": "Right partition: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-12",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "12"
+      ],
+      "text": "A partition of the washroom."
+    },
+    {
+      "requirement_id": "S4-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "12"
+      ],
+      "predicate": "right_position",
+      "expected": "The partition is at the right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-pre-22",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "22"
+      ],
+      "predicate": "present",
+      "expected": "Bearded man's plaid shirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-22",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "22"
+      ],
+      "text": "Open dark red plaid shirt worn by the bearded plaid-shirt man, over a pale undershirt."
+    },
+    {
+      "requirement_id": "S4-pre-23",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "23"
+      ],
+      "predicate": "present",
+      "expected": "Bearded man's undershirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-23",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "23"
+      ],
+      "text": "Pale undershirt worn by the bearded plaid-shirt man beneath the plaid shirt."
+    },
+    {
+      "requirement_id": "S4-pre-24",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "24"
+      ],
+      "predicate": "present",
+      "expected": "Bearded man's trousers: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-24",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "24"
+      ],
+      "text": "Gray trousers worn by the bearded plaid-shirt man."
+    },
+    {
+      "requirement_id": "S4-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "3",
+        "11"
+      ],
+      "predicate": "beside_fixtures",
+      "expected": "The bearded man is beside the numbered plumbing fixtures.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "22",
+        "23"
+      ],
+      "predicate": "shirt_over_undershirt",
+      "expected": "His plaid shirt is worn over his undershirt.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "4",
+        "3"
+      ],
+      "predicate": "tiles_behind_man",
+      "expected": "The numbered tiles are behind the bearded man.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S4-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "3",
+        "12"
+      ],
+      "predicate": "come_into_view",
+      "expected": "The bearded man comes into view from the right partition.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-cam-move",
+      "kind": "camera_movement",
+      "shot_id": "Shot4",
+      "entities": [],
+      "text": "Gentle leftward following pan that keeps his upper body in view"
+    },
+    {
+      "requirement_id": "S4-cut",
+      "kind": "cut",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "entities": [],
+      "text": "Shot3->Shot4: cut"
+    }
+  ],
+  "prompt_registry_sha256": "7502282b9b9e4f723a438c3eeaf167eac4c007afac423599498d0cc954a3b1a4",
+  "narrative_sha256": "f82ba4e725fc2224c7b1b3b07d3b4a959c5e1e894d440516b8830676a7269f0d"
+}

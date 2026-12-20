@@ -1,0 +1,599 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "NqbWXgVLkvo_s00011_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Tied-haired woman",
+   "description": "Woman with tied, pulled-back dark hair and a medium brown face; a thin black tube runs from her cheek to her nose."
+  },
+  "1": {
+   "label": "character",
+   "name": "Curly-haired man",
+   "description": "Man with tousled dark curly hair and a light-skinned face; a thin black tube runs from his cheek to his nose, arcing across his cheek."
+  },
+  "2": {
+   "label": "location",
+   "name": "Desert dune landscape",
+   "description": "A vast, expansive golden desert dune landscape with golden sand, lit by warm sunlight."
+  },
+  "3": {
+   "label": "object",
+   "name": "Desert dunes",
+   "description": "A collection of golden dunes."
+  },
+  "4": {
+   "label": "object",
+   "name": "Dune hollows",
+   "description": "A collection of deeply shaded hollows between the dunes."
+  },
+  "5": {
+   "label": "object",
+   "name": "Foreground ridge",
+   "description": "A rippled ridge."
+  },
+  "6": {
+   "label": "object",
+   "name": "Tied-haired woman's protective suit",
+   "description": "Gray-brown protective suit with a high (raised) gray-brown collar worn by the Tied-haired woman."
+  },
+  "7": {
+   "label": "object",
+   "name": "Tied-haired woman's neck wrap",
+   "description": "Tan neck wrap worn by the Tied-haired woman."
+  },
+  "8": {
+   "label": "object",
+   "name": "Curly-haired man's protective suit",
+   "description": "Dark gray protective suit worn by the Curly-haired man."
+  },
+  "9": {
+   "label": "object",
+   "name": "Curly-haired man's neck wrap",
+   "description": "Weathered, rough gray-brown neck wrap (scarf) worn by the Curly-haired man."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "very wide view",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      3
+     ],
+     "expected": "The dune crests overlap in view.",
+     "predicate": "overlapping_crests",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      2,
+      0,
+      1
+     ],
+     "expected": "The desert landscape stretches behind the pair.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The pair are close together.",
+     "predicate": "close_together",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      0,
+      1,
+      5
+     ],
+     "expected": "The ridge supports both people.",
+     "predicate": "supported_by",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      5
+     ],
+     "expected": "The ridge is in the foreground.",
+     "predicate": "foreground",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "Both people are viewed from behind.",
+     "predicate": "rear_view",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      0,
+      1,
+      2
+     ],
+     "expected": "The pair appear small beneath the landscape.",
+     "predicate": "relative_framing",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-8",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The woman is on the left and the man on the right.",
+     "predicate": "left_right_order",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-9",
+     "entities": [
+      1
+     ],
+     "expected": "The man rests an arm near a raised knee.",
+     "predicate": "arm_knee_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-10",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "Both people remain seated.",
+     "predicate": "remain_seated",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The pair make only slight head shifts.",
+     "predicate": "slight_head_shifts",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "intimate close composition; the man's face sharply visible, the woman's hair, wrap and collar softened, blurred golden sand behind",
+    "camera_movement": "hold the composition steady",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    7,
+    9
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The woman is beside the man.",
+     "predicate": "beside",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      0,
+      1,
+      3
+     ],
+     "expected": "The pair are on the dune.",
+     "predicate": "on_dune",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The man looks at the woman.",
+     "predicate": "gaze_toward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "The woman's hair, wrap and collar occupy the right foreground.",
+     "predicate": "right_foreground",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      2,
+      0,
+      1
+     ],
+     "expected": "Sand forms the background behind the pair.",
+     "predicate": "sand_background",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "The man's brow shifts slightly.",
+     "predicate": "brow_shift",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "The man's lips shift slightly.",
+     "predicate": "lip_shift",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "The man's gaze drops gently.",
+     "predicate": "lower_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "the woman's face details clear, the man's head and shoulder blurred, the sandy background kept soft",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    7
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "Warm sunlight rims her pulled-back dark hair.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "Golden glare catches around her hair during the turn.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The woman sits on the dune.",
+     "predicate": "seated_on",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The woman is beside the man.",
+     "predicate": "beside",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      1
+     ],
+     "expected": "The man's head and shoulder are at the left edge.",
+     "predicate": "left_edge",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      2,
+      0
+     ],
+     "expected": "Sand forms the background behind the woman.",
+     "predicate": "sandy_background",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The woman looks outward toward the open dunes at screen right.",
+     "predicate": "outward_gaze",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The woman gives the man a small smile.",
+     "predicate": "smile_at",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The woman turns toward the open dunes at screen right.",
+     "predicate": "turn_toward",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The woman looks back to the man.",
+     "predicate": "return_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "the man's face clear, the woman's head and collar softly blurred, soft golden dune background",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    9
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "The man settles into a quiet, attentive facial expression.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      1
+     ],
+     "expected": "The man is seated.",
+     "predicate": "seated",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The man is beside the woman.",
+     "predicate": "beside",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The man's face is beyond the woman's foreground head and collar.",
+     "predicate": "depth_order",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "The woman's head and collar occupy the right foreground.",
+     "predicate": "right_foreground",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The man looks toward the woman.",
+     "predicate": "gaze_toward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      1
+     ],
+     "expected": "The man pauses in a downward-looking pose.",
+     "predicate": "downward_pause",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      3,
+      1
+     ],
+     "expected": "The dunes form the background behind the man.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "The man forms a restrained closed-mouth smile.",
+     "predicate": "form_smile",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "The man lowers his face.",
+     "predicate": "lower_face",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "The man lowers his eyes.",
+     "predicate": "lower_eyes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The man lifts his gaze back to the woman.",
+     "predicate": "lift_gaze_back",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

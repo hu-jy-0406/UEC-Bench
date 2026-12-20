@@ -1,0 +1,700 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "dRz8OjNEtaI_s00000_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Dark-haired man",
+   "description": "An adult man with light skin, disheveled neck-length black hair and an angular face."
+  },
+  "1": {
+   "label": "character",
+   "name": "Fair-haired woman",
+   "description": "An adult woman with light skin and loosely pinned reddish-blond hair."
+  },
+  "2": {
+   "label": "location",
+   "name": "Curtained interior",
+   "description": "A warmly lit, fabric-draped curtained room: dim, amber-lit and shadowy."
+  },
+  "3": {
+   "label": "object",
+   "name": "Burgundy curtains",
+   "description": "Burgundy curtains."
+  },
+  "4": {
+   "label": "object",
+   "name": "Red fabric swags",
+   "description": "A group of red fabric swags."
+  },
+  "5": {
+   "label": "object",
+   "name": "Cream textured drapes",
+   "description": "Cream drapes with a visible texture."
+  },
+  "6": {
+   "label": "object",
+   "name": "Pale bedding",
+   "description": "Pale bedding."
+  },
+  "7": {
+   "label": "object",
+   "name": "Orange and cream fabric",
+   "description": "Orange and cream fabric that glows."
+  },
+  "8": {
+   "label": "object",
+   "name": "Dark patterned drapes",
+   "description": "Dark, translucent, patterned drapes."
+  },
+  "9": {
+   "label": "object",
+   "name": "Cream lace",
+   "description": "Cream lace fabric."
+  },
+  "10": {
+   "label": "object",
+   "name": "Pale pillows",
+   "description": "A group of pale pillows."
+  },
+  "11": {
+   "label": "object",
+   "name": "Red cloth",
+   "description": "Red cloth."
+  },
+  "12": {
+   "label": "object",
+   "name": "Dark-haired man's clothing",
+   "description": "Loose black clothing worn by the dark-haired man."
+  },
+  "13": {
+   "label": "object",
+   "name": "Fair-haired woman's gown",
+   "description": "Loose, muted patterned gown gathered below one exposed shoulder (shoulder-baring), worn by the fair-haired woman."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    12
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      2,
+      3,
+      4,
+      5
+     ],
+     "expected": "The room is layered with the curtains, swags, and drapes.",
+     "predicate": "fabric_layering",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      4
+     ],
+     "expected": "The swags hang overhead.",
+     "predicate": "overhead",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "The man's gaze is lowered.",
+     "predicate": "gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "The man's visible profile faces screen-right.",
+     "predicate": "profile_direction",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      0,
+      3,
+      4,
+      5
+     ],
+     "expected": "The man's upper body and profile are prominent against the fabric backdrop.",
+     "predicate": "prominent_upper_body",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The man emerges between the curtains.",
+     "predicate": "emerge",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The man moves a short distance toward his own right.",
+     "predicate": "move_right",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The man bends slightly forward.",
+     "predicate": "bend",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "The man brings a hand to his mouth and chin.",
+     "predicate": "hand_to_face",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    6,
+    7,
+    8,
+    12,
+    13
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "The woman's lips are parted.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      1
+     ],
+     "expected": "The woman is seated.",
+     "predicate": "seated_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      1
+     ],
+     "expected": "The woman holds an upright posture.",
+     "predicate": "upright",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      1,
+      6
+     ],
+     "expected": "The woman is beside the bedding.",
+     "predicate": "beside",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      7,
+      1
+     ],
+     "expected": "The fabric is at the woman's left.",
+     "predicate": "left_of",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      8,
+      1
+     ],
+     "expected": "The drapes hang behind the woman.",
+     "predicate": "hanging_behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      0
+     ],
+     "expected": "Only the figure's torso and arm are visible.",
+     "predicate": "body_crop",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-7",
+     "entities": [
+      0
+     ],
+     "expected": "The figure occupies the foreground.",
+     "predicate": "foreground",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-8",
+     "entities": [
+      0
+     ],
+     "expected": "The visible torso and arm are close to the camera.",
+     "predicate": "proximity",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "The woman looks up toward her own left.",
+     "predicate": "look_up_left",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The figure passes into view from screen-left.",
+     "predicate": "enter_left",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The passing figure increasingly blocks the woman from view.",
+     "predicate": "increasing_occlusion",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    4,
+    9,
+    10,
+    12,
+    13
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      9,
+      4
+     ],
+     "expected": "The cream lace and red fabric swags overlap.",
+     "predicate": "overlap",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0,
+      1,
+      9,
+      4
+     ],
+     "expected": "The pair are beneath the lace and fabric swags.",
+     "predicate": "beneath",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "The man occupies the left side.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "The man's hands are low near his knees.",
+     "predicate": "hand_position",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "The man's eyes are lowered.",
+     "predicate": "gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      1
+     ],
+     "expected": "The woman remains upright.",
+     "predicate": "upright",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      1
+     ],
+     "expected": "The woman is on the right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-8",
+     "entities": [
+      1,
+      10
+     ],
+     "expected": "The woman is beside the pillows.",
+     "predicate": "beside",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The man bends down.",
+     "predicate": "bend_down",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man sits down beside the woman.",
+     "predicate": "sit_beside",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The man makes a small settling movement into a forward hunch.",
+     "predicate": "settle_hunched",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The woman turns her face toward the man.",
+     "predicate": "turn_face",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Close view; the pair are depicted in a close composition",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    9,
+    11,
+    13
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      9
+     ],
+     "expected": "The lace glows.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "The man's face has a damp sheen.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-app-3",
+     "entities": [
+      1,
+      13
+     ],
+     "expected": "The woman's contacting hand is covered by her sleeve.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The man is on screen-left.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The woman is beside the man's right shoulder.",
+     "predicate": "beside_shoulder",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      0,
+      1,
+      9,
+      11
+     ],
+     "expected": "Cream lace and red cloth are behind the pair.",
+     "predicate": "fabric_backdrop",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      2,
+      0,
+      1
+     ],
+     "expected": "Deep shadow backs the pair.",
+     "predicate": "shadow_backdrop",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "The man's gaze is initially lowered.",
+     "predicate": "gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "start"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "Both faces are kept visible.",
+     "predicate": "visible_faces",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The pair's physical contact is kept visible.",
+     "predicate": "visible_contact",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The woman leans toward the man.",
+     "predicate": "lean_toward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man turns to meet the woman.",
+     "predicate": "turn_to_meet",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man and woman kiss.",
+     "predicate": "kiss",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The woman rests her hand against the man's cheek.",
+     "predicate": "rest_hand_on_cheek",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-5",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man cradles the back of the woman's head.",
+     "predicate": "cradle_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-6",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The pair's physical contact is gentle.",
+     "predicate": "contact_manner",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

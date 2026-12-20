@@ -1,0 +1,1158 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "hERyYjy3O3U_s00003_n8_clean_v3_alt8",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Plaid-shirt man",
+   "description": "Slim adult man with straight dark hair."
+  },
+  "1": {
+   "label": "character",
+   "name": "Mustached man",
+   "description": "Man with a mustache and swept-up light-brown hair."
+  },
+  "2": {
+   "label": "character",
+   "name": "Bearded man",
+   "description": "Bearded man with swept-back dark hair."
+  },
+  "3": {
+   "label": "location",
+   "name": "Diner booth",
+   "description": "Window-side diner booth lit by daylight."
+  },
+  "4": {
+   "label": "object",
+   "name": "Diner table",
+   "description": "Pale table."
+  },
+  "5": {
+   "label": "object",
+   "name": "Window blinds",
+   "description": "White horizontal blinds."
+  },
+  "6": {
+   "label": "object",
+   "name": "Teal window framing",
+   "description": "Teal window frames, including window posts and trim."
+  },
+  "7": {
+   "label": "object",
+   "name": "Three glasses",
+   "description": "Collection of three clear glasses."
+  },
+  "8": {
+   "label": "object",
+   "name": "Booth seat back",
+   "description": "Dark booth seat back."
+  },
+  "9": {
+   "label": "object",
+   "name": "Plaid-shirt man's plaid shirt",
+   "description": "Open red plaid shirt worn by the Plaid-shirt man over his T-shirt."
+  },
+  "10": {
+   "label": "object",
+   "name": "Plaid-shirt man's T-shirt",
+   "description": "Black T-shirt with pale block lettering worn by the Plaid-shirt man."
+  },
+  "11": {
+   "label": "object",
+   "name": "Mustached man's sweater",
+   "description": "Dark crew-neck sweater worn by the Mustached man."
+  },
+  "12": {
+   "label": "object",
+   "name": "Bearded man's jacket",
+   "description": "Rust-red jacket with pale piping worn by the Bearded man."
+  },
+  "13": {
+   "label": "object",
+   "name": "Bearded man's polo",
+   "description": "Cream-and-navy striped polo worn by the Bearded man."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "Group composition",
+    "camera_movement": "The group composition is held without a cut (static camera).",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    12,
+    13
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "The Mustached man smiles.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-app-2",
+     "entities": [
+      2
+     ],
+     "expected": "The Bearded man smiles.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "He sits in the booth.",
+     "predicate": "seated",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "His back is mostly toward the camera.",
+     "predicate": "orientation",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      1,
+      2,
+      0,
+      4
+     ],
+     "expected": "The Mustached and Bearded men sit across the table from the Plaid-shirt man.",
+     "predicate": "seating_arrangement",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      5,
+      6,
+      3
+     ],
+     "expected": "Blinds and window frames line the booth.",
+     "predicate": "line_booth",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      7,
+      4
+     ],
+     "expected": "The glasses rest on the table.",
+     "predicate": "supported_by",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      1
+     ],
+     "expected": "He keeps a hand near his chin during the glances.",
+     "predicate": "hand_position",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0,
+      1,
+      2
+     ],
+     "expected": "The Plaid-shirt man raises an arm toward the two facing men.",
+     "predicate": "raise_arm",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He lowers the raised arm.",
+     "predicate": "lower_arm",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      1,
+      2
+     ],
+     "expected": "The Mustached man glances toward the Bearded man.",
+     "predicate": "glance",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-4",
+     "entities": [
+      1,
+      4
+     ],
+     "expected": "The Mustached man looks back across the table.",
+     "predicate": "redirect_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "Medium framing; the Plaid-shirt man is seen over the Bearded man's shoulder",
+    "camera_movement": "Steady framing",
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    9,
+    10,
+    12
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      5
+     ],
+     "expected": "The blinds are bright.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      0,
+      2,
+      3
+     ],
+     "expected": "The Plaid-shirt man is seated opposite the Bearded man in the booth.",
+     "predicate": "seated_opposite",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      5,
+      6,
+      0
+     ],
+     "expected": "The blinds and window posts are behind the Plaid-shirt man.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "His attention stays directed across the table.",
+     "predicate": "attention_direction",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "He moves his mouth.",
+     "predicate": "mouth_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He lifts his left hand near his face.",
+     "predicate": "lift_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "He lowers his left hand.",
+     "predicate": "lower_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-4",
+     "entities": [
+      0,
+      8
+     ],
+     "expected": "He settles his right arm along the booth back toward screen left.",
+     "predicate": "settle_arm",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "Close paired composition with both men together",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    12,
+    13
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      2,
+      4
+     ],
+     "expected": "He has a faint smile while looking across the table.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-app-2",
+     "entities": [
+      3
+     ],
+     "expected": "The daylight through the white blinds is soft.",
+     "quantifier": "throughout"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      1,
+      2,
+      3
+     ],
+     "expected": "Both men sit side by side in the window-side booth.",
+     "predicate": "paired_seating",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      1,
+      2
+     ],
+     "expected": "The Mustached man is on the left and the Bearded man on the right.",
+     "predicate": "screen_order",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      2,
+      4
+     ],
+     "expected": "The Bearded man looks across the table.",
+     "predicate": "gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "He takes his hand from beneath his chin.",
+     "predicate": "remove_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "He makes a two-handed conversational gesture in front of his chest.",
+     "predicate": "two_handed_gesture",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "He brings one hand back toward his chin.",
+     "predicate": "return_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      2,
+      1
+     ],
+     "expected": "The Bearded man glances at the Mustached man.",
+     "predicate": "glance",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    8,
+    9,
+    12
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      5
+     ],
+     "expected": "The blinds are bright.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      0,
+      8
+     ],
+     "expected": "His right arm rests along the seat back.",
+     "predicate": "arm_support",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      2,
+      12
+     ],
+     "expected": "His head and jacket remain in the right foreground.",
+     "predicate": "foreground_position",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      5,
+      0
+     ],
+     "expected": "The blinds are behind the Plaid-shirt man.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "He continues facing across the table.",
+     "predicate": "facing",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "He moves his mouth.",
+     "predicate": "mouth_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He lifts his left hand.",
+     "predicate": "lift_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "He touches just beneath his left eye with a fingertip of his left hand.",
+     "predicate": "touch_beneath_eye",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "He lowers his left hand.",
+     "predicate": "lower_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "He resumes a relaxed seated pose.",
+     "predicate": "resume_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot5",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    11
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S5-spa-1",
+     "entities": [
+      1,
+      4
+     ],
+     "expected": "The Mustached man faces across the table.",
+     "predicate": "facing",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-2",
+     "entities": [
+      1,
+      2
+     ],
+     "expected": "The men are beside one another.",
+     "predicate": "adjacent",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-3",
+     "entities": [
+      2,
+      4
+     ],
+     "expected": "He looks across the table while leaning forward.",
+     "predicate": "gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-4",
+     "entities": [
+      1,
+      2
+     ],
+     "expected": "Both remain seated, the Mustached man on the left and the Bearded man on the right.",
+     "predicate": "seated_screen_order",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S5-spa-5",
+     "entities": [
+      5,
+      6,
+      1,
+      2
+     ],
+     "expected": "Blinds and window framing are behind the two men.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S5-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "He raises an index finger.",
+     "predicate": "raise_finger",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "He opens the hand.",
+     "predicate": "open_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-3",
+     "entities": [
+      1,
+      11
+     ],
+     "expected": "He uses both hands for a compact gesture in front of his sweater.",
+     "predicate": "two_handed_gesture",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "He lowers both hands.",
+     "predicate": "lower_hands",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-5",
+     "entities": [
+      2
+     ],
+     "expected": "He drops his gaze.",
+     "predicate": "drop_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-6",
+     "entities": [
+      2
+     ],
+     "expected": "He leans forward.",
+     "predicate": "lean_forward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot6",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "Medium composition",
+    "camera_movement": "Composition held steady",
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    8,
+    9,
+    10,
+    12
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S6-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "His expression is composed.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "His mouth is mostly closed.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S6-spa-1",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "The Plaid-shirt man is viewed across the diner table.",
+     "predicate": "across_table",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-2",
+     "entities": [
+      0,
+      8
+     ],
+     "expected": "His right arm remains stretched along the booth back.",
+     "predicate": "arm_position",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S6-spa-3",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "He looks toward the Bearded man.",
+     "predicate": "gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-4",
+     "entities": [
+      2,
+      12
+     ],
+     "expected": "His hair and jacket frame the right foreground.",
+     "predicate": "foreground_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-5",
+     "entities": [
+      5
+     ],
+     "expected": "The blinds fill the background.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S6-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "He exhibits slight facial changes.",
+     "predicate": "facial_changes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot7",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "Medium two-shot",
+    "camera_movement": "Steady",
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    12
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S7-app-1",
+     "entities": [
+      5
+     ],
+     "expected": "The blinds are white.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S7-spa-1",
+     "entities": [
+      1,
+      2
+     ],
+     "expected": "The Mustached man sits screen-left of the Bearded man.",
+     "predicate": "screen_order",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S7-spa-2",
+     "entities": [
+      5,
+      6,
+      1,
+      2
+     ],
+     "expected": "The men are set against the blinds and window trim.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S7-spa-3",
+     "entities": [
+      2,
+      1
+     ],
+     "expected": "The Bearded man watches the Mustached man.",
+     "predicate": "watch",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S7-spa-4",
+     "entities": [
+      2,
+      4
+     ],
+     "expected": "The Bearded man looks across the table.",
+     "predicate": "gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S7-spa-5",
+     "entities": [
+      2,
+      1
+     ],
+     "expected": "The Bearded man remains seated beside the Mustached man.",
+     "predicate": "remain_seated_beside",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S7-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "He brings both hands toward his lower face.",
+     "predicate": "bring_hands_to_face",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S7-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "He indicates the corners of his mustache with his fingertips.",
+     "predicate": "indicate_mustache",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S7-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "He opens his hands beside his cheeks.",
+     "predicate": "open_hands",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S7-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "A smile emerges on his face.",
+     "predicate": "develop_smile",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S7-mot-5",
+     "entities": [
+      1
+     ],
+     "expected": "His gestures are compact.",
+     "predicate": "gesture_extent",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot8",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    8,
+    9,
+    10
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S8-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "He retains the small smile at the shot's end.",
+     "quantifier": "end"
+    },
+    {
+     "id": "S8-app-2",
+     "entities": [
+      0,
+      9
+     ],
+     "expected": "His clearly visible outer shirt is red.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S8-app-3",
+     "entities": [
+      0,
+      10
+     ],
+     "expected": "His clearly visible T-shirt is black.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S8-app-4",
+     "entities": [
+      5
+     ],
+     "expected": "The blinds are white.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S8-app-5",
+     "entities": [
+      0,
+      9
+     ],
+     "expected": "His outer shirt has a clearly visible plaid pattern.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S8-app-6",
+     "entities": [
+      0,
+      10
+     ],
+     "expected": "His T-shirt bears clearly visible lettering.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S8-spa-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "He maintains a relaxed posture in the booth.",
+     "predicate": "relaxed_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S8-spa-2",
+     "entities": [
+      0,
+      8
+     ],
+     "expected": "His right arm is along the seat back.",
+     "predicate": "arm_position",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S8-spa-3",
+     "entities": [
+      0,
+      2,
+      4
+     ],
+     "expected": "His gaze is directed across the table toward the Bearded man.",
+     "predicate": "gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S8-spa-4",
+     "entities": [
+      2
+     ],
+     "expected": "The Bearded man's silhouette is in the foreground.",
+     "predicate": "foreground_position",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S8-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "His mouth moves slightly.",
+     "predicate": "mouth_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S8-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "His expression eases into a small smile.",
+     "predicate": "develop_smile",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": [
+  {
+   "id": "X-1",
+   "shot_ids": [
+    "Shot5",
+    "Shot6"
+   ],
+   "dimension": "spatial",
+   "entities": [
+    0,
+    2
+   ],
+   "expected": "Shot6 is a reverse view of Shot5.",
+   "predicate": "reverse_view_of",
+   "coordinate_frame": "camera",
+   "quantifier": "cross_shot"
+  }
+ ]
+}

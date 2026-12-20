@@ -1,0 +1,707 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "_4BY2J7E5vg_s00042_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Young man",
+   "description": "Young man with light skin, thick tousled dark wavy hair and faint stubble."
+  },
+  "1": {
+   "label": "character",
+   "name": "Older man",
+   "description": "Older man with light skin, swept-back gray hair and forehead lines."
+  },
+  "2": {
+   "label": "location",
+   "name": "Garden dining setting",
+   "description": "Leafy garden dining setting in soft natural daylight."
+  },
+  "3": {
+   "label": "object",
+   "name": "Garden table",
+   "description": "Garden table in the garden dining setting."
+  },
+  "4": {
+   "label": "object",
+   "name": "Garden foliage",
+   "description": "Dense green garden foliage and greenery."
+  },
+  "5": {
+   "label": "object",
+   "name": "Clear serving bowl",
+   "description": "Clear serving bowl."
+  },
+  "6": {
+   "label": "object",
+   "name": "Serving bowl utensil",
+   "description": "Metal utensil belonging to the clear serving bowl."
+  },
+  "7": {
+   "label": "object",
+   "name": "Stemmed glass",
+   "description": "Stemmed glass."
+  },
+  "8": {
+   "label": "object",
+   "name": "Water pitcher",
+   "description": "Water pitcher."
+  },
+  "9": {
+   "label": "object",
+   "name": "Pink and white flowers",
+   "description": "Collection of pink and white flowers."
+  },
+  "10": {
+   "label": "object",
+   "name": "Wooden steps",
+   "description": "Wooden steps."
+  },
+  "11": {
+   "label": "object",
+   "name": "Wooden railing",
+   "description": "Wooden railing."
+  },
+  "12": {
+   "label": "object",
+   "name": "Young man's hoodie",
+   "description": "Pale blue-gray hoodie worn by the man."
+  },
+  "13": {
+   "label": "object",
+   "name": "Young man's shirt",
+   "description": "Beige shirt worn by the man."
+  },
+  "14": {
+   "label": "object",
+   "name": "Older man's sweater",
+   "description": "Rust-colored V-neck sweater worn by the man."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "close-up, with the background foliage deeply blurred",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    4,
+    12,
+    13
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "He keeps his lips closed.",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S1-app-2",
+     "entities": [
+      2
+     ],
+     "expected": "The natural light is cool.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "His head and shoulders fill the right side of the image.",
+     "predicate": "framing",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "Garden foliage is behind the Young man.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "He keeps his head slightly bowed.",
+     "predicate": "head_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "He keeps his eyes lowered.",
+     "predicate": "gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "His facial movement is only subtle and natural.",
+     "predicate": "facial_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Medium view with the Older man in focus; the Young man's hair and hoodie at the right edge are blurred",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    14
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      1,
+      0,
+      3
+     ],
+     "expected": "The men are across the garden table from each other.",
+     "predicate": "across_table",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "Older man faces Young man.",
+     "predicate": "facing",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "Older man looks toward Young man.",
+     "predicate": "gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      0,
+      12
+     ],
+     "expected": "Young man's visible hair and hoodie are at the right edge.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      5
+     ],
+     "expected": "Serving bowl sits in the lower-left foreground.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      6
+     ],
+     "expected": "Utensil sits in the lower-left foreground.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-7",
+     "entities": [
+      10,
+      1
+     ],
+     "expected": "Steps are behind Older man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-8",
+     "entities": [
+      10
+     ],
+     "expected": "Steps are on the left.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-9",
+     "entities": [
+      11,
+      1
+     ],
+     "expected": "Railing is behind Older man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-10",
+     "entities": [
+      11
+     ],
+     "expected": "Railing is on the left.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "He moves his mouth subtly.",
+     "predicate": "mouth_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "He raises his eyebrows.",
+     "predicate": "eyebrow_raise",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "He inclines forward a little.",
+     "predicate": "incline",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "He settles into a more upright posture.",
+     "predicate": "straighten",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "close-up composition, with the background softly blurred",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    4,
+    12,
+    13
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "His lips are initially closed.",
+     "quantifier": "start"
+    },
+    {
+     "id": "S3-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "His expression is subdued.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      4,
+      0
+     ],
+     "expected": "Green foliage forms the background behind Young man.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "His eyes are initially directed down.",
+     "predicate": "gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "start"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "He holds a sideways, raised gaze toward screen left at the end.",
+     "predicate": "final_gaze",
+     "coordinate_frame": "screen",
+     "quantifier": "end"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "The earlier composition is retained: his head and shoulders fill the right side of the image.",
+     "predicate": "framing",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "His eyes shift toward screen left.",
+     "predicate": "gaze_shift_left",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "His eyes lift upward toward screen left.",
+     "predicate": "gaze_lift",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "His head stays nearly still.",
+     "predicate": "head_stillness",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "medium view, following the global alternation of close and medium views; the Young man's profile and hoodie along the right foreground are softly blurred",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    14
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      1
+     ],
+     "expected": "Older man is seated.",
+     "predicate": "pose",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      1,
+      3
+     ],
+     "expected": "Older man is at the garden table.",
+     "predicate": "at_table",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "Young man is seen in profile.",
+     "predicate": "profile_view",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      0,
+      12
+     ],
+     "expected": "Young man's profile and hoodie occupy the right foreground.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      1
+     ],
+     "expected": "Older man starts looking down.",
+     "predicate": "initial_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "start"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      1
+     ],
+     "expected": "He holds the look toward screen left.",
+     "predicate": "held_look",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      1
+     ],
+     "expected": "His eyes remain directed screen left while he turns back toward the camera.",
+     "predicate": "retained_left_gaze",
+     "coordinate_frame": "screen",
+     "quantifier": "end"
+    },
+    {
+     "id": "S4-spa-8",
+     "entities": [
+      5
+     ],
+     "expected": "Serving bowl is at lower left.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-9",
+     "entities": [
+      6
+     ],
+     "expected": "Utensil is at lower left.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-10",
+     "entities": [
+      6,
+      5
+     ],
+     "expected": "Utensil projects from the serving bowl.",
+     "predicate": "projects",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-11",
+     "entities": [
+      7
+     ],
+     "expected": "Stemmed glass is near the middle.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-12",
+     "entities": [
+      8
+     ],
+     "expected": "Water pitcher is at right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-13",
+     "entities": [
+      9
+     ],
+     "expected": "Flowers are at right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-14",
+     "entities": [
+      11,
+      1
+     ],
+     "expected": "Railing is behind Older man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-15",
+     "entities": [
+      4,
+      1
+     ],
+     "expected": "Greenery is behind Older man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "He turns his head toward screen left.",
+     "predicate": "head_turn_left",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "Near the end, he turns slightly back toward the camera.",
+     "predicate": "head_turn_back",
+     "coordinate_frame": "camera",
+     "quantifier": "end"
+    }
+   ]
+  }
+ ],
+ "cross_shot": [
+  {
+   "id": "X-1",
+   "shot_ids": [
+    "Shot1",
+    "Shot3"
+   ],
+   "dimension": "spatial",
+   "entities": [
+    0
+   ],
+   "expected": "Shot3 has the same close-up composition as Shot1.",
+   "predicate": "same_composition_as",
+   "coordinate_frame": "camera",
+   "quantifier": "cross_shot"
+  },
+  {
+   "id": "X-2",
+   "shot_ids": [
+    "Shot1",
+    "Shot2"
+   ],
+   "dimension": "spatial",
+   "entities": [
+    1,
+    0
+   ],
+   "expected": "Shot2 is a reverse view of Shot1.",
+   "predicate": "reverse_view_of",
+   "coordinate_frame": "camera",
+   "quantifier": "cross_shot"
+  }
+ ]
+}

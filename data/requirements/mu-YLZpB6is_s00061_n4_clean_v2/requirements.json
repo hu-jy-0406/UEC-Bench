@@ -1,0 +1,2752 @@
+{
+  "schema_version": "episode_requirements_v1",
+  "episode_id": "mu-YLZpB6is_s00061_n4_clean_v2",
+  "source_contract": "data/contracts/mu-YLZpB6is_s00061_n4_clean_v2/contract_with_evidence.json",
+  "source_contract_sha256": "800559d378b8c3aa14023ef51823eaf3234d8501e5c0165a4334bb02676ab20c",
+  "model_contract_sha256": "aefd6d0748d8a0addc403f55488f9bafcd14f71f4fbf9619d956d59fafa9a3c2",
+  "compiler": {
+    "episode_requirements.py": "bef238091e4db0317027eecafdf221128da6d88ffca624b817fd15c95767b4b6",
+    "vl_vv_branch_common.py": "fd4b96f8ccf12c7754f05eea44b2429700fc767982cfbfbdba11b764c679cacf",
+    "vl_vv_requirement_answers.py": "9387a348a74913a362c60a139a9cd477c4e3991aae870d431a57421c7fa266c3",
+    "episode_contract.py": "2eb6036da28bd4c53d960d1ebb27853ee25a4709d30e5f6f886e3f91e37b8058",
+    "run_vl_vv_detection.py": "1a1fef5ea0f2e6179d7928d56549c7c0eade1c1d536178d7a49851d0f7aee26c"
+  },
+  "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4"
+  ],
+  "template": [
+    {
+      "row_id": "EN:0@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "0",
+      "name": "Saber-toothed cat",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-0",
+          "kind": "entity_description",
+          "text": "Stocky golden-brown saber-toothed cat with a dark bristled ridge of fur along its neck and back, pale layered cheek tufts, a broad brown nose, long ivory upper fangs and a broad torso."
+        },
+        {
+          "item_id": "S1-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Saber-toothed cat: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The visible eye is narrowed.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "profile_orientation",
+          "expected": "The cat is shown in right-facing side profile.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "concealment",
+          "expected": "The cat's feet are concealed.",
+          "quantifier": "throughout",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lower_head",
+          "expected": "The cat lowers its head.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "travel",
+          "expected": "The cat continues moving toward screen right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "2",
+      "name": "Turquoise ice passage",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-2",
+          "kind": "entity_description",
+          "text": "A glossy turquoise (blue) ice passage."
+        },
+        {
+          "item_id": "S1-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Turquoise ice passage: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "3",
+      "name": "Ice ridges",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-3",
+          "kind": "entity_description",
+          "text": "Glossy, reflective ice ridges."
+        },
+        {
+          "item_id": "S1-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Ice ridges: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        },
+        {
+          "item_id": "S1-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "depth",
+          "expected": "The ice ridge occupies the foreground.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "5",
+      "name": "Ice passage walls",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-5",
+          "kind": "entity_description",
+          "text": "Smooth, softly curved turquoise (blue) ice walls with smooth, sweeping cyan wall bands."
+        },
+        {
+          "item_id": "S1-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Ice passage walls: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot1",
+      "kind": "relations",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Cool cyan light washes over the cat's fur and the smooth curved ice walls.",
+          "quantifier": "throughout",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S1-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "occlusion",
+          "expected": "The lowered mouth is hidden by the foreground ice ridge.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0",
+            "3"
+          ]
+        },
+        {
+          "item_id": "S1-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "occlusion",
+          "expected": "The lowered fangs are hidden by the foreground ice ridge.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0",
+            "3"
+          ]
+        },
+        {
+          "item_id": "S1-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "body_pose",
+          "expected": "The cat's torso is stretched low in the channel.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "2"
+          ]
+        },
+        {
+          "item_id": "S1-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "visibility_above_ridge",
+          "expected": "The cat's eye remains visible above the ridge.",
+          "quantifier": "throughout",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0",
+            "3"
+          ]
+        },
+        {
+          "item_id": "S1-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "visibility_above_ridge",
+          "expected": "The cat's cheek tufts remain visible above the ridge.",
+          "quantifier": "throughout",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0",
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot1",
+      "kind": "camera",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-cam-view",
+          "kind": "camera",
+          "text": "Tight close framing."
+        }
+      ]
+    },
+    {
+      "row_id": "ST:Shot1",
+      "kind": "style",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-sty",
+          "kind": "style",
+          "text": "stylized 3D animated"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "0",
+      "name": "Saber-toothed cat",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-0",
+          "kind": "entity_description",
+          "text": "Stocky golden-brown saber-toothed cat with a dark bristled ridge of fur along its neck and back, pale layered cheek tufts, a broad brown nose, long ivory upper fangs and a broad torso."
+        },
+        {
+          "item_id": "S2-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Saber-toothed cat: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-mot-5",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "travel",
+          "expected": "The cat continues toward screen right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-mot-7",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "approach_frame_edge",
+          "expected": "The cat approaches the right edge of the image.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "1",
+      "name": "Woolly mammoth",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-1",
+          "kind": "entity_description",
+          "text": "Woolly mammoth with a shaggy dark-brown coat including a shaggy shoulder, a lighter face, a high swept forehead tuft, a long dark trunk, a heavy head and enormous curved ivory tusks curling outward and upward."
+        },
+        {
+          "item_id": "S2-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Woolly mammoth: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "view_angle",
+          "expected": "The mammoth is seen from a low three-quarter viewpoint.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "horizontal_position",
+          "expected": "The mammoth is on the left of the image.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "depth",
+          "expected": "The mammoth occupies the foreground.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "trunk_pose",
+          "expected": "The trunk is held across the mammoth's lower face.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "increasing_frame_occupancy",
+          "expected": "The mammoth fills more of the image.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "eye_shift",
+          "expected": "The mammoth's visible eye shifts down.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "eye_shift",
+          "expected": "The mammoth's visible eye shifts up.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "narrow_eyelid",
+          "expected": "The mammoth's eyelid narrows.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "dip_head",
+          "expected": "The mammoth dips its head slightly.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-mot-6",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "travel",
+          "expected": "The mammoth continues toward screen right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "2",
+      "name": "Turquoise ice passage",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-2",
+          "kind": "entity_description",
+          "text": "A glossy turquoise (blue) ice passage."
+        },
+        {
+          "item_id": "S2-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Turquoise ice passage: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "3",
+      "name": "Ice ridges",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-3",
+          "kind": "entity_description",
+          "text": "Glossy, reflective ice ridges."
+        },
+        {
+          "item_id": "S2-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Ice ridges: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        },
+        {
+          "item_id": "S2-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The ice ridges are glossy.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "3"
+          ]
+        },
+        {
+          "item_id": "S2-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "alignment",
+          "expected": "The ice ridges are parallel to one another.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "5",
+      "name": "Ice passage walls",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-5",
+          "kind": "entity_description",
+          "text": "Smooth, softly curved turquoise (blue) ice walls with smooth, sweeping cyan wall bands."
+        },
+        {
+          "item_id": "S2-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Ice passage walls: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        },
+        {
+          "item_id": "S2-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The walls are softly curved.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "5"
+          ]
+        },
+        {
+          "item_id": "S2-app-3",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The walls are turquoise.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot2",
+      "kind": "relations",
+      "shot_id": "Shot2",
+      "items": [
+        {
+          "item_id": "S2-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "body_pose",
+          "expected": "The cat is low in the channel.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "2"
+          ]
+        },
+        {
+          "item_id": "S2-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "relative_depth",
+          "expected": "The cat occupies the farther channel, beyond the mammoth.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0",
+            "1",
+            "2"
+          ]
+        },
+        {
+          "item_id": "S2-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "relative_horizontal_position",
+          "expected": "The cat is to the mammoth's screen right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot2",
+      "kind": "camera",
+      "shot_id": "Shot2",
+      "items": [
+        {
+          "item_id": "S2-cam-view",
+          "kind": "camera",
+          "text": "Low camera angle"
+        }
+      ]
+    },
+    {
+      "row_id": "ST:Shot2",
+      "kind": "style",
+      "shot_id": "Shot2",
+      "items": [
+        {
+          "item_id": "S2-sty",
+          "kind": "style",
+          "text": "animated"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot1->Shot2",
+      "kind": "transition",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S2-cut",
+          "kind": "transition",
+          "text": "Shot1->Shot2: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "0",
+      "name": "Saber-toothed cat",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-0",
+          "kind": "entity_description",
+          "text": "Stocky golden-brown saber-toothed cat with a dark bristled ridge of fur along its neck and back, pale layered cheek tufts, a broad brown nose, long ivory upper fangs and a broad torso."
+        },
+        {
+          "item_id": "S3-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Saber-toothed cat: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The visible eye is narrowed.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "view_angle",
+          "expected": "The cat is shown in side profile.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "body_pose",
+          "expected": "The cat's body is low.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "frame_edge_proximity",
+          "expected": "The cat's muzzle comes close to the right edge.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "torso_traversal",
+          "expected": "The cat brings its broad torso across the frame.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "2",
+      "name": "Turquoise ice passage",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-2",
+          "kind": "entity_description",
+          "text": "A glossy turquoise (blue) ice passage."
+        },
+        {
+          "item_id": "S3-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Turquoise ice passage: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "3",
+      "name": "Ice ridges",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-3",
+          "kind": "entity_description",
+          "text": "Glossy, reflective ice ridges."
+        },
+        {
+          "item_id": "S3-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Ice ridges: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        },
+        {
+          "item_id": "S3-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "depth",
+          "expected": "The ridge occupies the foreground.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "4",
+      "name": "Channel rim",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-4",
+          "kind": "entity_description",
+          "text": "Rim of the ice channel."
+        },
+        {
+          "item_id": "S3-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Channel rim: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "5",
+      "name": "Ice passage walls",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-5",
+          "kind": "entity_description",
+          "text": "Smooth, softly curved turquoise (blue) ice walls with smooth, sweeping cyan wall bands."
+        },
+        {
+          "item_id": "S3-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Ice passage walls: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        },
+        {
+          "item_id": "S3-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The wall bands are smooth.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "5"
+          ]
+        },
+        {
+          "item_id": "S3-app-3",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The wall bands are cyan.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot3",
+      "kind": "relations",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "cheek_tuft_backdrop",
+          "expected": "The cheek tufts stand out against the blue wall.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S3-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "occlusion",
+          "expected": "The fang disappears behind the ridge as the head sinks.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0",
+            "3"
+          ]
+        },
+        {
+          "item_id": "S3-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "visibility_above_ridge",
+          "expected": "The narrowed eye remains just above the ice while the head sinks.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0",
+            "3"
+          ]
+        },
+        {
+          "item_id": "S3-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "occlusion",
+          "expected": "The cat's feet are concealed behind the channel rim.",
+          "quantifier": "throughout",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0",
+            "4"
+          ]
+        },
+        {
+          "item_id": "S3-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "fang_backdrop",
+          "expected": "The fang stands out against the blue wall.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S3-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "travel",
+          "expected": "The cat continues screen-right through the ice channel.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0",
+            "2"
+          ]
+        },
+        {
+          "item_id": "S3-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lower_head",
+          "expected": "The cat's head gradually sinks behind the foreground ridge.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0",
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot3",
+      "kind": "camera",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-cam-view",
+          "kind": "camera",
+          "text": "Close framing."
+        }
+      ]
+    },
+    {
+      "row_id": "ST:Shot3",
+      "kind": "style",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-sty",
+          "kind": "style",
+          "text": "animated"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot2->Shot3",
+      "kind": "transition",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S3-cut",
+          "kind": "transition",
+          "text": "Shot2->Shot3: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "0",
+      "name": "Saber-toothed cat",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-0",
+          "kind": "entity_description",
+          "text": "Stocky golden-brown saber-toothed cat with a dark bristled ridge of fur along its neck and back, pale layered cheek tufts, a broad brown nose, long ivory upper fangs and a broad torso."
+        },
+        {
+          "item_id": "S4-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Saber-toothed cat: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "body_pose",
+          "expected": "The cat is crouched low whenever visible.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-mot-5",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "travel",
+          "expected": "The low-moving cat progresses rightward alongside the mammoth.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "1",
+      "name": "Woolly mammoth",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-1",
+          "kind": "entity_description",
+          "text": "Woolly mammoth with a shaggy dark-brown coat including a shaggy shoulder, a lighter face, a high swept forehead tuft, a long dark trunk, a heavy head and enormous curved ivory tusks curling outward and upward."
+        },
+        {
+          "item_id": "S4-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Woolly mammoth: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S4-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "shoulder_frame_occupancy",
+          "expected": "The mammoth's shoulder occupies progressively more of the image.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S4-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "face_frame_occupancy",
+          "expected": "The mammoth's face occupies progressively more of the image.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S4-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "frame_cropping",
+          "expected": "The tusks become cropped at the right image edge.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S4-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "widen_eye",
+          "expected": "The mammoth widens its visible eye.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "2",
+      "name": "Turquoise ice passage",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-2",
+          "kind": "entity_description",
+          "text": "A glossy turquoise (blue) ice passage."
+        },
+        {
+          "item_id": "S4-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Turquoise ice passage: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "3",
+      "name": "Ice ridges",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-3",
+          "kind": "entity_description",
+          "text": "Glossy, reflective ice ridges."
+        },
+        {
+          "item_id": "S4-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Ice ridges: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        },
+        {
+          "item_id": "S4-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "depth",
+          "expected": "The ice ridge occupies the foreground.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "5",
+      "name": "Ice passage walls",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-5",
+          "kind": "entity_description",
+          "text": "Smooth, softly curved turquoise (blue) ice walls with smooth, sweeping cyan wall bands."
+        },
+        {
+          "item_id": "S4-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Ice passage walls: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot4",
+      "kind": "relations",
+      "shot_id": "Shot4",
+      "items": [
+        {
+          "item_id": "S4-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "channel_depth",
+          "expected": "The mammoth occupies the nearer channel.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "1",
+            "2"
+          ]
+        },
+        {
+          "item_id": "S4-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "relative_channel_depth",
+          "expected": "The cat occupies the farther channel relative to the mammoth.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0",
+            "1",
+            "2"
+          ]
+        },
+        {
+          "item_id": "S4-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "initial_visible_backdrop",
+          "expected": "At the start, the cat is visible against the wall bands.",
+          "quantifier": "start",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S4-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "initial_visible_backdrop",
+          "expected": "At the start, the mammoth is visible against the wall bands.",
+          "quantifier": "start",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "1",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S4-spa-10",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "occlusion",
+          "expected": "The mammoth comes to obscure the cat behind it.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S4-spa-11",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beside",
+          "expected": "The cat is beside the mammoth while visible.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S4-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lower_head",
+          "expected": "The mammoth lowers its head toward the foreground ice ridge.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1",
+            "3"
+          ]
+        },
+        {
+          "item_id": "S4-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lower_tusks",
+          "expected": "The mammoth lowers its tusks toward the foreground ice ridge.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1",
+            "3"
+          ]
+        },
+        {
+          "item_id": "S4-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "travel",
+          "expected": "The mammoth continues through the channel toward screen right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1",
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "ST:Shot4",
+      "kind": "style",
+      "shot_id": "Shot4",
+      "items": [
+        {
+          "item_id": "S4-sty",
+          "kind": "style",
+          "text": "animated"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot3->Shot4",
+      "kind": "transition",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S4-cut",
+          "kind": "transition",
+          "text": "Shot3->Shot4: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "XS:X-1",
+      "kind": "cross_shot",
+      "shot_id": "Shot4",
+      "shot_ids": [
+        "Shot1",
+        "Shot2",
+        "Shot3",
+        "Shot4"
+      ],
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "X-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "wider_view_than",
+          "expected": "The mammoth views in Shot2 and Shot4 are wider than the close cat profiles in Shot1 and Shot3.",
+          "quantifier": "cross_shot",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement_id": "S1-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Saber-toothed cat: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-0",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "text": "Stocky golden-brown saber-toothed cat with a dark bristled ridge of fur along its neck and back, pale layered cheek tufts, a broad brown nose, long ivory upper fangs and a broad torso."
+    },
+    {
+      "requirement_id": "S1-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": null,
+      "expected": "The visible eye is narrowed.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S1-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "profile_orientation",
+      "expected": "The cat is shown in right-facing side profile.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "concealment",
+      "expected": "The cat's feet are concealed.",
+      "quantifier": "throughout",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S1-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "lower_head",
+      "expected": "The cat lowers its head.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "travel",
+      "expected": "The cat continues moving toward screen right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Turquoise ice passage: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-2",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "2"
+      ],
+      "text": "A glossy turquoise (blue) ice passage."
+    },
+    {
+      "requirement_id": "S1-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Ice ridges: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-3",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "3"
+      ],
+      "text": "Glossy, reflective ice ridges."
+    },
+    {
+      "requirement_id": "S1-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "3"
+      ],
+      "predicate": "depth",
+      "expected": "The ice ridge occupies the foreground.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S1-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Ice passage walls: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-5",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "text": "Smooth, softly curved turquoise (blue) ice walls with smooth, sweeping cyan wall bands."
+    },
+    {
+      "requirement_id": "S1-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot1",
+      "entities": [
+        "0",
+        "5"
+      ],
+      "predicate": null,
+      "expected": "Cool cyan light washes over the cat's fur and the smooth curved ice walls.",
+      "quantifier": "throughout",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S1-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0",
+        "3"
+      ],
+      "predicate": "occlusion",
+      "expected": "The lowered mouth is hidden by the foreground ice ridge.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S1-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0",
+        "3"
+      ],
+      "predicate": "occlusion",
+      "expected": "The lowered fangs are hidden by the foreground ice ridge.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S1-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0",
+        "2"
+      ],
+      "predicate": "body_pose",
+      "expected": "The cat's torso is stretched low in the channel.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0",
+        "3"
+      ],
+      "predicate": "visibility_above_ridge",
+      "expected": "The cat's eye remains visible above the ridge.",
+      "quantifier": "throughout",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0",
+        "3"
+      ],
+      "predicate": "visibility_above_ridge",
+      "expected": "The cat's cheek tufts remain visible above the ridge.",
+      "quantifier": "throughout",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot1",
+      "entities": [],
+      "text": "Tight close framing."
+    },
+    {
+      "requirement_id": "S1-sty",
+      "kind": "style",
+      "shot_id": "Shot1",
+      "entities": [],
+      "text": "stylized 3D animated"
+    },
+    {
+      "requirement_id": "S2-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Saber-toothed cat: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-0",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "text": "Stocky golden-brown saber-toothed cat with a dark bristled ridge of fur along its neck and back, pale layered cheek tufts, a broad brown nose, long ivory upper fangs and a broad torso."
+    },
+    {
+      "requirement_id": "S2-mot-5",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "travel",
+      "expected": "The cat continues toward screen right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-mot-7",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "approach_frame_edge",
+      "expected": "The cat approaches the right edge of the image.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Woolly mammoth: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-1",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "text": "Woolly mammoth with a shaggy dark-brown coat including a shaggy shoulder, a lighter face, a high swept forehead tuft, a long dark trunk, a heavy head and enormous curved ivory tusks curling outward and upward."
+    },
+    {
+      "requirement_id": "S2-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "view_angle",
+      "expected": "The mammoth is seen from a low three-quarter viewpoint.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S2-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "horizontal_position",
+      "expected": "The mammoth is on the left of the image.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "depth",
+      "expected": "The mammoth occupies the foreground.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S2-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "trunk_pose",
+      "expected": "The trunk is held across the mammoth's lower face.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "increasing_frame_occupancy",
+      "expected": "The mammoth fills more of the image.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "eye_shift",
+      "expected": "The mammoth's visible eye shifts down.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "eye_shift",
+      "expected": "The mammoth's visible eye shifts up.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "narrow_eyelid",
+      "expected": "The mammoth's eyelid narrows.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "dip_head",
+      "expected": "The mammoth dips its head slightly.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-mot-6",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "travel",
+      "expected": "The mammoth continues toward screen right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Turquoise ice passage: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-2",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "2"
+      ],
+      "text": "A glossy turquoise (blue) ice passage."
+    },
+    {
+      "requirement_id": "S2-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Ice ridges: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-3",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "3"
+      ],
+      "text": "Glossy, reflective ice ridges."
+    },
+    {
+      "requirement_id": "S2-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot2",
+      "entities": [
+        "3"
+      ],
+      "predicate": null,
+      "expected": "The ice ridges are glossy.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S2-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "3"
+      ],
+      "predicate": "alignment",
+      "expected": "The ice ridges are parallel to one another.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Ice passage walls: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-5",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "5"
+      ],
+      "text": "Smooth, softly curved turquoise (blue) ice walls with smooth, sweeping cyan wall bands."
+    },
+    {
+      "requirement_id": "S2-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot2",
+      "entities": [
+        "5"
+      ],
+      "predicate": null,
+      "expected": "The walls are softly curved.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S2-app-3",
+      "kind": "appearance",
+      "shot_id": "Shot2",
+      "entities": [
+        "5"
+      ],
+      "predicate": null,
+      "expected": "The walls are turquoise.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S2-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0",
+        "2"
+      ],
+      "predicate": "body_pose",
+      "expected": "The cat is low in the channel.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0",
+        "1",
+        "2"
+      ],
+      "predicate": "relative_depth",
+      "expected": "The cat occupies the farther channel, beyond the mammoth.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S2-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0",
+        "1"
+      ],
+      "predicate": "relative_horizontal_position",
+      "expected": "The cat is to the mammoth's screen right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot2",
+      "entities": [],
+      "text": "Low camera angle"
+    },
+    {
+      "requirement_id": "S2-sty",
+      "kind": "style",
+      "shot_id": "Shot2",
+      "entities": [],
+      "text": "animated"
+    },
+    {
+      "requirement_id": "S2-cut",
+      "kind": "cut",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "entities": [],
+      "text": "Shot1->Shot2: cut"
+    },
+    {
+      "requirement_id": "S3-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Saber-toothed cat: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-0",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "text": "Stocky golden-brown saber-toothed cat with a dark bristled ridge of fur along its neck and back, pale layered cheek tufts, a broad brown nose, long ivory upper fangs and a broad torso."
+    },
+    {
+      "requirement_id": "S3-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": null,
+      "expected": "The visible eye is narrowed.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S3-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "view_angle",
+      "expected": "The cat is shown in side profile.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S3-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "body_pose",
+      "expected": "The cat's body is low.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "frame_edge_proximity",
+      "expected": "The cat's muzzle comes close to the right edge.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "torso_traversal",
+      "expected": "The cat brings its broad torso across the frame.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Turquoise ice passage: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-2",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "2"
+      ],
+      "text": "A glossy turquoise (blue) ice passage."
+    },
+    {
+      "requirement_id": "S3-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Ice ridges: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-3",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "3"
+      ],
+      "text": "Glossy, reflective ice ridges."
+    },
+    {
+      "requirement_id": "S3-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "3"
+      ],
+      "predicate": "depth",
+      "expected": "The ridge occupies the foreground.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S3-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Channel rim: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-4",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "4"
+      ],
+      "text": "Rim of the ice channel."
+    },
+    {
+      "requirement_id": "S3-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Ice passage walls: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-5",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "5"
+      ],
+      "text": "Smooth, softly curved turquoise (blue) ice walls with smooth, sweeping cyan wall bands."
+    },
+    {
+      "requirement_id": "S3-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot3",
+      "entities": [
+        "5"
+      ],
+      "predicate": null,
+      "expected": "The wall bands are smooth.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S3-app-3",
+      "kind": "appearance",
+      "shot_id": "Shot3",
+      "entities": [
+        "5"
+      ],
+      "predicate": null,
+      "expected": "The wall bands are cyan.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S3-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "5"
+      ],
+      "predicate": "cheek_tuft_backdrop",
+      "expected": "The cheek tufts stand out against the blue wall.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S3-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "3"
+      ],
+      "predicate": "occlusion",
+      "expected": "The fang disappears behind the ridge as the head sinks.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S3-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "3"
+      ],
+      "predicate": "visibility_above_ridge",
+      "expected": "The narrowed eye remains just above the ice while the head sinks.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "4"
+      ],
+      "predicate": "occlusion",
+      "expected": "The cat's feet are concealed behind the channel rim.",
+      "quantifier": "throughout",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S3-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "5"
+      ],
+      "predicate": "fang_backdrop",
+      "expected": "The fang stands out against the blue wall.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S3-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "2"
+      ],
+      "predicate": "travel",
+      "expected": "The cat continues screen-right through the ice channel.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "3"
+      ],
+      "predicate": "lower_head",
+      "expected": "The cat's head gradually sinks behind the foreground ridge.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S3-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot3",
+      "entities": [],
+      "text": "Close framing."
+    },
+    {
+      "requirement_id": "S3-sty",
+      "kind": "style",
+      "shot_id": "Shot3",
+      "entities": [],
+      "text": "animated"
+    },
+    {
+      "requirement_id": "S3-cut",
+      "kind": "cut",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "entities": [],
+      "text": "Shot2->Shot3: cut"
+    },
+    {
+      "requirement_id": "S4-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Saber-toothed cat: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-0",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "text": "Stocky golden-brown saber-toothed cat with a dark bristled ridge of fur along its neck and back, pale layered cheek tufts, a broad brown nose, long ivory upper fangs and a broad torso."
+    },
+    {
+      "requirement_id": "S4-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "body_pose",
+      "expected": "The cat is crouched low whenever visible.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-mot-5",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "travel",
+      "expected": "The low-moving cat progresses rightward alongside the mammoth.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Woolly mammoth: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-1",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "text": "Woolly mammoth with a shaggy dark-brown coat including a shaggy shoulder, a lighter face, a high swept forehead tuft, a long dark trunk, a heavy head and enormous curved ivory tusks curling outward and upward."
+    },
+    {
+      "requirement_id": "S4-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": "shoulder_frame_occupancy",
+      "expected": "The mammoth's shoulder occupies progressively more of the image.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": "face_frame_occupancy",
+      "expected": "The mammoth's face occupies progressively more of the image.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": "frame_cropping",
+      "expected": "The tusks become cropped at the right image edge.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": "widen_eye",
+      "expected": "The mammoth widens its visible eye.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Turquoise ice passage: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-2",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "2"
+      ],
+      "text": "A glossy turquoise (blue) ice passage."
+    },
+    {
+      "requirement_id": "S4-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Ice ridges: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-3",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "3"
+      ],
+      "text": "Glossy, reflective ice ridges."
+    },
+    {
+      "requirement_id": "S4-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "3"
+      ],
+      "predicate": "depth",
+      "expected": "The ice ridge occupies the foreground.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S4-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Ice passage walls: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-5",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "5"
+      ],
+      "text": "Smooth, softly curved turquoise (blue) ice walls with smooth, sweeping cyan wall bands."
+    },
+    {
+      "requirement_id": "S4-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "1",
+        "2"
+      ],
+      "predicate": "channel_depth",
+      "expected": "The mammoth occupies the nearer channel.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S4-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "0",
+        "1",
+        "2"
+      ],
+      "predicate": "relative_channel_depth",
+      "expected": "The cat occupies the farther channel relative to the mammoth.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S4-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "0",
+        "5"
+      ],
+      "predicate": "initial_visible_backdrop",
+      "expected": "At the start, the cat is visible against the wall bands.",
+      "quantifier": "start",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S4-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "1",
+        "5"
+      ],
+      "predicate": "initial_visible_backdrop",
+      "expected": "At the start, the mammoth is visible against the wall bands.",
+      "quantifier": "start",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S4-spa-10",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "0",
+        "1"
+      ],
+      "predicate": "occlusion",
+      "expected": "The mammoth comes to obscure the cat behind it.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S4-spa-11",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "0",
+        "1"
+      ],
+      "predicate": "beside",
+      "expected": "The cat is beside the mammoth while visible.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "1",
+        "3"
+      ],
+      "predicate": "lower_head",
+      "expected": "The mammoth lowers its head toward the foreground ice ridge.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "1",
+        "3"
+      ],
+      "predicate": "lower_tusks",
+      "expected": "The mammoth lowers its tusks toward the foreground ice ridge.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "1",
+        "2"
+      ],
+      "predicate": "travel",
+      "expected": "The mammoth continues through the channel toward screen right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-sty",
+      "kind": "style",
+      "shot_id": "Shot4",
+      "entities": [],
+      "text": "animated"
+    },
+    {
+      "requirement_id": "S4-cut",
+      "kind": "cut",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "entities": [],
+      "text": "Shot3->Shot4: cut"
+    },
+    {
+      "requirement_id": "X-1",
+      "kind": "cross_shot",
+      "shot_id": "Shot4",
+      "shot_ids": [
+        "Shot1",
+        "Shot2",
+        "Shot3",
+        "Shot4"
+      ],
+      "dimension": "spatial",
+      "entities": [
+        "0"
+      ],
+      "predicate": "wider_view_than",
+      "expected": "The mammoth views in Shot2 and Shot4 are wider than the close cat profiles in Shot1 and Shot3.",
+      "quantifier": "cross_shot",
+      "coordinate_frame": "camera"
+    }
+  ],
+  "prompt_registry_sha256": "93268df1884520ec52059f712216932b207bcf36091a1f70bfe9b1624fdd57dd",
+  "narrative_sha256": "a0d2e23707e14a06d3a6b159d7ac739944dcaca7ec6e911112ee43a5a754fffa"
+}

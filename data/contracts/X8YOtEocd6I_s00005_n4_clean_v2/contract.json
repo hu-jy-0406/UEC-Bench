@@ -1,0 +1,568 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "X8YOtEocd6I_s00005_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Plaid-shirt woman",
+   "description": "Woman with fair skin and brown hair tied back, with bangs and loose strands that frame her face."
+  },
+  "1": {
+   "label": "character",
+   "name": "Dark-top man",
+   "description": "Man with short wavy brown hair."
+  },
+  "2": {
+   "label": "location",
+   "name": "Hardware shop",
+   "description": "Hardware shop interior with soft, subdued lighting."
+  },
+  "3": {
+   "label": "object",
+   "name": "Gray merchandise compartments",
+   "description": "Gray merchandise (stock) compartments forming shelving."
+  },
+  "4": {
+   "label": "object",
+   "name": "Purple-and-white packages",
+   "description": "Collective of purple-and-white packages."
+  },
+  "5": {
+   "label": "object",
+   "name": "Hanging packaged merchandise",
+   "description": "Collective of hanging packaged merchandise."
+  },
+  "6": {
+   "label": "object",
+   "name": "Green upright",
+   "description": "Green upright."
+  },
+  "7": {
+   "label": "object",
+   "name": "Woman's plaid shirt",
+   "description": "Pale gray-green plaid shirt with a plaid collar, worn by the plaid-shirt woman."
+  },
+  "8": {
+   "label": "object",
+   "name": "Woman's apron straps",
+   "description": "Teal apron straps worn by the plaid-shirt woman."
+  },
+  "9": {
+   "label": "object",
+   "name": "Woman's pendant",
+   "description": "Delicate curved pendant worn by the plaid-shirt woman."
+  },
+  "10": {
+   "label": "object",
+   "name": "Man's top",
+   "description": "Charcoal textured collared top worn by the dark-top man."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Medium close-up on the woman; the man's head and shoulder are softly blurred.",
+    "camera_movement": "Medium close-up is held.",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    7,
+    8,
+    9,
+    10
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The woman faces the man.",
+     "predicate": "faces",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      1
+     ],
+     "expected": "The man's head and shoulder occupy the left edge of the image.",
+     "predicate": "frame_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      3,
+      0
+     ],
+     "expected": "The merchandise compartments are behind the woman.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      4,
+      0
+     ],
+     "expected": "The packages are behind the woman.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The woman maintains her gaze toward the man.",
+     "predicate": "gaze_toward",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The woman gently changes her head angle.",
+     "predicate": "head_angle_change",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The woman presses her lips into a slight closed-mouth smile.",
+     "predicate": "form_smile",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The woman parts her lips again with restrained facial movement.",
+     "predicate": "part_lips",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "View on the Dark-top man, in clear focus; the foreground edge is soft",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    10
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "The man's shoulders are relaxed.",
+     "quantifier": "throughout"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The woman's hair forms the right foreground edge.",
+     "predicate": "foreground_edge",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      5
+     ],
+     "expected": "The packaged merchandise hangs.",
+     "predicate": "hanging",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      5,
+      1
+     ],
+     "expected": "The packaged merchandise recedes into the background behind the man.",
+     "predicate": "recedes_behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      6
+     ],
+     "expected": "The green upright is toward the left of the image.",
+     "predicate": "left_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The man holds his gaze toward the woman.",
+     "predicate": "gaze_toward",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "The man makes small conversational mouth movements.",
+     "predicate": "mouth_movements",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "The man develops a faint smile.",
+     "predicate": "develop_smile",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "The man's shoulders remain nearly still.",
+     "predicate": "shoulder_stillness",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "The man's neck and shoulder are blurred (out of focus); the shelves recede softly.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    7,
+    8,
+    10
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "The woman has a small closed-mouth smile.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The woman is opposite the man.",
+     "predicate": "opposite",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      1
+     ],
+     "expected": "The man's neck and shoulder occupy the left foreground.",
+     "predicate": "foreground_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0,
+      7,
+      8
+     ],
+     "expected": "The woman's hair-framed face is above her plaid collar and teal apron straps.",
+     "predicate": "face_above_clothing",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      3,
+      0
+     ],
+     "expected": "The stock compartments form the backdrop behind the woman.",
+     "predicate": "backdrop",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The woman holds her gaze toward the man.",
+     "predicate": "gaze_toward",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      3
+     ],
+     "expected": "The shelves recede into the background.",
+     "predicate": "receding_depth",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The woman parts her lips with restrained facial movement.",
+     "predicate": "part_lips",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The woman's lips settle closed again with restrained movement.",
+     "predicate": "close_lips",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The woman makes only slight head adjustments.",
+     "predicate": "head_adjustments",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "The woman makes only slight shoulder adjustments.",
+     "predicate": "shoulder_adjustments",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Framing on the Dark-top man; the hanging merchandise behind him is softly blurred.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    10
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      5
+     ],
+     "expected": "The shop merchandise hangs.",
+     "predicate": "hanging",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      5,
+      10
+     ],
+     "expected": "The hanging merchandise is behind the man's collar.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "The woman's head stays at the right foreground.",
+     "predicate": "foreground_position",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The man continues looking at the woman.",
+     "predicate": "gaze_toward",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      6
+     ],
+     "expected": "The green upright is in the background.",
+     "predicate": "background_position",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "The man's eyebrows gather slightly.",
+     "predicate": "gather_eyebrows",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "The man's lips open wider, with restrained facial movement.",
+     "predicate": "widen_mouth_opening",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "The man's mouth relaxes toward a smaller opening, with restrained facial movement.",
+     "predicate": "reduce_mouth_opening",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "The man keeps his posture steady.",
+     "predicate": "steady_posture",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ]
+  }
+ ],
+ "cross_shot": [
+  {
+   "id": "X-1",
+   "shot_ids": [
+    "Shot1",
+    "Shot2"
+   ],
+   "dimension": "spatial",
+   "entities": [
+    1,
+    0
+   ],
+   "expected": "Shot2 is a reverse view of Shot1.",
+   "predicate": "reverse_view_of",
+   "coordinate_frame": "camera",
+   "quantifier": "cross_shot"
+  }
+ ]
+}

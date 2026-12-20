@@ -1,0 +1,701 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "fUHoxXHmNoQ_s00020_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Shaggy-haired man",
+   "description": "Bearded adult man with shaggy, dark, tousled and disordered hair."
+  },
+  "1": {
+   "label": "character",
+   "name": "Spotted big cat",
+   "description": "Muscular tawny-gray big cat covered in dark rosettes, including its head, with a pale whiskered muzzle."
+  },
+  "2": {
+   "label": "location",
+   "name": "Forest clearing",
+   "description": "Dry forest clearing."
+  },
+  "3": {
+   "label": "object",
+   "name": "Thin trees",
+   "description": "Thin trees."
+  },
+  "4": {
+   "label": "object",
+   "name": "Green undergrowth",
+   "description": "Green undergrowth."
+  },
+  "5": {
+   "label": "object",
+   "name": "Pale sky",
+   "description": "Pale sky."
+  },
+  "6": {
+   "label": "object",
+   "name": "Sparse branches",
+   "description": "Sparse branches."
+  },
+  "7": {
+   "label": "object",
+   "name": "Shaggy-haired man's shirt",
+   "description": "Light gray (pale) short-sleeved shirt worn by the Shaggy-haired man."
+  },
+  "8": {
+   "label": "object",
+   "name": "Shaggy-haired man's trousers",
+   "description": "Dark brown trousers worn by the Shaggy-haired man."
+  },
+  "9": {
+   "label": "object",
+   "name": "Shaggy-haired man's boots",
+   "description": "Boots worn by the Shaggy-haired man."
+  },
+  "10": {
+   "label": "object",
+   "name": "Shaggy-haired man's pendant",
+   "description": "Small pale tooth-shaped pendant resting at the Shaggy-haired man's shirt collar."
+  },
+  "11": {
+   "label": "object",
+   "name": "Forest floor",
+   "description": "Dry forest floor of straw-covered earth."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Low, wide view; motion blur.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    7,
+    8,
+    9,
+    11
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      2
+     ],
+     "expected": "The clearing is under muted daylight.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      2,
+      3,
+      4
+     ],
+     "expected": "The clearing lies beneath the thin trees and green undergrowth.",
+     "predicate": "beneath_vegetation",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0,
+      1,
+      2
+     ],
+     "expected": "The man and cat are in the clearing.",
+     "predicate": "in_clearing",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      1
+     ],
+     "expected": "The cat is stretched across the foreground.",
+     "predicate": "stretched_foreground",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "The cat's head is to screen-right.",
+     "predicate": "head_right",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man leans over the cat.",
+     "predicate": "leans_over",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man's arm lies across the cat's shoulder and neck.",
+     "predicate": "arm_across",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man tangles with the cat.",
+     "predicate": "tangle",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "Their bodies tumble downward together.",
+     "predicate": "tumble_down",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The man's legs lift during the tumble.",
+     "predicate": "legs_lift",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-4",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man and cat turn during the tumble.",
+     "predicate": "turn",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-5",
+     "entities": [
+      0,
+      1,
+      11
+     ],
+     "expected": "The man and cat land on the straw-covered ground.",
+     "predicate": "land",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Tight view from above the man's shoulder",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    7,
+    11
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "Long canine teeth are revealed.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      0,
+      1,
+      11
+     ],
+     "expected": "The man and cat are on the forest floor.",
+     "predicate": "on_forest_floor",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man bends over the cat.",
+     "predicate": "bent_over",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "The man's shirt and hair fill the right foreground.",
+     "predicate": "fills_right_foreground",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man's forearms stay low beside the cat's forelegs during his forward shift.",
+     "predicate": "forearms_low_beside_forelegs",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man's shoulder comes across and obscures much of the cat's face.",
+     "predicate": "shoulder_occludes_face",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1,
+      2
+     ],
+     "expected": "The cat's muzzle and head turn upward from the straw.",
+     "predicate": "head_turns_up",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "The cat pulls its lips back.",
+     "predicate": "lips_retract",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "The cat's jaws widen.",
+     "predicate": "jaws_widen",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "The man shifts forward.",
+     "predicate": "shifts_forward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-5",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man and cat struggle.",
+     "predicate": "struggle",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    10
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "The man's brow is furrowed.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "The man holds a strained expression.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-app-3",
+     "entities": [
+      1
+     ],
+     "expected": "A canine tooth is visible.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      5,
+      6,
+      2
+     ],
+     "expected": "The sky and branches are above the clearing.",
+     "predicate": "above_clearing",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0,
+      1,
+      5,
+      6
+     ],
+     "expected": "The man and cat are seen against the sky and branches.",
+     "predicate": "backdrop",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man stays bent close to the cat.",
+     "predicate": "bent_close",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "The cat's profile occupies screen-left.",
+     "predicate": "profile_left",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "The man's face is on screen-right.",
+     "predicate": "face_right",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The cat and man maintain their face-to-face orientation.",
+     "predicate": "face_to_face",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      0
+     ],
+     "expected": "The man's hair falls around his brow.",
+     "predicate": "hair_around_brow",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The man makes slight mouth movements.",
+     "predicate": "mouth_moves",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The cat lifts its muzzle toward the man.",
+     "predicate": "muzzle_lifts_toward_man",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "The cat parts its jaws.",
+     "predicate": "jaws_part",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    7,
+    11
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "The cat's eyes are open when its face reappears.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-app-2",
+     "entities": [
+      1
+     ],
+     "expected": "The cat's mouth is partly closed before opening wide.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-app-3",
+     "entities": [
+      1
+     ],
+     "expected": "Long upper canine teeth are revealed.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-app-4",
+     "entities": [
+      1
+     ],
+     "expected": "Long lower canine teeth are revealed.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      0,
+      1,
+      11
+     ],
+     "expected": "The struggle takes place on the forest floor.",
+     "predicate": "on_forest_floor",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "The man's head is bowed.",
+     "predicate": "bowed_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "The man's head and shoulder crowd the right foreground.",
+     "predicate": "crowds_right_foreground",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man remains bent over the cat, with his head and shoulder above it.",
+     "predicate": "bent_over_cat",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The cat's exposed teeth become hidden behind the man's hair.",
+     "predicate": "teeth_occluded_by_hair",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The cat's face becomes visible again beside the man as his shoulder shifts.",
+     "predicate": "face_revealed_beside_man",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      1
+     ],
+     "expected": "The cat's muzzle is raised when its face reappears.",
+     "predicate": "muzzle_raised",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man and cat struggle.",
+     "predicate": "struggle",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man leans close to the cat.",
+     "predicate": "leans_close",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The man's shoulder shifts.",
+     "predicate": "shoulder_shifts",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "The cat opens its mouth wide.",
+     "predicate": "mouth_opens_wide",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

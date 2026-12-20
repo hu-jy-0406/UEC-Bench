@@ -1,0 +1,705 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "RWCyeo0VTR4_s00027_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Seated man",
+   "description": "Dark-skinned adult man with short black curls and a trimmed beard."
+  },
+  "1": {
+   "label": "character",
+   "name": "Diner server",
+   "description": "Dark-skinned adult woman."
+  },
+  "2": {
+   "label": "location",
+   "name": "Diner",
+   "description": "Dim, softly lit diner at night with teal and warm light."
+  },
+  "3": {
+   "label": "object",
+   "name": "Man's booth",
+   "description": "Green diner booth."
+  },
+  "4": {
+   "label": "object",
+   "name": "Diner windows",
+   "description": "Dark, teal-lit windows."
+  },
+  "5": {
+   "label": "object",
+   "name": "Background booths",
+   "description": "Group of diner booths with green booth backs."
+  },
+  "6": {
+   "label": "object",
+   "name": "White cup",
+   "description": "White cup."
+  },
+  "7": {
+   "label": "object",
+   "name": "Drinking glass",
+   "description": "Drinking glass."
+  },
+  "8": {
+   "label": "object",
+   "name": "Table lamp",
+   "description": "Small shaded lamp."
+  },
+  "9": {
+   "label": "object",
+   "name": "Condiment caddy",
+   "description": "Condiment caddy."
+  },
+  "10": {
+   "label": "object",
+   "name": "Man's table",
+   "description": "The seated man's table."
+  },
+  "11": {
+   "label": "object",
+   "name": "Coffee carafe",
+   "description": "Rounded glass coffee carafe with a black top."
+  },
+  "12": {
+   "label": "object",
+   "name": "Reflected night lights",
+   "description": "Reflected night lights."
+  },
+  "13": {
+   "label": "object",
+   "name": "Paper order pad",
+   "description": "Curled paper order pad with a folded top bearing the small words 'To go'."
+  },
+  "14": {
+   "label": "object",
+   "name": "Writing pen",
+   "description": "Writing pen."
+  },
+  "15": {
+   "label": "object",
+   "name": "Shot4 background seating",
+   "description": "Soft green seating."
+  },
+  "16": {
+   "label": "object",
+   "name": "Shot4 background lamp",
+   "description": "Small diner lamp."
+  },
+  "17": {
+   "label": "object",
+   "name": "Seated man's jacket",
+   "description": "Black suit jacket worn by the seated man."
+  },
+  "18": {
+   "label": "object",
+   "name": "Seated man's shirt",
+   "description": "Pale shirt with an open collar worn by the seated man."
+  },
+  "19": {
+   "label": "object",
+   "name": "Seated man's tie",
+   "description": "Loose dark tie worn by the seated man."
+  },
+  "20": {
+   "label": "object",
+   "name": "Diner server's uniform",
+   "description": "Pale mint uniform with burgundy trim (burgundy collar piping, delicate pleated trim and burgundy sleeve stripes), worn by the diner server."
+  },
+  "21": {
+   "label": "object",
+   "name": "Diner server's head covering",
+   "description": "White head covering worn by the diner server."
+  },
+  "22": {
+   "label": "object",
+   "name": "Diner server's apron",
+   "description": "Pale apron at the waist, worn by the diner server."
+  },
+  "23": {
+   "label": "object",
+   "name": "Diner ceiling",
+   "description": "Ceiling made of panels."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    17,
+    18,
+    19,
+    20
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "The man has a serious expression as he looks back up.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The man sits in the booth.",
+     "predicate": "seated_in",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      5
+     ],
+     "expected": "The background booths are empty.",
+     "predicate": "unoccupied",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      4,
+      0
+     ],
+     "expected": "The windows recede behind the man.",
+     "predicate": "recede_behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      5,
+      0
+     ],
+     "expected": "The empty booths recede behind the man.",
+     "predicate": "recede_behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      6,
+      10
+     ],
+     "expected": "The cup sits on the man's table.",
+     "predicate": "on_table",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      7,
+      10
+     ],
+     "expected": "The drinking glass sits on the man's table.",
+     "predicate": "on_table",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      8,
+      10
+     ],
+     "expected": "The shaded lamp sits on the man's table.",
+     "predicate": "on_table",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-8",
+     "entities": [
+      9,
+      10
+     ],
+     "expected": "The condiment caddy sits on the man's table.",
+     "predicate": "on_table",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-9",
+     "entities": [
+      1
+     ],
+     "expected": "The server is cropped in the right foreground.",
+     "predicate": "cropped_right_foreground",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-10",
+     "entities": [
+      1,
+      11
+     ],
+     "expected": "The server holds the carafe.",
+     "predicate": "holds",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-11",
+     "entities": [
+      11
+     ],
+     "expected": "The carafe is upright.",
+     "predicate": "upright",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0,
+      10
+     ],
+     "expected": "The man lowers his gaze to the table.",
+     "predicate": "lowers_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0,
+      6
+     ],
+     "expected": "The man shifts a hand slightly near the cup.",
+     "predicate": "shifts_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man looks back up toward the server.",
+     "predicate": "looks_back_up",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Slightly low close view; the ceiling panels behind her are blurred.",
+    "camera_movement": "camera holds on the Diner server",
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    4,
+    11,
+    20,
+    21,
+    23
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      11
+     ],
+     "expected": "The carafe's top is cropped along the bottom edge initially.",
+     "predicate": "cropped_bottom",
+     "coordinate_frame": "screen",
+     "quantifier": "start"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      23,
+      1
+     ],
+     "expected": "Ceiling panels form a background behind the server.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      4,
+      1
+     ],
+     "expected": "Windows form a background behind the server.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "The server gently lowers her chin.",
+     "predicate": "lowers_chin",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "The server leans forward.",
+     "predicate": "leans_forward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "The server's eyes drop.",
+     "predicate": "drops_eyes",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "A small, restrained closed-mouth smile develops on the server's face.",
+     "predicate": "develops_smile",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-5",
+     "entities": [
+      1
+     ],
+     "expected": "The server glances sideways.",
+     "predicate": "glances_sideways",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Close view; the right foreground is blurred; the green booth backs and reflected night lights behind him are soft.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    12,
+    17,
+    18,
+    19,
+    20
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "The man's expression is steady and serious.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The man is seated at the diner booth.",
+     "predicate": "seated_at_booth",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      3
+     ],
+     "expected": "The man's booth is window-side, without requiring the window itself in frame.",
+     "predicate": "window_side",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0,
+      19,
+      18,
+      17
+     ],
+     "expected": "His loosened tie and open collar are visible beneath the jacket.",
+     "predicate": "clothing_layering",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      1,
+      20
+     ],
+     "expected": "The server's uniform fills the right foreground.",
+     "predicate": "fills_right_foreground",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "The man watches toward screen right.",
+     "predicate": "gaze_direction",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      5,
+      0
+     ],
+     "expected": "Booth backs are behind the man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      12,
+      0
+     ],
+     "expected": "Reflected night lights are behind the man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-8",
+     "entities": [
+      1,
+      20
+     ],
+     "expected": "Part of the server's uniform is at the right edge at the end.",
+     "predicate": "right_edge",
+     "coordinate_frame": "screen",
+     "quantifier": "end"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      1,
+      0,
+      20
+     ],
+     "expected": "The server's uniform shifts clear of the man's face.",
+     "predicate": "shifts_clear",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The man makes only a slight change in his gaze.",
+     "predicate": "slight_gaze_change",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The man's eyes settle slightly lower by the end.",
+     "predicate": "settles_eyes_lower",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "tight focus on the server's torso and hands, with her face outside the frame",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    13,
+    14,
+    15,
+    16,
+    20,
+    22
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      1,
+      22
+     ],
+     "expected": "The apron is at the server's waist.",
+     "predicate": "apron_position",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      1,
+      13
+     ],
+     "expected": "The server supports the pad in her left hand, including while lifting the pen and lowering her right hand.",
+     "predicate": "left_hand_support",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      1,
+      14
+     ],
+     "expected": "The server holds the writing pen in her right hand.",
+     "predicate": "right_hand_grip",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      15,
+      1
+     ],
+     "expected": "The seating is behind the server.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      16,
+      1
+     ],
+     "expected": "The small diner lamp is behind the server.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      1,
+      13,
+      14
+     ],
+     "expected": "The server makes a few short writing strokes on the pad with the pen.",
+     "predicate": "writes_short_strokes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      1,
+      14
+     ],
+     "expected": "The server lifts the pen.",
+     "predicate": "lifts_pen",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "The server lowers her right hand out of view.",
+     "predicate": "lowers_hand_out_of_view",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

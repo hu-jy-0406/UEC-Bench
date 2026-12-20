@@ -1,0 +1,721 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "vEPgsQNbGP4_s00082_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Bearded man",
+   "description": "Man with a swept dark fringe and a neatly trimmed beard."
+  },
+  "1": {
+   "label": "character",
+   "name": "Short-haired man",
+   "description": "The younger of the two men, with closely cropped dark hair and a clean-shaven face."
+  },
+  "2": {
+   "label": "location",
+   "name": "Setting beneath the tree",
+   "description": "The area beneath a leafy tree in soft, dappled daylight."
+  },
+  "3": {
+   "label": "object",
+   "name": "Branching tree",
+   "description": "A leafy, branching tree with massive, rough-barked trunks."
+  },
+  "4": {
+   "label": "object",
+   "name": "Hanging leaves",
+   "description": "Green and brown leaves hanging from the tree as foliage."
+  },
+  "5": {
+   "label": "object",
+   "name": "Hanging branches",
+   "description": "Branches of the tree that hang down."
+  },
+  "6": {
+   "label": "object",
+   "name": "Branching trunks",
+   "description": "The tree's massive, rough-barked, branching trunks."
+  },
+  "7": {
+   "label": "object",
+   "name": "Diagonal trunk",
+   "description": "A diagonal trunk of the tree."
+  },
+  "8": {
+   "label": "object",
+   "name": "Brown rectangular object",
+   "description": "A small brown rectangular object."
+  },
+  "9": {
+   "label": "object",
+   "name": "Bearded man's blazer",
+   "description": "Dark blazer worn by the bearded man."
+  },
+  "10": {
+   "label": "object",
+   "name": "Bearded man's shirt",
+   "description": "Pale open-collar shirt worn by the bearded man."
+  },
+  "11": {
+   "label": "object",
+   "name": "Short-haired man's shirt",
+   "description": "Yellow V-neck shirt worn by the short-haired man beneath a dark denim vest."
+  },
+  "12": {
+   "label": "object",
+   "name": "Short-haired man's vest",
+   "description": "Dark denim vest worn by the short-haired man."
+  },
+  "13": {
+   "label": "object",
+   "name": "Short-haired man's necklace cord",
+   "description": "Thin dark necklace cord worn by the short-haired man."
+  },
+  "14": {
+   "label": "object",
+   "name": "Sunlit ground",
+   "description": "Sunlit ground."
+  },
+  "15": {
+   "label": "object",
+   "name": "Sunlit grass",
+   "description": "Sunlit grass beyond the shade."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Close over-the-shoulder view with the Bearded man in sharp focus and the foreground and background softly blurred.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    9,
+    10
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "The Bearded man shows a faint smile.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The Bearded man is beneath the tree.",
+     "predicate": "beneath_tree",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "The Bearded man is at screen left.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      1
+     ],
+     "expected": "The back of the Short-haired man's head occupies the right foreground.",
+     "predicate": "foreground_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      4
+     ],
+     "expected": "The leaves hang.",
+     "predicate": "hanging",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      4
+     ],
+     "expected": "The leaves form the background.",
+     "predicate": "background_position",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The Bearded man lifts his gaze toward the Short-haired man.",
+     "predicate": "raise_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The Bearded man changes his mouth shape.",
+     "predicate": "mouth_movement",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The Bearded man glances down again.",
+     "predicate": "glance_down",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Close view, one of the alternating close views, with the background kept in soft focus and a foreground edge blurred.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    11,
+    12,
+    13,
+    14
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "The Short-haired man smiles broadly.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      1
+     ],
+     "expected": "The Short-haired man stands.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      1,
+      3
+     ],
+     "expected": "The Short-haired man is beneath the same tree.",
+     "predicate": "beneath_tree",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      1
+     ],
+     "expected": "The Short-haired man faces screen left.",
+     "predicate": "screen_facing",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The Short-haired man faces the Bearded man.",
+     "predicate": "faces_companion",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      1,
+      11,
+      12
+     ],
+     "expected": "The Short-haired man's shirt is beneath his vest.",
+     "predicate": "clothing_layering",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      5
+     ],
+     "expected": "The branches hang.",
+     "predicate": "hanging",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-7",
+     "entities": [
+      5,
+      1
+     ],
+     "expected": "The branches are behind the Short-haired man.",
+     "predicate": "behind_man",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-8",
+     "entities": [
+      14,
+      1
+     ],
+     "expected": "The ground is visible behind the Short-haired man.",
+     "predicate": "behind_man",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-9",
+     "entities": [
+      0
+     ],
+     "expected": "An edge of the Bearded man's shoulder appears at lower screen left.",
+     "predicate": "partial_shoulder_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "The Short-haired man touches his nose with his raised hand.",
+     "predicate": "touch_nose",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "The Short-haired man touches his upper-lip area with his raised hand.",
+     "predicate": "touch_upper_lip",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "The Short-haired man lowers his hand out of view.",
+     "predicate": "lower_hand",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "The Short-haired man's smile softens.",
+     "predicate": "soften_smile",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-5",
+     "entities": [
+      1
+     ],
+     "expected": "The Short-haired man's gaze drops slightly.",
+     "predicate": "lower_gaze",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Close view, with shallow focus and a blurred foreground.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    9,
+    10
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "The Bearded man has a mild smile.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "The Bearded man is beneath the hanging foliage.",
+     "predicate": "beneath_foliage",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      4
+     ],
+     "expected": "The foliage hangs.",
+     "predicate": "hanging",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0,
+      10,
+      9
+     ],
+     "expected": "The Bearded man's open collar is visible inside his blazer.",
+     "predicate": "collar_visible_inside_blazer",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "The Short-haired man's head extends across the right foreground.",
+     "predicate": "foreground_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "The Bearded man looks downward.",
+     "predicate": "downward_gaze",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The Bearded man makes small mouth movements.",
+     "predicate": "mouth_movements",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The Bearded man raises his eyes toward the Short-haired man.",
+     "predicate": "raise_eyes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The Bearded man dips his head again.",
+     "predicate": "dip_head",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Wider view framing both men.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    8,
+    9,
+    15
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      0,
+      1,
+      6
+     ],
+     "expected": "Both men are seen through the tree's trunks.",
+     "predicate": "framed_through_trunks",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "The Bearded man stands.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "The Bearded man is on screen left.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The Bearded man faces the Short-haired man.",
+     "predicate": "faces_companion",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      1
+     ],
+     "expected": "The Short-haired man is on screen right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      7
+     ],
+     "expected": "The distinguished trunk runs diagonally in the image.",
+     "predicate": "diagonal_orientation",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      1,
+      7
+     ],
+     "expected": "The diagonal trunk partly hides the Short-haired man's torso.",
+     "predicate": "partial_torso_occlusion",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-8",
+     "entities": [
+      4
+     ],
+     "expected": "The leaves hang overhead.",
+     "predicate": "hanging_overhead",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-9",
+     "entities": [
+      15,
+      2
+     ],
+     "expected": "The grass lies beyond the shaded part of the setting.",
+     "predicate": "beyond_shade",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-10",
+     "entities": [
+      8,
+      0
+     ],
+     "expected": "The object is held between the Bearded man's hands.",
+     "predicate": "held_between_hands",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-11",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The Short-haired man stays facing the Bearded man.",
+     "predicate": "maintains_facing",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-12",
+     "entities": [
+      6
+     ],
+     "expected": "The foreground trunks produce strong occlusions in the view.",
+     "predicate": "foreground_occlusions",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The Bearded man lifts his hands from near his waist toward his chest.",
+     "predicate": "raise_hands",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "The Short-haired man makes subtle head movements.",
+     "predicate": "head_movements",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "The Short-haired man makes subtle mouth movements.",
+     "predicate": "mouth_movements",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      0,
+      8
+     ],
+     "expected": "The small brown rectangular object is revealed as the Bearded man lifts his hands.",
+     "predicate": "revealed_by_lifted_hands",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": [
+  {
+   "id": "X-1",
+   "shot_ids": [
+    "Shot1",
+    "Shot3"
+   ],
+   "dimension": "spatial",
+   "entities": [
+    0
+   ],
+   "expected": "Shot3 keeps the close view of the Bearded man from Shot1.",
+   "predicate": "same_view_as",
+   "coordinate_frame": "camera",
+   "quantifier": "cross_shot"
+  }
+ ]
+}

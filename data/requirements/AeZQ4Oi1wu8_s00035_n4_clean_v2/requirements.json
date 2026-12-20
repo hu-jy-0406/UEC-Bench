@@ -1,0 +1,3038 @@
+{
+  "schema_version": "episode_requirements_v1",
+  "episode_id": "AeZQ4Oi1wu8_s00035_n4_clean_v2",
+  "source_contract": "data/contracts/AeZQ4Oi1wu8_s00035_n4_clean_v2/contract_with_evidence.json",
+  "source_contract_sha256": "c8d4176a5b7a718e81bf0e234d2eab10b7d4565de9da486fa4356fd0bce6b5d1",
+  "model_contract_sha256": "1dda2e896940f8932e4900b287d15690f2dd2cd46bc517ca9ebac4e9bb3d9cb0",
+  "compiler": {
+    "episode_requirements.py": "bef238091e4db0317027eecafdf221128da6d88ffca624b817fd15c95767b4b6",
+    "vl_vv_branch_common.py": "fd4b96f8ccf12c7754f05eea44b2429700fc767982cfbfbdba11b764c679cacf",
+    "vl_vv_requirement_answers.py": "9387a348a74913a362c60a139a9cd477c4e3991aae870d431a57421c7fa266c3",
+    "episode_contract.py": "2eb6036da28bd4c53d960d1ebb27853ee25a4709d30e5f6f886e3f91e37b8058",
+    "run_vl_vv_detection.py": "1a1fef5ea0f2e6179d7928d56549c7c0eade1c1d536178d7a49851d0f7aee26c"
+  },
+  "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4"
+  ],
+  "template": [
+    {
+      "row_id": "EN:0@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "0",
+      "name": "Brown-jacketed man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-0",
+          "kind": "entity_description",
+          "text": "Curly-haired man with curly brown hair and a full beard."
+        },
+        {
+          "item_id": "S1-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Brown-jacketed man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "standing_position",
+          "expected": "He remains standing near center-right.",
+          "quantifier": "throughout",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hand_position",
+          "expected": "His hands are near his chest.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "1",
+      "name": "Suited man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-1",
+          "kind": "entity_description",
+          "text": "Man with short swept-back brown hair and a clean-shaven face."
+        },
+        {
+          "item_id": "S1-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Suited man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S1-spa-11",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "screen_position",
+          "expected": "He remains on the left.",
+          "quantifier": "throughout",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S1-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "hand_gesture",
+          "expected": "He makes a small hand gesture.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "2",
+      "name": "Orchestral performance space",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-2",
+          "kind": "entity_description",
+          "text": "A dim, dark orchestral performance space."
+        },
+        {
+          "item_id": "S1-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Orchestral performance space: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "3",
+      "name": "Chairs",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-3",
+          "kind": "entity_description",
+          "text": "Black chairs."
+        },
+        {
+          "item_id": "S1-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Chairs: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        },
+        {
+          "item_id": "S1-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "unoccupied",
+          "expected": "The chairs are empty.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "4",
+      "name": "Music stands",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-4",
+          "kind": "entity_description",
+          "text": "Music stands arranged in rows."
+        },
+        {
+          "item_id": "S1-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Music stands: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "5",
+      "name": "Sheet music",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-5",
+          "kind": "entity_description",
+          "text": "Illuminated pale scores (sheet music)."
+        },
+        {
+          "item_id": "S1-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Sheet music: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:6@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "6",
+      "name": "Cables",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-6",
+          "kind": "entity_description",
+          "text": "Cables."
+        },
+        {
+          "item_id": "S1-pre-6",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Cables: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:7@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "7",
+      "name": "Curved reddish edge",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-7",
+          "kind": "entity_description",
+          "text": "A curved, reddish edge."
+        },
+        {
+          "item_id": "S1-pre-7",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Curved reddish edge: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "7"
+          ]
+        },
+        {
+          "item_id": "S1-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "background_position",
+          "expected": "The edge is in the upper background.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:8@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "8",
+      "name": "Brown-jacketed man's shadow",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-8",
+          "kind": "entity_description",
+          "text": "A long shadow cast by the Brown-jacketed man."
+        },
+        {
+          "item_id": "S1-pre-8",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Brown-jacketed man's shadow: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:10@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "10",
+      "name": "Brown-jacketed man's jacket",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-10",
+          "kind": "entity_description",
+          "text": "Rust-brown jacket worn by the Brown-jacketed man."
+        },
+        {
+          "item_id": "S1-pre-10",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Brown-jacketed man's jacket: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:11@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "11",
+      "name": "Brown-jacketed man's trousers",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-11",
+          "kind": "entity_description",
+          "text": "Light trousers worn by the Brown-jacketed man."
+        },
+        {
+          "item_id": "S1-pre-11",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Brown-jacketed man's trousers: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:16@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "16",
+      "name": "Suited man's suit",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-16",
+          "kind": "entity_description",
+          "text": "Black suit worn by the Suited man."
+        },
+        {
+          "item_id": "S1-pre-16",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Suited man's suit: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "16"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:17@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "17",
+      "name": "Suited man's shirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-17",
+          "kind": "entity_description",
+          "text": "White shirt worn by the Suited man."
+        },
+        {
+          "item_id": "S1-pre-17",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Suited man's shirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "17"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:19@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "19",
+      "name": "Gray floor",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-19",
+          "kind": "entity_description",
+          "text": "Open patch of gray floor."
+        },
+        {
+          "item_id": "S1-pre-19",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Gray floor: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "19"
+          ]
+        },
+        {
+          "item_id": "S1-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "open_patch",
+          "expected": "The floor patch is open.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "19"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot1",
+      "kind": "relations",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "support",
+          "expected": "The music stands hold the scores.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "4",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S1-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "surround",
+          "expected": "Chairs and music stands surround the open floor patch, retaining this arrangement.",
+          "quantifier": "throughout",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "3",
+            "4",
+            "19"
+          ]
+        },
+        {
+          "item_id": "S1-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "between",
+          "expected": "Cables lie between the seats.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "6",
+            "3"
+          ]
+        },
+        {
+          "item_id": "S1-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "casts_shadow",
+          "expected": "The visible shadow is cast by the Brown-jacketed man.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0",
+            "8"
+          ]
+        },
+        {
+          "item_id": "S1-spa-10",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "among_stands",
+          "expected": "He remains among the stands.",
+          "quantifier": "throughout",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot1",
+      "kind": "camera",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-cam-view",
+          "kind": "camera",
+          "text": "steep overhead wide shot"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "1",
+      "name": "Suited man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-1",
+          "kind": "entity_description",
+          "text": "Man with short swept-back brown hair and a clean-shaven face."
+        },
+        {
+          "item_id": "S2-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Suited man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "highlight_framing",
+          "expected": "Rectangular lamp highlights frame him.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "initial_orientation",
+          "expected": "He initially presents a three-quarter view.",
+          "quantifier": "start",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "turn_away",
+          "expected": "He turns his head and shoulders toward screen right until his back faces the viewer.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "tip_head_back",
+          "expected": "He tips his head back.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "raise_chin",
+          "expected": "He raises his chin.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "glance_upward",
+          "expected": "He glances upward.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "2",
+      "name": "Orchestral performance space",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-2",
+          "kind": "entity_description",
+          "text": "A dim, dark orchestral performance space."
+        },
+        {
+          "item_id": "S2-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Orchestral performance space: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "4",
+      "name": "Music stands",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-4",
+          "kind": "entity_description",
+          "text": "Music stands arranged in rows."
+        },
+        {
+          "item_id": "S2-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Music stands: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        },
+        {
+          "item_id": "S2-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Visible stand edges are dark.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:16@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "16",
+      "name": "Suited man's suit",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-16",
+          "kind": "entity_description",
+          "text": "Black suit worn by the Suited man."
+        },
+        {
+          "item_id": "S2-pre-16",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Suited man's suit: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "16"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:17@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "17",
+      "name": "Suited man's shirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-17",
+          "kind": "entity_description",
+          "text": "White shirt worn by the Suited man."
+        },
+        {
+          "item_id": "S2-pre-17",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Suited man's shirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "17"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:18@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "18",
+      "name": "Suited man's tie",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-18",
+          "kind": "entity_description",
+          "text": "Dark tie worn by the Suited man."
+        },
+        {
+          "item_id": "S2-pre-18",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Suited man's tie: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot2",
+      "kind": "relations",
+      "shot_id": "Shot2",
+      "items": [
+        {
+          "item_id": "S2-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "among_stands",
+          "expected": "The Suited man is among the music stands.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "4"
+          ]
+        },
+        {
+          "item_id": "S2-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "framed_by_stands",
+          "expected": "Stand edges frame the Suited man.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1",
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot2",
+      "kind": "camera",
+      "shot_id": "Shot2",
+      "items": [
+        {
+          "item_id": "S2-cam-view",
+          "kind": "camera",
+          "text": "upper-body scale; shallow focus; the dark stand edges framing him are blurred"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot1->Shot2",
+      "kind": "transition",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S2-cut",
+          "kind": "transition",
+          "text": "Shot1->Shot2: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "0",
+      "name": "Brown-jacketed man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-0",
+          "kind": "entity_description",
+          "text": "Curly-haired man with curly brown hair and a full beard."
+        },
+        {
+          "item_id": "S3-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Brown-jacketed man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "foreground_framing",
+          "expected": "His head and shoulder fill the left foreground.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "1",
+      "name": "Suited man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-1",
+          "kind": "entity_description",
+          "text": "Man with short swept-back brown hair and a clean-shaven face."
+        },
+        {
+          "item_id": "S3-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Suited man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "His brow is furrowed.",
+          "quantifier": "exists",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "standing",
+          "expected": "The Suited man stands.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "arm_pose",
+          "expected": "His arms are slightly extended before he lowers them.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "palm_orientation",
+          "expected": "His palms are angled upward.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lower_arms",
+          "expected": "He lowers his arms.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "open_hands",
+          "expected": "He opens both hands near his hips.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "part_lips",
+          "expected": "His lips part.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "2",
+      "name": "Orchestral performance space",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-2",
+          "kind": "entity_description",
+          "text": "A dim, dark orchestral performance space."
+        },
+        {
+          "item_id": "S3-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Orchestral performance space: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "3",
+      "name": "Chairs",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-3",
+          "kind": "entity_description",
+          "text": "Black chairs."
+        },
+        {
+          "item_id": "S3-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Chairs: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "4",
+      "name": "Music stands",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-4",
+          "kind": "entity_description",
+          "text": "Music stands arranged in rows."
+        },
+        {
+          "item_id": "S3-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Music stands: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        },
+        {
+          "item_id": "S3-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "row_arrangement",
+          "expected": "The stands are arranged in rows.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "5",
+      "name": "Sheet music",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-5",
+          "kind": "entity_description",
+          "text": "Illuminated pale scores (sheet music)."
+        },
+        {
+          "item_id": "S3-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Sheet music: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:9@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "9",
+      "name": "Curtains",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-9",
+          "kind": "entity_description",
+          "text": "Heavy, dark curtains."
+        },
+        {
+          "item_id": "S3-pre-9",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Curtains: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:10@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "10",
+      "name": "Brown-jacketed man's jacket",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-10",
+          "kind": "entity_description",
+          "text": "Rust-brown jacket worn by the Brown-jacketed man."
+        },
+        {
+          "item_id": "S3-pre-10",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Brown-jacketed man's jacket: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:16@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "16",
+      "name": "Suited man's suit",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-16",
+          "kind": "entity_description",
+          "text": "Black suit worn by the Suited man."
+        },
+        {
+          "item_id": "S3-pre-16",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Suited man's suit: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "16"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot3",
+      "kind": "relations",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "depth_relationship",
+          "expected": "The Suited man is beyond the foreground Brown-jacketed man.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "among",
+          "expected": "He stands among chairs and sheet music.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "3",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S3-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "The curtains are behind the Suited man.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "9",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "separated_by_stands",
+          "expected": "Rows of stands remain between the two men.",
+          "quantifier": "throughout",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "1",
+            "4"
+          ]
+        },
+        {
+          "item_id": "S3-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "turn_toward_man",
+          "expected": "He turns from facing away to face the foreground Brown-jacketed man.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot3",
+      "kind": "camera",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-cam-view",
+          "kind": "camera",
+          "text": "soft (out-of-focus) foreground"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot2->Shot3",
+      "kind": "transition",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S3-cut",
+          "kind": "transition",
+          "text": "Shot2->Shot3: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "0",
+      "name": "Brown-jacketed man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-0",
+          "kind": "entity_description",
+          "text": "Curly-haired man with curly brown hair and a full beard."
+        },
+        {
+          "item_id": "S4-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Brown-jacketed man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "He has a concentrated, furrowed expression.",
+          "quantifier": "exists",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Soft light falls across his face.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "mouth_movements",
+          "expected": "He makes small mouth movements.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "raise_right_hand",
+          "expected": "In a restrained gesture, he raises his right hand close to his nose and mouth.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lower_right_hand",
+          "expected": "In a restrained gesture, he lowers his right hand toward his chest and out of view.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "2",
+      "name": "Orchestral performance space",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-2",
+          "kind": "entity_description",
+          "text": "A dim, dark orchestral performance space."
+        },
+        {
+          "item_id": "S4-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Orchestral performance space: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "3",
+      "name": "Chairs",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-3",
+          "kind": "entity_description",
+          "text": "Black chairs."
+        },
+        {
+          "item_id": "S4-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Chairs: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "4",
+      "name": "Music stands",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-4",
+          "kind": "entity_description",
+          "text": "Music stands arranged in rows."
+        },
+        {
+          "item_id": "S4-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Music stands: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:10@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "10",
+      "name": "Brown-jacketed man's jacket",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-10",
+          "kind": "entity_description",
+          "text": "Rust-brown jacket worn by the Brown-jacketed man."
+        },
+        {
+          "item_id": "S4-pre-10",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Brown-jacketed man's jacket: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:12@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "12",
+      "name": "Brown-jacketed man's glasses",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-12",
+          "kind": "entity_description",
+          "text": "Large clear-lensed metal-frame glasses worn by the Brown-jacketed man."
+        },
+        {
+          "item_id": "S4-pre-12",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Brown-jacketed man's glasses: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:13@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "13",
+      "name": "Brown-jacketed man's shirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-13",
+          "kind": "entity_description",
+          "text": "Shirt with a pale collar worn by the Brown-jacketed man."
+        },
+        {
+          "item_id": "S4-pre-13",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Brown-jacketed man's shirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "13"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:14@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "14",
+      "name": "Brown-jacketed man's knit layer",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-14",
+          "kind": "entity_description",
+          "text": "Gray patterned knit layer worn by the Brown-jacketed man."
+        },
+        {
+          "item_id": "S4-pre-14",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Brown-jacketed man's knit layer: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "14"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:15@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "15",
+      "name": "Brown-jacketed man's neck cord",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-15",
+          "kind": "entity_description",
+          "text": "Dark neck cord worn by the Brown-jacketed man."
+        },
+        {
+          "item_id": "S4-pre-15",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Brown-jacketed man's neck cord: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot4",
+      "kind": "relations",
+      "shot_id": "Shot4",
+      "items": [
+        {
+          "item_id": "S4-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "background",
+          "expected": "Chairs and music stands form the background behind him.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0",
+            "3",
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot4",
+      "kind": "camera",
+      "shot_id": "Shot4",
+      "items": [
+        {
+          "item_id": "S4-cam-view",
+          "kind": "camera",
+          "text": "chest-up view"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot3->Shot4",
+      "kind": "transition",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S4-cut",
+          "kind": "transition",
+          "text": "Shot3->Shot4: cut"
+        }
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement_id": "S1-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Brown-jacketed man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-0",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "text": "Curly-haired man with curly brown hair and a full beard."
+    },
+    {
+      "requirement_id": "S1-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "standing_position",
+      "expected": "He remains standing near center-right.",
+      "quantifier": "throughout",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "hand_position",
+      "expected": "His hands are near his chest.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Suited man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-1",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "text": "Man with short swept-back brown hair and a clean-shaven face."
+    },
+    {
+      "requirement_id": "S1-spa-11",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "predicate": "screen_position",
+      "expected": "He remains on the left.",
+      "quantifier": "throughout",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "predicate": "hand_gesture",
+      "expected": "He makes a small hand gesture.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Orchestral performance space: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-2",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "2"
+      ],
+      "text": "A dim, dark orchestral performance space."
+    },
+    {
+      "requirement_id": "S1-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Chairs: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-3",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "3"
+      ],
+      "text": "Black chairs."
+    },
+    {
+      "requirement_id": "S1-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "3"
+      ],
+      "predicate": "unoccupied",
+      "expected": "The chairs are empty.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Music stands: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-4",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "text": "Music stands arranged in rows."
+    },
+    {
+      "requirement_id": "S1-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Sheet music: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-5",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "text": "Illuminated pale scores (sheet music)."
+    },
+    {
+      "requirement_id": "S1-pre-6",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "6"
+      ],
+      "predicate": "present",
+      "expected": "Cables: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-6",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "6"
+      ],
+      "text": "Cables."
+    },
+    {
+      "requirement_id": "S1-pre-7",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "7"
+      ],
+      "predicate": "present",
+      "expected": "Curved reddish edge: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-7",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "7"
+      ],
+      "text": "A curved, reddish edge."
+    },
+    {
+      "requirement_id": "S1-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "7"
+      ],
+      "predicate": "background_position",
+      "expected": "The edge is in the upper background.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-pre-8",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "8"
+      ],
+      "predicate": "present",
+      "expected": "Brown-jacketed man's shadow: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-8",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "8"
+      ],
+      "text": "A long shadow cast by the Brown-jacketed man."
+    },
+    {
+      "requirement_id": "S1-pre-10",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "10"
+      ],
+      "predicate": "present",
+      "expected": "Brown-jacketed man's jacket: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-10",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "10"
+      ],
+      "text": "Rust-brown jacket worn by the Brown-jacketed man."
+    },
+    {
+      "requirement_id": "S1-pre-11",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "11"
+      ],
+      "predicate": "present",
+      "expected": "Brown-jacketed man's trousers: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-11",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "11"
+      ],
+      "text": "Light trousers worn by the Brown-jacketed man."
+    },
+    {
+      "requirement_id": "S1-pre-16",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "16"
+      ],
+      "predicate": "present",
+      "expected": "Suited man's suit: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-16",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "16"
+      ],
+      "text": "Black suit worn by the Suited man."
+    },
+    {
+      "requirement_id": "S1-pre-17",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "17"
+      ],
+      "predicate": "present",
+      "expected": "Suited man's shirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-17",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "17"
+      ],
+      "text": "White shirt worn by the Suited man."
+    },
+    {
+      "requirement_id": "S1-pre-19",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "19"
+      ],
+      "predicate": "present",
+      "expected": "Gray floor: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-19",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "19"
+      ],
+      "text": "Open patch of gray floor."
+    },
+    {
+      "requirement_id": "S1-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "19"
+      ],
+      "predicate": "open_patch",
+      "expected": "The floor patch is open.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "4",
+        "5"
+      ],
+      "predicate": "support",
+      "expected": "The music stands hold the scores.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "3",
+        "4",
+        "19"
+      ],
+      "predicate": "surround",
+      "expected": "Chairs and music stands surround the open floor patch, retaining this arrangement.",
+      "quantifier": "throughout",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "6",
+        "3"
+      ],
+      "predicate": "between",
+      "expected": "Cables lie between the seats.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0",
+        "8"
+      ],
+      "predicate": "casts_shadow",
+      "expected": "The visible shadow is cast by the Brown-jacketed man.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-spa-10",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "1",
+        "4"
+      ],
+      "predicate": "among_stands",
+      "expected": "He remains among the stands.",
+      "quantifier": "throughout",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot1",
+      "entities": [],
+      "text": "steep overhead wide shot"
+    },
+    {
+      "requirement_id": "S2-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Suited man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-1",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "text": "Man with short swept-back brown hair and a clean-shaven face."
+    },
+    {
+      "requirement_id": "S2-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "highlight_framing",
+      "expected": "Rectangular lamp highlights frame him.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "initial_orientation",
+      "expected": "He initially presents a three-quarter view.",
+      "quantifier": "start",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S2-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "turn_away",
+      "expected": "He turns his head and shoulders toward screen right until his back faces the viewer.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "tip_head_back",
+      "expected": "He tips his head back.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "raise_chin",
+      "expected": "He raises his chin.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "glance_upward",
+      "expected": "He glances upward.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Orchestral performance space: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-2",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "2"
+      ],
+      "text": "A dim, dark orchestral performance space."
+    },
+    {
+      "requirement_id": "S2-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Music stands: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-4",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "4"
+      ],
+      "text": "Music stands arranged in rows."
+    },
+    {
+      "requirement_id": "S2-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot2",
+      "entities": [
+        "4"
+      ],
+      "predicate": null,
+      "expected": "Visible stand edges are dark.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S2-pre-16",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "16"
+      ],
+      "predicate": "present",
+      "expected": "Suited man's suit: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-16",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "16"
+      ],
+      "text": "Black suit worn by the Suited man."
+    },
+    {
+      "requirement_id": "S2-pre-17",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "17"
+      ],
+      "predicate": "present",
+      "expected": "Suited man's shirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-17",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "17"
+      ],
+      "text": "White shirt worn by the Suited man."
+    },
+    {
+      "requirement_id": "S2-pre-18",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "18"
+      ],
+      "predicate": "present",
+      "expected": "Suited man's tie: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-18",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "18"
+      ],
+      "text": "Dark tie worn by the Suited man."
+    },
+    {
+      "requirement_id": "S2-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1",
+        "4"
+      ],
+      "predicate": "among_stands",
+      "expected": "The Suited man is among the music stands.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1",
+        "4"
+      ],
+      "predicate": "framed_by_stands",
+      "expected": "Stand edges frame the Suited man.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot2",
+      "entities": [],
+      "text": "upper-body scale; shallow focus; the dark stand edges framing him are blurred"
+    },
+    {
+      "requirement_id": "S2-cut",
+      "kind": "cut",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "entities": [],
+      "text": "Shot1->Shot2: cut"
+    },
+    {
+      "requirement_id": "S3-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Brown-jacketed man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-0",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "text": "Curly-haired man with curly brown hair and a full beard."
+    },
+    {
+      "requirement_id": "S3-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "foreground_framing",
+      "expected": "His head and shoulder fill the left foreground.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Suited man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-1",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "text": "Man with short swept-back brown hair and a clean-shaven face."
+    },
+    {
+      "requirement_id": "S3-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": null,
+      "expected": "His brow is furrowed.",
+      "quantifier": "exists",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S3-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "standing",
+      "expected": "The Suited man stands.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "arm_pose",
+      "expected": "His arms are slightly extended before he lowers them.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "palm_orientation",
+      "expected": "His palms are angled upward.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "lower_arms",
+      "expected": "He lowers his arms.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "open_hands",
+      "expected": "He opens both hands near his hips.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "part_lips",
+      "expected": "His lips part.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Orchestral performance space: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-2",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "2"
+      ],
+      "text": "A dim, dark orchestral performance space."
+    },
+    {
+      "requirement_id": "S3-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Chairs: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-3",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "3"
+      ],
+      "text": "Black chairs."
+    },
+    {
+      "requirement_id": "S3-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Music stands: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-4",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "4"
+      ],
+      "text": "Music stands arranged in rows."
+    },
+    {
+      "requirement_id": "S3-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "4"
+      ],
+      "predicate": "row_arrangement",
+      "expected": "The stands are arranged in rows.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Sheet music: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-5",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "5"
+      ],
+      "text": "Illuminated pale scores (sheet music)."
+    },
+    {
+      "requirement_id": "S3-pre-9",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "9"
+      ],
+      "predicate": "present",
+      "expected": "Curtains: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-9",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "9"
+      ],
+      "text": "Heavy, dark curtains."
+    },
+    {
+      "requirement_id": "S3-pre-10",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "10"
+      ],
+      "predicate": "present",
+      "expected": "Brown-jacketed man's jacket: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-10",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "10"
+      ],
+      "text": "Rust-brown jacket worn by the Brown-jacketed man."
+    },
+    {
+      "requirement_id": "S3-pre-16",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "16"
+      ],
+      "predicate": "present",
+      "expected": "Suited man's suit: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-16",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "16"
+      ],
+      "text": "Black suit worn by the Suited man."
+    },
+    {
+      "requirement_id": "S3-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "1"
+      ],
+      "predicate": "depth_relationship",
+      "expected": "The Suited man is beyond the foreground Brown-jacketed man.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S3-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "1",
+        "3",
+        "5"
+      ],
+      "predicate": "among",
+      "expected": "He stands among chairs and sheet music.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "9",
+        "1"
+      ],
+      "predicate": "behind",
+      "expected": "The curtains are behind the Suited man.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S3-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "1",
+        "4"
+      ],
+      "predicate": "separated_by_stands",
+      "expected": "Rows of stands remain between the two men.",
+      "quantifier": "throughout",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "1",
+        "0"
+      ],
+      "predicate": "turn_toward_man",
+      "expected": "He turns from facing away to face the foreground Brown-jacketed man.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot3",
+      "entities": [],
+      "text": "soft (out-of-focus) foreground"
+    },
+    {
+      "requirement_id": "S3-cut",
+      "kind": "cut",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "entities": [],
+      "text": "Shot2->Shot3: cut"
+    },
+    {
+      "requirement_id": "S4-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Brown-jacketed man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-0",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "text": "Curly-haired man with curly brown hair and a full beard."
+    },
+    {
+      "requirement_id": "S4-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": null,
+      "expected": "He has a concentrated, furrowed expression.",
+      "quantifier": "exists",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S4-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": null,
+      "expected": "Soft light falls across his face.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S4-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "mouth_movements",
+      "expected": "He makes small mouth movements.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "raise_right_hand",
+      "expected": "In a restrained gesture, he raises his right hand close to his nose and mouth.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "lower_right_hand",
+      "expected": "In a restrained gesture, he lowers his right hand toward his chest and out of view.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Orchestral performance space: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-2",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "2"
+      ],
+      "text": "A dim, dark orchestral performance space."
+    },
+    {
+      "requirement_id": "S4-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Chairs: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-3",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "3"
+      ],
+      "text": "Black chairs."
+    },
+    {
+      "requirement_id": "S4-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Music stands: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-4",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "4"
+      ],
+      "text": "Music stands arranged in rows."
+    },
+    {
+      "requirement_id": "S4-pre-10",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "10"
+      ],
+      "predicate": "present",
+      "expected": "Brown-jacketed man's jacket: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-10",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "10"
+      ],
+      "text": "Rust-brown jacket worn by the Brown-jacketed man."
+    },
+    {
+      "requirement_id": "S4-pre-12",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "12"
+      ],
+      "predicate": "present",
+      "expected": "Brown-jacketed man's glasses: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-12",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "12"
+      ],
+      "text": "Large clear-lensed metal-frame glasses worn by the Brown-jacketed man."
+    },
+    {
+      "requirement_id": "S4-pre-13",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "13"
+      ],
+      "predicate": "present",
+      "expected": "Brown-jacketed man's shirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-13",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "13"
+      ],
+      "text": "Shirt with a pale collar worn by the Brown-jacketed man."
+    },
+    {
+      "requirement_id": "S4-pre-14",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "14"
+      ],
+      "predicate": "present",
+      "expected": "Brown-jacketed man's knit layer: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-14",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "14"
+      ],
+      "text": "Gray patterned knit layer worn by the Brown-jacketed man."
+    },
+    {
+      "requirement_id": "S4-pre-15",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "15"
+      ],
+      "predicate": "present",
+      "expected": "Brown-jacketed man's neck cord: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-15",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "15"
+      ],
+      "text": "Dark neck cord worn by the Brown-jacketed man."
+    },
+    {
+      "requirement_id": "S4-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "0",
+        "3",
+        "4"
+      ],
+      "predicate": "background",
+      "expected": "Chairs and music stands form the background behind him.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S4-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot4",
+      "entities": [],
+      "text": "chest-up view"
+    },
+    {
+      "requirement_id": "S4-cut",
+      "kind": "cut",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "entities": [],
+      "text": "Shot3->Shot4: cut"
+    }
+  ],
+  "prompt_registry_sha256": "95e60a0bb25a403ce91af6d05865e9abdd26f3b73fc51f12f35883d145198481",
+  "narrative_sha256": "15dc5dc62f243c2aa839bd6c3063453aa425e28ddbad6368af7ea66a5c61f363"
+}

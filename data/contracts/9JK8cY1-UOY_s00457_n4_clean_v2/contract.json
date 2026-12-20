@@ -1,0 +1,675 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "9JK8cY1-UOY_s00457_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Man",
+   "description": "A man with short swept-up dark hair."
+  },
+  "1": {
+   "label": "character",
+   "name": "Woman",
+   "description": "A woman with long red hair."
+  },
+  "2": {
+   "label": "location",
+   "name": "Man's pod",
+   "description": "The man's pod, an enclosure illuminated with violet light and lined with luminous white padding."
+  },
+  "3": {
+   "label": "location",
+   "name": "Technological room",
+   "description": "A dim technological room."
+  },
+  "4": {
+   "label": "location",
+   "name": "Woman's pod",
+   "description": "The woman's pod, a separate white-padded enclosure with white padding, illuminated and violet-lit."
+  },
+  "5": {
+   "label": "object",
+   "name": "Man's pod glass",
+   "description": "Reflective glass at the front of the man's pod, with a thin cyan reflection running down the front."
+  },
+  "6": {
+   "label": "object",
+   "name": "Man's pod cable bank",
+   "description": "Dark cables forming a cable bank."
+  },
+  "7": {
+   "label": "object",
+   "name": "Recessed panel",
+   "description": "A recessed panel."
+  },
+  "8": {
+   "label": "object",
+   "name": "Woman's pod glass",
+   "description": "Glass forming the transparent front of the woman's pod, with small cyan reflections and cyan glints."
+  },
+  "9": {
+   "label": "object",
+   "name": "Woman's pod cabling",
+   "description": "Dark cabling."
+  },
+  "10": {
+   "label": "object",
+   "name": "Woman's pod right frame",
+   "description": "The right frame of the woman's pod, bearing a blue vertical marking."
+  },
+  "11": {
+   "label": "object",
+   "name": "Woman's pod edge equipment",
+   "description": "Dark equipment at the edges of the woman's pod."
+  },
+  "12": {
+   "label": "object",
+   "name": "Man's uniform top",
+   "description": "Fitted blue uniform top worn by the man, with a dark chest panel and a pale circular emblem."
+  },
+  "13": {
+   "label": "object",
+   "name": "Man's trousers",
+   "description": "Dark trousers worn by the man."
+  },
+  "14": {
+   "label": "object",
+   "name": "Woman's uniform",
+   "description": "Fitted black and charcoal uniform worn by the woman, with a pale segmented emblem on her chest."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Medium view into the man's pod.",
+    "camera_movement": "Framing held steady.",
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    7,
+    12,
+    13
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "Violet light falls on his face.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      2,
+      3
+     ],
+     "expected": "The man's pod is in the technological room.",
+     "predicate": "inside",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The man is inside his pod.",
+     "predicate": "inside",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "He rests against the padding.",
+     "predicate": "rests_against",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      0,
+      2,
+      5
+     ],
+     "expected": "The man resting against the padding is behind the glass.",
+     "predicate": "behind_glass",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      6,
+      2
+     ],
+     "expected": "The cables flank the enclosure on the right of the view.",
+     "predicate": "right_flank",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      7,
+      2
+     ],
+     "expected": "The recessed panel flanks the enclosure on the right of the view.",
+     "predicate": "right_flank",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      0
+     ],
+     "expected": "He keeps his left arm low while making the gestures.",
+     "predicate": "left_arm_low",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-8",
+     "entities": [
+      0
+     ],
+     "expected": "His right palm faces upward in the waist-level gesture.",
+     "predicate": "right_palm_up",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "He tilts his head slightly forward toward screen right.",
+     "predicate": "head_tilt",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He lifts his right hand from his abdomen into a small gesture at waist level.",
+     "predicate": "right_hand_lift",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    4
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    4,
+    8,
+    9,
+    10,
+    14
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "Her lips are slightly parted.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-2",
+     "entities": [
+      1
+     ],
+     "expected": "Her brows are raised.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-3",
+     "entities": [
+      1,
+      4
+     ],
+     "expected": "Violet-white illumination surrounds the woman in her pod.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      1,
+      4
+     ],
+     "expected": "The woman is inside her separate pod.",
+     "predicate": "inside",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      1
+     ],
+     "expected": "Her hair lies around her shoulders.",
+     "predicate": "hair_around_shoulders",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      1
+     ],
+     "expected": "She keeps both palms pressed over the crown of her head.",
+     "predicate": "palms_on_crown",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "Her elbows are wide in the hands-on-head pose.",
+     "predicate": "elbows_wide",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      9
+     ],
+     "expected": "The cabling is to the left of the view.",
+     "predicate": "left_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      10,
+      4
+     ],
+     "expected": "The frame is on the right of the pod view.",
+     "predicate": "right_frame",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-7",
+     "entities": [
+      1,
+      4
+     ],
+     "expected": "Her hair lies against the padding.",
+     "predicate": "hair_against_padding",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "She gradually directs her eyes upward.",
+     "predicate": "gaze_lift",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Closer head-and-torso view of the man.",
+    "camera_movement": "Steady enclosure framing preserved.",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    12
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-2",
+     "entities": [
+      5
+     ],
+     "expected": "The glass has cyan reflections.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-app-3",
+     "entities": [
+      6
+     ],
+     "expected": "The cable bank is dark.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-app-4",
+     "entities": [
+      5
+     ],
+     "expected": "The glass has a layered appearance.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The man is inside the same pod as in Shot1.",
+     "predicate": "inside",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      6
+     ],
+     "expected": "The cable bank is on the right of the view.",
+     "predicate": "right_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "His hands are loosely curled during the gesture.",
+     "predicate": "hands_curled",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      1,
+      5
+     ],
+     "expected": "Her profile and shoulder are partially visible across the lower-left glass area.",
+     "predicate": "partial_profile_composition",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The woman's partial image overlaps the view of the man.",
+     "predicate": "overlap",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      5
+     ],
+     "expected": "The glass reflections are vertical.",
+     "predicate": "reflection_orientation",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "He angles his gaze down toward screen left.",
+     "predicate": "gaze_angle",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He brings his hands up near his lower chest in a small restrained gesture.",
+     "predicate": "hands_raise",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      1,
+      5
+     ],
+     "expected": "The woman's visible profile and shoulder clear most of the lower-left glass area, without a specified physical mechanism.",
+     "predicate": "clears_glass_area",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "The man is not shown changing pods.",
+     "predicate": "no_pod_change_shown",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-mot-5",
+     "entities": [
+      1
+     ],
+     "expected": "The woman is not shown changing pods.",
+     "predicate": "no_pod_change_shown",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    4
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    4,
+    8,
+    11,
+    14
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "Her brows are raised.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-app-2",
+     "entities": [
+      1
+     ],
+     "expected": "Her lips are parted.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-app-3",
+     "entities": [
+      14
+     ],
+     "expected": "Her dark uniform is visible.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-app-4",
+     "entities": [
+      14
+     ],
+     "expected": "Her pale chest emblem is visible.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      1,
+      4
+     ],
+     "expected": "The woman is in her same pod.",
+     "predicate": "inside",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      1
+     ],
+     "expected": "She begins with both hands resting on the crown of her head.",
+     "predicate": "hands_on_crown",
+     "coordinate_frame": "entity",
+     "quantifier": "start"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      1
+     ],
+     "expected": "She holds her palms beside her head.",
+     "predicate": "palms_beside_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "Her raised palms face inward.",
+     "predicate": "palms_face_inward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      1
+     ],
+     "expected": "Her eyes remain directed upward.",
+     "predicate": "upward_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      11,
+      4
+     ],
+     "expected": "The equipment is at the edges of the enclosure view.",
+     "predicate": "at_edges",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      1
+     ],
+     "expected": "She holds her raised palms upright.",
+     "predicate": "palms_upright",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "She lifts her hands away from her head.",
+     "predicate": "hands_lift_away",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      1,
+      4
+     ],
+     "expected": "Her released hair spreads against the padding.",
+     "predicate": "hair_spreads",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

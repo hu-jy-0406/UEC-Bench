@@ -1,0 +1,654 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "tSF778Mi9sA_s00012_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Gray stag",
+   "description": "A gray stag with large, tall branching antlers, broad ears, a gray chest and slender forelegs."
+  },
+  "1": {
+   "label": "character",
+   "name": "Draped figure",
+   "description": "A figure with a rounded head and slender hands."
+  },
+  "2": {
+   "label": "location",
+   "name": "Rocky mountain ridge",
+   "description": "A bare, barren, exposed rocky mountain ridge of rough stone."
+  },
+  "3": {
+   "label": "object",
+   "name": "Antlered skull",
+   "description": "A pale skull bearing branching antlers and an elongated muzzle."
+  },
+  "4": {
+   "label": "object",
+   "name": "Clouded sky",
+   "description": "A gray, clouded, overcast sky of heavy gray clouds."
+  },
+  "5": {
+   "label": "object",
+   "name": "Background mountain ridges",
+   "description": "Dark, uneven mountain ridges."
+  },
+  "6": {
+   "label": "object",
+   "name": "Draped figure's gray cloth",
+   "description": "Long gray cloth draped over the figure, concealing its rounded head and falling in deep, long folds around a dark frontal opening, hanging nearly to its feet."
+  },
+  "7": {
+   "label": "object",
+   "name": "Rock wall",
+   "description": "Rough, jagged rock wall."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Viewed looking past the foreground antlers toward the figure.",
+    "camera_movement": null,
+    "style": "dim, nearly monochrome CG"
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      2,
+      4
+     ],
+     "expected": "The mountain ridge lies beneath the clouds.",
+     "predicate": "beneath",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "The stag's antlers occupy the left foreground.",
+     "predicate": "antler_screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      1
+     ],
+     "expected": "The figure is right of center.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The figure is seen beyond the stag's foreground antlers.",
+     "predicate": "depth_order",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      1,
+      6
+     ],
+     "expected": "Cloth conceals the figure's head.",
+     "predicate": "head_concealment",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      6
+     ],
+     "expected": "The cloth folds surround the frontal opening.",
+     "predicate": "folds_around_opening",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      1,
+      3
+     ],
+     "expected": "The figure holds the skull low in front of its body.",
+     "predicate": "holds_low_in_front",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-8",
+     "entities": [
+      0
+     ],
+     "expected": "The head shift reveals the stag's ear.",
+     "predicate": "ear_revealed",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-9",
+     "entities": [
+      0
+     ],
+     "expected": "The stag's antlers reach beyond the upper frame edge.",
+     "predicate": "extends_beyond_frame",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-10",
+     "entities": [
+      2
+     ],
+     "expected": "The rocky ridge is seen in the distance.",
+     "predicate": "distance",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-11",
+     "entities": [
+      2
+     ],
+     "expected": "The distant ridge remains steady in the image.",
+     "predicate": "steady_position",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "The figure makes a small upward shift of its covered silhouette.",
+     "predicate": "shifts_upward",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The stag shifts its head farther into the left foreground.",
+     "predicate": "head_shift",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": "dim, desaturated CG appearance"
+   },
+   "presence": [
+    0,
+    2,
+    4,
+    7
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The stag stands on the mountain ridge.",
+     "predicate": "stands_on",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "The stag faces forward toward the viewer.",
+     "predicate": "faces_forward",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "The stag's ears are spread sideways.",
+     "predicate": "ear_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "The stag's antlers are silhouetted against the clouds.",
+     "predicate": "silhouetted_against",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "The stag's chest and forelegs extend downward toward the bottom frame edge.",
+     "predicate": "body_frame_extent",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "The rock wall is behind the stag.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The stag lifts its head slightly.",
+     "predicate": "lifts_head",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The stag lowers its head again.",
+     "predicate": "lowers_head",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The stag settles into a quiet forward-facing stance.",
+     "predicate": "settles",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": "subdued monochrome CG"
+   },
+   "presence": [
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      1
+     ],
+     "expected": "The figure is centered in the image.",
+     "predicate": "centered",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      1,
+      2
+     ],
+     "expected": "The rocky ridge forms a backdrop behind the figure.",
+     "predicate": "ridge_backdrop",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      1,
+      3
+     ],
+     "expected": "The figure holds the skull low before its body.",
+     "predicate": "holds_low_in_front",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      1,
+      6
+     ],
+     "expected": "The figure's face is covered by its drapery.",
+     "predicate": "face_concealment",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      1,
+      3
+     ],
+     "expected": "The skull's antlers extend high above the figure's head.",
+     "predicate": "antlers_above_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      1,
+      3
+     ],
+     "expected": "The skull is held against the figure's face area.",
+     "predicate": "held_against_face",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      1,
+      3
+     ],
+     "expected": "Both hands are gathered around the skull's muzzle.",
+     "predicate": "hands_around_muzzle",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    },
+    {
+     "id": "S3-spa-8",
+     "entities": [
+      6
+     ],
+     "expected": "The drapery folds hang beside the frontal opening.",
+     "predicate": "folds_beside_opening",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-9",
+     "entities": [
+      1,
+      4
+     ],
+     "expected": "The sky forms a backdrop behind the figure.",
+     "predicate": "sky_backdrop",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      1,
+      3
+     ],
+     "expected": "The figure raises the skull with both hands toward its covered face.",
+     "predicate": "raises_with_both_hands",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      1,
+      3
+     ],
+     "expected": "The figure rotates the skull upright toward its covered face.",
+     "predicate": "rotates_upright",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Wide view.",
+    "camera_movement": null,
+    "style": "subdued, nearly monochrome CG"
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The full stag is visible within the image.",
+     "predicate": "full_body_framing",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "The stag is on the left.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "The stag is seen in profile.",
+     "predicate": "profile_view",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "The figure is on the right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The figure faces the stag.",
+     "predicate": "faces_stag",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      0,
+      1,
+      2
+     ],
+     "expected": "The stag and figure stand opposite one another, separated by a clear gap of stone on the ridge.",
+     "predicate": "clear_gap",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      1,
+      3
+     ],
+     "expected": "The figure keeps the skull held at its face.",
+     "predicate": "holds_at_face",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-8",
+     "entities": [
+      1,
+      3
+     ],
+     "expected": "The figure's hands are raised around the skull's muzzle.",
+     "predicate": "hands_around_muzzle",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-9",
+     "entities": [
+      1,
+      6
+     ],
+     "expected": "The cloth hangs nearly to the figure's feet.",
+     "predicate": "cloth_extent",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-10",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The stag remains standing quietly on the ridge.",
+     "predicate": "remains_standing",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-11",
+     "entities": [
+      1,
+      2
+     ],
+     "expected": "The figure remains standing quietly on the ridge.",
+     "predicate": "remains_standing",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-12",
+     "entities": [
+      0,
+      3,
+      4
+     ],
+     "expected": "Both sets of antlers stand out beneath the sky.",
+     "predicate": "antlers_beneath_sky",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-13",
+     "entities": [
+      4
+     ],
+     "expected": "The sky appears immense.",
+     "predicate": "apparent_extent",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-14",
+     "entities": [
+      0,
+      1,
+      5
+     ],
+     "expected": "The mountain ridges are behind both the stag and the figure.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-15",
+     "entities": [
+      0
+     ],
+     "expected": "The stag faces screen-right.",
+     "predicate": "facing_direction",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": []
+  }
+ ],
+ "cross_shot": []
+}

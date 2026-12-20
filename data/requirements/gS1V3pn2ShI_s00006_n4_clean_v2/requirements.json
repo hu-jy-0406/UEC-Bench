@@ -1,0 +1,2935 @@
+{
+  "schema_version": "episode_requirements_v1",
+  "episode_id": "gS1V3pn2ShI_s00006_n4_clean_v2",
+  "source_contract": "data/contracts/gS1V3pn2ShI_s00006_n4_clean_v2/contract_with_evidence.json",
+  "source_contract_sha256": "046f008b639b764305a755f49d8cb7fa7a0b8bf9e1848460bf132e0443f3743f",
+  "model_contract_sha256": "483f4d7100942d9db6c9ff72a73e4ab9d7c63ea0a90a8651503d6d4647009e3f",
+  "compiler": {
+    "episode_requirements.py": "bef238091e4db0317027eecafdf221128da6d88ffca624b817fd15c95767b4b6",
+    "vl_vv_branch_common.py": "fd4b96f8ccf12c7754f05eea44b2429700fc767982cfbfbdba11b764c679cacf",
+    "vl_vv_requirement_answers.py": "9387a348a74913a362c60a139a9cd477c4e3991aae870d431a57421c7fa266c3",
+    "episode_contract.py": "2eb6036da28bd4c53d960d1ebb27853ee25a4709d30e5f6f886e3f91e37b8058",
+    "run_vl_vv_detection.py": "1a1fef5ea0f2e6179d7928d56549c7c0eade1c1d536178d7a49851d0f7aee26c"
+  },
+  "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4"
+  ],
+  "template": [
+    {
+      "row_id": "EN:1@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "1",
+      "name": "Downtown avenue",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-1",
+          "kind": "entity_description",
+          "text": "Snowy downtown avenue in the winter city."
+        },
+        {
+          "item_id": "S1-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Downtown avenue: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "4",
+      "name": "Left avenue buildings",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-4",
+          "kind": "entity_description",
+          "text": "Tall buildings of stone and glass."
+        },
+        {
+          "item_id": "S1-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Left avenue buildings: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "5",
+      "name": "Classical building",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-5",
+          "kind": "entity_description",
+          "text": "Low classical building with a snow-covered roof."
+        },
+        {
+          "item_id": "S1-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Classical building: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:6@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "6",
+      "name": "Bare trees",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-6",
+          "kind": "entity_description",
+          "text": "Bare trees."
+        },
+        {
+          "item_id": "S1-pre-6",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Bare trees: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:7@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "7",
+      "name": "Traffic lights",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-7",
+          "kind": "entity_description",
+          "text": "Tiny traffic lights."
+        },
+        {
+          "item_id": "S1-pre-7",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Traffic lights: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "7"
+          ]
+        },
+        {
+          "item_id": "S1-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "distant",
+          "expected": "The traffic lights are in the distance.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:8@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "8",
+      "name": "Gray haze",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-8",
+          "kind": "entity_description",
+          "text": "Dense gray haze."
+        },
+        {
+          "item_id": "S1-pre-8",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Gray haze: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:9@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "9",
+      "name": "Pale plume",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-9",
+          "kind": "entity_description",
+          "text": "Broad pale plume."
+        },
+        {
+          "item_id": "S1-pre-9",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Pale plume: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "9"
+          ]
+        },
+        {
+          "item_id": "S1-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "screen_right",
+          "expected": "The plume is at screen right.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:10@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "10",
+      "name": "City skyline",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-10",
+          "kind": "entity_description",
+          "text": "City skyline."
+        },
+        {
+          "item_id": "S1-pre-10",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "City skyline: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:20@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "20",
+      "name": "Avenue roadway",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-20",
+          "kind": "entity_description",
+          "text": "Roadway of the snowy downtown avenue."
+        },
+        {
+          "item_id": "S1-pre-20",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Avenue roadway: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot1",
+      "kind": "relations",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "left_framing",
+          "expected": "The buildings frame the avenue on screen left.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "4",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S1-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "right_framing",
+          "expected": "The classical building frames the avenue on screen right.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "5",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S1-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "roadside",
+          "expected": "The trees stand beside the avenue roadway.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "6",
+            "20"
+          ]
+        },
+        {
+          "item_id": "S1-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "skyline_beneath_plume",
+          "expected": "The skyline lies beneath the plume.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "10",
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot1",
+      "kind": "camera",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-cam-view",
+          "kind": "camera",
+          "text": "Elevated wide view down the avenue, widescreen composition; dense gray haze softens the skyline."
+        },
+        {
+          "item_id": "S1-cam-move",
+          "kind": "camera",
+          "text": "Viewpoint drifts gently, with the nearest left facades sliding toward the left edge"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "0",
+      "name": "Young man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-0",
+          "kind": "entity_description",
+          "text": "Young man with light skin and short tousled dark brown hair."
+        },
+        {
+          "item_id": "S2-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Young man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "standing",
+          "expected": "The man stands.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "frame_right",
+          "expected": "The man is at frame right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "lowered_gaze",
+          "expected": "His gaze is initially lowered.",
+          "quantifier": "start",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lift_gaze",
+          "expected": "He lifts his gaze.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "wait",
+          "expected": "He waits.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "2",
+      "name": "Elevator",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-2",
+          "kind": "entity_description",
+          "text": "Dim elevator with brushed-metal surfaces."
+        },
+        {
+          "item_id": "S2-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Elevator: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:11@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "11",
+      "name": "Elevator doors",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-11",
+          "kind": "entity_description",
+          "text": "Elevator doors."
+        },
+        {
+          "item_id": "S2-pre-11",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Elevator doors: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "11"
+          ]
+        },
+        {
+          "item_id": "S2-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "closed",
+          "expected": "The doors stay closed.",
+          "quantifier": "throughout",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:16@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "16",
+      "name": "Young man's jacket",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-16",
+          "kind": "entity_description",
+          "text": "Dark olive quilted hooded jacket with an upper-sleeve patch, worn by the young man."
+        },
+        {
+          "item_id": "S2-pre-16",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Young man's jacket: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "16"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:17@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "17",
+      "name": "Young man's backpack",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-17",
+          "kind": "entity_description",
+          "text": "Large black backpack worn by the young man."
+        },
+        {
+          "item_id": "S2-pre-17",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Young man's backpack: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "17"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:21@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "21",
+      "name": "Elevator metal walls",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-21",
+          "kind": "entity_description",
+          "text": "Metal walls of the elevator."
+        },
+        {
+          "item_id": "S2-pre-21",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Elevator metal walls: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "21"
+          ]
+        },
+        {
+          "item_id": "S2-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Cool greenish light reflects softly from the metal walls.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot2",
+      "kind": "relations",
+      "shot_id": "Shot2",
+      "items": [
+        {
+          "item_id": "S2-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "inside",
+          "expected": "The man is inside the elevator.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0",
+            "2"
+          ]
+        },
+        {
+          "item_id": "S2-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beside",
+          "expected": "The man stands beside the elevator doors.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0",
+            "11"
+          ]
+        },
+        {
+          "item_id": "S2-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "increased_visibility",
+          "expected": "His shoulder turn brings more of the backpack into view.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0",
+            "17"
+          ]
+        },
+        {
+          "item_id": "S2-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "facing_doors",
+          "expected": "He faces the doors while waiting.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "11"
+          ]
+        },
+        {
+          "item_id": "S2-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "turn_shoulders",
+          "expected": "He turns his shoulders toward the doors.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot1->Shot2",
+      "kind": "transition",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S2-cut",
+          "kind": "transition",
+          "text": "Shot1->Shot2: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "0",
+      "name": "Young man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-0",
+          "kind": "entity_description",
+          "text": "Young man with light skin and short tousled dark brown hair."
+        },
+        {
+          "item_id": "S3-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Young man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "feet_apart",
+          "expected": "He sits with his feet apart.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hands_near_lap",
+          "expected": "His hands are near his lap while seated.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "look_down",
+          "expected": "He looks down.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-mot-5",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "glance_left",
+          "expected": "The Young man glances toward his own left.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "3",
+      "name": "Waiting area",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-3",
+          "kind": "entity_description",
+          "text": "Sparse waiting area."
+        },
+        {
+          "item_id": "S3-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Waiting area: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        },
+        {
+          "item_id": "S3-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The indoor light is flat and greenish.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:12@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "12",
+      "name": "Central sofa",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-12",
+          "kind": "entity_description",
+          "text": "Sofa with pale gray seat cushions and a blue back and arms patterned with pale branching starbursts."
+        },
+        {
+          "item_id": "S3-pre-12",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Central sofa: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "12"
+          ]
+        },
+        {
+          "item_id": "S3-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "central",
+          "expected": "The sofa occupies the central position in the composition.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:13@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "13",
+      "name": "Left glass cabinet",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-13",
+          "kind": "entity_description",
+          "text": "Glass cabinet."
+        },
+        {
+          "item_id": "S3-pre-13",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Left glass cabinet: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "13"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:14@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "14",
+      "name": "Right glass cabinet",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-14",
+          "kind": "entity_description",
+          "text": "Glass cabinet."
+        },
+        {
+          "item_id": "S3-pre-14",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Right glass cabinet: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "14"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:15@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "15",
+      "name": "Matching side seats",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-15",
+          "kind": "entity_description",
+          "text": "Collection of matching side seats."
+        },
+        {
+          "item_id": "S3-pre-15",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Matching side seats: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:16@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "16",
+      "name": "Young man's jacket",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-16",
+          "kind": "entity_description",
+          "text": "Dark olive quilted hooded jacket with an upper-sleeve patch, worn by the young man."
+        },
+        {
+          "item_id": "S3-pre-16",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Young man's jacket: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "16"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:17@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "17",
+      "name": "Young man's backpack",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-17",
+          "kind": "entity_description",
+          "text": "Large black backpack worn by the young man."
+        },
+        {
+          "item_id": "S3-pre-17",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Young man's backpack: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "17"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:18@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "18",
+      "name": "Young man's trousers",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-18",
+          "kind": "entity_description",
+          "text": "Dark trousers worn by the young man."
+        },
+        {
+          "item_id": "S3-pre-18",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Young man's trousers: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:19@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "19",
+      "name": "Young man's sneakers",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-19",
+          "kind": "entity_description",
+          "text": "Pale gray sneakers worn by the young man."
+        },
+        {
+          "item_id": "S3-pre-19",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Young man's sneakers: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "19"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:22@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "22",
+      "name": "Waiting area wall",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-22",
+          "kind": "entity_description",
+          "text": "Plain pale wall."
+        },
+        {
+          "item_id": "S3-pre-22",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Waiting area wall: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "22"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:23@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "23",
+      "name": "Waiting area floor",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-23",
+          "kind": "entity_description",
+          "text": "Pale tiled floor."
+        },
+        {
+          "item_id": "S3-pre-23",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Waiting area floor: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "23"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot3",
+      "kind": "relations",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "left_of_sofa",
+          "expected": "The left cabinet stands on the sofa's screen-left side.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "13",
+            "12"
+          ]
+        },
+        {
+          "item_id": "S3-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "right_of_sofa",
+          "expected": "The right cabinet stands on the sofa's screen-right side.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "14",
+            "12"
+          ]
+        },
+        {
+          "item_id": "S3-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "against_wall",
+          "expected": "The side seats are against the wall.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "15",
+            "22"
+          ]
+        },
+        {
+          "item_id": "S3-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "side_positions",
+          "expected": "The side seats occupy positions to the sides of the central sofa.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "15",
+            "12"
+          ]
+        },
+        {
+          "item_id": "S3-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "enter_left",
+          "expected": "He enters the waiting area from screen left.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0",
+            "3"
+          ]
+        },
+        {
+          "item_id": "S3-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "approach",
+          "expected": "He approaches the sofa's left seat.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0",
+            "12"
+          ]
+        },
+        {
+          "item_id": "S3-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "sit",
+          "expected": "He sits on the sofa's left seat.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0",
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot3",
+      "kind": "camera",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-cam-view",
+          "kind": "camera",
+          "text": "Frontal wide composition"
+        },
+        {
+          "item_id": "S3-cam-move",
+          "kind": "camera",
+          "text": "Camera holds the frontal wide composition"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot2->Shot3",
+      "kind": "transition",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S3-cut",
+          "kind": "transition",
+          "text": "Shot2->Shot3: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "0",
+      "name": "Young man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-0",
+          "kind": "entity_description",
+          "text": "Young man with light skin and short tousled dark brown hair."
+        },
+        {
+          "item_id": "S4-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Young man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "He maintains a neutral facial expression.",
+          "quantifier": "throughout",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hands_rest_near_lap",
+          "expected": "His hands rest low near his lap.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "look_up_left",
+          "expected": "He looks upward toward screen left.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "turn_head_right",
+          "expected": "He turns his head toward screen right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "settle_gaze",
+          "expected": "He settles his gaze near the camera.",
+          "quantifier": "end",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "3",
+      "name": "Waiting area",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-3",
+          "kind": "entity_description",
+          "text": "Sparse waiting area."
+        },
+        {
+          "item_id": "S4-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Waiting area: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:12@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "12",
+      "name": "Central sofa",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-12",
+          "kind": "entity_description",
+          "text": "Sofa with pale gray seat cushions and a blue back and arms patterned with pale branching starbursts."
+        },
+        {
+          "item_id": "S4-pre-12",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Central sofa: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:13@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "13",
+      "name": "Left glass cabinet",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-13",
+          "kind": "entity_description",
+          "text": "Glass cabinet."
+        },
+        {
+          "item_id": "S4-pre-13",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Left glass cabinet: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "13"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:15@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "15",
+      "name": "Matching side seats",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-15",
+          "kind": "entity_description",
+          "text": "Collection of matching side seats."
+        },
+        {
+          "item_id": "S4-pre-15",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Matching side seats: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:16@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "16",
+      "name": "Young man's jacket",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-16",
+          "kind": "entity_description",
+          "text": "Dark olive quilted hooded jacket with an upper-sleeve patch, worn by the young man."
+        },
+        {
+          "item_id": "S4-pre-16",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Young man's jacket: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "16"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:17@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "17",
+      "name": "Young man's backpack",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-17",
+          "kind": "entity_description",
+          "text": "Large black backpack worn by the young man."
+        },
+        {
+          "item_id": "S4-pre-17",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Young man's backpack: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "17"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:23@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "23",
+      "name": "Waiting area floor",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-23",
+          "kind": "entity_description",
+          "text": "Pale tiled floor."
+        },
+        {
+          "item_id": "S4-pre-23",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Waiting area floor: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "23"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot4",
+      "kind": "relations",
+      "shot_id": "Shot4",
+      "items": [
+        {
+          "item_id": "S4-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated_left_cushion",
+          "expected": "He is seated on the central sofa's left cushion.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "12"
+          ]
+        },
+        {
+          "item_id": "S4-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "upholstery_surrounding_jacket",
+          "expected": "The sofa's blue patterned upholstery surrounds his jacket in the view.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "12",
+            "0",
+            "16"
+          ]
+        },
+        {
+          "item_id": "S4-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "straps_over_shoulders",
+          "expected": "The backpack straps remain over both shoulders.",
+          "quantifier": "throughout",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "17"
+          ]
+        },
+        {
+          "item_id": "S4-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beside_man",
+          "expected": "The left cabinet is visible beside him.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "13",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "visible_beside_man",
+          "expected": "The floor is visible beside him.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "23",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beside_man",
+          "expected": "A matching side seat is visible beside him.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "15",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot4",
+      "kind": "camera",
+      "shot_id": "Shot4",
+      "items": [
+        {
+          "item_id": "S4-cam-view",
+          "kind": "camera",
+          "text": "Slightly elevated oblique angle, closer view"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot3->Shot4",
+      "kind": "transition",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S4-cut",
+          "kind": "transition",
+          "text": "Shot3->Shot4: cut"
+        }
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement_id": "S1-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Downtown avenue: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-1",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "text": "Snowy downtown avenue in the winter city."
+    },
+    {
+      "requirement_id": "S1-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Left avenue buildings: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-4",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "text": "Tall buildings of stone and glass."
+    },
+    {
+      "requirement_id": "S1-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Classical building: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-5",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "text": "Low classical building with a snow-covered roof."
+    },
+    {
+      "requirement_id": "S1-pre-6",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "6"
+      ],
+      "predicate": "present",
+      "expected": "Bare trees: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-6",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "6"
+      ],
+      "text": "Bare trees."
+    },
+    {
+      "requirement_id": "S1-pre-7",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "7"
+      ],
+      "predicate": "present",
+      "expected": "Traffic lights: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-7",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "7"
+      ],
+      "text": "Tiny traffic lights."
+    },
+    {
+      "requirement_id": "S1-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "7"
+      ],
+      "predicate": "distant",
+      "expected": "The traffic lights are in the distance.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S1-pre-8",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "8"
+      ],
+      "predicate": "present",
+      "expected": "Gray haze: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-8",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "8"
+      ],
+      "text": "Dense gray haze."
+    },
+    {
+      "requirement_id": "S1-pre-9",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "9"
+      ],
+      "predicate": "present",
+      "expected": "Pale plume: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-9",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "9"
+      ],
+      "text": "Broad pale plume."
+    },
+    {
+      "requirement_id": "S1-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "9"
+      ],
+      "predicate": "screen_right",
+      "expected": "The plume is at screen right.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-pre-10",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "10"
+      ],
+      "predicate": "present",
+      "expected": "City skyline: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-10",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "10"
+      ],
+      "text": "City skyline."
+    },
+    {
+      "requirement_id": "S1-pre-20",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "20"
+      ],
+      "predicate": "present",
+      "expected": "Avenue roadway: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-20",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "20"
+      ],
+      "text": "Roadway of the snowy downtown avenue."
+    },
+    {
+      "requirement_id": "S1-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "4",
+        "1"
+      ],
+      "predicate": "left_framing",
+      "expected": "The buildings frame the avenue on screen left.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "5",
+        "1"
+      ],
+      "predicate": "right_framing",
+      "expected": "The classical building frames the avenue on screen right.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "6",
+        "20"
+      ],
+      "predicate": "roadside",
+      "expected": "The trees stand beside the avenue roadway.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "10",
+        "9"
+      ],
+      "predicate": "skyline_beneath_plume",
+      "expected": "The skyline lies beneath the plume.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot1",
+      "entities": [],
+      "text": "Elevated wide view down the avenue, widescreen composition; dense gray haze softens the skyline."
+    },
+    {
+      "requirement_id": "S1-cam-move",
+      "kind": "camera_movement",
+      "shot_id": "Shot1",
+      "entities": [],
+      "text": "Viewpoint drifts gently, with the nearest left facades sliding toward the left edge"
+    },
+    {
+      "requirement_id": "S2-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Young man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-0",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "text": "Young man with light skin and short tousled dark brown hair."
+    },
+    {
+      "requirement_id": "S2-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "standing",
+      "expected": "The man stands.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "frame_right",
+      "expected": "The man is at frame right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "lowered_gaze",
+      "expected": "His gaze is initially lowered.",
+      "quantifier": "start",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "lift_gaze",
+      "expected": "He lifts his gaze.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "wait",
+      "expected": "He waits.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Elevator: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-2",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "2"
+      ],
+      "text": "Dim elevator with brushed-metal surfaces."
+    },
+    {
+      "requirement_id": "S2-pre-11",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "11"
+      ],
+      "predicate": "present",
+      "expected": "Elevator doors: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-11",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "11"
+      ],
+      "text": "Elevator doors."
+    },
+    {
+      "requirement_id": "S2-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "11"
+      ],
+      "predicate": "closed",
+      "expected": "The doors stay closed.",
+      "quantifier": "throughout",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-pre-16",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "16"
+      ],
+      "predicate": "present",
+      "expected": "Young man's jacket: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-16",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "16"
+      ],
+      "text": "Dark olive quilted hooded jacket with an upper-sleeve patch, worn by the young man."
+    },
+    {
+      "requirement_id": "S2-pre-17",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "17"
+      ],
+      "predicate": "present",
+      "expected": "Young man's backpack: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-17",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "17"
+      ],
+      "text": "Large black backpack worn by the young man."
+    },
+    {
+      "requirement_id": "S2-pre-21",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "21"
+      ],
+      "predicate": "present",
+      "expected": "Elevator metal walls: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-21",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "21"
+      ],
+      "text": "Metal walls of the elevator."
+    },
+    {
+      "requirement_id": "S2-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot2",
+      "entities": [
+        "21"
+      ],
+      "predicate": null,
+      "expected": "Cool greenish light reflects softly from the metal walls.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S2-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0",
+        "2"
+      ],
+      "predicate": "inside",
+      "expected": "The man is inside the elevator.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0",
+        "11"
+      ],
+      "predicate": "beside",
+      "expected": "The man stands beside the elevator doors.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0",
+        "17"
+      ],
+      "predicate": "increased_visibility",
+      "expected": "His shoulder turn brings more of the backpack into view.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S2-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0",
+        "11"
+      ],
+      "predicate": "facing_doors",
+      "expected": "He faces the doors while waiting.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "0",
+        "11"
+      ],
+      "predicate": "turn_shoulders",
+      "expected": "He turns his shoulders toward the doors.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-cut",
+      "kind": "cut",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "entities": [],
+      "text": "Shot1->Shot2: cut"
+    },
+    {
+      "requirement_id": "S3-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Young man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-0",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "text": "Young man with light skin and short tousled dark brown hair."
+    },
+    {
+      "requirement_id": "S3-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "feet_apart",
+      "expected": "He sits with his feet apart.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "hands_near_lap",
+      "expected": "His hands are near his lap while seated.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "look_down",
+      "expected": "He looks down.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-5",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "glance_left",
+      "expected": "The Young man glances toward his own left.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Waiting area: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-3",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "3"
+      ],
+      "text": "Sparse waiting area."
+    },
+    {
+      "requirement_id": "S3-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot3",
+      "entities": [
+        "3"
+      ],
+      "predicate": null,
+      "expected": "The indoor light is flat and greenish.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S3-pre-12",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "12"
+      ],
+      "predicate": "present",
+      "expected": "Central sofa: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-12",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "12"
+      ],
+      "text": "Sofa with pale gray seat cushions and a blue back and arms patterned with pale branching starbursts."
+    },
+    {
+      "requirement_id": "S3-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "12"
+      ],
+      "predicate": "central",
+      "expected": "The sofa occupies the central position in the composition.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-pre-13",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "13"
+      ],
+      "predicate": "present",
+      "expected": "Left glass cabinet: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-13",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "13"
+      ],
+      "text": "Glass cabinet."
+    },
+    {
+      "requirement_id": "S3-pre-14",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "14"
+      ],
+      "predicate": "present",
+      "expected": "Right glass cabinet: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-14",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "14"
+      ],
+      "text": "Glass cabinet."
+    },
+    {
+      "requirement_id": "S3-pre-15",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "15"
+      ],
+      "predicate": "present",
+      "expected": "Matching side seats: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-15",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "15"
+      ],
+      "text": "Collection of matching side seats."
+    },
+    {
+      "requirement_id": "S3-pre-16",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "16"
+      ],
+      "predicate": "present",
+      "expected": "Young man's jacket: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-16",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "16"
+      ],
+      "text": "Dark olive quilted hooded jacket with an upper-sleeve patch, worn by the young man."
+    },
+    {
+      "requirement_id": "S3-pre-17",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "17"
+      ],
+      "predicate": "present",
+      "expected": "Young man's backpack: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-17",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "17"
+      ],
+      "text": "Large black backpack worn by the young man."
+    },
+    {
+      "requirement_id": "S3-pre-18",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "18"
+      ],
+      "predicate": "present",
+      "expected": "Young man's trousers: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-18",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "18"
+      ],
+      "text": "Dark trousers worn by the young man."
+    },
+    {
+      "requirement_id": "S3-pre-19",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "19"
+      ],
+      "predicate": "present",
+      "expected": "Young man's sneakers: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-19",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "19"
+      ],
+      "text": "Pale gray sneakers worn by the young man."
+    },
+    {
+      "requirement_id": "S3-pre-22",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "22"
+      ],
+      "predicate": "present",
+      "expected": "Waiting area wall: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-22",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "22"
+      ],
+      "text": "Plain pale wall."
+    },
+    {
+      "requirement_id": "S3-pre-23",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "23"
+      ],
+      "predicate": "present",
+      "expected": "Waiting area floor: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-23",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "23"
+      ],
+      "text": "Pale tiled floor."
+    },
+    {
+      "requirement_id": "S3-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "13",
+        "12"
+      ],
+      "predicate": "left_of_sofa",
+      "expected": "The left cabinet stands on the sofa's screen-left side.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "14",
+        "12"
+      ],
+      "predicate": "right_of_sofa",
+      "expected": "The right cabinet stands on the sofa's screen-right side.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "15",
+        "22"
+      ],
+      "predicate": "against_wall",
+      "expected": "The side seats are against the wall.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "15",
+        "12"
+      ],
+      "predicate": "side_positions",
+      "expected": "The side seats occupy positions to the sides of the central sofa.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "3"
+      ],
+      "predicate": "enter_left",
+      "expected": "He enters the waiting area from screen left.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "12"
+      ],
+      "predicate": "approach",
+      "expected": "He approaches the sofa's left seat.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "12"
+      ],
+      "predicate": "sit",
+      "expected": "He sits on the sofa's left seat.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot3",
+      "entities": [],
+      "text": "Frontal wide composition"
+    },
+    {
+      "requirement_id": "S3-cam-move",
+      "kind": "camera_movement",
+      "shot_id": "Shot3",
+      "entities": [],
+      "text": "Camera holds the frontal wide composition"
+    },
+    {
+      "requirement_id": "S3-cut",
+      "kind": "cut",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "entities": [],
+      "text": "Shot2->Shot3: cut"
+    },
+    {
+      "requirement_id": "S4-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Young man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-0",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "text": "Young man with light skin and short tousled dark brown hair."
+    },
+    {
+      "requirement_id": "S4-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": null,
+      "expected": "He maintains a neutral facial expression.",
+      "quantifier": "throughout",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S4-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "hands_rest_near_lap",
+      "expected": "His hands rest low near his lap.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "look_up_left",
+      "expected": "He looks upward toward screen left.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "turn_head_right",
+      "expected": "He turns his head toward screen right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "settle_gaze",
+      "expected": "He settles his gaze near the camera.",
+      "quantifier": "end",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S4-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Waiting area: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-3",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "3"
+      ],
+      "text": "Sparse waiting area."
+    },
+    {
+      "requirement_id": "S4-pre-12",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "12"
+      ],
+      "predicate": "present",
+      "expected": "Central sofa: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-12",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "12"
+      ],
+      "text": "Sofa with pale gray seat cushions and a blue back and arms patterned with pale branching starbursts."
+    },
+    {
+      "requirement_id": "S4-pre-13",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "13"
+      ],
+      "predicate": "present",
+      "expected": "Left glass cabinet: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-13",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "13"
+      ],
+      "text": "Glass cabinet."
+    },
+    {
+      "requirement_id": "S4-pre-15",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "15"
+      ],
+      "predicate": "present",
+      "expected": "Matching side seats: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-15",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "15"
+      ],
+      "text": "Collection of matching side seats."
+    },
+    {
+      "requirement_id": "S4-pre-16",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "16"
+      ],
+      "predicate": "present",
+      "expected": "Young man's jacket: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-16",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "16"
+      ],
+      "text": "Dark olive quilted hooded jacket with an upper-sleeve patch, worn by the young man."
+    },
+    {
+      "requirement_id": "S4-pre-17",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "17"
+      ],
+      "predicate": "present",
+      "expected": "Young man's backpack: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-17",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "17"
+      ],
+      "text": "Large black backpack worn by the young man."
+    },
+    {
+      "requirement_id": "S4-pre-23",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "23"
+      ],
+      "predicate": "present",
+      "expected": "Waiting area floor: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-23",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "23"
+      ],
+      "text": "Pale tiled floor."
+    },
+    {
+      "requirement_id": "S4-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "0",
+        "12"
+      ],
+      "predicate": "seated_left_cushion",
+      "expected": "He is seated on the central sofa's left cushion.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "12",
+        "0",
+        "16"
+      ],
+      "predicate": "upholstery_surrounding_jacket",
+      "expected": "The sofa's blue patterned upholstery surrounds his jacket in the view.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "0",
+        "17"
+      ],
+      "predicate": "straps_over_shoulders",
+      "expected": "The backpack straps remain over both shoulders.",
+      "quantifier": "throughout",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "13",
+        "0"
+      ],
+      "predicate": "beside_man",
+      "expected": "The left cabinet is visible beside him.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "23",
+        "0"
+      ],
+      "predicate": "visible_beside_man",
+      "expected": "The floor is visible beside him.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "15",
+        "0"
+      ],
+      "predicate": "beside_man",
+      "expected": "A matching side seat is visible beside him.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot4",
+      "entities": [],
+      "text": "Slightly elevated oblique angle, closer view"
+    },
+    {
+      "requirement_id": "S4-cut",
+      "kind": "cut",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "entities": [],
+      "text": "Shot3->Shot4: cut"
+    }
+  ],
+  "prompt_registry_sha256": "a9871b7e37d7b37890f1d52cccd713119f84f76f852ba529fabc9995cbccefe8",
+  "narrative_sha256": "7bd5888cfec996f4ed8e0d07da12075a0c77e6c97bff01a803ab36b3a43f0f5b"
+}

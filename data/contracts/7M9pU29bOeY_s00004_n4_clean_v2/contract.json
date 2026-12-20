@@ -1,0 +1,697 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "7M9pU29bOeY_s00004_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Brunette woman",
+   "description": "A woman with long, loose brown hair fading to lighter ends."
+  },
+  "1": {
+   "label": "character",
+   "name": "Blonde woman",
+   "description": "A blonde woman with her hair in a high ponytail."
+  },
+  "2": {
+   "label": "location",
+   "name": "Concrete parking garage",
+   "description": "A dim concrete parking garage with subdued greenish light."
+  },
+  "3": {
+   "label": "object",
+   "name": "Yellow P3 pillar",
+   "description": "A yellow pillar marked P3."
+  },
+  "4": {
+   "label": "object",
+   "name": "Dark car",
+   "description": "A dark car with a glossy body."
+  },
+  "5": {
+   "label": "object",
+   "name": "Beige hockey mask",
+   "description": "A beige hockey mask with eye openings, a perforated face with small ventilation holes, red angular markings and loose dark straps."
+  },
+  "6": {
+   "label": "object",
+   "name": "Car side windows",
+   "description": "The side windows of the dark car."
+  },
+  "7": {
+   "label": "object",
+   "name": "Car metallic trim",
+   "description": "The metallic trim of the dark car."
+  },
+  "8": {
+   "label": "object",
+   "name": "Brunette woman's top",
+   "description": "Fitted black long-sleeved cropped top worn by the brunette woman."
+  },
+  "9": {
+   "label": "object",
+   "name": "Brunette woman's jeans",
+   "description": "Dark jeans worn by the brunette woman."
+  },
+  "10": {
+   "label": "object",
+   "name": "Blonde woman's sweater",
+   "description": "Olive-green knit sweater worn by the blonde woman."
+  },
+  "11": {
+   "label": "object",
+   "name": "Blonde woman's shoulder strap",
+   "description": "Dark chain shoulder strap worn by the blonde woman."
+  },
+  "12": {
+   "label": "object",
+   "name": "Blonde woman's earrings",
+   "description": "Small earrings worn by the blonde woman."
+  },
+  "13": {
+   "label": "object",
+   "name": "Blonde woman's pendant",
+   "description": "Delicate circular pendant worn by the blonde woman."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "medium-wide composition",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    8,
+    9,
+    10,
+    11
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "The brunette smiles.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The brunette is beside the pillar.",
+     "predicate": "beside",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "The brunette stands.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "The brunette stands beside the car.",
+     "predicate": "beside",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      4
+     ],
+     "expected": "The car's body runs diagonally across the lower-left foreground.",
+     "predicate": "foreground_composition",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      1
+     ],
+     "expected": "The blonde is partly visible at screen-left.",
+     "predicate": "partial_left_visibility",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "The brunette lowers the mask from above her head.",
+     "predicate": "lower",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The brunette tilts her head toward the blonde.",
+     "predicate": "head_tilt",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "The brunette brings the mask upright beside her face.",
+     "predicate": "bring_beside_face",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "closer view; concrete garage background softly out of focus",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    10,
+    11
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "The brunette smiles.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-app-2",
+     "entities": [
+      5
+     ],
+     "expected": "The mask's red markings are prominent.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-3",
+     "entities": [
+      5
+     ],
+     "expected": "The mask's perforations are prominent.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The brunette is beside the pillar.",
+     "predicate": "beside",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      5,
+      0
+     ],
+     "expected": "The mask is beside the brunette's cheek.",
+     "predicate": "beside_cheek",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "She grips the mask by its lower edge with her right hand.",
+     "predicate": "grip",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      1,
+      10,
+      11
+     ],
+     "expected": "The blonde's ponytail, sweater and shoulder strap fill the left foreground.",
+     "predicate": "foreground_composition",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The women face each other at close range.",
+     "predicate": "face_each_other",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "The mask remains hand-held at the brunette's face after being raised.",
+     "predicate": "held_at_face",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    },
+    {
+     "id": "S2-spa-7",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "Her hair falls around the sides of the mask.",
+     "predicate": "hair_around_mask",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "The brunette raises the mask directly in front of her face.",
+     "predicate": "raise",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The brunette leans toward the blonde.",
+     "predicate": "lean_toward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Medium close-up",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    12,
+    13
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "The blonde's expression is attentive.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The blonde faces the brunette.",
+     "predicate": "facing",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      6,
+      4
+     ],
+     "expected": "The windows are on the car's side.",
+     "predicate": "part_of",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      7,
+      4
+     ],
+     "expected": "The trim belongs to the car.",
+     "predicate": "part_of",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      1,
+      10,
+      12,
+      13,
+      11,
+      6,
+      7
+     ],
+     "expected": "The blonde's sweater, earrings, pendant and strap are visible against the car's side windows and trim.",
+     "predicate": "backdrop",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "The brunette's hair and the side of the mask remain at the right foreground edge.",
+     "predicate": "edge_composition",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      5
+     ],
+     "expected": "The mask is hand-held.",
+     "predicate": "hand_held",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      1
+     ],
+     "expected": "The blonde holds the raised palm-up gesture.",
+     "predicate": "hold_gesture",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "The blonde tilts her head slightly.",
+     "predicate": "head_tilt",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "The blonde moves her lips.",
+     "predicate": "lip_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The blonde raises one hand palm-up toward the brunette.",
+     "predicate": "raise_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "wider view",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    8
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      0,
+      1,
+      3
+     ],
+     "expected": "The women's interaction is beside the P3 pillar.",
+     "predicate": "beside",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      1
+     ],
+     "expected": "The blonde stands.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      1
+     ],
+     "expected": "The blonde stays on the left.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "The brunette stays on the right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      1
+     ],
+     "expected": "The blonde's ponytail is toward the viewer.",
+     "predicate": "ponytail_orientation",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The blonde faces the brunette.",
+     "predicate": "facing",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      4
+     ],
+     "expected": "The car spans the lower foreground.",
+     "predicate": "foreground_composition",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-8",
+     "entities": [
+      5,
+      0,
+      1
+     ],
+     "expected": "The lowered mask is between the women.",
+     "predicate": "between",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-9",
+     "entities": [
+      0,
+      8
+     ],
+     "expected": "Her hair falls over her top.",
+     "predicate": "hair_over_top",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-10",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "The mask is still low in the brunette's hand at the end.",
+     "predicate": "held_low",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "The brunette lowers the hand-held mask from her face to waist height.",
+     "predicate": "lower",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "The brunette rotates the mask's face upward.",
+     "predicate": "rotate",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "The brunette glances down at the mask.",
+     "predicate": "glance",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "The brunette pauses the lowering action.",
+     "predicate": "pause_lowering",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    }
+   ]
+  }
+ ],
+ "cross_shot": [
+  {
+   "id": "X-1",
+   "shot_ids": [
+    "Shot2",
+    "Shot3"
+   ],
+   "dimension": "spatial",
+   "entities": [
+    1,
+    0
+   ],
+   "expected": "Shot3 is a reverse view of Shot2.",
+   "predicate": "reverse_view_of",
+   "coordinate_frame": "camera",
+   "quantifier": "cross_shot"
+  }
+ ]
+}

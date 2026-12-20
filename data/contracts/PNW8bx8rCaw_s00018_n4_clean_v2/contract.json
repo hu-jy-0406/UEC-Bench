@@ -1,0 +1,920 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "PNW8bx8rCaw_s00018_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Checked-polo participant",
+   "description": "Participant with a chin-length brown bob that hangs across the face."
+  },
+  "1": {
+   "label": "character",
+   "name": "Denim-jacket participant",
+   "description": "Participant with long hair that fully obscures the face."
+  },
+  "2": {
+   "label": "character",
+   "name": "Curly-haired participant",
+   "description": "Participant with dark curly hair partly gathered into a bun."
+  },
+  "3": {
+   "label": "location",
+   "name": "Brick room",
+   "description": "A dim, blue-lit and candlelit room."
+  },
+  "4": {
+   "label": "object",
+   "name": "Celestial floor textile",
+   "description": "A dark floor textile with a celestial pattern."
+  },
+  "5": {
+   "label": "object",
+   "name": "Narrow table",
+   "description": "A narrow table."
+  },
+  "6": {
+   "label": "object",
+   "name": "Face poster",
+   "description": "A colorful poster depicting a face."
+  },
+  "7": {
+   "label": "object",
+   "name": "Patterned cushion",
+   "description": "A patterned cushion."
+  },
+  "8": {
+   "label": "object",
+   "name": "Open floor book",
+   "description": "An open floor book."
+  },
+  "9": {
+   "label": "object",
+   "name": "Room candles",
+   "description": "A collection of tall, warm candles."
+  },
+  "10": {
+   "label": "object",
+   "name": "Table books",
+   "description": "A collection of books."
+  },
+  "11": {
+   "label": "object",
+   "name": "Under-table lights",
+   "description": "A group of warm lights."
+  },
+  "12": {
+   "label": "object",
+   "name": "Rear candles",
+   "description": "A group of warm candles."
+  },
+  "13": {
+   "label": "object",
+   "name": "Checked-polo participant's polo",
+   "description": "Blue, white and dark checked polo worn by the Checked-polo participant."
+  },
+  "14": {
+   "label": "object",
+   "name": "Checked-polo participant's trousers",
+   "description": "Blue trousers worn by the Checked-polo participant."
+  },
+  "15": {
+   "label": "object",
+   "name": "Curly-haired participant's top",
+   "description": "Burgundy top worn by the Curly-haired participant."
+  },
+  "16": {
+   "label": "object",
+   "name": "Denim-jacket participant's denim jacket",
+   "description": "Embellished denim jacket with bright bead-like shoulder embellishments, lying open, worn by the Denim-jacket participant."
+  },
+  "17": {
+   "label": "object",
+   "name": "Denim-jacket participant's headband",
+   "description": "Pale pink headband arching over the hair, worn by the Denim-jacket participant."
+  },
+  "18": {
+   "label": "object",
+   "name": "Denim-jacket participant's light top",
+   "description": "Light top worn under the denim jacket by the Denim-jacket participant."
+  },
+  "19": {
+   "label": "object",
+   "name": "Denim-jacket participant's trousers",
+   "description": "Pink floral trousers worn by the Denim-jacket participant."
+  },
+  "20": {
+   "label": "object",
+   "name": "Brick wall",
+   "description": "Exposed brick wall of the room."
+  },
+  "21": {
+   "label": "object",
+   "name": "Wooden floor",
+   "description": "Wooden floor of the room."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "medium-wide view",
+    "camera_movement": "hold the medium-wide view steady",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    13,
+    14,
+    15,
+    16,
+    20,
+    21
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "Checked-polo participant sits cross-legged.",
+     "predicate": "seated_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "Checked-polo participant sits on the floor textile.",
+     "predicate": "supported_by",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "The bob hangs across and obscures Checked-polo participant's face.",
+     "predicate": "face_obscured",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      2
+     ],
+     "expected": "Curly-haired participant is at screen-left.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      1
+     ],
+     "expected": "Denim-jacket participant's cropped shoulder is at screen-right.",
+     "predicate": "cropped_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      0,
+      2,
+      1
+     ],
+     "expected": "Checked-polo participant is framed between Curly-haired participant on the left and Denim-jacket participant's shoulder on the right.",
+     "predicate": "between",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      9,
+      21
+     ],
+     "expected": "Warm candlelight is reflected on the wooden floor.",
+     "predicate": "reflection",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-8",
+     "entities": [
+      5,
+      20
+     ],
+     "expected": "The narrow table sits against the brick wall.",
+     "predicate": "against_wall",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-9",
+     "entities": [
+      6,
+      20
+     ],
+     "expected": "The face poster is against the brick wall.",
+     "predicate": "against_wall",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "Checked-polo participant makes a small head turn.",
+     "predicate": "head_turn",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The bob shifts with the head turn.",
+     "predicate": "hair_shift",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "Checked-polo participant straightens slightly.",
+     "predicate": "straighten",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "Both hands settle lower along the bent legs.",
+     "predicate": "lower_hands",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "Checked-polo participant's gestures are restrained.",
+     "predicate": "gesture_manner",
+     "coordinate_frame": "none",
+     "quantifier": "when_visible"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    16,
+    17,
+    18,
+    19
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      1
+     ],
+     "expected": "Denim-jacket participant sits cross-legged.",
+     "predicate": "seated_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      1,
+      7
+     ],
+     "expected": "Denim-jacket participant sits on the cushion.",
+     "predicate": "supported_by",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "Checked-polo participant is cropped at screen-left.",
+     "predicate": "cropped_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      2
+     ],
+     "expected": "Curly-haired participant is at screen-right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      1,
+      0,
+      2
+     ],
+     "expected": "Denim-jacket participant is centered between Checked-polo participant and Curly-haired participant.",
+     "predicate": "centered_between",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      1,
+      17
+     ],
+     "expected": "The headband arches over the hair.",
+     "predicate": "headband_position",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-7",
+     "entities": [
+      1
+     ],
+     "expected": "The hair fully obscures Denim-jacket participant's face.",
+     "predicate": "face_obscured",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-8",
+     "entities": [
+      1,
+      16,
+      18
+     ],
+     "expected": "The denim jacket lies open over the top.",
+     "predicate": "jacket_open",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-9",
+     "entities": [
+      2,
+      1
+     ],
+     "expected": "Curly-haired participant's raised open hand is beside Denim-jacket participant.",
+     "predicate": "hand_beside",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-10",
+     "entities": [
+      8,
+      3
+     ],
+     "expected": "The open book rests on the room's floor.",
+     "predicate": "floor_position",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-11",
+     "entities": [
+      8,
+      9
+     ],
+     "expected": "The open floor book rests beside the tall candles.",
+     "predicate": "beside",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-12",
+     "entities": [
+      9
+     ],
+     "expected": "The tall candles occupy the foreground.",
+     "predicate": "foreground",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-13",
+     "entities": [
+      10,
+      5
+     ],
+     "expected": "Books rest on the narrow table.",
+     "predicate": "on_table",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-14",
+     "entities": [
+      5
+     ],
+     "expected": "The table is at the rear of the scene.",
+     "predicate": "rear_position",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-15",
+     "entities": [
+      11,
+      5
+     ],
+     "expected": "The lights are beneath the table.",
+     "predicate": "beneath",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "Denim-jacket participant lowers one hand from the chest to the lap.",
+     "predicate": "lower_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "Denim-jacket participant leans slightly forward.",
+     "predicate": "lean_forward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      2
+     ],
+     "expected": "Curly-haired participant raises an open hand.",
+     "predicate": "raise_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "Denim-jacket participant's gestures are restrained.",
+     "predicate": "gesture_manner",
+     "coordinate_frame": "none",
+     "quantifier": "when_visible"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    13,
+    16
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      2
+     ],
+     "expected": "The Curly-haired participant is in shadow.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "Checked-polo participant sits cross-legged.",
+     "predicate": "seated_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "Checked-polo participant sits on the celestial floor textile.",
+     "predicate": "supported_by",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "The bob obscures Checked-polo participant's face.",
+     "predicate": "face_obscured",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      2
+     ],
+     "expected": "Curly-haired participant is at screen-left.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      2
+     ],
+     "expected": "Curly-haired participant occupies the foreground.",
+     "predicate": "foreground",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      1
+     ],
+     "expected": "Denim-jacket participant's shoulder frames screen-right.",
+     "predicate": "framing_shoulder",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      9
+     ],
+     "expected": "The candles are in the foreground.",
+     "predicate": "foreground",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-8",
+     "entities": [
+      5
+     ],
+     "expected": "The table is at the rear of the scene.",
+     "predicate": "rear_position",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-9",
+     "entities": [
+      5,
+      6
+     ],
+     "expected": "The rear table is beneath the face poster.",
+     "predicate": "beneath",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "Checked-polo participant brings both hands close together before the chest.",
+     "predicate": "bring_hands_together",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "Checked-polo participant separates the hands.",
+     "predicate": "separate_hands",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "Checked-polo participant turns the palms upward near the waist.",
+     "predicate": "turn_palms",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "Checked-polo participant makes a small head movement accompanying the gesture.",
+     "predicate": "head_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "Checked-polo participant's gestures are restrained.",
+     "predicate": "gesture_manner",
+     "coordinate_frame": "none",
+     "quantifier": "when_visible"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    7,
+    8,
+    9,
+    12,
+    13,
+    16,
+    17,
+    19
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      2
+     ],
+     "expected": "The Curly-haired participant is in shadow.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      1
+     ],
+     "expected": "Denim-jacket participant remains seated cross-legged.",
+     "predicate": "seated_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      1,
+      7
+     ],
+     "expected": "Denim-jacket participant sits on the cushion.",
+     "predicate": "supported_by",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      1,
+      17
+     ],
+     "expected": "The pink headband is above the curtain of hair.",
+     "predicate": "headband_position",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "A curtain of hair covers Denim-jacket participant's face.",
+     "predicate": "face_obscured",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "Checked-polo participant is cropped at screen-left.",
+     "predicate": "cropped_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      2
+     ],
+     "expected": "Curly-haired participant is at screen-right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      8,
+      3
+     ],
+     "expected": "The open book is on the room's floor.",
+     "predicate": "floor_position",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-8",
+     "entities": [
+      8,
+      0,
+      2
+     ],
+     "expected": "The open floor book is between Checked-polo participant and Curly-haired participant.",
+     "predicate": "between",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-9",
+     "entities": [
+      9,
+      0,
+      2
+     ],
+     "expected": "Tall candles are between Checked-polo participant and Curly-haired participant.",
+     "predicate": "between",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-10",
+     "entities": [
+      12
+     ],
+     "expected": "The rear candle group is at the rear of the scene.",
+     "predicate": "rear_position",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "Denim-jacket participant lowers the hand held near one shoulder.",
+     "predicate": "lower_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "Denim-jacket participant lifts both hands open beside the face.",
+     "predicate": "lift_hands",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "Denim-jacket participant settles both hands together in the lap.",
+     "predicate": "settle_hands",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "Denim-jacket participant inclines the head forward.",
+     "predicate": "incline_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-5",
+     "entities": [
+      1
+     ],
+     "expected": "Denim-jacket participant inclines the upper body forward.",
+     "predicate": "incline_body",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-6",
+     "entities": [
+      1
+     ],
+     "expected": "Denim-jacket participant's gestures are restrained.",
+     "predicate": "gesture_manner",
+     "coordinate_frame": "none",
+     "quantifier": "when_visible"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

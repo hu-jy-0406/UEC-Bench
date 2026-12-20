@@ -1,0 +1,628 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "CywJwOa0cWA_s00021_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Gray-haired woman",
+   "description": "Older, light-skinned woman with short gray hair."
+  },
+  "1": {
+   "label": "location",
+   "name": "Turquoise tiled pool",
+   "description": "Pool with turquoise tiling."
+  },
+  "2": {
+   "label": "object",
+   "name": "Tiled pool edge",
+   "description": "Tiled edge of the pool, the top edge of the pool wall."
+  },
+  "3": {
+   "label": "object",
+   "name": "Wooden deck",
+   "description": "Brown wooden deck."
+  },
+  "4": {
+   "label": "object",
+   "name": "Pool water",
+   "description": "Clear turquoise pool water."
+  },
+  "5": {
+   "label": "object",
+   "name": "Palm greenery",
+   "description": "Collection of dense green palm fronds."
+  },
+  "6": {
+   "label": "object",
+   "name": "Woman's swimsuit",
+   "description": "Pale lavender two-piece swimsuit worn by the gray-haired woman."
+  },
+  "7": {
+   "label": "object",
+   "name": "Pool wall",
+   "description": "Turquoise tiled wall of the pool."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "Viewed from above and behind: the woman is seen from above and behind.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "The scene is in bright sunlight.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The woman sits on the deck.",
+     "predicate": "seated_on",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      3,
+      1
+     ],
+     "expected": "The deck is beside the pool.",
+     "predicate": "beside",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "She looks down toward the water.",
+     "predicate": "gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "Her legs are already submerged.",
+     "predicate": "legs_submerged",
+     "coordinate_frame": "world",
+     "quantifier": "start"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      2,
+      5
+     ],
+     "expected": "The far pool edge and palm fronds frame the background.",
+     "predicate": "background_framing",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      0
+     ],
+     "expected": "Her hands still support her at the edge at the end.",
+     "predicate": "hands_support_at_edge",
+     "coordinate_frame": "world",
+     "quantifier": "end"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "She braces both palms beside her hips on the deck.",
+     "predicate": "brace_palms",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "She slowly lowers her hips a small distance farther off the deck.",
+     "predicate": "lower_hips",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      4
+     ],
+     "expected": "Gentle ripples spread across the water surface.",
+     "predicate": "ripples_spread",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "She maintains a smile.",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S2-app-2",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "The water's refraction softens the appearance of her legs.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-3",
+     "entities": [
+      4
+     ],
+     "expected": "Sunlight flashes across ripples on the water.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "She maintains a relaxed posture beside and supported by the wall.",
+     "predicate": "wall_supported_posture",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "She is immersed to her upper chest.",
+     "predicate": "immersion_depth",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "Her left hand stays hooked over the wall.",
+     "predicate": "left_hand_hooked",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "The left-hand contact with the wall is at screen right.",
+     "predicate": "hand_wall_screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "Her legs are bent.",
+     "predicate": "legs_bent",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      5,
+      2
+     ],
+     "expected": "Palm fronds rise beyond the pool edge.",
+     "predicate": "beyond_edge",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-7",
+     "entities": [
+      2
+     ],
+     "expected": "The tiled edge runs diagonally in the view.",
+     "predicate": "diagonal_edge",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "Her free right hand moves gently beneath the water surface.",
+     "predicate": "right_hand_moves",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "She bobs slightly in place.",
+     "predicate": "bob_in_place",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "Elevated, moderately wide view: the woman is viewed from an elevated viewpoint.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "A broad smile is revealed.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-app-2",
+     "entities": [
+      4
+     ],
+     "expected": "The water shimmers.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      5,
+      7
+     ],
+     "expected": "Palms line the pool wall.",
+     "predicate": "palm_lined",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "The woman is beside the pool wall.",
+     "predicate": "beside_wall",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "She keeps her left hand resting over the edge.",
+     "predicate": "left_hand_resting",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "Her right palm is against her face at the beginning.",
+     "predicate": "palm_against_face",
+     "coordinate_frame": "entity",
+     "quantifier": "start"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "Her knees are bent.",
+     "predicate": "knees_bent",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      0,
+      4,
+      6
+     ],
+     "expected": "Her swimsuit and knees are visible through the water.",
+     "predicate": "visible_through_water",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "She draws her right palm down past her cheek and mouth.",
+     "predicate": "draw_hand_down_face",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "She lowers her right hand into the water.",
+     "predicate": "lower_hand_into_water",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "She settles her shoulders back toward the wall.",
+     "predicate": "settle_shoulders_back",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "She lets her free right arm extend gently outward.",
+     "predicate": "extend_free_arm",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": "Pan smoothly rightward along the length of her body, finishing on her submerged legs and feet; the ending view shows her submerged legs and feet.",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      6
+     ],
+     "expected": "Her swimsuit catches the sunlight.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "Moving sunlight patterns her legs and feet.",
+     "quantifier": "end"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "She is already reclining at the water surface.",
+     "predicate": "reclining_at_surface",
+     "coordinate_frame": "world",
+     "quantifier": "start"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "Her hair touches the water.",
+     "predicate": "hair_touches_water",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "She holds the wall's top edge with her left hand.",
+     "predicate": "left_hand_holds_edge",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "Her legs are beside the wall.",
+     "predicate": "legs_beside_wall",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "Her face leaves the frame at its left edge.",
+     "predicate": "face_leaves_frame",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      5,
+      2
+     ],
+     "expected": "Palm greenery remains beyond the pool edge.",
+     "predicate": "greenery_beyond_edge",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "She tips her face upward.",
+     "predicate": "tip_face_up",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "Her right arm floats outward in the water.",
+     "predicate": "right_arm_floats_outward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "She gently bends her legs.",
+     "predicate": "bend_legs",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "She gently extends her legs.",
+     "predicate": "extend_legs",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

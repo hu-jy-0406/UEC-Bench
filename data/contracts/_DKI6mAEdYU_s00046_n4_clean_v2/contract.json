@@ -1,0 +1,815 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "_DKI6mAEdYU_s00046_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Navy-blazer man",
+   "description": "Adult man with short dark hair and light stubble."
+  },
+  "1": {
+   "label": "character",
+   "name": "Gray-suit woman",
+   "description": "Woman with shoulder-length wavy brown hair."
+  },
+  "2": {
+   "label": "location",
+   "name": "Office",
+   "description": "Bright, modern, open office."
+  },
+  "3": {
+   "label": "object",
+   "name": "Glass partition",
+   "description": "Glass office partition."
+  },
+  "4": {
+   "label": "object",
+   "name": "Partition frame",
+   "description": "Vertical frame of the glass partition."
+  },
+  "5": {
+   "label": "object",
+   "name": "Smartphone",
+   "description": "Dark smartphone."
+  },
+  "6": {
+   "label": "object",
+   "name": "Office desks",
+   "description": "Collection of white desks."
+  },
+  "7": {
+   "label": "object",
+   "name": "Office monitors",
+   "description": "Collection of dark office monitors."
+  },
+  "8": {
+   "label": "object",
+   "name": "Office chairs",
+   "description": "Collection of mesh-backed chairs."
+  },
+  "9": {
+   "label": "object",
+   "name": "Office blinds",
+   "description": "Pale blinds."
+  },
+  "10": {
+   "label": "object",
+   "name": "Leafy plant",
+   "description": "Leafy plant."
+  },
+  "11": {
+   "label": "object",
+   "name": "Light panels",
+   "description": "Bright rectangular light panels."
+  },
+  "12": {
+   "label": "object",
+   "name": "Office column",
+   "description": "White column."
+  },
+  "13": {
+   "label": "object",
+   "name": "Navy-blazer man's blazer",
+   "description": "Navy blazer worn by the Navy-blazer man."
+  },
+  "14": {
+   "label": "object",
+   "name": "Navy-blazer man's shirt",
+   "description": "White crew-neck shirt worn by the Navy-blazer man."
+  },
+  "15": {
+   "label": "object",
+   "name": "Navy-blazer man's strap",
+   "description": "Broad black strap crossing his chest diagonally, worn by the Navy-blazer man."
+  },
+  "16": {
+   "label": "object",
+   "name": "Gray-suit woman's suit",
+   "description": "Fine-patterned light gray suit worn by the Gray-suit woman."
+  },
+  "17": {
+   "label": "object",
+   "name": "Gray-suit woman's blouse",
+   "description": "White blouse tied at the neck, worn by the Gray-suit woman."
+  },
+  "18": {
+   "label": "object",
+   "name": "Gray-suit woman's earrings",
+   "description": "Dangling metallic earrings worn by the Gray-suit woman."
+  },
+  "19": {
+   "label": "object",
+   "name": "Office ceiling",
+   "description": "Exposed gray ceiling of the office."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Medium view at the start",
+    "camera_movement": "Reframes to a tighter view so that the man's upper body is more prominent by the end",
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    13,
+    14,
+    15
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "He has a reserved expression as his gaze settles.",
+     "quantifier": "end"
+    },
+    {
+     "id": "S1-app-2",
+     "entities": [
+      2
+     ],
+     "expected": "The office is softly lit.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      4,
+      3
+     ],
+     "expected": "The frame belongs to the glass partition.",
+     "predicate": "frame_of",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      4
+     ],
+     "expected": "The partition frame is vertical.",
+     "predicate": "orientation",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "The man is initially partly hidden behind the partition frame.",
+     "predicate": "partly_occluded",
+     "coordinate_frame": "camera",
+     "quantifier": "start"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "The man initially looks down at the smartphone.",
+     "predicate": "gaze_target",
+     "coordinate_frame": "entity",
+     "quantifier": "start"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "The man holds the smartphone in both hands.",
+     "predicate": "held_in_both_hands",
+     "coordinate_frame": "entity",
+     "quantifier": "start"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "The smartphone is near the man's waist.",
+     "predicate": "phone_position",
+     "coordinate_frame": "entity",
+     "quantifier": "start"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      0
+     ],
+     "expected": "His gaze settles toward screen right.",
+     "predicate": "settled_gaze",
+     "coordinate_frame": "screen",
+     "quantifier": "end"
+    },
+    {
+     "id": "S1-spa-8",
+     "entities": [
+      0
+     ],
+     "expected": "His hands pass below the tighter framing.",
+     "predicate": "hands_below_frame",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The man moves into clearer view.",
+     "predicate": "moves_into_view",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He lifts his gaze.",
+     "predicate": "raises_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "He looks to either side.",
+     "predicate": "side_glances",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Over-the-shoulder view past the man's softly blurred shoulder; the woman is framed from a waist-up view into a close upper-body view",
+    "camera_movement": "Keeps the approach and final pause within one continuous view",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    7,
+    9,
+    11,
+    13,
+    14,
+    16,
+    17,
+    18,
+    19
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "She settles into a small friendly smile.",
+     "quantifier": "end"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "His shoulder is on screen left.",
+     "predicate": "shoulder_screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "She looks up toward the man's face.",
+     "predicate": "gaze_target",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      7,
+      1
+     ],
+     "expected": "The office monitors are behind the woman.",
+     "predicate": "background_position",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      9,
+      1
+     ],
+     "expected": "The blinds are behind the woman.",
+     "predicate": "background_position",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      19,
+      1
+     ],
+     "expected": "The ceiling is visible behind the woman.",
+     "predicate": "background_position",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      11,
+      1
+     ],
+     "expected": "The light panels are behind the woman.",
+     "predicate": "background_position",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1,
+      0,
+      2
+     ],
+     "expected": "The woman approaches the man through the office.",
+     "predicate": "approaches",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "Her hair swings lightly.",
+     "predicate": "hair_swings",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "She moves her lips as if speaking.",
+     "predicate": "lip_movements",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "The woman pauses at the end of her approach.",
+     "predicate": "pauses",
+     "coordinate_frame": "world",
+     "quantifier": "end"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Chest-up composition, with the woman's shoulder blurred and the background soft.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    9,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      13
+     ],
+     "expected": "He wears a navy blazer.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-app-2",
+     "entities": [
+      14
+     ],
+     "expected": "His shirt is white.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-app-3",
+     "entities": [
+      14
+     ],
+     "expected": "His shirt has a crew neck.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-app-4",
+     "entities": [
+      15
+     ],
+     "expected": "His strap is black.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-app-5",
+     "entities": [
+      0
+     ],
+     "expected": "He has a restrained, attentive expression with his lips closed.",
+     "quantifier": "end"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The man is beside the glass partition.",
+     "predicate": "beside",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man faces the woman.",
+     "predicate": "faces",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      1
+     ],
+     "expected": "Her shoulder is at the right edge of the composition.",
+     "predicate": "shoulder_screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      15
+     ],
+     "expected": "His chest strap is diagonal.",
+     "predicate": "strap_orientation",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      9
+     ],
+     "expected": "The blinds are in the background.",
+     "predicate": "background_position",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      12
+     ],
+     "expected": "The column is in the background.",
+     "predicate": "background_position",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      0
+     ],
+     "expected": "He keeps an upright posture.",
+     "predicate": "upright_posture",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "He makes small mouth movements in a visible response.",
+     "predicate": "mouth_movements",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He glances aside.",
+     "predicate": "glances_aside",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "He returns his gaze to the woman.",
+     "predicate": "returns_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "He closes his lips.",
+     "predicate": "closes_lips",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "His movements remain subtle.",
+     "predicate": "movement_magnitude",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Close upper-body view, with the man's shoulder soft and the ceiling, light panels and column softly rendered.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    11,
+    12,
+    13,
+    14,
+    16,
+    17,
+    19
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "She holds an attentive expression at the finish.",
+     "quantifier": "end"
+    },
+    {
+     "id": "S4-app-2",
+     "entities": [
+      19
+     ],
+     "expected": "The ceiling is exposed.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-app-3",
+     "entities": [
+      11
+     ],
+     "expected": "The light panels are bright.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The woman continues facing the man.",
+     "predicate": "faces",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "His shoulder is along screen left.",
+     "predicate": "shoulder_screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "His shoulder is in the foreground.",
+     "predicate": "foreground_position",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      1,
+      16,
+      17
+     ],
+     "expected": "Her hair frames her face above her lapels and blouse.",
+     "predicate": "hair_position",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "She keeps her eyes directed toward the man.",
+     "predicate": "gaze_target",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      19,
+      1
+     ],
+     "expected": "The exposed ceiling is behind the woman.",
+     "predicate": "background_position",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      11,
+      1
+     ],
+     "expected": "The light panels are behind the woman.",
+     "predicate": "background_position",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-8",
+     "entities": [
+      12,
+      1
+     ],
+     "expected": "The column is distant behind the woman.",
+     "predicate": "distant_background_position",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "She makes visible speaking movements.",
+     "predicate": "visible_speech",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "She makes small head tilts.",
+     "predicate": "head_tilts",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "She gently lifts her eyebrows.",
+     "predicate": "eyebrow_lifts",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "She closes her mouth.",
+     "predicate": "closes_mouth",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": [
+  {
+   "id": "X-1",
+   "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4"
+   ],
+   "dimension": "appearance",
+   "entities": [
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "expected": "Each character's clothing is maintained across their visible reverse views.",
+   "quantifier": "cross_shot"
+  }
+ ]
+}

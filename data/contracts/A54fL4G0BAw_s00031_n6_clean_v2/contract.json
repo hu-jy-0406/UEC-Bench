@@ -1,0 +1,1061 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "A54fL4G0BAw_s00031_n6_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Short-haired woman",
+   "description": "Adult woman with short blond hair."
+  },
+  "1": {
+   "label": "character",
+   "name": "Bald bearded man",
+   "description": "Bald man with a reddish-brown beard."
+  },
+  "2": {
+   "label": "location",
+   "name": "Hallway",
+   "description": "Dim tiled hallway."
+  },
+  "3": {
+   "label": "location",
+   "name": "Living room",
+   "description": "Living room."
+  },
+  "4": {
+   "label": "location",
+   "name": "Lawn",
+   "description": "Broad sunlit lawn."
+  },
+  "5": {
+   "label": "location",
+   "name": "Doorway area",
+   "description": "Interior area at a doorway."
+  },
+  "6": {
+   "label": "object",
+   "name": "Laundry basket",
+   "description": "Large, pale, perforated laundry basket."
+  },
+  "7": {
+   "label": "object",
+   "name": "Hallway reflective surfaces",
+   "description": "Framed reflective surfaces."
+  },
+  "8": {
+   "label": "object",
+   "name": "Wall clock",
+   "description": "Large white wall clock."
+  },
+  "9": {
+   "label": "object",
+   "name": "Television",
+   "description": "Dark television."
+  },
+  "10": {
+   "label": "object",
+   "name": "Tan chair",
+   "description": "Tan chair."
+  },
+  "11": {
+   "label": "object",
+   "name": "Pale doorframe",
+   "description": "Pale doorframe."
+  },
+  "12": {
+   "label": "object",
+   "name": "Wooden furniture edge",
+   "description": "Wooden furniture."
+  },
+  "13": {
+   "label": "object",
+   "name": "Glass-paneled doorway",
+   "description": "Glass-paneled doorway."
+  },
+  "14": {
+   "label": "object",
+   "name": "Vertical blinds",
+   "description": "Vertical blinds."
+  },
+  "15": {
+   "label": "object",
+   "name": "Wooden bookcase",
+   "description": "Wooden bookcase."
+  },
+  "16": {
+   "label": "object",
+   "name": "Dark armchair",
+   "description": "Dark armchair."
+  },
+  "17": {
+   "label": "object",
+   "name": "Pale blue cushion",
+   "description": "Pale blue cushion."
+  },
+  "18": {
+   "label": "object",
+   "name": "House",
+   "description": "Low gray house."
+  },
+  "19": {
+   "label": "object",
+   "name": "Screened porch",
+   "description": "Screened porch with a shaded edge."
+  },
+  "20": {
+   "label": "object",
+   "name": "Leafy tree",
+   "description": "Huge leafy tree."
+  },
+  "21": {
+   "label": "object",
+   "name": "House roof",
+   "description": "House roof."
+  },
+  "22": {
+   "label": "object",
+   "name": "Outdoor chairs",
+   "description": "Cluster of outdoor chairs."
+  },
+  "23": {
+   "label": "object",
+   "name": "Stone border",
+   "description": "Pale stone border."
+  },
+  "24": {
+   "label": "object",
+   "name": "Woman's cardigan",
+   "description": "Long white cardigan worn by the short-haired woman."
+  },
+  "25": {
+   "label": "object",
+   "name": "Woman's trousers",
+   "description": "Dark trousers worn by the short-haired woman."
+  },
+  "26": {
+   "label": "object",
+   "name": "Woman's top",
+   "description": "Turquoise scoop-neck top worn by the short-haired woman beneath the cardigan."
+  },
+  "27": {
+   "label": "object",
+   "name": "Man's shirt",
+   "description": "Blue long-sleeved V-neck shirt worn by the bald bearded man."
+  },
+  "28": {
+   "label": "object",
+   "name": "Man's trousers",
+   "description": "Olive-gray trousers worn by the bald bearded man."
+  },
+  "29": {
+   "label": "object",
+   "name": "Hallway right wall",
+   "description": "Right wall of the hallway."
+  },
+  "30": {
+   "label": "object",
+   "name": "Doorway wall",
+   "description": "Pale textured doorway wall."
+  },
+  "31": {
+   "label": "object",
+   "name": "Living room beige wall",
+   "description": "Muted beige wall."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Wide rear composition.",
+    "camera_movement": "Composition held steady.",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    7,
+    24,
+    25,
+    27,
+    29
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      3,
+      2
+     ],
+     "expected": "The living area is brighter than the hallway.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-app-2",
+     "entities": [
+      2
+     ],
+     "expected": "The hallway foreground has deep shadows.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0,
+      6
+     ],
+     "expected": "The basket is at the woman's left hip.",
+     "predicate": "at_left_hip",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      7,
+      29
+     ],
+     "expected": "The reflective surfaces run along the right wall.",
+     "predicate": "along_right_wall",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The man is far ahead of the woman.",
+     "predicate": "far_ahead",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "The man stands.",
+     "predicate": "standing",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      1
+     ],
+     "expected": "The man has a hand near his face.",
+     "predicate": "hand_near_face",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      0
+     ],
+     "expected": "The woman is viewed from behind.",
+     "predicate": "rear_view",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The woman is in the hallway.",
+     "predicate": "in_hallway",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The woman walks away from the camera toward the living area, receding into the scene.",
+     "predicate": "walk_away",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0,
+      6
+     ],
+     "expected": "The woman carries the basket.",
+     "predicate": "carry",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    3,
+    6,
+    8,
+    9,
+    10,
+    24,
+    26
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      3
+     ],
+     "expected": "The living room is softly lit.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-2",
+     "entities": [
+      0,
+      24,
+      26
+     ],
+     "expected": "Her cardigan is open, exposing the top beneath it.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-3",
+     "entities": [
+      0
+     ],
+     "expected": "The woman's expression is serious.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-4",
+     "entities": [
+      0
+     ],
+     "expected": "The woman's mouth is closed.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-5",
+     "entities": [
+      6
+     ],
+     "expected": "The basket has a lid.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The woman stands.",
+     "predicate": "standing",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      0,
+      6
+     ],
+     "expected": "The woman holds the basket firmly in both hands.",
+     "predicate": "two_handed_hold",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      0,
+      6
+     ],
+     "expected": "The basket is held at the woman's waist.",
+     "predicate": "waist_height",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      8,
+      0
+     ],
+     "expected": "The wall clock is behind the woman.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      2,
+      0
+     ],
+     "expected": "The hallway is behind the woman.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      9
+     ],
+     "expected": "The television sits to the left in the composition.",
+     "predicate": "left",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-7",
+     "entities": [
+      10
+     ],
+     "expected": "The tan chair sits to the left in the composition.",
+     "predicate": "left",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-8",
+     "entities": [
+      0
+     ],
+     "expected": "The woman has a restrained posture.",
+     "predicate": "restrained_posture",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-9",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The woman is in the living room.",
+     "predicate": "in_living_room",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The woman makes a small forward shift.",
+     "predicate": "forward_shift",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      0,
+      6
+     ],
+     "expected": "The woman adjusts the basket.",
+     "predicate": "adjust_basket",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    5
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    5,
+    11,
+    12,
+    27,
+    30
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "The man has a visibly reddish-brown beard.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-app-2",
+     "entities": [
+      1,
+      27
+     ],
+     "expected": "The man wears a visibly blue shirt.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-app-3",
+     "entities": [
+      1
+     ],
+     "expected": "The man is seen in warm interior light.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      1,
+      30
+     ],
+     "expected": "The man rests his head against the doorway wall, close beside it.",
+     "predicate": "head_against_wall",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      1
+     ],
+     "expected": "The man's eyes are lowered.",
+     "predicate": "lowered_eyes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      11,
+      1
+     ],
+     "expected": "The doorframe remains behind the man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      12,
+      1
+     ],
+     "expected": "The wooden furniture edge remains behind the man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "The man slowly lifts his chin.",
+     "predicate": "lift_chin",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "The man turns his face toward screen right.",
+     "predicate": "turn_face",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "The man's lips part slightly.",
+     "predicate": "part_lips",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "View from behind the woman.",
+    "camera_movement": "Gentle pan to the right.",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    3,
+    6,
+    13,
+    14,
+    15,
+    16,
+    17,
+    27,
+    28
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The woman is viewed from behind.",
+     "predicate": "rear_view",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      0,
+      6
+     ],
+     "expected": "The woman holds the basket.",
+     "predicate": "holds_basket",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      13
+     ],
+     "expected": "The doorway is open.",
+     "predicate": "open",
+     "coordinate_frame": "none",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      17,
+      16
+     ],
+     "expected": "The cushion is on the armchair.",
+     "predicate": "on_armchair",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      0,
+      6
+     ],
+     "expected": "The woman and the basket remain in the foreground.",
+     "predicate": "foreground",
+     "coordinate_frame": "camera",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      1,
+      13,
+      3
+     ],
+     "expected": "The man steps from the doorway into the living room.",
+     "predicate": "enter",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      1,
+      14
+     ],
+     "expected": "The man crosses toward the vertical blinds.",
+     "predicate": "cross_toward",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The man turns his upper body toward the woman.",
+     "predicate": "turn_upper_body",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "The man makes an outward arm gesture toward screen right.",
+     "predicate": "outward_arm_gesture",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-5",
+     "entities": [
+      1
+     ],
+     "expected": "The man continues moving toward screen right.",
+     "predicate": "continue_right",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot5",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": "Hold her quiet profile briefly (static camera).",
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    3,
+    8,
+    9,
+    24,
+    26,
+    31
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S5-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "The woman's expression is serious.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "The woman's expression is restrained.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S5-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The woman remains upright.",
+     "predicate": "upright",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S5-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "The woman initially appears in profile facing screen left.",
+     "predicate": "left_facing_profile",
+     "coordinate_frame": "screen",
+     "quantifier": "start"
+    },
+    {
+     "id": "S5-spa-3",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The woman is in the living room.",
+     "predicate": "in_living_room",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-4",
+     "entities": [
+      0,
+      31
+     ],
+     "expected": "The woman is seen against the beige wall.",
+     "predicate": "wall_backdrop",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-5",
+     "entities": [
+      9
+     ],
+     "expected": "The television sits on the left.",
+     "predicate": "left",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-6",
+     "entities": [
+      9,
+      8
+     ],
+     "expected": "The television is beneath the clock.",
+     "predicate": "beneath",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-7",
+     "entities": [
+      2,
+      0
+     ],
+     "expected": "The hallway opens behind the woman.",
+     "predicate": "opens_behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-8",
+     "entities": [
+      2
+     ],
+     "expected": "The hallway opening is on screen right.",
+     "predicate": "right",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S5-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The woman turns to face the camera more frontally.",
+     "predicate": "turn_frontally",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "Her step is toward the right side of the frame.",
+     "predicate": "step_rightward",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot6",
+   "locations": [
+    4
+   ],
+   "shot_description": {
+    "camera_view": "Very wide view.",
+    "camera_movement": "Locked (static) camera.",
+    "style": null
+   },
+   "presence": [
+    1,
+    4,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    27,
+    28
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S6-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "The man's bald head is recognizable.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-app-2",
+     "entities": [
+      1,
+      27
+     ],
+     "expected": "The man's blue shirt is recognizable.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-app-3",
+     "entities": [
+      1,
+      28
+     ],
+     "expected": "The man's olive-gray trousers are recognizable.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S6-spa-1",
+     "entities": [
+      19,
+      18
+     ],
+     "expected": "The porch is part of the house.",
+     "predicate": "house_porch",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-spa-2",
+     "entities": [
+      20,
+      21
+     ],
+     "expected": "The tree spreads above the roof.",
+     "predicate": "spreads_above",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-spa-3",
+     "entities": [
+      22
+     ],
+     "expected": "The outdoor chairs are grouped in a cluster.",
+     "predicate": "clustered",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-spa-4",
+     "entities": [
+      22,
+      23
+     ],
+     "expected": "The chairs sit inside the stone border.",
+     "predicate": "inside_border",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-spa-5",
+     "entities": [
+      22,
+      23
+     ],
+     "expected": "The chair cluster and its enclosing border are to the right in the composition.",
+     "predicate": "right",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-spa-6",
+     "entities": [
+      1
+     ],
+     "expected": "The man appears small within the landscape.",
+     "predicate": "small_in_composition",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-spa-7",
+     "entities": [
+      1,
+      22
+     ],
+     "expected": "The man stays to the left of the chairs during his walk.",
+     "predicate": "stay_left_of_chairs",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S6-mot-1",
+     "entities": [
+      1,
+      19,
+      4
+     ],
+     "expected": "The man walks from the porch edge onto the grass.",
+     "predicate": "walk_onto_lawn",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "The man's walk angles slightly toward his own left.",
+     "predicate": "walk_slightly_left",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

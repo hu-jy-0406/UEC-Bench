@@ -1,0 +1,5502 @@
+{
+  "schema_version": "episode_requirements_v1",
+  "episode_id": "QbVzoV4GgM8_s00002_n6_clean_v2",
+  "source_contract": "data/contracts/QbVzoV4GgM8_s00002_n6_clean_v2/contract_with_evidence.json",
+  "source_contract_sha256": "a72fc74580c9b43914a1a570ad9f4af8fbdf67c654d8009ee15eae8cbe1affc4",
+  "model_contract_sha256": "789951e27c3a6d14c775f4081dc59367f75ea72ba6ec7167343a45807a24d5ef",
+  "compiler": {
+    "episode_requirements.py": "bef238091e4db0317027eecafdf221128da6d88ffca624b817fd15c95767b4b6",
+    "vl_vv_branch_common.py": "fd4b96f8ccf12c7754f05eea44b2429700fc767982cfbfbdba11b764c679cacf",
+    "vl_vv_requirement_answers.py": "9387a348a74913a362c60a139a9cd477c4e3991aae870d431a57421c7fa266c3",
+    "episode_contract.py": "2eb6036da28bd4c53d960d1ebb27853ee25a4709d30e5f6f886e3f91e37b8058",
+    "run_vl_vv_detection.py": "1a1fef5ea0f2e6179d7928d56549c7c0eade1c1d536178d7a49851d0f7aee26c"
+  },
+  "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4",
+    "Shot5",
+    "Shot6"
+  ],
+  "template": [
+    {
+      "row_id": "EN:0@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "0",
+      "name": "Older man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-0",
+          "kind": "entity_description",
+          "text": "An older man with thinning cropped gray hair."
+        },
+        {
+          "item_id": "S1-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Older man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hands_together",
+          "expected": "Man keeps his hands together.",
+          "quantifier": "throughout",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "mouth_movement",
+          "expected": "Man makes small mouth movements.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "head_movement",
+          "expected": "Man makes small head movements.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "1",
+      "name": "Blonde woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-1",
+          "kind": "entity_description",
+          "text": "A woman with curled shoulder-length blonde hair."
+        },
+        {
+          "item_id": "S1-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "2",
+      "name": "Kitchen",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-2",
+          "kind": "entity_description",
+          "text": "A warmly lit yellow kitchen with a subdued warm color."
+        },
+        {
+          "item_id": "S1-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Kitchen: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "3",
+      "name": "Kitchen counter",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-3",
+          "kind": "entity_description",
+          "text": "A cream kitchen counter."
+        },
+        {
+          "item_id": "S1-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Kitchen counter: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "4",
+      "name": "Dish shelves",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-4",
+          "kind": "entity_description",
+          "text": "Teal open dish shelves."
+        },
+        {
+          "item_id": "S1-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Dish shelves: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "5",
+      "name": "Button box",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-5",
+          "kind": "entity_description",
+          "text": "A dark tapered button box with a dark tapered base."
+        },
+        {
+          "item_id": "S1-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Button box: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:6@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "6",
+      "name": "Box keyhole",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-6",
+          "kind": "entity_description",
+          "text": "A circular silver keyhole on the front of the button box."
+        },
+        {
+          "item_id": "S1-pre-6",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Box keyhole: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:7@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "7",
+      "name": "Domed cover panel",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-7",
+          "kind": "entity_description",
+          "text": "The hinged top panel (cover) of the button box, with a clear, transparent dome."
+        },
+        {
+          "item_id": "S1-pre-7",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Domed cover panel: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:8@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "8",
+      "name": "Red button",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-8",
+          "kind": "entity_description",
+          "text": "A red button."
+        },
+        {
+          "item_id": "S1-pre-8",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Red button: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:18@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "18",
+      "name": "Older man's suit",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-18",
+          "kind": "entity_description",
+          "text": "Textured gray suit with gray shoulders and sleeves, worn by the Older man."
+        },
+        {
+          "item_id": "S1-pre-18",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Older man's suit: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:19@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "19",
+      "name": "Older man's shirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-19",
+          "kind": "entity_description",
+          "text": "White shirt worn by the Older man."
+        },
+        {
+          "item_id": "S1-pre-19",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Older man's shirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "19"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:20@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "20",
+      "name": "Older man's tie",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-20",
+          "kind": "entity_description",
+          "text": "Pale striped tie worn by the Older man."
+        },
+        {
+          "item_id": "S1-pre-20",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Older man's tie: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:21@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "21",
+      "name": "Blonde woman's blouse",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-21",
+          "kind": "entity_description",
+          "text": "White blouse with white cuffs worn by the Blonde woman."
+        },
+        {
+          "item_id": "S1-pre-21",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman's blouse: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:22@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "22",
+      "name": "Blonde woman's vest",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-22",
+          "kind": "entity_description",
+          "text": "Black vest worn by the Blonde woman."
+        },
+        {
+          "item_id": "S1-pre-22",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman's vest: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "22"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot1",
+      "kind": "relations",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "faces",
+          "expected": "Man faces the woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S1-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "opposite_sides",
+          "expected": "Man and woman are across the counter from one another.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "1",
+            "3"
+          ]
+        },
+        {
+          "item_id": "S1-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "foreground_position",
+          "expected": "Woman's hair, blouse and vest fill the right foreground.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1",
+            "21",
+            "22"
+          ]
+        },
+        {
+          "item_id": "S1-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "front_position",
+          "expected": "Keyhole is on the box's front.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "6",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S1-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "closed_over",
+          "expected": "Cover is closed over the button.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "7",
+            "8"
+          ]
+        },
+        {
+          "item_id": "S1-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "between",
+          "expected": "Box rests between the man and woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "5",
+            "0",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S1-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hands_beside",
+          "expected": "Man's hands are beside the box.",
+          "quantifier": "throughout",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S1-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "gaze",
+          "expected": "Man looks toward the woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot1",
+      "kind": "camera",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-cam-view",
+          "kind": "camera",
+          "text": "medium composition"
+        },
+        {
+          "item_id": "S1-cam-move",
+          "kind": "camera",
+          "text": "steady composition held"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "0",
+      "name": "Older man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-0",
+          "kind": "entity_description",
+          "text": "An older man with thinning cropped gray hair."
+        },
+        {
+          "item_id": "S2-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Older man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "edge_position",
+          "expected": "Man's shoulder appears at the left edge.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "1",
+      "name": "Blonde woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-1",
+          "kind": "entity_description",
+          "text": "A woman with curled shoulder-length blonde hair."
+        },
+        {
+          "item_id": "S2-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Woman shows a faint closed-mouth smile.",
+          "quantifier": "exists",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Soft window light outlines her curled blonde hair.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated",
+          "expected": "Woman is seated.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "posture",
+          "expected": "Woman maintains a composed posture.",
+          "quantifier": "throughout",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lowers_gaze",
+          "expected": "Woman drops her gaze.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lip_movement",
+          "expected": "Woman makes a small movement of her lips.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "raises_gaze",
+          "expected": "Woman raises her eyes.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "2",
+      "name": "Kitchen",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-2",
+          "kind": "entity_description",
+          "text": "A warmly lit yellow kitchen with a subdued warm color."
+        },
+        {
+          "item_id": "S2-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Kitchen: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:9@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "9",
+      "name": "Patterned curtains",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-9",
+          "kind": "entity_description",
+          "text": "Brown-and-gold curtains with a circular pattern."
+        },
+        {
+          "item_id": "S2-pre-9",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Patterned curtains: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:21@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "21",
+      "name": "Blonde woman's blouse",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-21",
+          "kind": "entity_description",
+          "text": "White blouse with white cuffs worn by the Blonde woman."
+        },
+        {
+          "item_id": "S2-pre-21",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman's blouse: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:22@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "22",
+      "name": "Blonde woman's vest",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-22",
+          "kind": "entity_description",
+          "text": "Black vest worn by the Blonde woman."
+        },
+        {
+          "item_id": "S2-pre-22",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman's vest: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "22"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:23@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "23",
+      "name": "Blonde woman's scarf",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-23",
+          "kind": "entity_description",
+          "text": "Brown paisley scarf hanging over the vest, worn by the Blonde woman."
+        },
+        {
+          "item_id": "S2-pre-23",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman's scarf: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "23"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:24@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "24",
+      "name": "Blonde woman's earrings",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-24",
+          "kind": "entity_description",
+          "text": "Hoop earrings worn by the Blonde woman."
+        },
+        {
+          "item_id": "S2-pre-24",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman's earrings: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "24"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot2",
+      "kind": "relations",
+      "shot_id": "Shot2",
+      "items": [
+        {
+          "item_id": "S2-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "opposite",
+          "expected": "Woman is opposite the man.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "Curtains are behind the woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "9",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "gaze",
+          "expected": "Woman looks at the man.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot2",
+      "kind": "camera",
+      "shot_id": "Shot2",
+      "items": [
+        {
+          "item_id": "S2-cam-view",
+          "kind": "camera",
+          "text": "background softly focused"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot1->Shot2",
+      "kind": "transition",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S2-cut",
+          "kind": "transition",
+          "text": "Shot1->Shot2: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "0",
+      "name": "Older man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-0",
+          "kind": "entity_description",
+          "text": "An older man with thinning cropped gray hair."
+        },
+        {
+          "item_id": "S3-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Older man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hands_together",
+          "expected": "Man has his hands together.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "mouth_movement",
+          "expected": "Man makes restrained mouth movements.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "head_movement",
+          "expected": "Man makes restrained head movements.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "glances_down",
+          "expected": "Man glances down.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "separates_hands",
+          "expected": "Man separates his hands.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "1",
+      "name": "Blonde woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-1",
+          "kind": "entity_description",
+          "text": "A woman with curled shoulder-length blonde hair."
+        },
+        {
+          "item_id": "S3-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "2",
+      "name": "Kitchen",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-2",
+          "kind": "entity_description",
+          "text": "A warmly lit yellow kitchen with a subdued warm color."
+        },
+        {
+          "item_id": "S3-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Kitchen: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "3",
+      "name": "Kitchen counter",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-3",
+          "kind": "entity_description",
+          "text": "A cream kitchen counter."
+        },
+        {
+          "item_id": "S3-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Kitchen counter: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "4",
+      "name": "Dish shelves",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-4",
+          "kind": "entity_description",
+          "text": "Teal open dish shelves."
+        },
+        {
+          "item_id": "S3-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Dish shelves: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "5",
+      "name": "Button box",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-5",
+          "kind": "entity_description",
+          "text": "A dark tapered button box with a dark tapered base."
+        },
+        {
+          "item_id": "S3-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Button box: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:7@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "7",
+      "name": "Domed cover panel",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-7",
+          "kind": "entity_description",
+          "text": "The hinged top panel (cover) of the button box, with a clear, transparent dome."
+        },
+        {
+          "item_id": "S3-pre-7",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Domed cover panel: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:25@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "25",
+      "name": "Kitchen walls",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-25",
+          "kind": "entity_description",
+          "text": "Warm yellow walls of the kitchen."
+        },
+        {
+          "item_id": "S3-pre-25",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Kitchen walls: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "25"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot3",
+      "kind": "relations",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "at_counter",
+          "expected": "Man is at the kitchen counter.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "3"
+          ]
+        },
+        {
+          "item_id": "S3-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "closed",
+          "expected": "Box cover remains closed, including at the end.",
+          "quantifier": "throughout",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "5",
+            "7"
+          ]
+        },
+        {
+          "item_id": "S3-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "between",
+          "expected": "Box is between the man and woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "5",
+            "0",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beneath",
+          "expected": "Box is beneath the kitchen walls and shelving.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "5",
+            "25",
+            "4"
+          ]
+        },
+        {
+          "item_id": "S3-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "directed_toward",
+          "expected": "Man directs his mouth and head gestures toward the woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-mot-5",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "begins_reach",
+          "expected": "Man is still only beginning to raise one hand toward the domed cover at the end; the reach is not completed.",
+          "quantifier": "end",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot3",
+      "kind": "camera",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-cam-view",
+          "kind": "camera",
+          "text": "view across the Blonde woman's shoulder toward the Older man"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot2->Shot3",
+      "kind": "transition",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S3-cut",
+          "kind": "transition",
+          "text": "Shot2->Shot3: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "0",
+      "name": "Older man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-0",
+          "kind": "entity_description",
+          "text": "An older man with thinning cropped gray hair."
+        },
+        {
+          "item_id": "S4-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Older man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "1",
+      "name": "Blonde woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-1",
+          "kind": "entity_description",
+          "text": "A woman with curled shoulder-length blonde hair."
+        },
+        {
+          "item_id": "S4-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S4-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hands_clasped",
+          "expected": "Woman's hands stay clasped.",
+          "quantifier": "throughout",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "2",
+      "name": "Kitchen",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-2",
+          "kind": "entity_description",
+          "text": "A warmly lit yellow kitchen with a subdued warm color."
+        },
+        {
+          "item_id": "S4-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Kitchen: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "3",
+      "name": "Kitchen counter",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-3",
+          "kind": "entity_description",
+          "text": "A cream kitchen counter."
+        },
+        {
+          "item_id": "S4-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Kitchen counter: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "5",
+      "name": "Button box",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-5",
+          "kind": "entity_description",
+          "text": "A dark tapered button box with a dark tapered base."
+        },
+        {
+          "item_id": "S4-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Button box: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        },
+        {
+          "item_id": "S4-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "centered",
+          "expected": "Box is centered in the composition.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:6@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "6",
+      "name": "Box keyhole",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-6",
+          "kind": "entity_description",
+          "text": "A circular silver keyhole on the front of the button box."
+        },
+        {
+          "item_id": "S4-pre-6",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Box keyhole: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "6"
+          ]
+        },
+        {
+          "item_id": "S4-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "faces_forward",
+          "expected": "Keyhole faces forward toward the camera.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:7@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "7",
+      "name": "Domed cover panel",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-7",
+          "kind": "entity_description",
+          "text": "The hinged top panel (cover) of the button box, with a clear, transparent dome."
+        },
+        {
+          "item_id": "S4-pre-7",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Domed cover panel: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "7"
+          ]
+        },
+        {
+          "item_id": "S4-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "open_orientation",
+          "expected": "Opened panel stands nearly vertical.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "7"
+          ]
+        },
+        {
+          "item_id": "S4-spa-14",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "held_open",
+          "expected": "Panel is held in its open position.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:8@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "8",
+      "name": "Red button",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-8",
+          "kind": "entity_description",
+          "text": "A red button."
+        },
+        {
+          "item_id": "S4-pre-8",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Red button: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8"
+          ]
+        },
+        {
+          "item_id": "S4-spa-11",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "unpressed",
+          "expected": "Button remains unpressed.",
+          "quantifier": "throughout",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:10@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "10",
+      "name": "Button mount",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-10",
+          "kind": "entity_description",
+          "text": "A silver mount."
+        },
+        {
+          "item_id": "S4-pre-10",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Button mount: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:11@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "11",
+      "name": "Sink",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-11",
+          "kind": "entity_description",
+          "text": "A sink."
+        },
+        {
+          "item_id": "S4-pre-11",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Sink: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:12@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "12",
+      "name": "Curved faucet",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-12",
+          "kind": "entity_description",
+          "text": "A curved faucet."
+        },
+        {
+          "item_id": "S4-pre-12",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Curved faucet: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:18@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "18",
+      "name": "Older man's suit",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-18",
+          "kind": "entity_description",
+          "text": "Textured gray suit with gray shoulders and sleeves, worn by the Older man."
+        },
+        {
+          "item_id": "S4-pre-18",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Older man's suit: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:21@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "21",
+      "name": "Blonde woman's blouse",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-21",
+          "kind": "entity_description",
+          "text": "White blouse with white cuffs worn by the Blonde woman."
+        },
+        {
+          "item_id": "S4-pre-21",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman's blouse: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot4",
+      "kind": "relations",
+      "shot_id": "Shot4",
+      "items": [
+        {
+          "item_id": "S4-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "supported_by",
+          "expected": "Box is on the kitchen counter.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "5",
+            "3"
+          ]
+        },
+        {
+          "item_id": "S4-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hands_right",
+          "expected": "Woman's cuffs and hands rest at the right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1",
+            "21"
+          ]
+        },
+        {
+          "item_id": "S4-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "Opened panel stands behind the button.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "7",
+            "8"
+          ]
+        },
+        {
+          "item_id": "S4-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "Opened panel stands behind the mount.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "7",
+            "10"
+          ]
+        },
+        {
+          "item_id": "S4-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "exposed",
+          "expected": "Button is exposed with the panel open.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8",
+            "7"
+          ]
+        },
+        {
+          "item_id": "S4-spa-10",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "exposed",
+          "expected": "Mount is exposed with the panel open.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "10",
+            "7"
+          ]
+        },
+        {
+          "item_id": "S4-spa-12",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "Sink is behind the box.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "11",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S4-spa-13",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "Faucet is behind the box.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "12",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S4-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "enters_from_left",
+          "expected": "Man's gray sleeves extend into the frame from the left.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0",
+            "18"
+          ]
+        },
+        {
+          "item_id": "S4-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "braces",
+          "expected": "Man braces the box base with one hand.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S4-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "grips",
+          "expected": "Man grips the top panel around its dome with his other hand.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "7"
+          ]
+        },
+        {
+          "item_id": "S4-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "opens_cover",
+          "expected": "Man slowly swings the hinged cover panel upward.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0",
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot4",
+      "kind": "camera",
+      "shot_id": "Shot4",
+      "items": [
+        {
+          "item_id": "S4-cam-view",
+          "kind": "camera",
+          "text": "Close-up; the sink and curved faucet behind the box are softly visible."
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot3->Shot4",
+      "kind": "transition",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S4-cut",
+          "kind": "transition",
+          "text": "Shot3->Shot4: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "0",
+      "name": "Older man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-0",
+          "kind": "entity_description",
+          "text": "An older man with thinning cropped gray hair."
+        },
+        {
+          "item_id": "S5-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Older man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S5-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "foreground",
+          "expected": "Man's shoulder is in the foreground.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S5-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "shoulder_shift",
+          "expected": "Man's shoulder shifts slightly to his own left.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "1",
+      "name": "Blonde woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-1",
+          "kind": "entity_description",
+          "text": "A woman with curled shoulder-length blonde hair."
+        },
+        {
+          "item_id": "S5-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S5-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Woman shows a faint smile.",
+          "quantifier": "exists",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S5-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Woman retains a neutral expression at the end.",
+          "quantifier": "end",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S5-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "lowered_gaze",
+          "expected": "Woman holds a lowered gaze.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S5-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "expression_changes",
+          "expected": "Woman's expression becomes neutral.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "2",
+      "name": "Kitchen",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-2",
+          "kind": "entity_description",
+          "text": "A warmly lit yellow kitchen with a subdued warm color."
+        },
+        {
+          "item_id": "S5-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Kitchen: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        },
+        {
+          "item_id": "S5-app-3",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The kitchen is in soft window light.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:9@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "9",
+      "name": "Patterned curtains",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-9",
+          "kind": "entity_description",
+          "text": "Brown-and-gold curtains with a circular pattern."
+        },
+        {
+          "item_id": "S5-pre-9",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Patterned curtains: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:13@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "13",
+      "name": "Window",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-13",
+          "kind": "entity_description",
+          "text": "A bright window."
+        },
+        {
+          "item_id": "S5-pre-13",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Window: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "13"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:21@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "21",
+      "name": "Blonde woman's blouse",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-21",
+          "kind": "entity_description",
+          "text": "White blouse with white cuffs worn by the Blonde woman."
+        },
+        {
+          "item_id": "S5-pre-21",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman's blouse: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:22@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "22",
+      "name": "Blonde woman's vest",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-22",
+          "kind": "entity_description",
+          "text": "Black vest worn by the Blonde woman."
+        },
+        {
+          "item_id": "S5-pre-22",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman's vest: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "22"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:23@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "23",
+      "name": "Blonde woman's scarf",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-23",
+          "kind": "entity_description",
+          "text": "Brown paisley scarf hanging over the vest, worn by the Blonde woman."
+        },
+        {
+          "item_id": "S5-pre-23",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman's scarf: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "23"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot5",
+      "kind": "relations",
+      "shot_id": "Shot5",
+      "items": [
+        {
+          "item_id": "S5-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "gaze",
+          "expected": "Woman looks toward the man at the end.",
+          "quantifier": "end",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S5-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "reveals_blouse",
+          "expected": "Man's shoulder shift reveals more of the woman's blouse.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0",
+            "1",
+            "21"
+          ]
+        },
+        {
+          "item_id": "S5-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "Window remains behind the woman.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "13",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S5-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "Curtains remain behind the woman.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "9",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S5-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "raises_gaze",
+          "expected": "Woman slowly raises her eyes toward the man.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot4->Shot5",
+      "kind": "transition",
+      "shot_id": "Shot5",
+      "from_shot": "Shot4",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S5-cut",
+          "kind": "transition",
+          "text": "Shot4->Shot5: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "0",
+      "name": "Older man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-0",
+          "kind": "entity_description",
+          "text": "An older man with thinning cropped gray hair."
+        },
+        {
+          "item_id": "S6-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Older man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S6-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "leaning_forward",
+          "expected": "Man leans forward.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S6-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "left_position",
+          "expected": "Man is on the left.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S6-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated",
+          "expected": "Man is seated in the final shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S6-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "raises_finger",
+          "expected": "Man raises one finger.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S6-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "joins_hands",
+          "expected": "Man brings his hands together again.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "1",
+      "name": "Blonde woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-1",
+          "kind": "entity_description",
+          "text": "A woman with curled shoulder-length blonde hair."
+        },
+        {
+          "item_id": "S6-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blonde woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S6-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated",
+          "expected": "Woman is seated.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S6-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "upright_posture",
+          "expected": "Woman sits upright.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S6-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "right_position",
+          "expected": "Woman is on the right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S6-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hands_clasped",
+          "expected": "Woman has her hands clasped.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S6-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "glances_down",
+          "expected": "Woman glances down.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "2",
+      "name": "Kitchen",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-2",
+          "kind": "entity_description",
+          "text": "A warmly lit yellow kitchen with a subdued warm color."
+        },
+        {
+          "item_id": "S6-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Kitchen: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "3",
+      "name": "Kitchen counter",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-3",
+          "kind": "entity_description",
+          "text": "A cream kitchen counter."
+        },
+        {
+          "item_id": "S6-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Kitchen counter: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "4",
+      "name": "Dish shelves",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-4",
+          "kind": "entity_description",
+          "text": "Teal open dish shelves."
+        },
+        {
+          "item_id": "S6-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Dish shelves: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "5",
+      "name": "Button box",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-5",
+          "kind": "entity_description",
+          "text": "A dark tapered button box with a dark tapered base."
+        },
+        {
+          "item_id": "S6-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Button box: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        },
+        {
+          "item_id": "S6-mot-5",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "stationary",
+          "expected": "Box remains stationary throughout.",
+          "quantifier": "throughout",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:7@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "7",
+      "name": "Domed cover panel",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-7",
+          "kind": "entity_description",
+          "text": "The hinged top panel (cover) of the button box, with a clear, transparent dome."
+        },
+        {
+          "item_id": "S6-pre-7",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Domed cover panel: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "7"
+          ]
+        },
+        {
+          "item_id": "S6-spa-10",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "upright",
+          "expected": "Top panel is upright.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:8@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "8",
+      "name": "Red button",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-8",
+          "kind": "entity_description",
+          "text": "A red button."
+        },
+        {
+          "item_id": "S6-pre-8",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Red button: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8"
+          ]
+        },
+        {
+          "item_id": "S6-spa-12",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "exposed",
+          "expected": "Button is exposed.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:14@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "14",
+      "name": "White crockery",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-14",
+          "kind": "entity_description",
+          "text": "A group of white crockery."
+        },
+        {
+          "item_id": "S6-pre-14",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "White crockery: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "14"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:15@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "15",
+      "name": "Stove",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-15",
+          "kind": "entity_description",
+          "text": "A stove."
+        },
+        {
+          "item_id": "S6-pre-15",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Stove: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "15"
+          ]
+        },
+        {
+          "item_id": "S6-spa-15",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "left_position",
+          "expected": "Stove is to the left.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:16@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "16",
+      "name": "Yellow telephone",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-16",
+          "kind": "entity_description",
+          "text": "A yellow telephone."
+        },
+        {
+          "item_id": "S6-pre-16",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Yellow telephone: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "16"
+          ]
+        },
+        {
+          "item_id": "S6-spa-16",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "right_position",
+          "expected": "Telephone is to the right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "16"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:17@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "17",
+      "name": "Curtained door",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-17",
+          "kind": "entity_description",
+          "text": "A door with a curtain."
+        },
+        {
+          "item_id": "S6-pre-17",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Curtained door: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "17"
+          ]
+        },
+        {
+          "item_id": "S6-spa-17",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "right_position",
+          "expected": "Curtained door is to the right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "17"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:25@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "25",
+      "name": "Kitchen walls",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-25",
+          "kind": "entity_description",
+          "text": "Warm yellow walls of the kitchen."
+        },
+        {
+          "item_id": "S6-pre-25",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Kitchen walls: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "25"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot6",
+      "kind": "relations",
+      "shot_id": "Shot6",
+      "items": [
+        {
+          "item_id": "S6-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "opposite_sides",
+          "expected": "Man and woman are across the counter from each other.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "1",
+            "3"
+          ]
+        },
+        {
+          "item_id": "S6-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "centered_between",
+          "expected": "Box stays centered between the man and woman.",
+          "quantifier": "throughout",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "5",
+            "0",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S6-spa-11",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "Top panel is behind the button.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "7",
+            "8"
+          ]
+        },
+        {
+          "item_id": "S6-spa-13",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "on_shelves",
+          "expected": "Crockery is on the shelves.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "14",
+            "4"
+          ]
+        },
+        {
+          "item_id": "S6-spa-14",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "across_wall",
+          "expected": "Shelves extend across the yellow wall.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "4",
+            "25"
+          ]
+        },
+        {
+          "item_id": "S6-spa-18",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "open",
+          "expected": "Box remains open throughout.",
+          "quantifier": "throughout",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "5",
+            "7"
+          ]
+        },
+        {
+          "item_id": "S6-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "returns_gaze",
+          "expected": "Woman returns her gaze to the man.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot5->Shot6",
+      "kind": "transition",
+      "shot_id": "Shot6",
+      "from_shot": "Shot5",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S6-cut",
+          "kind": "transition",
+          "text": "Shot5->Shot6: cut"
+        }
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement_id": "S1-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Older man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-0",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "text": "An older man with thinning cropped gray hair."
+    },
+    {
+      "requirement_id": "S1-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "hands_together",
+      "expected": "Man keeps his hands together.",
+      "quantifier": "throughout",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "mouth_movement",
+      "expected": "Man makes small mouth movements.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "head_movement",
+      "expected": "Man makes small head movements.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-1",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "text": "A woman with curled shoulder-length blonde hair."
+    },
+    {
+      "requirement_id": "S1-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Kitchen: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-2",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "2"
+      ],
+      "text": "A warmly lit yellow kitchen with a subdued warm color."
+    },
+    {
+      "requirement_id": "S1-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Kitchen counter: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-3",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "3"
+      ],
+      "text": "A cream kitchen counter."
+    },
+    {
+      "requirement_id": "S1-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Dish shelves: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-4",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "text": "Teal open dish shelves."
+    },
+    {
+      "requirement_id": "S1-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Button box: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-5",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "text": "A dark tapered button box with a dark tapered base."
+    },
+    {
+      "requirement_id": "S1-pre-6",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "6"
+      ],
+      "predicate": "present",
+      "expected": "Box keyhole: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-6",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "6"
+      ],
+      "text": "A circular silver keyhole on the front of the button box."
+    },
+    {
+      "requirement_id": "S1-pre-7",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "7"
+      ],
+      "predicate": "present",
+      "expected": "Domed cover panel: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-7",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "7"
+      ],
+      "text": "The hinged top panel (cover) of the button box, with a clear, transparent dome."
+    },
+    {
+      "requirement_id": "S1-pre-8",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "8"
+      ],
+      "predicate": "present",
+      "expected": "Red button: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-8",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "8"
+      ],
+      "text": "A red button."
+    },
+    {
+      "requirement_id": "S1-pre-18",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "18"
+      ],
+      "predicate": "present",
+      "expected": "Older man's suit: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-18",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "18"
+      ],
+      "text": "Textured gray suit with gray shoulders and sleeves, worn by the Older man."
+    },
+    {
+      "requirement_id": "S1-pre-19",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "19"
+      ],
+      "predicate": "present",
+      "expected": "Older man's shirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-19",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "19"
+      ],
+      "text": "White shirt worn by the Older man."
+    },
+    {
+      "requirement_id": "S1-pre-20",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "20"
+      ],
+      "predicate": "present",
+      "expected": "Older man's tie: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-20",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "20"
+      ],
+      "text": "Pale striped tie worn by the Older man."
+    },
+    {
+      "requirement_id": "S1-pre-21",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "21"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman's blouse: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-21",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "21"
+      ],
+      "text": "White blouse with white cuffs worn by the Blonde woman."
+    },
+    {
+      "requirement_id": "S1-pre-22",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "22"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman's vest: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-22",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "22"
+      ],
+      "text": "Black vest worn by the Blonde woman."
+    },
+    {
+      "requirement_id": "S1-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0",
+        "1"
+      ],
+      "predicate": "faces",
+      "expected": "Man faces the woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0",
+        "1",
+        "3"
+      ],
+      "predicate": "opposite_sides",
+      "expected": "Man and woman are across the counter from one another.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "1",
+        "21",
+        "22"
+      ],
+      "predicate": "foreground_position",
+      "expected": "Woman's hair, blouse and vest fill the right foreground.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "6",
+        "5"
+      ],
+      "predicate": "front_position",
+      "expected": "Keyhole is on the box's front.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "7",
+        "8"
+      ],
+      "predicate": "closed_over",
+      "expected": "Cover is closed over the button.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "5",
+        "0",
+        "1"
+      ],
+      "predicate": "between",
+      "expected": "Box rests between the man and woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0",
+        "5"
+      ],
+      "predicate": "hands_beside",
+      "expected": "Man's hands are beside the box.",
+      "quantifier": "throughout",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0",
+        "1"
+      ],
+      "predicate": "gaze",
+      "expected": "Man looks toward the woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot1",
+      "entities": [],
+      "text": "medium composition"
+    },
+    {
+      "requirement_id": "S1-cam-move",
+      "kind": "camera_movement",
+      "shot_id": "Shot1",
+      "entities": [],
+      "text": "steady composition held"
+    },
+    {
+      "requirement_id": "S2-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Older man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-0",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "text": "An older man with thinning cropped gray hair."
+    },
+    {
+      "requirement_id": "S2-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "edge_position",
+      "expected": "Man's shoulder appears at the left edge.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-1",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "text": "A woman with curled shoulder-length blonde hair."
+    },
+    {
+      "requirement_id": "S2-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": null,
+      "expected": "Woman shows a faint closed-mouth smile.",
+      "quantifier": "exists",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S2-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": null,
+      "expected": "Soft window light outlines her curled blonde hair.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S2-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "seated",
+      "expected": "Woman is seated.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "posture",
+      "expected": "Woman maintains a composed posture.",
+      "quantifier": "throughout",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "lowers_gaze",
+      "expected": "Woman drops her gaze.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "lip_movement",
+      "expected": "Woman makes a small movement of her lips.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "raises_gaze",
+      "expected": "Woman raises her eyes.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Kitchen: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-2",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "2"
+      ],
+      "text": "A warmly lit yellow kitchen with a subdued warm color."
+    },
+    {
+      "requirement_id": "S2-pre-9",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "9"
+      ],
+      "predicate": "present",
+      "expected": "Patterned curtains: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-9",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "9"
+      ],
+      "text": "Brown-and-gold curtains with a circular pattern."
+    },
+    {
+      "requirement_id": "S2-pre-21",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "21"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman's blouse: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-21",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "21"
+      ],
+      "text": "White blouse with white cuffs worn by the Blonde woman."
+    },
+    {
+      "requirement_id": "S2-pre-22",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "22"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman's vest: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-22",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "22"
+      ],
+      "text": "Black vest worn by the Blonde woman."
+    },
+    {
+      "requirement_id": "S2-pre-23",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "23"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman's scarf: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-23",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "23"
+      ],
+      "text": "Brown paisley scarf hanging over the vest, worn by the Blonde woman."
+    },
+    {
+      "requirement_id": "S2-pre-24",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "24"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman's earrings: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-24",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "24"
+      ],
+      "text": "Hoop earrings worn by the Blonde woman."
+    },
+    {
+      "requirement_id": "S2-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1",
+        "0"
+      ],
+      "predicate": "opposite",
+      "expected": "Woman is opposite the man.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "9",
+        "1"
+      ],
+      "predicate": "behind",
+      "expected": "Curtains are behind the woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S2-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1",
+        "0"
+      ],
+      "predicate": "gaze",
+      "expected": "Woman looks at the man.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot2",
+      "entities": [],
+      "text": "background softly focused"
+    },
+    {
+      "requirement_id": "S2-cut",
+      "kind": "cut",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "entities": [],
+      "text": "Shot1->Shot2: cut"
+    },
+    {
+      "requirement_id": "S3-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Older man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-0",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "text": "An older man with thinning cropped gray hair."
+    },
+    {
+      "requirement_id": "S3-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "hands_together",
+      "expected": "Man has his hands together.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "mouth_movement",
+      "expected": "Man makes restrained mouth movements.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "head_movement",
+      "expected": "Man makes restrained head movements.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "glances_down",
+      "expected": "Man glances down.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "separates_hands",
+      "expected": "Man separates his hands.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-1",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "text": "A woman with curled shoulder-length blonde hair."
+    },
+    {
+      "requirement_id": "S3-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Kitchen: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-2",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "2"
+      ],
+      "text": "A warmly lit yellow kitchen with a subdued warm color."
+    },
+    {
+      "requirement_id": "S3-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Kitchen counter: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-3",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "3"
+      ],
+      "text": "A cream kitchen counter."
+    },
+    {
+      "requirement_id": "S3-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Dish shelves: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-4",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "4"
+      ],
+      "text": "Teal open dish shelves."
+    },
+    {
+      "requirement_id": "S3-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Button box: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-5",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "5"
+      ],
+      "text": "A dark tapered button box with a dark tapered base."
+    },
+    {
+      "requirement_id": "S3-pre-7",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "7"
+      ],
+      "predicate": "present",
+      "expected": "Domed cover panel: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-7",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "7"
+      ],
+      "text": "The hinged top panel (cover) of the button box, with a clear, transparent dome."
+    },
+    {
+      "requirement_id": "S3-pre-25",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "25"
+      ],
+      "predicate": "present",
+      "expected": "Kitchen walls: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-25",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "25"
+      ],
+      "text": "Warm yellow walls of the kitchen."
+    },
+    {
+      "requirement_id": "S3-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "3"
+      ],
+      "predicate": "at_counter",
+      "expected": "Man is at the kitchen counter.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "5",
+        "7"
+      ],
+      "predicate": "closed",
+      "expected": "Box cover remains closed, including at the end.",
+      "quantifier": "throughout",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "5",
+        "0",
+        "1"
+      ],
+      "predicate": "between",
+      "expected": "Box is between the man and woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "5",
+        "25",
+        "4"
+      ],
+      "predicate": "beneath",
+      "expected": "Box is beneath the kitchen walls and shelving.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "1"
+      ],
+      "predicate": "directed_toward",
+      "expected": "Man directs his mouth and head gestures toward the woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-5",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "7"
+      ],
+      "predicate": "begins_reach",
+      "expected": "Man is still only beginning to raise one hand toward the domed cover at the end; the reach is not completed.",
+      "quantifier": "end",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot3",
+      "entities": [],
+      "text": "view across the Blonde woman's shoulder toward the Older man"
+    },
+    {
+      "requirement_id": "S3-cut",
+      "kind": "cut",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "entities": [],
+      "text": "Shot2->Shot3: cut"
+    },
+    {
+      "requirement_id": "S4-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Older man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-0",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "text": "An older man with thinning cropped gray hair."
+    },
+    {
+      "requirement_id": "S4-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-1",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "text": "A woman with curled shoulder-length blonde hair."
+    },
+    {
+      "requirement_id": "S4-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": "hands_clasped",
+      "expected": "Woman's hands stay clasped.",
+      "quantifier": "throughout",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Kitchen: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-2",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "2"
+      ],
+      "text": "A warmly lit yellow kitchen with a subdued warm color."
+    },
+    {
+      "requirement_id": "S4-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Kitchen counter: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-3",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "3"
+      ],
+      "text": "A cream kitchen counter."
+    },
+    {
+      "requirement_id": "S4-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Button box: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-5",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "5"
+      ],
+      "text": "A dark tapered button box with a dark tapered base."
+    },
+    {
+      "requirement_id": "S4-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "5"
+      ],
+      "predicate": "centered",
+      "expected": "Box is centered in the composition.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-pre-6",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "6"
+      ],
+      "predicate": "present",
+      "expected": "Box keyhole: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-6",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "6"
+      ],
+      "text": "A circular silver keyhole on the front of the button box."
+    },
+    {
+      "requirement_id": "S4-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "6"
+      ],
+      "predicate": "faces_forward",
+      "expected": "Keyhole faces forward toward the camera.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S4-pre-7",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "7"
+      ],
+      "predicate": "present",
+      "expected": "Domed cover panel: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-7",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "7"
+      ],
+      "text": "The hinged top panel (cover) of the button box, with a clear, transparent dome."
+    },
+    {
+      "requirement_id": "S4-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "7"
+      ],
+      "predicate": "open_orientation",
+      "expected": "Opened panel stands nearly vertical.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-spa-14",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "7"
+      ],
+      "predicate": "held_open",
+      "expected": "Panel is held in its open position.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-pre-8",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "8"
+      ],
+      "predicate": "present",
+      "expected": "Red button: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-8",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "8"
+      ],
+      "text": "A red button."
+    },
+    {
+      "requirement_id": "S4-spa-11",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "8"
+      ],
+      "predicate": "unpressed",
+      "expected": "Button remains unpressed.",
+      "quantifier": "throughout",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-pre-10",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "10"
+      ],
+      "predicate": "present",
+      "expected": "Button mount: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-10",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "10"
+      ],
+      "text": "A silver mount."
+    },
+    {
+      "requirement_id": "S4-pre-11",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "11"
+      ],
+      "predicate": "present",
+      "expected": "Sink: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-11",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "11"
+      ],
+      "text": "A sink."
+    },
+    {
+      "requirement_id": "S4-pre-12",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "12"
+      ],
+      "predicate": "present",
+      "expected": "Curved faucet: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-12",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "12"
+      ],
+      "text": "A curved faucet."
+    },
+    {
+      "requirement_id": "S4-pre-18",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "18"
+      ],
+      "predicate": "present",
+      "expected": "Older man's suit: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-18",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "18"
+      ],
+      "text": "Textured gray suit with gray shoulders and sleeves, worn by the Older man."
+    },
+    {
+      "requirement_id": "S4-pre-21",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "21"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman's blouse: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-21",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "21"
+      ],
+      "text": "White blouse with white cuffs worn by the Blonde woman."
+    },
+    {
+      "requirement_id": "S4-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "5",
+        "3"
+      ],
+      "predicate": "supported_by",
+      "expected": "Box is on the kitchen counter.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "1",
+        "21"
+      ],
+      "predicate": "hands_right",
+      "expected": "Woman's cuffs and hands rest at the right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "7",
+        "8"
+      ],
+      "predicate": "behind",
+      "expected": "Opened panel stands behind the button.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S4-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "7",
+        "10"
+      ],
+      "predicate": "behind",
+      "expected": "Opened panel stands behind the mount.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S4-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "8",
+        "7"
+      ],
+      "predicate": "exposed",
+      "expected": "Button is exposed with the panel open.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-spa-10",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "10",
+        "7"
+      ],
+      "predicate": "exposed",
+      "expected": "Mount is exposed with the panel open.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-spa-12",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "11",
+        "5"
+      ],
+      "predicate": "behind",
+      "expected": "Sink is behind the box.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S4-spa-13",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "12",
+        "5"
+      ],
+      "predicate": "behind",
+      "expected": "Faucet is behind the box.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S4-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "0",
+        "18"
+      ],
+      "predicate": "enters_from_left",
+      "expected": "Man's gray sleeves extend into the frame from the left.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "0",
+        "5"
+      ],
+      "predicate": "braces",
+      "expected": "Man braces the box base with one hand.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "0",
+        "7"
+      ],
+      "predicate": "grips",
+      "expected": "Man grips the top panel around its dome with his other hand.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "0",
+        "7"
+      ],
+      "predicate": "opens_cover",
+      "expected": "Man slowly swings the hinged cover panel upward.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot4",
+      "entities": [],
+      "text": "Close-up; the sink and curved faucet behind the box are softly visible."
+    },
+    {
+      "requirement_id": "S4-cut",
+      "kind": "cut",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "entities": [],
+      "text": "Shot3->Shot4: cut"
+    },
+    {
+      "requirement_id": "S5-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Older man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-0",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "0"
+      ],
+      "text": "An older man with thinning cropped gray hair."
+    },
+    {
+      "requirement_id": "S5-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "0"
+      ],
+      "predicate": "foreground",
+      "expected": "Man's shoulder is in the foreground.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S5-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot5",
+      "entities": [
+        "0"
+      ],
+      "predicate": "shoulder_shift",
+      "expected": "Man's shoulder shifts slightly to his own left.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S5-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-1",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "1"
+      ],
+      "text": "A woman with curled shoulder-length blonde hair."
+    },
+    {
+      "requirement_id": "S5-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot5",
+      "entities": [
+        "1"
+      ],
+      "predicate": null,
+      "expected": "Woman shows a faint smile.",
+      "quantifier": "exists",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S5-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot5",
+      "entities": [
+        "1"
+      ],
+      "predicate": null,
+      "expected": "Woman retains a neutral expression at the end.",
+      "quantifier": "end",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S5-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "1"
+      ],
+      "predicate": "lowered_gaze",
+      "expected": "Woman holds a lowered gaze.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S5-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot5",
+      "entities": [
+        "1"
+      ],
+      "predicate": "expression_changes",
+      "expected": "Woman's expression becomes neutral.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S5-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Kitchen: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-2",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "2"
+      ],
+      "text": "A warmly lit yellow kitchen with a subdued warm color."
+    },
+    {
+      "requirement_id": "S5-app-3",
+      "kind": "appearance",
+      "shot_id": "Shot5",
+      "entities": [
+        "2"
+      ],
+      "predicate": null,
+      "expected": "The kitchen is in soft window light.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S5-pre-9",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "9"
+      ],
+      "predicate": "present",
+      "expected": "Patterned curtains: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-9",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "9"
+      ],
+      "text": "Brown-and-gold curtains with a circular pattern."
+    },
+    {
+      "requirement_id": "S5-pre-13",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "13"
+      ],
+      "predicate": "present",
+      "expected": "Window: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-13",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "13"
+      ],
+      "text": "A bright window."
+    },
+    {
+      "requirement_id": "S5-pre-21",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "21"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman's blouse: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-21",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "21"
+      ],
+      "text": "White blouse with white cuffs worn by the Blonde woman."
+    },
+    {
+      "requirement_id": "S5-pre-22",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "22"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman's vest: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-22",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "22"
+      ],
+      "text": "Black vest worn by the Blonde woman."
+    },
+    {
+      "requirement_id": "S5-pre-23",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "23"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman's scarf: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-23",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "23"
+      ],
+      "text": "Brown paisley scarf hanging over the vest, worn by the Blonde woman."
+    },
+    {
+      "requirement_id": "S5-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "1",
+        "0"
+      ],
+      "predicate": "gaze",
+      "expected": "Woman looks toward the man at the end.",
+      "quantifier": "end",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S5-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "0",
+        "1",
+        "21"
+      ],
+      "predicate": "reveals_blouse",
+      "expected": "Man's shoulder shift reveals more of the woman's blouse.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S5-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "13",
+        "1"
+      ],
+      "predicate": "behind",
+      "expected": "Window remains behind the woman.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S5-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "9",
+        "1"
+      ],
+      "predicate": "behind",
+      "expected": "Curtains remain behind the woman.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S5-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot5",
+      "entities": [
+        "1",
+        "0"
+      ],
+      "predicate": "raises_gaze",
+      "expected": "Woman slowly raises her eyes toward the man.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S5-cut",
+      "kind": "cut",
+      "shot_id": "Shot5",
+      "from_shot": "Shot4",
+      "entities": [],
+      "text": "Shot4->Shot5: cut"
+    },
+    {
+      "requirement_id": "S6-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Older man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-0",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "0"
+      ],
+      "text": "An older man with thinning cropped gray hair."
+    },
+    {
+      "requirement_id": "S6-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "0"
+      ],
+      "predicate": "leaning_forward",
+      "expected": "Man leans forward.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "0"
+      ],
+      "predicate": "left_position",
+      "expected": "Man is on the left.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S6-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "0"
+      ],
+      "predicate": "seated",
+      "expected": "Man is seated in the final shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S6-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot6",
+      "entities": [
+        "0"
+      ],
+      "predicate": "raises_finger",
+      "expected": "Man raises one finger.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot6",
+      "entities": [
+        "0"
+      ],
+      "predicate": "joins_hands",
+      "expected": "Man brings his hands together again.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Blonde woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-1",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "1"
+      ],
+      "text": "A woman with curled shoulder-length blonde hair."
+    },
+    {
+      "requirement_id": "S6-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "1"
+      ],
+      "predicate": "seated",
+      "expected": "Woman is seated.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S6-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "1"
+      ],
+      "predicate": "upright_posture",
+      "expected": "Woman sits upright.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S6-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "1"
+      ],
+      "predicate": "right_position",
+      "expected": "Woman is on the right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S6-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "1"
+      ],
+      "predicate": "hands_clasped",
+      "expected": "Woman has her hands clasped.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot6",
+      "entities": [
+        "1"
+      ],
+      "predicate": "glances_down",
+      "expected": "Woman glances down.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Kitchen: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-2",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "2"
+      ],
+      "text": "A warmly lit yellow kitchen with a subdued warm color."
+    },
+    {
+      "requirement_id": "S6-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Kitchen counter: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-3",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "3"
+      ],
+      "text": "A cream kitchen counter."
+    },
+    {
+      "requirement_id": "S6-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Dish shelves: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-4",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "4"
+      ],
+      "text": "Teal open dish shelves."
+    },
+    {
+      "requirement_id": "S6-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Button box: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-5",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "5"
+      ],
+      "text": "A dark tapered button box with a dark tapered base."
+    },
+    {
+      "requirement_id": "S6-mot-5",
+      "kind": "motion",
+      "shot_id": "Shot6",
+      "entities": [
+        "5"
+      ],
+      "predicate": "stationary",
+      "expected": "Box remains stationary throughout.",
+      "quantifier": "throughout",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S6-pre-7",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "7"
+      ],
+      "predicate": "present",
+      "expected": "Domed cover panel: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-7",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "7"
+      ],
+      "text": "The hinged top panel (cover) of the button box, with a clear, transparent dome."
+    },
+    {
+      "requirement_id": "S6-spa-10",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "7"
+      ],
+      "predicate": "upright",
+      "expected": "Top panel is upright.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S6-pre-8",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "8"
+      ],
+      "predicate": "present",
+      "expected": "Red button: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-8",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "8"
+      ],
+      "text": "A red button."
+    },
+    {
+      "requirement_id": "S6-spa-12",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "8"
+      ],
+      "predicate": "exposed",
+      "expected": "Button is exposed.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-pre-14",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "14"
+      ],
+      "predicate": "present",
+      "expected": "White crockery: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-14",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "14"
+      ],
+      "text": "A group of white crockery."
+    },
+    {
+      "requirement_id": "S6-pre-15",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "15"
+      ],
+      "predicate": "present",
+      "expected": "Stove: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-15",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "15"
+      ],
+      "text": "A stove."
+    },
+    {
+      "requirement_id": "S6-spa-15",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "15"
+      ],
+      "predicate": "left_position",
+      "expected": "Stove is to the left.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S6-pre-16",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "16"
+      ],
+      "predicate": "present",
+      "expected": "Yellow telephone: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-16",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "16"
+      ],
+      "text": "A yellow telephone."
+    },
+    {
+      "requirement_id": "S6-spa-16",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "16"
+      ],
+      "predicate": "right_position",
+      "expected": "Telephone is to the right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S6-pre-17",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "17"
+      ],
+      "predicate": "present",
+      "expected": "Curtained door: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-17",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "17"
+      ],
+      "text": "A door with a curtain."
+    },
+    {
+      "requirement_id": "S6-spa-17",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "17"
+      ],
+      "predicate": "right_position",
+      "expected": "Curtained door is to the right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S6-pre-25",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "25"
+      ],
+      "predicate": "present",
+      "expected": "Kitchen walls: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-25",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "25"
+      ],
+      "text": "Warm yellow walls of the kitchen."
+    },
+    {
+      "requirement_id": "S6-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "0",
+        "1",
+        "3"
+      ],
+      "predicate": "opposite_sides",
+      "expected": "Man and woman are across the counter from each other.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "5",
+        "0",
+        "1"
+      ],
+      "predicate": "centered_between",
+      "expected": "Box stays centered between the man and woman.",
+      "quantifier": "throughout",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-spa-11",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "7",
+        "8"
+      ],
+      "predicate": "behind",
+      "expected": "Top panel is behind the button.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S6-spa-13",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "14",
+        "4"
+      ],
+      "predicate": "on_shelves",
+      "expected": "Crockery is on the shelves.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-spa-14",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "4",
+        "25"
+      ],
+      "predicate": "across_wall",
+      "expected": "Shelves extend across the yellow wall.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-spa-18",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "5",
+        "7"
+      ],
+      "predicate": "open",
+      "expected": "Box remains open throughout.",
+      "quantifier": "throughout",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot6",
+      "entities": [
+        "1",
+        "0"
+      ],
+      "predicate": "returns_gaze",
+      "expected": "Woman returns her gaze to the man.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-cut",
+      "kind": "cut",
+      "shot_id": "Shot6",
+      "from_shot": "Shot5",
+      "entities": [],
+      "text": "Shot5->Shot6: cut"
+    }
+  ],
+  "prompt_registry_sha256": "278e4ed975cb2cc143edf405cfb8e43e7f3206d3fb43e107e1e0900ef582f0cc",
+  "narrative_sha256": "fbcc0fc2ddabfb5ea900379e8bd2c650ddfe5552f26c1c0d33f505ecd83942c5"
+}

@@ -1,0 +1,923 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "KKjCm_IoPRQ_s00035_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Blue-shirt man",
+   "description": "Young adult man with short black hair."
+  },
+  "1": {
+   "label": "character",
+   "name": "Bucket-hat man",
+   "description": "Man."
+  },
+  "2": {
+   "label": "character",
+   "name": "Party guests",
+   "description": "Group of party guests holding red cups."
+  },
+  "3": {
+   "label": "character",
+   "name": "Patterned-shirt man",
+   "description": "Young adult man with short tousled brown hair and a shiny face."
+  },
+  "4": {
+   "label": "location",
+   "name": "Party doorway and interior",
+   "description": "Open double doorway of a party and the crowded party interior visible through it; warmly lit."
+  },
+  "5": {
+   "label": "location",
+   "name": "Dim porch",
+   "description": "Dimly lit porch."
+  },
+  "6": {
+   "label": "object",
+   "name": "Double glass-paneled doors",
+   "description": "Double doors with glass panels."
+  },
+  "7": {
+   "label": "object",
+   "name": "Foreground ledge",
+   "description": "Ledge."
+  },
+  "8": {
+   "label": "object",
+   "name": "Doorway sheer curtains",
+   "description": "Sheer curtains."
+  },
+  "9": {
+   "label": "object",
+   "name": "Red-flower pot",
+   "description": "Pot with red flowers."
+  },
+  "10": {
+   "label": "object",
+   "name": "White divided-glass opening",
+   "description": "White opening with divided glass."
+  },
+  "11": {
+   "label": "object",
+   "name": "Cool porch curtains",
+   "description": "Curtains with a cool tone."
+  },
+  "12": {
+   "label": "object",
+   "name": "Green porch chair",
+   "description": "Green porch chair."
+  },
+  "13": {
+   "label": "object",
+   "name": "Spiral shrub",
+   "description": "Large shrub with a spiral shape."
+  },
+  "14": {
+   "label": "object",
+   "name": "Shrub terracotta pot",
+   "description": "Terracotta pot."
+  },
+  "15": {
+   "label": "object",
+   "name": "Small plant stand",
+   "description": "Small plant stand."
+  },
+  "16": {
+   "label": "object",
+   "name": "Blue-shirt man's crewneck",
+   "description": "Pale blue long-sleeved crewneck worn by the Blue-shirt man."
+  },
+  "17": {
+   "label": "object",
+   "name": "Blue-shirt man's trousers",
+   "description": "Beige trousers worn by the Blue-shirt man."
+  },
+  "18": {
+   "label": "object",
+   "name": "Bucket-hat man's hat",
+   "description": "Light bucket hat worn by the Bucket-hat man."
+  },
+  "19": {
+   "label": "object",
+   "name": "Bucket-hat man's plaid shirt",
+   "description": "Pale short-sleeved plaid shirt worn over a white undershirt by the Bucket-hat man."
+  },
+  "20": {
+   "label": "object",
+   "name": "Bucket-hat man's undershirt",
+   "description": "White undershirt worn under the plaid shirt by the Bucket-hat man."
+  },
+  "21": {
+   "label": "object",
+   "name": "Patterned-shirt man's shirt",
+   "description": "Dark blue-and-black short-sleeved shirt with a bright green patterned collar and vivid green sleeve accents, worn by the Patterned-shirt man."
+  },
+  "22": {
+   "label": "object",
+   "name": "Patterned-shirt man's trousers",
+   "description": "Tan trousers worn by the Patterned-shirt man."
+  },
+  "23": {
+   "label": "object",
+   "name": "Porch siding",
+   "description": "Pale horizontal siding forming the porch walls."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    4
+   ],
+   "shot_description": {
+    "camera_view": "Slightly elevated medium two-shot.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "Bucket-hat man smiles.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-app-2",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "Warm pinkish light falls across the pair.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "He stands.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "He is on the left.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      2,
+      4
+     ],
+     "expected": "Party guests crowd the doorway.",
+     "predicate": "crowding",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "Bucket-hat man is beside Blue-shirt man.",
+     "predicate": "beside",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      7,
+      0,
+      1
+     ],
+     "expected": "The ledge is in the foreground between the camera and the pair.",
+     "predicate": "foreground_ledge",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      1,
+      7
+     ],
+     "expected": "Bucket-hat man rests one hand on the ledge.",
+     "predicate": "hand_support",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "Bucket-hat man's smile is directed toward Blue-shirt man.",
+     "predicate": "smile_direction",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-8",
+     "entities": [
+      0
+     ],
+     "expected": "Blue-shirt man looks ahead.",
+     "predicate": "gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-9",
+     "entities": [
+      6
+     ],
+     "expected": "The doors are open.",
+     "predicate": "open",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-10",
+     "entities": [
+      8,
+      6
+     ],
+     "expected": "The sheer curtains border the glass-paneled doors.",
+     "predicate": "border",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-11",
+     "entities": [
+      9,
+      7
+     ],
+     "expected": "The Red-flower pot stays on the ledge.",
+     "predicate": "on_ledge",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S1-spa-12",
+     "entities": [
+      9,
+      7
+     ],
+     "expected": "The Red-flower pot stays at the right of the ledge.",
+     "predicate": "right_position",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "Blue-shirt man shifts subtly.",
+     "predicate": "shift",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "Blue-shirt man gradually smiles.",
+     "predicate": "develop_smile",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      2,
+      4
+     ],
+     "expected": "Guests mingle inside the party interior.",
+     "predicate": "mingle",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    5
+   ],
+   "shot_description": {
+    "camera_view": "Close-up.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    3,
+    5,
+    10,
+    11,
+    12,
+    21,
+    23
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      3
+     ],
+     "expected": "His eyes are initially closed.",
+     "quantifier": "start"
+    },
+    {
+     "id": "S2-app-2",
+     "entities": [
+      3
+     ],
+     "expected": "He is under soft warm light and shadows.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      11,
+      10
+     ],
+     "expected": "The curtains are at the divided-glass opening.",
+     "predicate": "curtains_at_opening",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      23,
+      3
+     ],
+     "expected": "The siding forms the background behind the man.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      12,
+      3
+     ],
+     "expected": "Only a sliver of his chair is visible below him.",
+     "predicate": "partial_visibility_below",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      3,
+      12
+     ],
+     "expected": "The porch guest is seated in his chair.",
+     "predicate": "seated",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      3
+     ],
+     "expected": "He looks slightly upward toward screen left.",
+     "predicate": "gaze_direction",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      10,
+      11,
+      3
+     ],
+     "expected": "The curtained divided-glass opening forms the background behind the man.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      3
+     ],
+     "expected": "He opens his initially closed eyes.",
+     "predicate": "open_eyes",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      3
+     ],
+     "expected": "He closes his eyes again.",
+     "predicate": "close_eyes_again",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      3
+     ],
+     "expected": "He reopens his eyes.",
+     "predicate": "reopen_eyes",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-4",
+     "entities": [
+      3
+     ],
+     "expected": "His lips part subtly.",
+     "predicate": "part_lips",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-5",
+     "entities": [
+      3
+     ],
+     "expected": "His head stays almost still.",
+     "predicate": "head_near_stillness",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    4
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": "Doorway framing kept steady.",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    7,
+    8,
+    9,
+    16,
+    18
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "Blue-shirt man smiles.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-app-2",
+     "entities": [
+      1
+     ],
+     "expected": "Bucket-hat man smiles.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0,
+      1,
+      7
+     ],
+     "expected": "The pair are beside the ledge during their smiling exchange.",
+     "predicate": "beside_ledge",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      2,
+      4
+     ],
+     "expected": "Guests crowd the party interior.",
+     "predicate": "crowded_interior",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "Their arms rest around each other's shoulders as they walk.",
+     "predicate": "mutual_shoulder_support",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      6
+     ],
+     "expected": "The doors are open.",
+     "predicate": "open",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      8,
+      6
+     ],
+     "expected": "The curtains border the doors.",
+     "predicate": "border",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      9,
+      7
+     ],
+     "expected": "The Red-flower pot is on the ledge.",
+     "predicate": "on_ledge",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      9,
+      7
+     ],
+     "expected": "The Red-flower pot is at the right of the ledge.",
+     "predicate": "right_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "Blue-shirt man turns toward Bucket-hat man.",
+     "predicate": "turn_toward_companion",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "Bucket-hat man turns toward Blue-shirt man.",
+     "predicate": "turn_toward_companion",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "Blue-shirt man turns toward the interior.",
+     "predicate": "turn_inside",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "Blue-shirt man places an arm across Bucket-hat man's shoulders.",
+     "predicate": "place_arm",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-5",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "Bucket-hat man reciprocates by placing an arm around Blue-shirt man's shoulders.",
+     "predicate": "reciprocate_arm_placement",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-6",
+     "entities": [
+      0,
+      1,
+      4
+     ],
+     "expected": "The pair walk a short distance inside together.",
+     "predicate": "walk_inside_together",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-7",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The pair's backs turn toward the viewer.",
+     "predicate": "turn_backs_to_viewer",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-8",
+     "entities": [
+      0,
+      1,
+      2
+     ],
+     "expected": "The pair recede from the viewer among the party guests.",
+     "predicate": "recede_among_guests",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    5
+   ],
+   "shot_description": {
+    "camera_view": "Wider, elevated, oblique view.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    3,
+    5,
+    10,
+    12,
+    13,
+    14,
+    15,
+    21,
+    22,
+    23
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      3,
+      21,
+      22
+     ],
+     "expected": "Warm patches of light and shadow fall across his clothing.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      3,
+      12
+     ],
+     "expected": "Patterned-shirt man remains seated in the Green porch chair throughout.",
+     "predicate": "seated",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      3
+     ],
+     "expected": "His legs extend forward.",
+     "predicate": "leg_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      3,
+      12
+     ],
+     "expected": "His hands rest low near his thighs and the chair arms.",
+     "predicate": "hand_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      13,
+      14
+     ],
+     "expected": "The shrub stands in the terracotta pot.",
+     "predicate": "contained_in",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      13,
+      14
+     ],
+     "expected": "The potted shrub stands to the left.",
+     "predicate": "left_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      3
+     ],
+     "expected": "His backward look is toward the upper background on his own left.",
+     "predicate": "gaze_direction",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      3
+     ],
+     "expected": "His arms remain relaxed throughout.",
+     "predicate": "relaxed_arms",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-8",
+     "entities": [
+      10,
+      5
+     ],
+     "expected": "The divided-glass opening forms part of the porch's enclosure.",
+     "predicate": "enclose_porch",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-9",
+     "entities": [
+      15,
+      5
+     ],
+     "expected": "The small plant stand forms part of the porch's enclosure.",
+     "predicate": "enclose_porch",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      3
+     ],
+     "expected": "He turns his head to look behind him.",
+     "predicate": "turn_head_back",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      3
+     ],
+     "expected": "He pauses with his head turned toward the upper background on his own left.",
+     "predicate": "pause_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      3
+     ],
+     "expected": "He turns his head forward again.",
+     "predicate": "turn_forward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": [
+  {
+   "id": "X-1",
+   "shot_ids": [
+    "Shot1",
+    "Shot3"
+   ],
+   "dimension": "spatial",
+   "entities": [
+    8
+   ],
+   "expected": "The sheer curtains retain their established position on the return to the doorway.",
+   "predicate": "retain_position",
+   "coordinate_frame": "world",
+   "quantifier": "cross_shot"
+  },
+  {
+   "id": "X-2",
+   "shot_ids": [
+    "Shot1",
+    "Shot3"
+   ],
+   "dimension": "spatial",
+   "entities": [
+    6
+   ],
+   "expected": "The open glass-paneled doors retain their established position on the return to the doorway.",
+   "predicate": "retain_position",
+   "coordinate_frame": "world",
+   "quantifier": "cross_shot"
+  },
+  {
+   "id": "X-3",
+   "shot_ids": [
+    "Shot1",
+    "Shot3"
+   ],
+   "dimension": "spatial",
+   "entities": [
+    9
+   ],
+   "expected": "The Red-flower pot retains its established position on the return to the doorway.",
+   "predicate": "retain_position",
+   "coordinate_frame": "world",
+   "quantifier": "cross_shot"
+  }
+ ]
+}

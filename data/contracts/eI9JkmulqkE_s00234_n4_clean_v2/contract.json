@@ -1,0 +1,783 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "eI9JkmulqkE_s00234_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Television counter attendant",
+   "description": "Slender brown-skinned adult."
+  },
+  "1": {
+   "label": "character",
+   "name": "Television child",
+   "description": "Child with short dark hair, brown skin and enormous eyes."
+  },
+  "2": {
+   "label": "character",
+   "name": "Blue-glasses man",
+   "description": "Stocky bald brown-skinned man with a gray beard and mustache, and pink lips."
+  },
+  "3": {
+   "label": "character",
+   "name": "Tall bearded man",
+   "description": "Tall, slim brown-skinned man with short dark flat-topped hair and a black beard."
+  },
+  "4": {
+   "label": "location",
+   "name": "Television interior",
+   "description": "Dim interior."
+  },
+  "5": {
+   "label": "location",
+   "name": "Living room",
+   "description": "Living room with a seating area; the prompt states no further appearance attributes."
+  },
+  "6": {
+   "label": "object",
+   "name": "Wooden television",
+   "description": "Wooden television on splayed legs with a curved, glowing screen bordered by a gray bezel, a speaker grille and two pink-rimmed controls."
+  },
+  "7": {
+   "label": "object",
+   "name": "Books",
+   "description": "Collective books; the prompt states no further appearance attributes."
+  },
+  "8": {
+   "label": "object",
+   "name": "Electronic unit",
+   "description": "Pale electronic unit."
+  },
+  "9": {
+   "label": "object",
+   "name": "Red treat",
+   "description": "Round red treat with a pale stem."
+  },
+  "10": {
+   "label": "object",
+   "name": "Striped canopy",
+   "description": "Striped canopy."
+  },
+  "11": {
+   "label": "object",
+   "name": "Patterned wallpaper",
+   "description": "Warm-toned patterned wallpaper."
+  },
+  "12": {
+   "label": "object",
+   "name": "Triangular bunting",
+   "description": "Triangular bunting."
+  },
+  "13": {
+   "label": "object",
+   "name": "Reddish chair upholstery",
+   "description": "Reddish chair upholstery."
+  },
+  "14": {
+   "label": "object",
+   "name": "Portrait",
+   "description": "Portrait; the prompt states no further appearance attributes."
+  },
+  "15": {
+   "label": "object",
+   "name": "Mustard sofa",
+   "description": "Mustard-colored sofa."
+  },
+  "16": {
+   "label": "object",
+   "name": "Bright window",
+   "description": "Bright window."
+  },
+  "17": {
+   "label": "object",
+   "name": "Cluttered table",
+   "description": "Cluttered coffee table."
+  },
+  "18": {
+   "label": "object",
+   "name": "Fringed lamp",
+   "description": "Fringed lamp."
+  },
+  "19": {
+   "label": "object",
+   "name": "Thin rectangular object",
+   "description": "Thin, dark, rectangular object."
+  },
+  "20": {
+   "label": "object",
+   "name": "Reddish armchair",
+   "description": "Reddish armchair."
+  },
+  "21": {
+   "label": "object",
+   "name": "Framed pictures",
+   "description": "Collective pictures with frames."
+  },
+  "22": {
+   "label": "object",
+   "name": "Attendant's shirt",
+   "description": "Pale shirt worn by the Television counter attendant."
+  },
+  "23": {
+   "label": "object",
+   "name": "Child's top",
+   "description": "Light green top worn by the Television child."
+  },
+  "24": {
+   "label": "object",
+   "name": "Blue-glasses man's spectacles",
+   "description": "Enormous round blue spectacles worn by the Blue-glasses man."
+  },
+  "25": {
+   "label": "object",
+   "name": "Blue-glasses man's shirt",
+   "description": "Blue-purple shirt worn by the Blue-glasses man."
+  },
+  "26": {
+   "label": "object",
+   "name": "Tall bearded man's sleeves",
+   "description": "Rolled white sleeves worn by the Tall bearded man."
+  },
+  "27": {
+   "label": "object",
+   "name": "Tall bearded man's tie",
+   "description": "Loose dark red tie worn by the Tall bearded man."
+  },
+  "28": {
+   "label": "object",
+   "name": "Tall bearded man's trousers",
+   "description": "Brown trousers worn by the Tall bearded man."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    4
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": "The outer television view is kept continuous",
+    "style": "softly textured animation"
+   },
+   "presence": [
+    0,
+    1,
+    4,
+    6,
+    7,
+    8,
+    9,
+    10,
+    22,
+    23
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "The child smiles.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      6
+     ],
+     "expected": "The television dominates the view.",
+     "predicate": "dominates_view",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      6
+     ],
+     "expected": "The bezel, speaker grille and controls border the television screen.",
+     "predicate": "screen_border_components",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      7,
+      6
+     ],
+     "expected": "The books sit above the television.",
+     "predicate": "above",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      8,
+      6
+     ],
+     "expected": "The electronic unit sits above the television.",
+     "predicate": "above",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      0,
+      1,
+      9,
+      10,
+      6
+     ],
+     "expected": "The attendant, child, treat and canopy are depicted within the television screen.",
+     "predicate": "depicted_within_screen",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      1,
+      10
+     ],
+     "expected": "The child is beneath the canopy.",
+     "predicate": "beneath",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      1,
+      9
+     ],
+     "expected": "The child holds the treat by its stem.",
+     "predicate": "holds_by_stem",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0,
+      9,
+      1
+     ],
+     "expected": "The attendant extends the treat toward the child.",
+     "predicate": "extends_toward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "The child closes their eyes.",
+     "predicate": "closes_eyes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      1,
+      9
+     ],
+     "expected": "The child brings their mouth near the treat.",
+     "predicate": "brings_mouth_near",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [],
+   "shot_description": {
+    "camera_view": "Close-up on the man; the portrait is blurred (out of focus)",
+    "camera_movement": "A frontal close-up holds on the blue-glasses man.",
+    "style": null
+   },
+   "presence": [
+    2,
+    11,
+    12,
+    13,
+    14,
+    24,
+    25
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      2
+     ],
+     "expected": "The man keeps his eyes wide.",
+     "quantifier": "throughout"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      2
+     ],
+     "expected": "The man is seen frontally.",
+     "predicate": "frontal_view",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      2,
+      11,
+      12,
+      13,
+      14
+     ],
+     "expected": "The wallpaper, bunting, chair upholstery and portrait surround the man in the composition.",
+     "predicate": "surrounded_by",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      2
+     ],
+     "expected": "The man keeps his head almost still.",
+     "predicate": "head_almost_still",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      2
+     ],
+     "expected": "The man slowly parts his lips.",
+     "predicate": "parts_lips",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    5
+   ],
+   "shot_description": {
+    "camera_view": "Foreground softened (soft focus) by the coffee table",
+    "camera_movement": "Framing kept fixed",
+    "style": null
+   },
+   "presence": [
+    2,
+    3,
+    5,
+    15,
+    16,
+    17,
+    18,
+    19,
+    24,
+    26,
+    27,
+    28
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      5
+     ],
+     "expected": "The living room is warmly backlit.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      2,
+      15
+     ],
+     "expected": "The blue-glasses man remains seated on the sofa.",
+     "predicate": "seated_on_sofa",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      2,
+      15
+     ],
+     "expected": "The blue-glasses man sits on the right side of the sofa in the view.",
+     "predicate": "right_side_of_sofa",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      2,
+      3
+     ],
+     "expected": "The men are beside one another.",
+     "predicate": "beside",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      3
+     ],
+     "expected": "The tall bearded man begins seated.",
+     "predicate": "initially_seated",
+     "coordinate_frame": "entity",
+     "quantifier": "start"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      16,
+      2,
+      3
+     ],
+     "expected": "The window is behind both men.",
+     "predicate": "behind_men",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      17
+     ],
+     "expected": "The coffee table occupies the foreground.",
+     "predicate": "foreground",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      18
+     ],
+     "expected": "The lamp stands on the right of the view.",
+     "predicate": "right_side",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-8",
+     "entities": [
+      3,
+      19
+     ],
+     "expected": "The tall bearded man holds the object in both hands while rising.",
+     "predicate": "holds_in_both_hands",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-9",
+     "entities": [
+      19
+     ],
+     "expected": "The held object is horizontal.",
+     "predicate": "horizontal",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-10",
+     "entities": [
+      2,
+      3
+     ],
+     "expected": "The blue-glasses man looks up at the tall bearded man.",
+     "predicate": "looks_up_at",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      2
+     ],
+     "expected": "The blue-glasses man lifts a hand.",
+     "predicate": "lifts_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      3
+     ],
+     "expected": "The tall bearded man rises from sitting to standing.",
+     "predicate": "rises_to_stand",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      3
+     ],
+     "expected": "As he rises, the tall bearded man's head passes above the image's upper edge.",
+     "predicate": "head_passes_above_frame",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    5
+   ],
+   "shot_description": {
+    "camera_view": "Focus: the table in front is blurred",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    2,
+    3,
+    5,
+    15,
+    17,
+    18,
+    20,
+    21,
+    24
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      3
+     ],
+     "expected": "The tall bearded man's eyes are shut during the forward lean and head-holding gesture.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-app-2",
+     "entities": [
+      3
+     ],
+     "expected": "The tall bearded man's mouth is open during the forward lean and head-holding gesture.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-app-3",
+     "entities": [
+      2,
+      3
+     ],
+     "expected": "Cool shifting light falls across the blue-glasses man and the tall bearded man.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      2,
+      15
+     ],
+     "expected": "The blue-glasses man stays seated at the mustard sofa.",
+     "predicate": "seated_at_sofa",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      2,
+      15
+     ],
+     "expected": "The blue-glasses man and mustard sofa are on the left of the view.",
+     "predicate": "screen_left",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      3,
+      20
+     ],
+     "expected": "The tall bearded man is seated in the armchair.",
+     "predicate": "seated_in_armchair",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      3,
+      20
+     ],
+     "expected": "The tall bearded man and armchair are on the right of the view.",
+     "predicate": "screen_right",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      18,
+      2,
+      3
+     ],
+     "expected": "The lamp separates the two men in the view.",
+     "predicate": "between_men",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      21,
+      2,
+      3
+     ],
+     "expected": "The framed pictures are behind the men in the seating-area view.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      17
+     ],
+     "expected": "The table is in the foreground.",
+     "predicate": "foreground",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-8",
+     "entities": [
+      3,
+      20
+     ],
+     "expected": "The tall bearded man ends reclined in the armchair.",
+     "predicate": "reclined",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    },
+    {
+     "id": "S4-spa-9",
+     "entities": [
+      3
+     ],
+     "expected": "The tall bearded man's head is tipped back as he reclines.",
+     "predicate": "head_tipped_back",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-10",
+     "entities": [
+      2,
+      3
+     ],
+     "expected": "The blue-glasses man watches the tall bearded man.",
+     "predicate": "watches",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      3
+     ],
+     "expected": "The tall bearded man leans forward.",
+     "predicate": "leans_forward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      3
+     ],
+     "expected": "The tall bearded man presses both palms to his head.",
+     "predicate": "presses_palms_to_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      2,
+      3
+     ],
+     "expected": "The blue-glasses man reaches toward the tall bearded man.",
+     "predicate": "reaches_toward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      2
+     ],
+     "expected": "The blue-glasses man withdraws his hand.",
+     "predicate": "withdraws_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-5",
+     "entities": [
+      3
+     ],
+     "expected": "The tall bearded man lowers his hands past his cheeks.",
+     "predicate": "lowers_hands_past_cheeks",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-6",
+     "entities": [
+      3,
+      20
+     ],
+     "expected": "The tall bearded man reclines into the armchair.",
+     "predicate": "reclines_into_armchair",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

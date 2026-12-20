@@ -1,0 +1,4274 @@
+{
+  "schema_version": "episode_requirements_v1",
+  "episode_id": "eF5sUGQ-lMo_s00028_n4_clean_v2",
+  "source_contract": "data/contracts/eF5sUGQ-lMo_s00028_n4_clean_v2/contract_with_evidence.json",
+  "source_contract_sha256": "01ca4b4a7ac7d5e3461ba1c8e7ae6bad81b1c8e3926c7bd484de73c43c22f648",
+  "model_contract_sha256": "f3e862dc1c1d02319f5cda7144400b99a75b290100b7fe63b839968a62059891",
+  "compiler": {
+    "episode_requirements.py": "bef238091e4db0317027eecafdf221128da6d88ffca624b817fd15c95767b4b6",
+    "vl_vv_branch_common.py": "fd4b96f8ccf12c7754f05eea44b2429700fc767982cfbfbdba11b764c679cacf",
+    "vl_vv_requirement_answers.py": "9387a348a74913a362c60a139a9cd477c4e3991aae870d431a57421c7fa266c3",
+    "episode_contract.py": "2eb6036da28bd4c53d960d1ebb27853ee25a4709d30e5f6f886e3f91e37b8058",
+    "run_vl_vv_detection.py": "1a1fef5ea0f2e6179d7928d56549c7c0eade1c1d536178d7a49851d0f7aee26c"
+  },
+  "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4"
+  ],
+  "template": [
+    {
+      "row_id": "EN:0@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "0",
+      "name": "Yellow dog",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-0",
+          "kind": "entity_description",
+          "text": "A large, short-haired yellow dog with floppy ears."
+        },
+        {
+          "item_id": "S1-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Yellow dog: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "upright_pose",
+          "expected": "Dog remains upright.",
+          "quantifier": "throughout",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "facing",
+          "expected": "Dog faces the camera.",
+          "quantifier": "throughout",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "2",
+      "name": "Dining area",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-2",
+          "kind": "entity_description",
+          "text": "A dining area containing a wooden dining table, chairs and windows."
+        },
+        {
+          "item_id": "S1-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Dining area: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        },
+        {
+          "item_id": "S1-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Dining area is dim.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "4",
+      "name": "Dining table",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-4",
+          "kind": "entity_description",
+          "text": "A wooden dining table."
+        },
+        {
+          "item_id": "S1-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Dining table: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "5",
+      "name": "Dining windows",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-5",
+          "kind": "entity_description",
+          "text": "Dark windows with white frames, also described as the dark window bay."
+        },
+        {
+          "item_id": "S1-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Dining windows: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:6@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "6",
+      "name": "Dog's chair",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-6",
+          "kind": "entity_description",
+          "text": "A white spindle-back chair."
+        },
+        {
+          "item_id": "S1-pre-6",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Dog's chair: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:7@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "7",
+      "name": "Vegetable-remnant plate",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-7",
+          "kind": "entity_description",
+          "text": "A white, square plate."
+        },
+        {
+          "item_id": "S1-pre-7",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Vegetable-remnant plate: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:8@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "8",
+      "name": "Scattered grains",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-8",
+          "kind": "entity_description",
+          "text": "A collection of scattered pale, white grains."
+        },
+        {
+          "item_id": "S1-pre-8",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Scattered grains: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8"
+          ]
+        },
+        {
+          "item_id": "S1-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "distribution",
+          "expected": "Grains are scattered.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:9@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "9",
+      "name": "Early vegetable remnants",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-9",
+          "kind": "entity_description",
+          "text": "A few colored vegetable remnants."
+        },
+        {
+          "item_id": "S1-pre-9",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Early vegetable remnants: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:10@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "10",
+      "name": "Dark food pieces",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-10",
+          "kind": "entity_description",
+          "text": "Dark food pieces."
+        },
+        {
+          "item_id": "S1-pre-10",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Dark food pieces: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:11@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "11",
+      "name": "Casserole dish",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-11",
+          "kind": "entity_description",
+          "text": "A cream-colored casserole dish with a blue floral motif."
+        },
+        {
+          "item_id": "S1-pre-11",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Casserole dish: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:12@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "12",
+      "name": "Glass lid",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-12",
+          "kind": "entity_description",
+          "text": "A clear glass lid belonging to the casserole dish."
+        },
+        {
+          "item_id": "S1-pre-12",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Glass lid: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:13@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "13",
+      "name": "Man's dinner plate",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-13",
+          "kind": "entity_description",
+          "text": "The man's dinner plate, which is empty."
+        },
+        {
+          "item_id": "S1-pre-13",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Man's dinner plate: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "13"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:14@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "14",
+      "name": "Man's placemat",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-14",
+          "kind": "entity_description",
+          "text": "A dark, round, woven placemat."
+        },
+        {
+          "item_id": "S1-pre-14",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Man's placemat: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "14"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:15@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "15",
+      "name": "Table lamp",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-15",
+          "kind": "entity_description",
+          "text": "A small table lamp that glows warmly."
+        },
+        {
+          "item_id": "S1-pre-15",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Table lamp: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:24@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "24",
+      "name": "Yellow dog's bib",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-24",
+          "kind": "entity_description",
+          "text": "White cloth bib worn by the yellow dog."
+        },
+        {
+          "item_id": "S1-pre-24",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Yellow dog's bib: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "24"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot1",
+      "kind": "relations",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Lamp is reflected in the window glass.",
+          "quantifier": "exists",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "15",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S1-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beside",
+          "expected": "Dining area is beside the windows.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "2",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S1-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated_on",
+          "expected": "Dog sits on its chair.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "6"
+          ]
+        },
+        {
+          "item_id": "S1-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "table_position",
+          "expected": "Dog is at the table's left end in the depicted view.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0",
+            "4"
+          ]
+        },
+        {
+          "item_id": "S1-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "on",
+          "expected": "Vegetable remnants are on the square plate.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "9",
+            "7"
+          ]
+        },
+        {
+          "item_id": "S1-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "uncovered",
+          "expected": "Casserole is open, with its lid separate rather than covering it.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "11",
+            "12"
+          ]
+        },
+        {
+          "item_id": "S1-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "supported_by",
+          "expected": "Man's plate sits on the placemat.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "13",
+            "14"
+          ]
+        },
+        {
+          "item_id": "S1-spa-10",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "frame_position",
+          "expected": "Man's plate and placemat are in the right foreground.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "13",
+            "14"
+          ]
+        },
+        {
+          "item_id": "S1-spa-11",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beside",
+          "expected": "Table lamp is beside the window.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "15",
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot1",
+      "kind": "camera",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-cam-view",
+          "kind": "camera",
+          "text": "Oblique view across the used dishes"
+        },
+        {
+          "item_id": "S1-cam-move",
+          "kind": "camera",
+          "text": "Hold the oblique view"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "0",
+      "name": "Yellow dog",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-0",
+          "kind": "entity_description",
+          "text": "A large, short-haired yellow dog with floppy ears."
+        },
+        {
+          "item_id": "S2-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Yellow dog: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "frame_position",
+          "expected": "Dog is on the left.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "1",
+      "name": "Plaid-clad man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-1",
+          "kind": "entity_description",
+          "text": "A man with swept-back dark hair, a beard and a mustache."
+        },
+        {
+          "item_id": "S2-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Plaid-clad man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "frame_position",
+          "expected": "Man is on the right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "pause",
+          "expected": "Man pauses with one hand on the chair back.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lean",
+          "expected": "Man leans forward.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "2",
+      "name": "Dining area",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-2",
+          "kind": "entity_description",
+          "text": "A dining area containing a wooden dining table, chairs and windows."
+        },
+        {
+          "item_id": "S2-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Dining area: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "4",
+      "name": "Dining table",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-4",
+          "kind": "entity_description",
+          "text": "A wooden dining table."
+        },
+        {
+          "item_id": "S2-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Dining table: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        },
+        {
+          "item_id": "S2-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Dining table is warmly lit.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "5",
+      "name": "Dining windows",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-5",
+          "kind": "entity_description",
+          "text": "Dark windows with white frames, also described as the dark window bay."
+        },
+        {
+          "item_id": "S2-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Dining windows: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:6@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "6",
+      "name": "Dog's chair",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-6",
+          "kind": "entity_description",
+          "text": "A white spindle-back chair."
+        },
+        {
+          "item_id": "S2-pre-6",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Dog's chair: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:7@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "7",
+      "name": "Vegetable-remnant plate",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-7",
+          "kind": "entity_description",
+          "text": "A white, square plate."
+        },
+        {
+          "item_id": "S2-pre-7",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Vegetable-remnant plate: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:8@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "8",
+      "name": "Scattered grains",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-8",
+          "kind": "entity_description",
+          "text": "A collection of scattered pale, white grains."
+        },
+        {
+          "item_id": "S2-pre-8",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Scattered grains: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:9@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "9",
+      "name": "Early vegetable remnants",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-9",
+          "kind": "entity_description",
+          "text": "A few colored vegetable remnants."
+        },
+        {
+          "item_id": "S2-pre-9",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Early vegetable remnants: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:10@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "10",
+      "name": "Dark food pieces",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-10",
+          "kind": "entity_description",
+          "text": "Dark food pieces."
+        },
+        {
+          "item_id": "S2-pre-10",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Dark food pieces: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:11@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "11",
+      "name": "Casserole dish",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-11",
+          "kind": "entity_description",
+          "text": "A cream-colored casserole dish with a blue floral motif."
+        },
+        {
+          "item_id": "S2-pre-11",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Casserole dish: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:12@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "12",
+      "name": "Glass lid",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-12",
+          "kind": "entity_description",
+          "text": "A clear glass lid belonging to the casserole dish."
+        },
+        {
+          "item_id": "S2-pre-12",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Glass lid: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:13@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "13",
+      "name": "Man's dinner plate",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-13",
+          "kind": "entity_description",
+          "text": "The man's dinner plate, which is empty."
+        },
+        {
+          "item_id": "S2-pre-13",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Man's dinner plate: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "13"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:14@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "14",
+      "name": "Man's placemat",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-14",
+          "kind": "entity_description",
+          "text": "A dark, round, woven placemat."
+        },
+        {
+          "item_id": "S2-pre-14",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Man's placemat: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "14"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:15@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "15",
+      "name": "Table lamp",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-15",
+          "kind": "entity_description",
+          "text": "A small table lamp that glows warmly."
+        },
+        {
+          "item_id": "S2-pre-15",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Table lamp: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:16@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "16",
+      "name": "Man's chair",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-16",
+          "kind": "entity_description",
+          "text": "A white chair."
+        },
+        {
+          "item_id": "S2-pre-16",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Man's chair: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "16"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:24@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "24",
+      "name": "Yellow dog's bib",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-24",
+          "kind": "entity_description",
+          "text": "White cloth bib worn by the yellow dog."
+        },
+        {
+          "item_id": "S2-pre-24",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Yellow dog's bib: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "24"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:25@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "25",
+      "name": "Plaid-clad man's hooded shirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-25",
+          "kind": "entity_description",
+          "text": "Open brown-red plaid hooded shirt worn by the man over a black top."
+        },
+        {
+          "item_id": "S2-pre-25",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Plaid-clad man's hooded shirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "25"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:26@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "26",
+      "name": "Plaid-clad man's black top",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-26",
+          "kind": "entity_description",
+          "text": "Black top worn by the man under his hooded shirt."
+        },
+        {
+          "item_id": "S2-pre-26",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Plaid-clad man's black top: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "26"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot2",
+      "kind": "relations",
+      "shot_id": "Shot2",
+      "items": [
+        {
+          "item_id": "S2-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated_on",
+          "expected": "Dog remains seated on its chair.",
+          "quantifier": "throughout",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "6"
+          ]
+        },
+        {
+          "item_id": "S2-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "facing",
+          "expected": "Dog faces the man.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "opposite",
+          "expected": "Man prepares to sit opposite the dog across the table.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "1",
+            "4"
+          ]
+        },
+        {
+          "item_id": "S2-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hand_contact",
+          "expected": "Man has one hand on the chair back.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "16"
+          ]
+        },
+        {
+          "item_id": "S2-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "incomplete_seating",
+          "expected": "Man is not yet fully seated at the end.",
+          "quantifier": "end",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "16"
+          ]
+        },
+        {
+          "item_id": "S2-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "between",
+          "expected": "Used dishes and their remnants lie between the dog and man.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12",
+            "0",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "backdrop",
+          "expected": "Lamp appears against the window bay.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "15",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S2-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "pull_chair",
+          "expected": "Man draws the chair away from his place setting.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "16",
+            "13",
+            "14"
+          ]
+        },
+        {
+          "item_id": "S2-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "begin_sitting",
+          "expected": "Man begins lowering himself toward the chair.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "16"
+          ]
+        },
+        {
+          "item_id": "S2-mot-5",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "stationary",
+          "expected": "Used dishes and their remnants stay in place.",
+          "quantifier": "throughout",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "7",
+            "8",
+            "9",
+            "10",
+            "11",
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot2",
+      "kind": "camera",
+      "shot_id": "Shot2",
+      "items": [
+        {
+          "item_id": "S2-cam-view",
+          "kind": "camera",
+          "text": "Framing keeps both the dog and the man visible throughout the shot"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot1->Shot2",
+      "kind": "transition",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S2-cut",
+          "kind": "transition",
+          "text": "Shot1->Shot2: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "1",
+      "name": "Plaid-clad man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-1",
+          "kind": "entity_description",
+          "text": "A man with swept-back dark hair, a beard and a mustache."
+        },
+        {
+          "item_id": "S3-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Plaid-clad man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Man's mouth stays closed.",
+          "quantifier": "throughout",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Man's brow stays slightly furrowed.",
+          "quantifier": "throughout",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-app-3",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Man's face remains softly shadowed.",
+          "quantifier": "throughout",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hand_frame_position",
+          "expected": "The resting hand is at screen right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "gaze_down",
+          "expected": "Man looks downward.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "gaze_left",
+          "expected": "Man looks slightly toward screen left.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "settle",
+          "expected": "Man settles into an upright posture.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "settled_hold",
+          "expected": "Man is still in his settled pose at the end.",
+          "quantifier": "end",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "2",
+      "name": "Dining area",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-2",
+          "kind": "entity_description",
+          "text": "A dining area containing a wooden dining table, chairs and windows."
+        },
+        {
+          "item_id": "S3-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Dining area: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "3",
+      "name": "Adjoining kitchen",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-3",
+          "kind": "entity_description",
+          "text": "A kitchen adjoining the dining area."
+        },
+        {
+          "item_id": "S3-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Adjoining kitchen: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "4",
+      "name": "Dining table",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-4",
+          "kind": "entity_description",
+          "text": "A wooden dining table."
+        },
+        {
+          "item_id": "S3-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Dining table: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:13@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "13",
+      "name": "Man's dinner plate",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-13",
+          "kind": "entity_description",
+          "text": "The man's dinner plate, which is empty."
+        },
+        {
+          "item_id": "S3-pre-13",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Man's dinner plate: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "13"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:14@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "14",
+      "name": "Man's placemat",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-14",
+          "kind": "entity_description",
+          "text": "A dark, round, woven placemat."
+        },
+        {
+          "item_id": "S3-pre-14",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Man's placemat: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "14"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:16@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "16",
+      "name": "Man's chair",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-16",
+          "kind": "entity_description",
+          "text": "A white chair."
+        },
+        {
+          "item_id": "S3-pre-16",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Man's chair: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "16"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:17@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "17",
+      "name": "Kitchen cabinets",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-17",
+          "kind": "entity_description",
+          "text": "Pale cabinets."
+        },
+        {
+          "item_id": "S3-pre-17",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Kitchen cabinets: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "17"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:18@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "18",
+      "name": "Microwave",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-18",
+          "kind": "entity_description",
+          "text": "A microwave."
+        },
+        {
+          "item_id": "S3-pre-18",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Microwave: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:19@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "19",
+      "name": "Under-cabinet light",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-19",
+          "kind": "entity_description",
+          "text": "A bright under-cabinet light."
+        },
+        {
+          "item_id": "S3-pre-19",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Under-cabinet light: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "19"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:25@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "25",
+      "name": "Plaid-clad man's hooded shirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-25",
+          "kind": "entity_description",
+          "text": "Open brown-red plaid hooded shirt worn by the man over a black top."
+        },
+        {
+          "item_id": "S3-pre-25",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Plaid-clad man's hooded shirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "25"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot3",
+      "kind": "relations",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "adjoining",
+          "expected": "Kitchen adjoins the dining area.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "2",
+            "3"
+          ]
+        },
+        {
+          "item_id": "S3-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "Man sits behind his dinner plate.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "1",
+            "13"
+          ]
+        },
+        {
+          "item_id": "S3-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "supported_by",
+          "expected": "Man's dinner plate is on its placemat.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "13",
+            "14"
+          ]
+        },
+        {
+          "item_id": "S3-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hand_support",
+          "expected": "One hand rests on the tabletop.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "4"
+          ]
+        },
+        {
+          "item_id": "S3-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "Cabinets and microwave are behind the man.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "17",
+            "18",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "finish_sitting",
+          "expected": "Man finishes lowering into the chair.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "16"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot3",
+      "kind": "camera",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-cam-view",
+          "kind": "camera",
+          "text": "Seen from across the dining table toward the adjoining kitchen"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot2->Shot3",
+      "kind": "transition",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S3-cut",
+          "kind": "transition",
+          "text": "Shot2->Shot3: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "2",
+      "name": "Dining area",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-2",
+          "kind": "entity_description",
+          "text": "A dining area containing a wooden dining table, chairs and windows."
+        },
+        {
+          "item_id": "S4-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Dining area: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        },
+        {
+          "item_id": "S4-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Visible dining setting has warm illumination.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "2"
+          ]
+        },
+        {
+          "item_id": "S4-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Visible dining setting is dim.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "4",
+      "name": "Dining table",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-4",
+          "kind": "entity_description",
+          "text": "A wooden dining table."
+        },
+        {
+          "item_id": "S4-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Dining table: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:7@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "7",
+      "name": "Vegetable-remnant plate",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-7",
+          "kind": "entity_description",
+          "text": "A white, square plate."
+        },
+        {
+          "item_id": "S4-pre-7",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Vegetable-remnant plate: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:8@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "8",
+      "name": "Scattered grains",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-8",
+          "kind": "entity_description",
+          "text": "A collection of scattered pale, white grains."
+        },
+        {
+          "item_id": "S4-pre-8",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Scattered grains: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8"
+          ]
+        },
+        {
+          "item_id": "S4-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "distribution",
+          "expected": "Grains are scattered.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:11@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "11",
+      "name": "Casserole dish",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-11",
+          "kind": "entity_description",
+          "text": "A cream-colored casserole dish with a blue floral motif."
+        },
+        {
+          "item_id": "S4-pre-11",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Casserole dish: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:12@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "12",
+      "name": "Glass lid",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-12",
+          "kind": "entity_description",
+          "text": "A clear glass lid belonging to the casserole dish."
+        },
+        {
+          "item_id": "S4-pre-12",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Glass lid: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:20@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "20",
+      "name": "Rice-remnant plate",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-20",
+          "kind": "entity_description",
+          "text": "A plate holding scattered white grains."
+        },
+        {
+          "item_id": "S4-pre-20",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Rice-remnant plate: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "20"
+          ]
+        },
+        {
+          "item_id": "S4-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "frame_position",
+          "expected": "Rice-remnant plate is at the left.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:21@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "21",
+      "name": "Red strip",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-21",
+          "kind": "entity_description",
+          "text": "A red strip-shaped food remnant."
+        },
+        {
+          "item_id": "S4-pre-21",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Red strip: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:22@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "22",
+      "name": "Orange slice",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-22",
+          "kind": "entity_description",
+          "text": "An orange, round slice-shaped food remnant."
+        },
+        {
+          "item_id": "S4-pre-22",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Orange slice: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "22"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:23@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "23",
+      "name": "Green morsel",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-23",
+          "kind": "entity_description",
+          "text": "One small green food morsel."
+        },
+        {
+          "item_id": "S4-pre-23",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Green morsel: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "23"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot4",
+      "kind": "relations",
+      "shot_id": "Shot4",
+      "items": [
+        {
+          "item_id": "S4-app-3",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The dishes shown in close view are nearly empty.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "20",
+            "7",
+            "11"
+          ]
+        },
+        {
+          "item_id": "S4-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "on_table",
+          "expected": "The plates, casserole dish and lid sit on the dining table.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "20",
+            "7",
+            "11",
+            "12",
+            "4"
+          ]
+        },
+        {
+          "item_id": "S4-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "holds",
+          "expected": "Rice-remnant plate holds the grains.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "20",
+            "8"
+          ]
+        },
+        {
+          "item_id": "S4-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beside",
+          "expected": "Vegetable-remnant plate is beside the rice-remnant plate.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "7",
+            "20"
+          ]
+        },
+        {
+          "item_id": "S4-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "exclusive_contents",
+          "expected": "Vegetable-remnant plate holds only the red strip, orange slice and one green morsel.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "7",
+            "21",
+            "22",
+            "23"
+          ]
+        },
+        {
+          "item_id": "S4-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "separate",
+          "expected": "Lid is separate from the casserole dish.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "11",
+            "12"
+          ]
+        },
+        {
+          "item_id": "S4-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "frame_position",
+          "expected": "Casserole dish and lid sit along the upper frame edge.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "11",
+            "12"
+          ]
+        },
+        {
+          "item_id": "S4-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "stationary",
+          "expected": "Every depicted dish, lid and food remnant remains stationary.",
+          "quantifier": "throughout",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "20",
+            "7",
+            "11",
+            "12",
+            "8",
+            "21",
+            "22",
+            "23"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot4",
+      "kind": "camera",
+      "shot_id": "Shot4",
+      "items": [
+        {
+          "item_id": "S4-cam-view",
+          "kind": "camera",
+          "text": "Close-up view of the dishes"
+        },
+        {
+          "item_id": "S4-cam-move",
+          "kind": "camera",
+          "text": "Gently shift the framing down and right over the shot, revealing more of the square plate and progressively cropping the casserole and lid at the top"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot3->Shot4",
+      "kind": "transition",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S4-cut",
+          "kind": "transition",
+          "text": "Shot3->Shot4: cut"
+        }
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement_id": "S1-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Yellow dog: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-0",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "text": "A large, short-haired yellow dog with floppy ears."
+    },
+    {
+      "requirement_id": "S1-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "upright_pose",
+      "expected": "Dog remains upright.",
+      "quantifier": "throughout",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "facing",
+      "expected": "Dog faces the camera.",
+      "quantifier": "throughout",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S1-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Dining area: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-2",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "2"
+      ],
+      "text": "A dining area containing a wooden dining table, chairs and windows."
+    },
+    {
+      "requirement_id": "S1-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot1",
+      "entities": [
+        "2"
+      ],
+      "predicate": null,
+      "expected": "Dining area is dim.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S1-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Dining table: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-4",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "text": "A wooden dining table."
+    },
+    {
+      "requirement_id": "S1-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Dining windows: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-5",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "text": "Dark windows with white frames, also described as the dark window bay."
+    },
+    {
+      "requirement_id": "S1-pre-6",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "6"
+      ],
+      "predicate": "present",
+      "expected": "Dog's chair: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-6",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "6"
+      ],
+      "text": "A white spindle-back chair."
+    },
+    {
+      "requirement_id": "S1-pre-7",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "7"
+      ],
+      "predicate": "present",
+      "expected": "Vegetable-remnant plate: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-7",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "7"
+      ],
+      "text": "A white, square plate."
+    },
+    {
+      "requirement_id": "S1-pre-8",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "8"
+      ],
+      "predicate": "present",
+      "expected": "Scattered grains: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-8",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "8"
+      ],
+      "text": "A collection of scattered pale, white grains."
+    },
+    {
+      "requirement_id": "S1-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "8"
+      ],
+      "predicate": "distribution",
+      "expected": "Grains are scattered.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-pre-9",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "9"
+      ],
+      "predicate": "present",
+      "expected": "Early vegetable remnants: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-9",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "9"
+      ],
+      "text": "A few colored vegetable remnants."
+    },
+    {
+      "requirement_id": "S1-pre-10",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "10"
+      ],
+      "predicate": "present",
+      "expected": "Dark food pieces: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-10",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "10"
+      ],
+      "text": "Dark food pieces."
+    },
+    {
+      "requirement_id": "S1-pre-11",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "11"
+      ],
+      "predicate": "present",
+      "expected": "Casserole dish: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-11",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "11"
+      ],
+      "text": "A cream-colored casserole dish with a blue floral motif."
+    },
+    {
+      "requirement_id": "S1-pre-12",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "12"
+      ],
+      "predicate": "present",
+      "expected": "Glass lid: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-12",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "12"
+      ],
+      "text": "A clear glass lid belonging to the casserole dish."
+    },
+    {
+      "requirement_id": "S1-pre-13",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "13"
+      ],
+      "predicate": "present",
+      "expected": "Man's dinner plate: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-13",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "13"
+      ],
+      "text": "The man's dinner plate, which is empty."
+    },
+    {
+      "requirement_id": "S1-pre-14",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "14"
+      ],
+      "predicate": "present",
+      "expected": "Man's placemat: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-14",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "14"
+      ],
+      "text": "A dark, round, woven placemat."
+    },
+    {
+      "requirement_id": "S1-pre-15",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "15"
+      ],
+      "predicate": "present",
+      "expected": "Table lamp: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-15",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "15"
+      ],
+      "text": "A small table lamp that glows warmly."
+    },
+    {
+      "requirement_id": "S1-pre-24",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "24"
+      ],
+      "predicate": "present",
+      "expected": "Yellow dog's bib: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-24",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "24"
+      ],
+      "text": "White cloth bib worn by the yellow dog."
+    },
+    {
+      "requirement_id": "S1-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot1",
+      "entities": [
+        "15",
+        "5"
+      ],
+      "predicate": null,
+      "expected": "Lamp is reflected in the window glass.",
+      "quantifier": "exists",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S1-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "2",
+        "5"
+      ],
+      "predicate": "beside",
+      "expected": "Dining area is beside the windows.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0",
+        "6"
+      ],
+      "predicate": "seated_on",
+      "expected": "Dog sits on its chair.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0",
+        "4"
+      ],
+      "predicate": "table_position",
+      "expected": "Dog is at the table's left end in the depicted view.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "9",
+        "7"
+      ],
+      "predicate": "on",
+      "expected": "Vegetable remnants are on the square plate.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "11",
+        "12"
+      ],
+      "predicate": "uncovered",
+      "expected": "Casserole is open, with its lid separate rather than covering it.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "13",
+        "14"
+      ],
+      "predicate": "supported_by",
+      "expected": "Man's plate sits on the placemat.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-spa-10",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "13",
+        "14"
+      ],
+      "predicate": "frame_position",
+      "expected": "Man's plate and placemat are in the right foreground.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-spa-11",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "15",
+        "5"
+      ],
+      "predicate": "beside",
+      "expected": "Table lamp is beside the window.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot1",
+      "entities": [],
+      "text": "Oblique view across the used dishes"
+    },
+    {
+      "requirement_id": "S1-cam-move",
+      "kind": "camera_movement",
+      "shot_id": "Shot1",
+      "entities": [],
+      "text": "Hold the oblique view"
+    },
+    {
+      "requirement_id": "S2-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Yellow dog: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-0",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "text": "A large, short-haired yellow dog with floppy ears."
+    },
+    {
+      "requirement_id": "S2-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "frame_position",
+      "expected": "Dog is on the left.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Plaid-clad man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-1",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "text": "A man with swept-back dark hair, a beard and a mustache."
+    },
+    {
+      "requirement_id": "S2-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "frame_position",
+      "expected": "Man is on the right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "pause",
+      "expected": "Man pauses with one hand on the chair back.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "lean",
+      "expected": "Man leans forward.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Dining area: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-2",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "2"
+      ],
+      "text": "A dining area containing a wooden dining table, chairs and windows."
+    },
+    {
+      "requirement_id": "S2-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Dining table: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-4",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "4"
+      ],
+      "text": "A wooden dining table."
+    },
+    {
+      "requirement_id": "S2-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot2",
+      "entities": [
+        "4"
+      ],
+      "predicate": null,
+      "expected": "Dining table is warmly lit.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S2-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Dining windows: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-5",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "5"
+      ],
+      "text": "Dark windows with white frames, also described as the dark window bay."
+    },
+    {
+      "requirement_id": "S2-pre-6",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "6"
+      ],
+      "predicate": "present",
+      "expected": "Dog's chair: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-6",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "6"
+      ],
+      "text": "A white spindle-back chair."
+    },
+    {
+      "requirement_id": "S2-pre-7",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "7"
+      ],
+      "predicate": "present",
+      "expected": "Vegetable-remnant plate: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-7",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "7"
+      ],
+      "text": "A white, square plate."
+    },
+    {
+      "requirement_id": "S2-pre-8",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "8"
+      ],
+      "predicate": "present",
+      "expected": "Scattered grains: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-8",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "8"
+      ],
+      "text": "A collection of scattered pale, white grains."
+    },
+    {
+      "requirement_id": "S2-pre-9",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "9"
+      ],
+      "predicate": "present",
+      "expected": "Early vegetable remnants: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-9",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "9"
+      ],
+      "text": "A few colored vegetable remnants."
+    },
+    {
+      "requirement_id": "S2-pre-10",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "10"
+      ],
+      "predicate": "present",
+      "expected": "Dark food pieces: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-10",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "10"
+      ],
+      "text": "Dark food pieces."
+    },
+    {
+      "requirement_id": "S2-pre-11",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "11"
+      ],
+      "predicate": "present",
+      "expected": "Casserole dish: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-11",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "11"
+      ],
+      "text": "A cream-colored casserole dish with a blue floral motif."
+    },
+    {
+      "requirement_id": "S2-pre-12",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "12"
+      ],
+      "predicate": "present",
+      "expected": "Glass lid: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-12",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "12"
+      ],
+      "text": "A clear glass lid belonging to the casserole dish."
+    },
+    {
+      "requirement_id": "S2-pre-13",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "13"
+      ],
+      "predicate": "present",
+      "expected": "Man's dinner plate: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-13",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "13"
+      ],
+      "text": "The man's dinner plate, which is empty."
+    },
+    {
+      "requirement_id": "S2-pre-14",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "14"
+      ],
+      "predicate": "present",
+      "expected": "Man's placemat: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-14",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "14"
+      ],
+      "text": "A dark, round, woven placemat."
+    },
+    {
+      "requirement_id": "S2-pre-15",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "15"
+      ],
+      "predicate": "present",
+      "expected": "Table lamp: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-15",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "15"
+      ],
+      "text": "A small table lamp that glows warmly."
+    },
+    {
+      "requirement_id": "S2-pre-16",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "16"
+      ],
+      "predicate": "present",
+      "expected": "Man's chair: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-16",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "16"
+      ],
+      "text": "A white chair."
+    },
+    {
+      "requirement_id": "S2-pre-24",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "24"
+      ],
+      "predicate": "present",
+      "expected": "Yellow dog's bib: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-24",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "24"
+      ],
+      "text": "White cloth bib worn by the yellow dog."
+    },
+    {
+      "requirement_id": "S2-pre-25",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "25"
+      ],
+      "predicate": "present",
+      "expected": "Plaid-clad man's hooded shirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-25",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "25"
+      ],
+      "text": "Open brown-red plaid hooded shirt worn by the man over a black top."
+    },
+    {
+      "requirement_id": "S2-pre-26",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "26"
+      ],
+      "predicate": "present",
+      "expected": "Plaid-clad man's black top: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-26",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "26"
+      ],
+      "text": "Black top worn by the man under his hooded shirt."
+    },
+    {
+      "requirement_id": "S2-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0",
+        "6"
+      ],
+      "predicate": "seated_on",
+      "expected": "Dog remains seated on its chair.",
+      "quantifier": "throughout",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0",
+        "1"
+      ],
+      "predicate": "facing",
+      "expected": "Dog faces the man.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0",
+        "1",
+        "4"
+      ],
+      "predicate": "opposite",
+      "expected": "Man prepares to sit opposite the dog across the table.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1",
+        "16"
+      ],
+      "predicate": "hand_contact",
+      "expected": "Man has one hand on the chair back.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1",
+        "16"
+      ],
+      "predicate": "incomplete_seating",
+      "expected": "Man is not yet fully seated at the end.",
+      "quantifier": "end",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "0",
+        "1"
+      ],
+      "predicate": "between",
+      "expected": "Used dishes and their remnants lie between the dog and man.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "15",
+        "5"
+      ],
+      "predicate": "backdrop",
+      "expected": "Lamp appears against the window bay.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S2-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "1",
+        "16",
+        "13",
+        "14"
+      ],
+      "predicate": "pull_chair",
+      "expected": "Man draws the chair away from his place setting.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "1",
+        "16"
+      ],
+      "predicate": "begin_sitting",
+      "expected": "Man begins lowering himself toward the chair.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-mot-5",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12"
+      ],
+      "predicate": "stationary",
+      "expected": "Used dishes and their remnants stay in place.",
+      "quantifier": "throughout",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot2",
+      "entities": [],
+      "text": "Framing keeps both the dog and the man visible throughout the shot"
+    },
+    {
+      "requirement_id": "S2-cut",
+      "kind": "cut",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "entities": [],
+      "text": "Shot1->Shot2: cut"
+    },
+    {
+      "requirement_id": "S3-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Plaid-clad man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-1",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "text": "A man with swept-back dark hair, a beard and a mustache."
+    },
+    {
+      "requirement_id": "S3-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": null,
+      "expected": "Man's mouth stays closed.",
+      "quantifier": "throughout",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S3-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": null,
+      "expected": "Man's brow stays slightly furrowed.",
+      "quantifier": "throughout",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S3-app-3",
+      "kind": "appearance",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": null,
+      "expected": "Man's face remains softly shadowed.",
+      "quantifier": "throughout",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S3-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "hand_frame_position",
+      "expected": "The resting hand is at screen right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "gaze_down",
+      "expected": "Man looks downward.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "gaze_left",
+      "expected": "Man looks slightly toward screen left.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "settle",
+      "expected": "Man settles into an upright posture.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "settled_hold",
+      "expected": "Man is still in his settled pose at the end.",
+      "quantifier": "end",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Dining area: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-2",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "2"
+      ],
+      "text": "A dining area containing a wooden dining table, chairs and windows."
+    },
+    {
+      "requirement_id": "S3-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Adjoining kitchen: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-3",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "3"
+      ],
+      "text": "A kitchen adjoining the dining area."
+    },
+    {
+      "requirement_id": "S3-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Dining table: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-4",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "4"
+      ],
+      "text": "A wooden dining table."
+    },
+    {
+      "requirement_id": "S3-pre-13",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "13"
+      ],
+      "predicate": "present",
+      "expected": "Man's dinner plate: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-13",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "13"
+      ],
+      "text": "The man's dinner plate, which is empty."
+    },
+    {
+      "requirement_id": "S3-pre-14",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "14"
+      ],
+      "predicate": "present",
+      "expected": "Man's placemat: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-14",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "14"
+      ],
+      "text": "A dark, round, woven placemat."
+    },
+    {
+      "requirement_id": "S3-pre-16",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "16"
+      ],
+      "predicate": "present",
+      "expected": "Man's chair: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-16",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "16"
+      ],
+      "text": "A white chair."
+    },
+    {
+      "requirement_id": "S3-pre-17",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "17"
+      ],
+      "predicate": "present",
+      "expected": "Kitchen cabinets: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-17",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "17"
+      ],
+      "text": "Pale cabinets."
+    },
+    {
+      "requirement_id": "S3-pre-18",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "18"
+      ],
+      "predicate": "present",
+      "expected": "Microwave: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-18",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "18"
+      ],
+      "text": "A microwave."
+    },
+    {
+      "requirement_id": "S3-pre-19",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "19"
+      ],
+      "predicate": "present",
+      "expected": "Under-cabinet light: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-19",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "19"
+      ],
+      "text": "A bright under-cabinet light."
+    },
+    {
+      "requirement_id": "S3-pre-25",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "25"
+      ],
+      "predicate": "present",
+      "expected": "Plaid-clad man's hooded shirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-25",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "25"
+      ],
+      "text": "Open brown-red plaid hooded shirt worn by the man over a black top."
+    },
+    {
+      "requirement_id": "S3-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "2",
+        "3"
+      ],
+      "predicate": "adjoining",
+      "expected": "Kitchen adjoins the dining area.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "1",
+        "13"
+      ],
+      "predicate": "behind",
+      "expected": "Man sits behind his dinner plate.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S3-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "13",
+        "14"
+      ],
+      "predicate": "supported_by",
+      "expected": "Man's dinner plate is on its placemat.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "1",
+        "4"
+      ],
+      "predicate": "hand_support",
+      "expected": "One hand rests on the tabletop.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "17",
+        "18",
+        "1"
+      ],
+      "predicate": "behind",
+      "expected": "Cabinets and microwave are behind the man.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S3-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "1",
+        "16"
+      ],
+      "predicate": "finish_sitting",
+      "expected": "Man finishes lowering into the chair.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot3",
+      "entities": [],
+      "text": "Seen from across the dining table toward the adjoining kitchen"
+    },
+    {
+      "requirement_id": "S3-cut",
+      "kind": "cut",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "entities": [],
+      "text": "Shot2->Shot3: cut"
+    },
+    {
+      "requirement_id": "S4-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Dining area: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-2",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "2"
+      ],
+      "text": "A dining area containing a wooden dining table, chairs and windows."
+    },
+    {
+      "requirement_id": "S4-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot4",
+      "entities": [
+        "2"
+      ],
+      "predicate": null,
+      "expected": "Visible dining setting has warm illumination.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S4-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot4",
+      "entities": [
+        "2"
+      ],
+      "predicate": null,
+      "expected": "Visible dining setting is dim.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S4-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Dining table: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-4",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "4"
+      ],
+      "text": "A wooden dining table."
+    },
+    {
+      "requirement_id": "S4-pre-7",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "7"
+      ],
+      "predicate": "present",
+      "expected": "Vegetable-remnant plate: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-7",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "7"
+      ],
+      "text": "A white, square plate."
+    },
+    {
+      "requirement_id": "S4-pre-8",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "8"
+      ],
+      "predicate": "present",
+      "expected": "Scattered grains: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-8",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "8"
+      ],
+      "text": "A collection of scattered pale, white grains."
+    },
+    {
+      "requirement_id": "S4-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "8"
+      ],
+      "predicate": "distribution",
+      "expected": "Grains are scattered.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-pre-11",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "11"
+      ],
+      "predicate": "present",
+      "expected": "Casserole dish: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-11",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "11"
+      ],
+      "text": "A cream-colored casserole dish with a blue floral motif."
+    },
+    {
+      "requirement_id": "S4-pre-12",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "12"
+      ],
+      "predicate": "present",
+      "expected": "Glass lid: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-12",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "12"
+      ],
+      "text": "A clear glass lid belonging to the casserole dish."
+    },
+    {
+      "requirement_id": "S4-pre-20",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "20"
+      ],
+      "predicate": "present",
+      "expected": "Rice-remnant plate: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-20",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "20"
+      ],
+      "text": "A plate holding scattered white grains."
+    },
+    {
+      "requirement_id": "S4-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "20"
+      ],
+      "predicate": "frame_position",
+      "expected": "Rice-remnant plate is at the left.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-pre-21",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "21"
+      ],
+      "predicate": "present",
+      "expected": "Red strip: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-21",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "21"
+      ],
+      "text": "A red strip-shaped food remnant."
+    },
+    {
+      "requirement_id": "S4-pre-22",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "22"
+      ],
+      "predicate": "present",
+      "expected": "Orange slice: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-22",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "22"
+      ],
+      "text": "An orange, round slice-shaped food remnant."
+    },
+    {
+      "requirement_id": "S4-pre-23",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "23"
+      ],
+      "predicate": "present",
+      "expected": "Green morsel: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-23",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "23"
+      ],
+      "text": "One small green food morsel."
+    },
+    {
+      "requirement_id": "S4-app-3",
+      "kind": "appearance",
+      "shot_id": "Shot4",
+      "entities": [
+        "20",
+        "7",
+        "11"
+      ],
+      "predicate": null,
+      "expected": "The dishes shown in close view are nearly empty.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S4-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "20",
+        "7",
+        "11",
+        "12",
+        "4"
+      ],
+      "predicate": "on_table",
+      "expected": "The plates, casserole dish and lid sit on the dining table.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "20",
+        "8"
+      ],
+      "predicate": "holds",
+      "expected": "Rice-remnant plate holds the grains.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "7",
+        "20"
+      ],
+      "predicate": "beside",
+      "expected": "Vegetable-remnant plate is beside the rice-remnant plate.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "7",
+        "21",
+        "22",
+        "23"
+      ],
+      "predicate": "exclusive_contents",
+      "expected": "Vegetable-remnant plate holds only the red strip, orange slice and one green morsel.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "11",
+        "12"
+      ],
+      "predicate": "separate",
+      "expected": "Lid is separate from the casserole dish.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "11",
+        "12"
+      ],
+      "predicate": "frame_position",
+      "expected": "Casserole dish and lid sit along the upper frame edge.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "20",
+        "7",
+        "11",
+        "12",
+        "8",
+        "21",
+        "22",
+        "23"
+      ],
+      "predicate": "stationary",
+      "expected": "Every depicted dish, lid and food remnant remains stationary.",
+      "quantifier": "throughout",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot4",
+      "entities": [],
+      "text": "Close-up view of the dishes"
+    },
+    {
+      "requirement_id": "S4-cam-move",
+      "kind": "camera_movement",
+      "shot_id": "Shot4",
+      "entities": [],
+      "text": "Gently shift the framing down and right over the shot, revealing more of the square plate and progressively cropping the casserole and lid at the top"
+    },
+    {
+      "requirement_id": "S4-cut",
+      "kind": "cut",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "entities": [],
+      "text": "Shot3->Shot4: cut"
+    }
+  ],
+  "prompt_registry_sha256": "6105f7525d6f31691a09460039ed06400556b56cb3e7338ebd6afd4ef1b8ba78",
+  "narrative_sha256": "548a39d28850fa41fbbd2345fdfe19e01d49743ae77157879e48931018080cd4"
+}

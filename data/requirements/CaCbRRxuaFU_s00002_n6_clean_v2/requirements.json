@@ -1,0 +1,4072 @@
+{
+  "schema_version": "episode_requirements_v1",
+  "episode_id": "CaCbRRxuaFU_s00002_n6_clean_v2",
+  "source_contract": "data/contracts/CaCbRRxuaFU_s00002_n6_clean_v2/contract_with_evidence.json",
+  "source_contract_sha256": "3a6138c410034a29f5319feead9cd5de6dc0cee69011ad7038ea0dfaf1196d03",
+  "model_contract_sha256": "da4a8d9727f97b5e230e7d5f04bf8410cbf1cc5b51abc1c8c8dac058c0e6e2b6",
+  "compiler": {
+    "episode_requirements.py": "bef238091e4db0317027eecafdf221128da6d88ffca624b817fd15c95767b4b6",
+    "vl_vv_branch_common.py": "fd4b96f8ccf12c7754f05eea44b2429700fc767982cfbfbdba11b764c679cacf",
+    "vl_vv_requirement_answers.py": "9387a348a74913a362c60a139a9cd477c4e3991aae870d431a57421c7fa266c3",
+    "episode_contract.py": "2eb6036da28bd4c53d960d1ebb27853ee25a4709d30e5f6f886e3f91e37b8058",
+    "run_vl_vv_detection.py": "1a1fef5ea0f2e6179d7928d56549c7c0eade1c1d536178d7a49851d0f7aee26c"
+  },
+  "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4",
+    "Shot5",
+    "Shot6"
+  ],
+  "template": [
+    {
+      "row_id": "EN:2@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "2",
+      "name": "Pale basin",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-2",
+          "kind": "entity_description",
+          "text": "A large, cream-colored, bowl-shaped basin."
+        },
+        {
+          "item_id": "S1-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Pale basin: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "3",
+      "name": "Worn wooden surface",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-3",
+          "kind": "entity_description",
+          "text": "A worn wooden surface."
+        },
+        {
+          "item_id": "S1-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Worn wooden surface: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "4",
+      "name": "Basin liquid and pouring stream",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-4",
+          "kind": "entity_description",
+          "text": "Dark reflective liquid, including its glossy incoming stream."
+        },
+        {
+          "item_id": "S1-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Basin liquid and pouring stream: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        },
+        {
+          "item_id": "S1-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "rippling_reflections",
+          "expected": "Ripples bend the reflections around the stream's impact point.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "5",
+      "name": "Pale pouring vessel",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-5",
+          "kind": "entity_description",
+          "text": "A pale pouring vessel."
+        },
+        {
+          "item_id": "S1-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Pale pouring vessel: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        },
+        {
+          "item_id": "S1-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "cropped_upper_left",
+          "expected": "The vessel's cropped lip appears at the upper left.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot1",
+      "kind": "relations",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The detail is in warm golden light.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "2",
+            "3"
+          ]
+        },
+        {
+          "item_id": "S1-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "supported_by",
+          "expected": "The basin rests on the wooden surface.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "2",
+            "3"
+          ]
+        },
+        {
+          "item_id": "S1-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "contains",
+          "expected": "The basin holds the liquid.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "2",
+            "4"
+          ]
+        },
+        {
+          "item_id": "S1-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "continuous_pour",
+          "expected": "A continuous stream runs diagonally from the vessel's lip into the basin throughout the shot.",
+          "quantifier": "throughout",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "4",
+            "5",
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot1",
+      "kind": "camera",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-cam-view",
+          "kind": "camera",
+          "text": "Tight downward-looking composition"
+        },
+        {
+          "item_id": "S1-cam-move",
+          "kind": "camera",
+          "text": "Tight downward-looking composition maintained"
+        }
+      ]
+    },
+    {
+      "row_id": "ST:Shot1",
+      "kind": "style",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-sty",
+          "kind": "style",
+          "text": "stylized 3D animated"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "0",
+      "name": "Studio woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-0",
+          "kind": "entity_description",
+          "text": "A light-skinned woman with brown hair gathered up."
+        },
+        {
+          "item_id": "S2-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Studio woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Much of her face is in shadow.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-app-3",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Her face has an amber-lit edge.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "profile_composition",
+          "expected": "Her nose, lips, and chin appear in extreme profile close-up.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "faces_left",
+          "expected": "Her face points screen-left.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "1",
+      "name": "Attic art studio",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-1",
+          "kind": "entity_description",
+          "text": "A warm, sunlit attic art studio with a steep timber roof."
+        },
+        {
+          "item_id": "S2-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Attic art studio: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:6@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "6",
+      "name": "Studio window",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-6",
+          "kind": "entity_description",
+          "text": "A bright, divided window."
+        },
+        {
+          "item_id": "S2-pre-6",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Studio window: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "6"
+          ]
+        },
+        {
+          "item_id": "S2-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The bright window glows softly.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:7@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "7",
+      "name": "Blue mug",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-7",
+          "kind": "entity_description",
+          "text": "A plain, dark blue mug."
+        },
+        {
+          "item_id": "S2-pre-7",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blue mug: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot2",
+      "kind": "relations",
+      "shot_id": "Shot2",
+      "items": [
+        {
+          "item_id": "S2-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "The window is behind the woman.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "6",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "mug_at_lips",
+          "expected": "The mug remains at her lips at the end.",
+          "quantifier": "end",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "7"
+          ]
+        },
+        {
+          "item_id": "S2-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "raises_mug",
+          "expected": "Her hand slowly raises the mug from below her mouth.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "7"
+          ]
+        },
+        {
+          "item_id": "S2-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "brings_rim_to_lips",
+          "expected": "She brings the mug's rim to her lips.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "7"
+          ]
+        },
+        {
+          "item_id": "S2-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "tilts_to_drink",
+          "expected": "She tilts the mug into a drinking pose.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "7"
+          ]
+        },
+        {
+          "item_id": "S2-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "sips",
+          "expected": "The woman takes a sip from the mug.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot2",
+      "kind": "camera",
+      "shot_id": "Shot2",
+      "items": [
+        {
+          "item_id": "S2-cam-view",
+          "kind": "camera",
+          "text": "Extreme close-up"
+        }
+      ]
+    },
+    {
+      "row_id": "ST:Shot2",
+      "kind": "style",
+      "shot_id": "Shot2",
+      "items": [
+        {
+          "item_id": "S2-sty",
+          "kind": "style",
+          "text": "stylized 3D animation"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot1->Shot2",
+      "kind": "transition",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S2-cut",
+          "kind": "transition",
+          "text": "Shot1->Shot2: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "0",
+      "name": "Studio woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-0",
+          "kind": "entity_description",
+          "text": "A light-skinned woman with brown hair gathered up."
+        },
+        {
+          "item_id": "S3-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Studio woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-spa-12",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hand_on_hip",
+          "expected": "Her other hand is on her hip at the start.",
+          "quantifier": "start",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "1",
+      "name": "Attic art studio",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-1",
+          "kind": "entity_description",
+          "text": "A warm, sunlit attic art studio with a steep timber roof."
+        },
+        {
+          "item_id": "S3-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Attic art studio: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:6@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "6",
+      "name": "Studio window",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-6",
+          "kind": "entity_description",
+          "text": "A bright, divided window."
+        },
+        {
+          "item_id": "S3-pre-6",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Studio window: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "6"
+          ]
+        },
+        {
+          "item_id": "S3-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "screen_right",
+          "expected": "The window is on the right of the view.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:7@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "7",
+      "name": "Blue mug",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-7",
+          "kind": "entity_description",
+          "text": "A plain, dark blue mug."
+        },
+        {
+          "item_id": "S3-pre-7",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Blue mug: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:8@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "8",
+      "name": "Dark roof beams",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-8",
+          "kind": "entity_description",
+          "text": "Dark wooden roof beams."
+        },
+        {
+          "item_id": "S3-pre-8",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Dark roof beams: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:9@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "9",
+      "name": "Woodland painting",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-9",
+          "kind": "entity_description",
+          "text": "A tall painting depicting dark trees around a luminous opening, with a luminous woodland paint surface in cream, ocher and dark brown paint raised in rough ridges."
+        },
+        {
+          "item_id": "S3-pre-9",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Woodland painting: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "9"
+          ]
+        },
+        {
+          "item_id": "S3-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "left_of_center",
+          "expected": "The painting stands left of center.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:10@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "10",
+      "name": "Painting easel",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-10",
+          "kind": "entity_description",
+          "text": "The easel of the Woodland painting."
+        },
+        {
+          "item_id": "S3-pre-10",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Painting easel: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:11@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "11",
+      "name": "White adjustable lamp",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-11",
+          "kind": "entity_description",
+          "text": "A white adjustable lamp with a vented rear housing and a broad off-white shade on a jointed arm."
+        },
+        {
+          "item_id": "S3-pre-11",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "White adjustable lamp: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:12@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "12",
+      "name": "Studio shelves",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-12",
+          "kind": "entity_description",
+          "text": "A group of shelves."
+        },
+        {
+          "item_id": "S3-pre-12",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Studio shelves: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:13@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "13",
+      "name": "Studio worktables",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-13",
+          "kind": "entity_description",
+          "text": "A group of worktables."
+        },
+        {
+          "item_id": "S3-pre-13",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Studio worktables: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "13"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:14@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "14",
+      "name": "Painting supplies",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-14",
+          "kind": "entity_description",
+          "text": "A collection of painting supplies."
+        },
+        {
+          "item_id": "S3-pre-14",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Painting supplies: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "14"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:15@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "15",
+      "name": "Foreground jars",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-15",
+          "kind": "entity_description",
+          "text": "A group of jars."
+        },
+        {
+          "item_id": "S3-pre-15",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Foreground jars: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "15"
+          ]
+        },
+        {
+          "item_id": "S3-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "foreground_framing",
+          "expected": "The jars frame the foreground.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:20@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "20",
+      "name": "Studio woman's plaid shirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-20",
+          "kind": "entity_description",
+          "text": "Red-brown plaid shirt worn by the Studio woman."
+        },
+        {
+          "item_id": "S3-pre-20",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Studio woman's plaid shirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:21@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "21",
+      "name": "Studio woman's apron",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-21",
+          "kind": "entity_description",
+          "text": "Long pale apron worn by the Studio woman, over the shirt."
+        },
+        {
+          "item_id": "S3-pre-21",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Studio woman's apron: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:22@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "22",
+      "name": "Studio woman's trousers",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-22",
+          "kind": "entity_description",
+          "text": "Blue-gray trousers worn by the Studio woman."
+        },
+        {
+          "item_id": "S3-pre-22",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Studio woman's trousers: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "22"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot3",
+      "kind": "relations",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beneath_roof",
+          "expected": "The window is beneath the steep roof.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "6",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beams_cross_roof",
+          "expected": "The wooden beams cross the roof.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "8"
+          ]
+        },
+        {
+          "item_id": "S3-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "on_easel",
+          "expected": "The painting stands on its easel.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "9",
+            "10"
+          ]
+        },
+        {
+          "item_id": "S3-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "lamp_above_painting",
+          "expected": "The lamp is above the painting.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "11",
+            "9"
+          ]
+        },
+        {
+          "item_id": "S3-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "shelves_hold_supplies",
+          "expected": "The shelves hold painting supplies.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "12",
+            "14"
+          ]
+        },
+        {
+          "item_id": "S3-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "tables_hold_supplies",
+          "expected": "The worktables hold painting supplies.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "13",
+            "14"
+          ]
+        },
+        {
+          "item_id": "S3-spa-10",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "near_window",
+          "expected": "The woman starts near the window.",
+          "quantifier": "start",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "6"
+          ]
+        },
+        {
+          "item_id": "S3-spa-11",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "mug_at_mouth",
+          "expected": "The mug is at her mouth at the start.",
+          "quantifier": "start",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "7"
+          ]
+        },
+        {
+          "item_id": "S3-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lowers_mug",
+          "expected": "She lowers the mug.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0",
+            "7"
+          ]
+        },
+        {
+          "item_id": "S3-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "walks_to_easel",
+          "expected": "The Studio woman walks to her own left toward the easel.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "10"
+          ]
+        },
+        {
+          "item_id": "S3-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "reaches_up",
+          "expected": "She reaches up toward the lamp.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot3",
+      "kind": "camera",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-cam-view",
+          "kind": "camera",
+          "text": "Wide view; the jars in the foreground are blurred."
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot2->Shot3",
+      "kind": "transition",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S3-cut",
+          "kind": "transition",
+          "text": "Shot2->Shot3: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "0",
+      "name": "Studio woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-0",
+          "kind": "entity_description",
+          "text": "A light-skinned woman with brown hair gathered up."
+        },
+        {
+          "item_id": "S4-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Studio woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-mot-5",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "withdraws_hand",
+          "expected": "She withdraws her hand.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "1",
+      "name": "Attic art studio",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-1",
+          "kind": "entity_description",
+          "text": "A warm, sunlit attic art studio with a steep timber roof."
+        },
+        {
+          "item_id": "S4-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Attic art studio: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:9@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "9",
+      "name": "Woodland painting",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-9",
+          "kind": "entity_description",
+          "text": "A tall painting depicting dark trees around a luminous opening, with a luminous woodland paint surface in cream, ocher and dark brown paint raised in rough ridges."
+        },
+        {
+          "item_id": "S4-pre-9",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Woodland painting: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "9"
+          ]
+        },
+        {
+          "item_id": "S4-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Dark branching tree forms are visible across the canvas at the end.",
+          "quantifier": "end",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:11@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "11",
+      "name": "White adjustable lamp",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-11",
+          "kind": "entity_description",
+          "text": "A white adjustable lamp with a vented rear housing and a broad off-white shade on a jointed arm."
+        },
+        {
+          "item_id": "S4-pre-11",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "White adjustable lamp: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "11"
+          ]
+        },
+        {
+          "item_id": "S4-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "shade_at_left_edge",
+          "expected": "The lamp shade is at the left edge at the end.",
+          "quantifier": "end",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:23@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "23",
+      "name": "Studio woman's wristbands",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-23",
+          "kind": "entity_description",
+          "text": "Two dark wristbands worn on one wrist by the Studio woman."
+        },
+        {
+          "item_id": "S4-pre-23",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Studio woman's wristbands: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "23"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot4",
+      "kind": "relations",
+      "shot_id": "Shot4",
+      "items": [
+        {
+          "item_id": "S4-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beside_painting",
+          "expected": "Her lamp-adjusting hand is beside the painting.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "9"
+          ]
+        },
+        {
+          "item_id": "S4-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "grips_housing",
+          "expected": "Her hand grips the lamp's rear housing.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "11"
+          ]
+        },
+        {
+          "item_id": "S4-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lowers_shade",
+          "expected": "She lowers the lamp shade on its arm.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0",
+            "11"
+          ]
+        },
+        {
+          "item_id": "S4-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "turns_shade_toward_canvas",
+          "expected": "She turns the lamp shade toward the painting's canvas.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "11",
+            "9"
+          ]
+        },
+        {
+          "item_id": "S4-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "releases_lamp",
+          "expected": "She releases the lamp.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot4",
+      "kind": "camera",
+      "shot_id": "Shot4",
+      "items": [
+        {
+          "item_id": "S4-cam-move",
+          "kind": "camera",
+          "text": "Gentle reframing from the lamp and upper canvas edge toward the luminous woodland paint surface"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot3->Shot4",
+      "kind": "transition",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S4-cut",
+          "kind": "transition",
+          "text": "Shot3->Shot4: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "0",
+      "name": "Studio woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-0",
+          "kind": "entity_description",
+          "text": "A light-skinned woman with brown hair gathered up."
+        },
+        {
+          "item_id": "S5-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Studio woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S5-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "repositions_fingers",
+          "expected": "Her fingers change position.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S5-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "turns_hand_upright",
+          "expected": "Her hand turns upright.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S5-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "withdraws_lower_right",
+          "expected": "Her hand withdraws downward and toward her own right.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S5-mot-5",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "dips_head",
+          "expected": "She dips her head.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "1",
+      "name": "Attic art studio",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-1",
+          "kind": "entity_description",
+          "text": "A warm, sunlit attic art studio with a steep timber roof."
+        },
+        {
+          "item_id": "S5-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Attic art studio: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:9@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "9",
+      "name": "Woodland painting",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-9",
+          "kind": "entity_description",
+          "text": "A tall painting depicting dark trees around a luminous opening, with a luminous woodland paint surface in cream, ocher and dark brown paint raised in rough ridges."
+        },
+        {
+          "item_id": "S5-pre-9",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Woodland painting: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "9"
+          ]
+        },
+        {
+          "item_id": "S5-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "fills_foreground",
+          "expected": "The painting fills the foreground.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:20@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "20",
+      "name": "Studio woman's plaid shirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-20",
+          "kind": "entity_description",
+          "text": "Red-brown plaid shirt worn by the Studio woman."
+        },
+        {
+          "item_id": "S5-pre-20",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Studio woman's plaid shirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:23@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "23",
+      "name": "Studio woman's wristbands",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-23",
+          "kind": "entity_description",
+          "text": "Two dark wristbands worn on one wrist by the Studio woman."
+        },
+        {
+          "item_id": "S5-pre-23",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Studio woman's wristbands: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "23"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot5",
+      "kind": "relations",
+      "shot_id": "Shot5",
+      "items": [
+        {
+          "item_id": "S5-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind_right_edge",
+          "expected": "The woman is behind the painting's screen-right edge.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0",
+            "9"
+          ]
+        },
+        {
+          "item_id": "S5-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "watches_surface",
+          "expected": "She looks at the painting's surface.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "9"
+          ]
+        },
+        {
+          "item_id": "S5-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "slides_hand_over_paint",
+          "expected": "Her hand gently slides across the textured paint in contact with it.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot5",
+      "kind": "camera",
+      "shot_id": "Shot5",
+      "items": [
+        {
+          "item_id": "S5-cam-view",
+          "kind": "camera",
+          "text": "Oblique angle; shallow focus; the woman's gathered brown hair and plaid shirt are softly blurred."
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot4->Shot5",
+      "kind": "transition",
+      "shot_id": "Shot5",
+      "from_shot": "Shot4",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S5-cut",
+          "kind": "transition",
+          "text": "Shot4->Shot5: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "0",
+      "name": "Studio woman",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-0",
+          "kind": "entity_description",
+          "text": "A light-skinned woman with brown hair gathered up."
+        },
+        {
+          "item_id": "S6-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Studio woman: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S6-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Her brown hair is visible at the end.",
+          "quantifier": "end",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S6-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Her hair is gathered at the end.",
+          "quantifier": "end",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S6-app-3",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Loose hair strands are visible at the end.",
+          "quantifier": "end",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S6-app-4",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Warm light falls across one side of her face at the end.",
+          "quantifier": "end",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S6-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "lowered_gaze",
+          "expected": "At the end, her gaze is lowered toward the work below.",
+          "quantifier": "end",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "1",
+      "name": "Attic art studio",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-1",
+          "kind": "entity_description",
+          "text": "A warm, sunlit attic art studio with a steep timber roof."
+        },
+        {
+          "item_id": "S6-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Attic art studio: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:8@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "8",
+      "name": "Dark roof beams",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-8",
+          "kind": "entity_description",
+          "text": "Dark wooden roof beams."
+        },
+        {
+          "item_id": "S6-pre-8",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Dark roof beams: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:14@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "14",
+      "name": "Painting supplies",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-14",
+          "kind": "entity_description",
+          "text": "A collection of painting supplies."
+        },
+        {
+          "item_id": "S6-pre-14",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Painting supplies: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "14"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:16@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "16",
+      "name": "Wooden worktable",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-16",
+          "kind": "entity_description",
+          "text": "A wooden worktable."
+        },
+        {
+          "item_id": "S6-pre-16",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Wooden worktable: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "16"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:17@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "17",
+      "name": "Paintbrush",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-17",
+          "kind": "entity_description",
+          "text": "A slender brown paintbrush."
+        },
+        {
+          "item_id": "S6-pre-17",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Paintbrush: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "17"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:18@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "18",
+      "name": "Cream supply jar",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-18",
+          "kind": "entity_description",
+          "text": "A small, cream-colored supply jar."
+        },
+        {
+          "item_id": "S6-pre-18",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Cream supply jar: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:19@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "19",
+      "name": "Wooden studio door",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-19",
+          "kind": "entity_description",
+          "text": "A wooden door."
+        },
+        {
+          "item_id": "S6-pre-19",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Wooden studio door: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "19"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:20@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "20",
+      "name": "Studio woman's plaid shirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-20",
+          "kind": "entity_description",
+          "text": "Red-brown plaid shirt worn by the Studio woman."
+        },
+        {
+          "item_id": "S6-pre-20",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Studio woman's plaid shirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:21@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "21",
+      "name": "Studio woman's apron",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-21",
+          "kind": "entity_description",
+          "text": "Long pale apron worn by the Studio woman, over the shirt."
+        },
+        {
+          "item_id": "S6-pre-21",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Studio woman's apron: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:23@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "23",
+      "name": "Studio woman's wristbands",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-23",
+          "kind": "entity_description",
+          "text": "Two dark wristbands worn on one wrist by the Studio woman."
+        },
+        {
+          "item_id": "S6-pre-23",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Studio woman's wristbands: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "23"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:24@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "24",
+      "name": "Studio woman's pendant",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-24",
+          "kind": "entity_description",
+          "text": "Small rectangular pendant worn by the Studio woman."
+        },
+        {
+          "item_id": "S6-pre-24",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Studio woman's pendant: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "24"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot6",
+      "kind": "relations",
+      "shot_id": "Shot6",
+      "items": [
+        {
+          "item_id": "S6-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "at_worktable",
+          "expected": "The woman works at the wooden worktable.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "16"
+          ]
+        },
+        {
+          "item_id": "S6-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "scattered_on_table",
+          "expected": "Painting supplies are scattered at the worktable.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "14",
+            "16"
+          ]
+        },
+        {
+          "item_id": "S6-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "brush_beside_jar",
+          "expected": "The paintbrush is handled beside the supply jar.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "17",
+            "18"
+          ]
+        },
+        {
+          "item_id": "S6-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "apron_over_shirt",
+          "expected": "Her apron lies over her shirt.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "21",
+            "20"
+          ]
+        },
+        {
+          "item_id": "S6-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "bands_on_one_wrist",
+          "expected": "The wristbands encircle one wrist.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "23"
+          ]
+        },
+        {
+          "item_id": "S6-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beams_behind_woman",
+          "expected": "The attic roof beams are behind the woman at the end.",
+          "quantifier": "end",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "8",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S6-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "door_behind_woman",
+          "expected": "The door is behind the woman at the end.",
+          "quantifier": "end",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "19",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S6-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "reaches_among_supplies",
+          "expected": "She reaches among the painting supplies.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "14"
+          ]
+        },
+        {
+          "item_id": "S6-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "handles_brush",
+          "expected": "She handles the Paintbrush.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "17"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot6",
+      "kind": "camera",
+      "shot_id": "Shot6",
+      "items": [
+        {
+          "item_id": "S6-cam-move",
+          "kind": "camera",
+          "text": "Framing rises continuously from her hands and apron to her face and pendant"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot5->Shot6",
+      "kind": "transition",
+      "shot_id": "Shot6",
+      "from_shot": "Shot5",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S6-cut",
+          "kind": "transition",
+          "text": "Shot5->Shot6: cut"
+        }
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement_id": "S1-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Pale basin: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-2",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "2"
+      ],
+      "text": "A large, cream-colored, bowl-shaped basin."
+    },
+    {
+      "requirement_id": "S1-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Worn wooden surface: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-3",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "3"
+      ],
+      "text": "A worn wooden surface."
+    },
+    {
+      "requirement_id": "S1-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Basin liquid and pouring stream: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-4",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "text": "Dark reflective liquid, including its glossy incoming stream."
+    },
+    {
+      "requirement_id": "S1-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "predicate": "rippling_reflections",
+      "expected": "Ripples bend the reflections around the stream's impact point.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Pale pouring vessel: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-5",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "text": "A pale pouring vessel."
+    },
+    {
+      "requirement_id": "S1-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "predicate": "cropped_upper_left",
+      "expected": "The vessel's cropped lip appears at the upper left.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot1",
+      "entities": [
+        "2",
+        "3"
+      ],
+      "predicate": null,
+      "expected": "The detail is in warm golden light.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S1-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "2",
+        "3"
+      ],
+      "predicate": "supported_by",
+      "expected": "The basin rests on the wooden surface.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "2",
+        "4"
+      ],
+      "predicate": "contains",
+      "expected": "The basin holds the liquid.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "4",
+        "5",
+        "2"
+      ],
+      "predicate": "continuous_pour",
+      "expected": "A continuous stream runs diagonally from the vessel's lip into the basin throughout the shot.",
+      "quantifier": "throughout",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot1",
+      "entities": [],
+      "text": "Tight downward-looking composition"
+    },
+    {
+      "requirement_id": "S1-cam-move",
+      "kind": "camera_movement",
+      "shot_id": "Shot1",
+      "entities": [],
+      "text": "Tight downward-looking composition maintained"
+    },
+    {
+      "requirement_id": "S1-sty",
+      "kind": "style",
+      "shot_id": "Shot1",
+      "entities": [],
+      "text": "stylized 3D animated"
+    },
+    {
+      "requirement_id": "S2-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Studio woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-0",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "text": "A light-skinned woman with brown hair gathered up."
+    },
+    {
+      "requirement_id": "S2-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": null,
+      "expected": "Much of her face is in shadow.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S2-app-3",
+      "kind": "appearance",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": null,
+      "expected": "Her face has an amber-lit edge.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S2-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "profile_composition",
+      "expected": "Her nose, lips, and chin appear in extreme profile close-up.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S2-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "faces_left",
+      "expected": "Her face points screen-left.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Attic art studio: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-1",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "text": "A warm, sunlit attic art studio with a steep timber roof."
+    },
+    {
+      "requirement_id": "S2-pre-6",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "6"
+      ],
+      "predicate": "present",
+      "expected": "Studio window: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-6",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "6"
+      ],
+      "text": "A bright, divided window."
+    },
+    {
+      "requirement_id": "S2-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot2",
+      "entities": [
+        "6"
+      ],
+      "predicate": null,
+      "expected": "The bright window glows softly.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S2-pre-7",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "7"
+      ],
+      "predicate": "present",
+      "expected": "Blue mug: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-7",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "7"
+      ],
+      "text": "A plain, dark blue mug."
+    },
+    {
+      "requirement_id": "S2-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "6",
+        "0"
+      ],
+      "predicate": "behind",
+      "expected": "The window is behind the woman.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S2-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0",
+        "7"
+      ],
+      "predicate": "mug_at_lips",
+      "expected": "The mug remains at her lips at the end.",
+      "quantifier": "end",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "0",
+        "7"
+      ],
+      "predicate": "raises_mug",
+      "expected": "Her hand slowly raises the mug from below her mouth.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "0",
+        "7"
+      ],
+      "predicate": "brings_rim_to_lips",
+      "expected": "She brings the mug's rim to her lips.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "0",
+        "7"
+      ],
+      "predicate": "tilts_to_drink",
+      "expected": "She tilts the mug into a drinking pose.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "0",
+        "7"
+      ],
+      "predicate": "sips",
+      "expected": "The woman takes a sip from the mug.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot2",
+      "entities": [],
+      "text": "Extreme close-up"
+    },
+    {
+      "requirement_id": "S2-sty",
+      "kind": "style",
+      "shot_id": "Shot2",
+      "entities": [],
+      "text": "stylized 3D animation"
+    },
+    {
+      "requirement_id": "S2-cut",
+      "kind": "cut",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "entities": [],
+      "text": "Shot1->Shot2: cut"
+    },
+    {
+      "requirement_id": "S3-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Studio woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-0",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "text": "A light-skinned woman with brown hair gathered up."
+    },
+    {
+      "requirement_id": "S3-spa-12",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "hand_on_hip",
+      "expected": "Her other hand is on her hip at the start.",
+      "quantifier": "start",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Attic art studio: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-1",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "text": "A warm, sunlit attic art studio with a steep timber roof."
+    },
+    {
+      "requirement_id": "S3-pre-6",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "6"
+      ],
+      "predicate": "present",
+      "expected": "Studio window: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-6",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "6"
+      ],
+      "text": "A bright, divided window."
+    },
+    {
+      "requirement_id": "S3-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "6"
+      ],
+      "predicate": "screen_right",
+      "expected": "The window is on the right of the view.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-pre-7",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "7"
+      ],
+      "predicate": "present",
+      "expected": "Blue mug: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-7",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "7"
+      ],
+      "text": "A plain, dark blue mug."
+    },
+    {
+      "requirement_id": "S3-pre-8",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "8"
+      ],
+      "predicate": "present",
+      "expected": "Dark roof beams: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-8",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "8"
+      ],
+      "text": "Dark wooden roof beams."
+    },
+    {
+      "requirement_id": "S3-pre-9",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "9"
+      ],
+      "predicate": "present",
+      "expected": "Woodland painting: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-9",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "9"
+      ],
+      "text": "A tall painting depicting dark trees around a luminous opening, with a luminous woodland paint surface in cream, ocher and dark brown paint raised in rough ridges."
+    },
+    {
+      "requirement_id": "S3-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "9"
+      ],
+      "predicate": "left_of_center",
+      "expected": "The painting stands left of center.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-pre-10",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "10"
+      ],
+      "predicate": "present",
+      "expected": "Painting easel: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-10",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "10"
+      ],
+      "text": "The easel of the Woodland painting."
+    },
+    {
+      "requirement_id": "S3-pre-11",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "11"
+      ],
+      "predicate": "present",
+      "expected": "White adjustable lamp: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-11",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "11"
+      ],
+      "text": "A white adjustable lamp with a vented rear housing and a broad off-white shade on a jointed arm."
+    },
+    {
+      "requirement_id": "S3-pre-12",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "12"
+      ],
+      "predicate": "present",
+      "expected": "Studio shelves: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-12",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "12"
+      ],
+      "text": "A group of shelves."
+    },
+    {
+      "requirement_id": "S3-pre-13",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "13"
+      ],
+      "predicate": "present",
+      "expected": "Studio worktables: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-13",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "13"
+      ],
+      "text": "A group of worktables."
+    },
+    {
+      "requirement_id": "S3-pre-14",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "14"
+      ],
+      "predicate": "present",
+      "expected": "Painting supplies: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-14",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "14"
+      ],
+      "text": "A collection of painting supplies."
+    },
+    {
+      "requirement_id": "S3-pre-15",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "15"
+      ],
+      "predicate": "present",
+      "expected": "Foreground jars: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-15",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "15"
+      ],
+      "text": "A group of jars."
+    },
+    {
+      "requirement_id": "S3-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "15"
+      ],
+      "predicate": "foreground_framing",
+      "expected": "The jars frame the foreground.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S3-pre-20",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "20"
+      ],
+      "predicate": "present",
+      "expected": "Studio woman's plaid shirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-20",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "20"
+      ],
+      "text": "Red-brown plaid shirt worn by the Studio woman."
+    },
+    {
+      "requirement_id": "S3-pre-21",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "21"
+      ],
+      "predicate": "present",
+      "expected": "Studio woman's apron: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-21",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "21"
+      ],
+      "text": "Long pale apron worn by the Studio woman, over the shirt."
+    },
+    {
+      "requirement_id": "S3-pre-22",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "22"
+      ],
+      "predicate": "present",
+      "expected": "Studio woman's trousers: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-22",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "22"
+      ],
+      "text": "Blue-gray trousers worn by the Studio woman."
+    },
+    {
+      "requirement_id": "S3-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "6",
+        "1"
+      ],
+      "predicate": "beneath_roof",
+      "expected": "The window is beneath the steep roof.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "1",
+        "8"
+      ],
+      "predicate": "beams_cross_roof",
+      "expected": "The wooden beams cross the roof.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "9",
+        "10"
+      ],
+      "predicate": "on_easel",
+      "expected": "The painting stands on its easel.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "11",
+        "9"
+      ],
+      "predicate": "lamp_above_painting",
+      "expected": "The lamp is above the painting.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "12",
+        "14"
+      ],
+      "predicate": "shelves_hold_supplies",
+      "expected": "The shelves hold painting supplies.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "13",
+        "14"
+      ],
+      "predicate": "tables_hold_supplies",
+      "expected": "The worktables hold painting supplies.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-spa-10",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "6"
+      ],
+      "predicate": "near_window",
+      "expected": "The woman starts near the window.",
+      "quantifier": "start",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-spa-11",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "7"
+      ],
+      "predicate": "mug_at_mouth",
+      "expected": "The mug is at her mouth at the start.",
+      "quantifier": "start",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "7"
+      ],
+      "predicate": "lowers_mug",
+      "expected": "She lowers the mug.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "10"
+      ],
+      "predicate": "walks_to_easel",
+      "expected": "The Studio woman walks to her own left toward the easel.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "11"
+      ],
+      "predicate": "reaches_up",
+      "expected": "She reaches up toward the lamp.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot3",
+      "entities": [],
+      "text": "Wide view; the jars in the foreground are blurred."
+    },
+    {
+      "requirement_id": "S3-cut",
+      "kind": "cut",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "entities": [],
+      "text": "Shot2->Shot3: cut"
+    },
+    {
+      "requirement_id": "S4-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Studio woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-0",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "text": "A light-skinned woman with brown hair gathered up."
+    },
+    {
+      "requirement_id": "S4-mot-5",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "withdraws_hand",
+      "expected": "She withdraws her hand.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Attic art studio: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-1",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "text": "A warm, sunlit attic art studio with a steep timber roof."
+    },
+    {
+      "requirement_id": "S4-pre-9",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "9"
+      ],
+      "predicate": "present",
+      "expected": "Woodland painting: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-9",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "9"
+      ],
+      "text": "A tall painting depicting dark trees around a luminous opening, with a luminous woodland paint surface in cream, ocher and dark brown paint raised in rough ridges."
+    },
+    {
+      "requirement_id": "S4-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot4",
+      "entities": [
+        "9"
+      ],
+      "predicate": null,
+      "expected": "Dark branching tree forms are visible across the canvas at the end.",
+      "quantifier": "end",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S4-pre-11",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "11"
+      ],
+      "predicate": "present",
+      "expected": "White adjustable lamp: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-11",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "11"
+      ],
+      "text": "A white adjustable lamp with a vented rear housing and a broad off-white shade on a jointed arm."
+    },
+    {
+      "requirement_id": "S4-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "11"
+      ],
+      "predicate": "shade_at_left_edge",
+      "expected": "The lamp shade is at the left edge at the end.",
+      "quantifier": "end",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-pre-23",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "23"
+      ],
+      "predicate": "present",
+      "expected": "Studio woman's wristbands: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-23",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "23"
+      ],
+      "text": "Two dark wristbands worn on one wrist by the Studio woman."
+    },
+    {
+      "requirement_id": "S4-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "0",
+        "9"
+      ],
+      "predicate": "beside_painting",
+      "expected": "Her lamp-adjusting hand is beside the painting.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "0",
+        "11"
+      ],
+      "predicate": "grips_housing",
+      "expected": "Her hand grips the lamp's rear housing.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "0",
+        "11"
+      ],
+      "predicate": "lowers_shade",
+      "expected": "She lowers the lamp shade on its arm.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "0",
+        "11",
+        "9"
+      ],
+      "predicate": "turns_shade_toward_canvas",
+      "expected": "She turns the lamp shade toward the painting's canvas.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "0",
+        "11"
+      ],
+      "predicate": "releases_lamp",
+      "expected": "She releases the lamp.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-cam-move",
+      "kind": "camera_movement",
+      "shot_id": "Shot4",
+      "entities": [],
+      "text": "Gentle reframing from the lamp and upper canvas edge toward the luminous woodland paint surface"
+    },
+    {
+      "requirement_id": "S4-cut",
+      "kind": "cut",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "entities": [],
+      "text": "Shot3->Shot4: cut"
+    },
+    {
+      "requirement_id": "S5-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Studio woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-0",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "0"
+      ],
+      "text": "A light-skinned woman with brown hair gathered up."
+    },
+    {
+      "requirement_id": "S5-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot5",
+      "entities": [
+        "0"
+      ],
+      "predicate": "repositions_fingers",
+      "expected": "Her fingers change position.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S5-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot5",
+      "entities": [
+        "0"
+      ],
+      "predicate": "turns_hand_upright",
+      "expected": "Her hand turns upright.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S5-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot5",
+      "entities": [
+        "0"
+      ],
+      "predicate": "withdraws_lower_right",
+      "expected": "Her hand withdraws downward and toward her own right.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S5-mot-5",
+      "kind": "motion",
+      "shot_id": "Shot5",
+      "entities": [
+        "0"
+      ],
+      "predicate": "dips_head",
+      "expected": "She dips her head.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S5-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Attic art studio: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-1",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "1"
+      ],
+      "text": "A warm, sunlit attic art studio with a steep timber roof."
+    },
+    {
+      "requirement_id": "S5-pre-9",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "9"
+      ],
+      "predicate": "present",
+      "expected": "Woodland painting: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-9",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "9"
+      ],
+      "text": "A tall painting depicting dark trees around a luminous opening, with a luminous woodland paint surface in cream, ocher and dark brown paint raised in rough ridges."
+    },
+    {
+      "requirement_id": "S5-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "9"
+      ],
+      "predicate": "fills_foreground",
+      "expected": "The painting fills the foreground.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S5-pre-20",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "20"
+      ],
+      "predicate": "present",
+      "expected": "Studio woman's plaid shirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-20",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "20"
+      ],
+      "text": "Red-brown plaid shirt worn by the Studio woman."
+    },
+    {
+      "requirement_id": "S5-pre-23",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "23"
+      ],
+      "predicate": "present",
+      "expected": "Studio woman's wristbands: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-23",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "23"
+      ],
+      "text": "Two dark wristbands worn on one wrist by the Studio woman."
+    },
+    {
+      "requirement_id": "S5-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "0",
+        "9"
+      ],
+      "predicate": "behind_right_edge",
+      "expected": "The woman is behind the painting's screen-right edge.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S5-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "0",
+        "9"
+      ],
+      "predicate": "watches_surface",
+      "expected": "She looks at the painting's surface.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S5-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot5",
+      "entities": [
+        "0",
+        "9"
+      ],
+      "predicate": "slides_hand_over_paint",
+      "expected": "Her hand gently slides across the textured paint in contact with it.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S5-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot5",
+      "entities": [],
+      "text": "Oblique angle; shallow focus; the woman's gathered brown hair and plaid shirt are softly blurred."
+    },
+    {
+      "requirement_id": "S5-cut",
+      "kind": "cut",
+      "shot_id": "Shot5",
+      "from_shot": "Shot4",
+      "entities": [],
+      "text": "Shot4->Shot5: cut"
+    },
+    {
+      "requirement_id": "S6-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Studio woman: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-0",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "0"
+      ],
+      "text": "A light-skinned woman with brown hair gathered up."
+    },
+    {
+      "requirement_id": "S6-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot6",
+      "entities": [
+        "0"
+      ],
+      "predicate": null,
+      "expected": "Her brown hair is visible at the end.",
+      "quantifier": "end",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S6-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot6",
+      "entities": [
+        "0"
+      ],
+      "predicate": null,
+      "expected": "Her hair is gathered at the end.",
+      "quantifier": "end",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S6-app-3",
+      "kind": "appearance",
+      "shot_id": "Shot6",
+      "entities": [
+        "0"
+      ],
+      "predicate": null,
+      "expected": "Loose hair strands are visible at the end.",
+      "quantifier": "end",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S6-app-4",
+      "kind": "appearance",
+      "shot_id": "Shot6",
+      "entities": [
+        "0"
+      ],
+      "predicate": null,
+      "expected": "Warm light falls across one side of her face at the end.",
+      "quantifier": "end",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S6-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "0"
+      ],
+      "predicate": "lowered_gaze",
+      "expected": "At the end, her gaze is lowered toward the work below.",
+      "quantifier": "end",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Attic art studio: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-1",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "1"
+      ],
+      "text": "A warm, sunlit attic art studio with a steep timber roof."
+    },
+    {
+      "requirement_id": "S6-pre-8",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "8"
+      ],
+      "predicate": "present",
+      "expected": "Dark roof beams: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-8",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "8"
+      ],
+      "text": "Dark wooden roof beams."
+    },
+    {
+      "requirement_id": "S6-pre-14",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "14"
+      ],
+      "predicate": "present",
+      "expected": "Painting supplies: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-14",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "14"
+      ],
+      "text": "A collection of painting supplies."
+    },
+    {
+      "requirement_id": "S6-pre-16",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "16"
+      ],
+      "predicate": "present",
+      "expected": "Wooden worktable: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-16",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "16"
+      ],
+      "text": "A wooden worktable."
+    },
+    {
+      "requirement_id": "S6-pre-17",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "17"
+      ],
+      "predicate": "present",
+      "expected": "Paintbrush: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-17",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "17"
+      ],
+      "text": "A slender brown paintbrush."
+    },
+    {
+      "requirement_id": "S6-pre-18",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "18"
+      ],
+      "predicate": "present",
+      "expected": "Cream supply jar: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-18",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "18"
+      ],
+      "text": "A small, cream-colored supply jar."
+    },
+    {
+      "requirement_id": "S6-pre-19",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "19"
+      ],
+      "predicate": "present",
+      "expected": "Wooden studio door: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-19",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "19"
+      ],
+      "text": "A wooden door."
+    },
+    {
+      "requirement_id": "S6-pre-20",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "20"
+      ],
+      "predicate": "present",
+      "expected": "Studio woman's plaid shirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-20",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "20"
+      ],
+      "text": "Red-brown plaid shirt worn by the Studio woman."
+    },
+    {
+      "requirement_id": "S6-pre-21",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "21"
+      ],
+      "predicate": "present",
+      "expected": "Studio woman's apron: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-21",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "21"
+      ],
+      "text": "Long pale apron worn by the Studio woman, over the shirt."
+    },
+    {
+      "requirement_id": "S6-pre-23",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "23"
+      ],
+      "predicate": "present",
+      "expected": "Studio woman's wristbands: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-23",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "23"
+      ],
+      "text": "Two dark wristbands worn on one wrist by the Studio woman."
+    },
+    {
+      "requirement_id": "S6-pre-24",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "24"
+      ],
+      "predicate": "present",
+      "expected": "Studio woman's pendant: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-24",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "24"
+      ],
+      "text": "Small rectangular pendant worn by the Studio woman."
+    },
+    {
+      "requirement_id": "S6-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "0",
+        "16"
+      ],
+      "predicate": "at_worktable",
+      "expected": "The woman works at the wooden worktable.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "14",
+        "16"
+      ],
+      "predicate": "scattered_on_table",
+      "expected": "Painting supplies are scattered at the worktable.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "17",
+        "18"
+      ],
+      "predicate": "brush_beside_jar",
+      "expected": "The paintbrush is handled beside the supply jar.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "21",
+        "20"
+      ],
+      "predicate": "apron_over_shirt",
+      "expected": "Her apron lies over her shirt.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "0",
+        "23"
+      ],
+      "predicate": "bands_on_one_wrist",
+      "expected": "The wristbands encircle one wrist.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "8",
+        "0"
+      ],
+      "predicate": "beams_behind_woman",
+      "expected": "The attic roof beams are behind the woman at the end.",
+      "quantifier": "end",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S6-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "19",
+        "0"
+      ],
+      "predicate": "door_behind_woman",
+      "expected": "The door is behind the woman at the end.",
+      "quantifier": "end",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S6-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot6",
+      "entities": [
+        "0",
+        "14"
+      ],
+      "predicate": "reaches_among_supplies",
+      "expected": "She reaches among the painting supplies.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot6",
+      "entities": [
+        "0",
+        "17"
+      ],
+      "predicate": "handles_brush",
+      "expected": "She handles the Paintbrush.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-cam-move",
+      "kind": "camera_movement",
+      "shot_id": "Shot6",
+      "entities": [],
+      "text": "Framing rises continuously from her hands and apron to her face and pendant"
+    },
+    {
+      "requirement_id": "S6-cut",
+      "kind": "cut",
+      "shot_id": "Shot6",
+      "from_shot": "Shot5",
+      "entities": [],
+      "text": "Shot5->Shot6: cut"
+    }
+  ],
+  "prompt_registry_sha256": "0b68cef9acceab855b242d24525b6864517a5a8a2ab688600d223be34c2b403f",
+  "narrative_sha256": "e53499f8d8b805e812b50e8f13224b7c2a356a3460d9be95d045e6c4ddbe90cd"
+}

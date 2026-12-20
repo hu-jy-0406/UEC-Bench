@@ -1,0 +1,594 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "JRuA4AnW_cw_s00080_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Armored man",
+   "description": "Muscular shaved-headed adult with medium brown skin, a bare chest, bare shoulders and large hands."
+  },
+  "1": {
+   "label": "character",
+   "name": "Slumped young person",
+   "description": "Young person with very closely cropped hair."
+  },
+  "2": {
+   "label": "location",
+   "name": "Dim room",
+   "description": "Dim room with greenish shadows."
+  },
+  "3": {
+   "label": "object",
+   "name": "Shallow stone steps",
+   "description": "Shallow stone steps."
+  },
+  "4": {
+   "label": "object",
+   "name": "Armored man's harness",
+   "description": "Ribbed gold-colored harness straps worn by the armored man."
+  },
+  "5": {
+   "label": "object",
+   "name": "Armored man's arm armor",
+   "description": "Weathered gold-colored arm armor worn by the armored man; the forearm armor is worn and segmented."
+  },
+  "6": {
+   "label": "object",
+   "name": "Armored man's shin armor",
+   "description": "Weathered gold-colored shin armor worn by the armored man."
+  },
+  "7": {
+   "label": "object",
+   "name": "Slumped young person's garment",
+   "description": "Dark loose garment worn by the slumped young person."
+  },
+  "8": {
+   "label": "object",
+   "name": "Dim room floor",
+   "description": "Dusty floor."
+  },
+  "9": {
+   "label": "object",
+   "name": "Dim room walls",
+   "description": "Rough walls."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "low wide composition",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      2
+     ],
+     "expected": "Haze is visible in the room.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-app-2",
+     "entities": [
+      2
+     ],
+     "expected": "Shafts of pale daylight cut through the haze.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-app-3",
+     "entities": [
+      2
+     ],
+     "expected": "The room has bright diffuse light.",
+     "quantifier": "throughout"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      2,
+      8,
+      3
+     ],
+     "expected": "The haze crossed by daylight shafts is above the floor and steps.",
+     "predicate": "haze_and_light_above",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "The man kneels.",
+     "predicate": "kneeling_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The young person rests against the man.",
+     "predicate": "resting_against",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "The young person's legs extend toward the young person's own left.",
+     "predicate": "legs_extended_left",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "The kneeling man has one knee raised.",
+     "predicate": "one_knee_raised",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      1
+     ],
+     "expected": "The young person's posture is slumped.",
+     "predicate": "slumped_posture",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man lowers his extended arm toward the young person.",
+     "predicate": "lower_extended_arm",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man bends forward over the young person.",
+     "predicate": "bend_forward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man settles into a posture supporting the young person.",
+     "predicate": "settle_into_support",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "tight close-up concentrating on the Armored man",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "The man's brow is tense.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "Pale light grazes the man's left temple and shoulder.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      1
+     ],
+     "expected": "The young person's head is partly visible at the lower right of the image.",
+     "predicate": "head_partial_lower_right",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The young person remains close against the man in a supporting position.",
+     "predicate": "close_supporting_position",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man stays bent toward the young person.",
+     "predicate": "remain_bent_toward",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The man draws his face into a strained grimace.",
+     "predicate": "form_strained_grimace",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The man exposes his teeth.",
+     "predicate": "expose_teeth",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The man opens his mouth wide.",
+     "predicate": "open_mouth_wide",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "intimate detail view",
+    "camera_movement": "camera holds on this detail",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "The young person's eyes stay closed.",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-app-2",
+     "entities": [
+      1
+     ],
+     "expected": "The young person's mouth is relaxed.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-app-3",
+     "entities": [
+      2
+     ],
+     "expected": "The room has subdued side light.",
+     "quantifier": "throughout"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The young person's face rests against the man's chest.",
+     "predicate": "face_against_chest",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man's hand cups the young person's cheek.",
+     "predicate": "cup_cheek",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man's hand supports the underside of the young person's jaw.",
+     "predicate": "support_jaw",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "The man's forearm armor fills the lower left of the image.",
+     "predicate": "armor_lower_left",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      0,
+      4,
+      5
+     ],
+     "expected": "Part of the man's harness is visible above his forearm armor.",
+     "predicate": "partial_harness_above_armor",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man's supporting hand stays in contact with the young person.",
+     "predicate": "maintain_hand_contact",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      1
+     ],
+     "expected": "The young person's posture stays slumped.",
+     "predicate": "slumped_posture",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man's hand makes a slight supporting adjustment against the young person.",
+     "predicate": "slight_supporting_adjustment",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "close view with tight framing",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "The man's face appears strained.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "The man's mouth is slightly open.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-app-3",
+     "entities": [
+      0
+     ],
+     "expected": "Pale light falls on the man's left shoulder.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The young person's head stays nestled against the man.",
+     "predicate": "head_nestled_against_man",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      1
+     ],
+     "expected": "The young person's head stays at the lower right of the image.",
+     "predicate": "head_lower_right",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "The man looks toward screen right.",
+     "predicate": "gaze_screen_right",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "The man's face passes above the upper image edge.",
+     "predicate": "face_above_frame",
+     "coordinate_frame": "screen",
+     "quantifier": "end"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "The man's neck becomes prominent in the image.",
+     "predicate": "neck_prominent",
+     "coordinate_frame": "screen",
+     "quantifier": "end"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man lowers his face toward the young person.",
+     "predicate": "lower_face_toward_person",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The man lifts his face.",
+     "predicate": "lift_face",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The man finishes by lifting his head upward.",
+     "predicate": "final_head_lift",
+     "coordinate_frame": "world",
+     "quantifier": "end"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man bends his face close to the crown of the young person's head.",
+     "predicate": "bend_face_close_to_crown",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

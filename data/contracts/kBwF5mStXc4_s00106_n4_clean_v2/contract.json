@@ -1,0 +1,762 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "kBwF5mStXc4_s00106_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Costumed man",
+   "description": "A dark-haired, bearded adult man in costume; he is barefoot."
+  },
+  "1": {
+   "label": "character",
+   "name": "Patterned-jacket man",
+   "description": "A curly-haired, bearded man."
+  },
+  "2": {
+   "label": "location",
+   "name": "Convenience shopfront",
+   "description": "The street exterior of a dark teal convenience shop."
+  },
+  "3": {
+   "label": "location",
+   "name": "Separate interior entrance",
+   "description": "An interior entrance, separate from the shopfront."
+  },
+  "4": {
+   "label": "object",
+   "name": "Open neon sign",
+   "description": "A green neon sign reading Open."
+  },
+  "5": {
+   "label": "object",
+   "name": "Shop window notices",
+   "description": "A collection of crowded notices and posters covering the shop window and shopfront."
+  },
+  "6": {
+   "label": "object",
+   "name": "Shop glass door",
+   "description": "A glass door of the shop."
+  },
+  "7": {
+   "label": "object",
+   "name": "Interior glazed door",
+   "description": "A pale glazed door and its doorway."
+  },
+  "8": {
+   "label": "object",
+   "name": "Interior roller blind",
+   "description": "A dark roller blind."
+  },
+  "9": {
+   "label": "object",
+   "name": "Fire-door notice",
+   "description": "A blue circular fire-door notice."
+  },
+  "10": {
+   "label": "object",
+   "name": "Costumed man's coat",
+   "description": "Long tan shaggy coat worn by the Costumed man."
+  },
+  "11": {
+   "label": "object",
+   "name": "Costumed man's shirt",
+   "description": "Pale shirt worn by the Costumed man."
+  },
+  "12": {
+   "label": "object",
+   "name": "Costumed man's trousers",
+   "description": "Black trousers worn by the Costumed man."
+  },
+  "13": {
+   "label": "object",
+   "name": "Costumed man's dog ears",
+   "description": "Floppy brown dog ears, hanging down, worn by the Costumed man."
+  },
+  "14": {
+   "label": "object",
+   "name": "Costumed man's costume nose",
+   "description": "Round black costume nose worn by the Costumed man."
+  },
+  "15": {
+   "label": "object",
+   "name": "Costumed man's collar",
+   "description": "Red collar worn by the Costumed man."
+  },
+  "16": {
+   "label": "object",
+   "name": "Red leash",
+   "description": "Red leash attached at the Costumed man's collar, hanging down his front."
+  },
+  "17": {
+   "label": "object",
+   "name": "Patterned-jacket man's jacket",
+   "description": "Navy jacket with red-orange patterns and a yellow collar, worn by the Patterned-jacket man."
+  },
+  "18": {
+   "label": "object",
+   "name": "Patterned-jacket man's trousers",
+   "description": "Gray trousers worn by the Patterned-jacket man."
+  },
+  "19": {
+   "label": "object",
+   "name": "Patterned-jacket man's shoes",
+   "description": "Dark shoes worn by the Patterned-jacket man."
+  },
+  "20": {
+   "label": "object",
+   "name": "Black backpack",
+   "description": "Black backpack with straps, worn by the Patterned-jacket man."
+  },
+  "21": {
+   "label": "object",
+   "name": "Entrance red walls",
+   "description": "Red walls of the interior entrance."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Full-body street view (the Costumed man shown full body).",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      4,
+      2
+     ],
+     "expected": "The neon sign is at the shopfront.",
+     "predicate": "at_shopfront",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      5,
+      2
+     ],
+     "expected": "Notices crowd the shop window.",
+     "predicate": "crowded_in_window",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "The Costumed man stands.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "Both of his hands are in his pockets.",
+     "predicate": "hands_in_pockets",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      16
+     ],
+     "expected": "The leash curves toward the left of the image.",
+     "predicate": "curves_left",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      1,
+      6,
+      2
+     ],
+     "expected": "The Patterned-jacket man comes out of the shop through its glass door.",
+     "predicate": "exit_shop",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "The Patterned-jacket man turns.",
+     "predicate": "turn",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The Patterned-jacket man steps close to the Costumed man.",
+     "predicate": "step_close",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-4",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The Patterned-jacket man raises a hand toward the Costumed man's face.",
+     "predicate": "raise_hand_toward_face",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-5",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The Costumed man turns to look at the Patterned-jacket man.",
+     "predicate": "turn_to_look",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Chest-up framing of the Costumed man, seen over the Patterned-jacket man's shoulder.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    4,
+    10,
+    13,
+    14,
+    15,
+    16,
+    17,
+    20
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "The Costumed man's brows are knitted.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      20
+     ],
+     "expected": "The backpack occupies the right foreground.",
+     "predicate": "right_foreground",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      4,
+      0,
+      1
+     ],
+     "expected": "The neon sign is behind both men.",
+     "predicate": "neon_behind_men",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      13
+     ],
+     "expected": "His costume ears hang down.",
+     "predicate": "ears_hanging",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The Patterned-jacket man's hand rests on the upper side of the Costumed man's head.",
+     "predicate": "hand_resting_on_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The Costumed man watches the Patterned-jacket man's interaction with him.",
+     "predicate": "watch_companion",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1,
+      0,
+      14
+     ],
+     "expected": "The Patterned-jacket man moves his hand from near the costume nose onto the upper side of the Costumed man's head.",
+     "predicate": "move_hand_to_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "The Patterned-jacket man lowers his hand.",
+     "predicate": "lower_hand",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The Costumed man tilts his head slightly.",
+     "predicate": "tilt_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "The Costumed man opens his mouth.",
+     "predicate": "open_mouth",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "The Costumed man glances down.",
+     "predicate": "glance_down",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Close view that favors the Patterned-jacket man",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    5,
+    13,
+    14,
+    17,
+    20
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      5,
+      2
+     ],
+     "expected": "Posters cover the shopfront.",
+     "predicate": "poster_covered",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      1,
+      20
+     ],
+     "expected": "The Patterned-jacket man's backpack straps are visible.",
+     "predicate": "straps_visible_on_man",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      13
+     ],
+     "expected": "His visible costume ear hangs down.",
+     "predicate": "ear_hanging",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      0,
+      13,
+      14
+     ],
+     "expected": "The Costumed man's shaggy shoulder, hanging ear and costume nose fill the left foreground.",
+     "predicate": "left_foreground_details",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The Patterned-jacket man faces the Costumed man.",
+     "predicate": "facing_companion",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The men interact at close range.",
+     "predicate": "close_range",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      1
+     ],
+     "expected": "The Patterned-jacket man's arms are extended.",
+     "predicate": "arms_extended",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-8",
+     "entities": [
+      5,
+      0,
+      1
+     ],
+     "expected": "The shop notices are behind both men.",
+     "predicate": "notices_behind_men",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "The Patterned-jacket man moves his mouth expressively.",
+     "predicate": "expressive_mouth_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "The Patterned-jacket man breaks into a broad smile.",
+     "predicate": "break_into_smile",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "The Patterned-jacket man leans slightly lower.",
+     "predicate": "lean_lower",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The Patterned-jacket man leans slightly closer to the Costumed man.",
+     "predicate": "lean_closer",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "The Costumed man remains nearly still, allowing the specified eye and gaze movements.",
+     "predicate": "nearly_still",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-mot-6",
+     "entities": [
+      0
+     ],
+     "expected": "The Costumed man closes his eyes.",
+     "predicate": "close_eyes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-7",
+     "entities": [
+      0
+     ],
+     "expected": "The Costumed man lowers his gaze.",
+     "predicate": "lower_gaze",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    3,
+    7,
+    8,
+    9,
+    10,
+    11,
+    13,
+    14,
+    16,
+    21
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      7
+     ],
+     "expected": "Bright daylight visibly shines through the glazed door.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-app-2",
+     "entities": [
+      7
+     ],
+     "expected": "The doorway is bright at the end of the shot.",
+     "quantifier": "end"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      8,
+      7
+     ],
+     "expected": "The glazed door has the roller blind.",
+     "predicate": "blind_at_door",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      9,
+      7
+     ],
+     "expected": "The fire-door notice is at the glazed door.",
+     "predicate": "notice_at_door",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      16,
+      11
+     ],
+     "expected": "The leash runs down the Costumed man's pale shirt.",
+     "predicate": "leash_down_shirt",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "During the arm-spreading gesture, an open palm is turned upward.",
+     "predicate": "open_palm_upward",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      7
+     ],
+     "expected": "The doorway is empty at the end of the shot.",
+     "predicate": "empty_doorway",
+     "coordinate_frame": "world",
+     "quantifier": "end"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      0,
+      7,
+      3
+     ],
+     "expected": "The Costumed man comes through the doorway into the separate interior entrance.",
+     "predicate": "enter_through_doorway",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The Costumed man walks toward the camera.",
+     "predicate": "walk_toward_camera",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The Costumed man spreads his arms.",
+     "predicate": "spread_arms",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "The Costumed man lowers his arms.",
+     "predicate": "lower_arms",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "The Costumed man passes out of view.",
+     "predicate": "pass_out_of_view",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": [
+  {
+   "id": "X-1",
+   "shot_ids": [
+    "Shot2",
+    "Shot3"
+   ],
+   "dimension": "spatial",
+   "entities": [
+    1,
+    0
+   ],
+   "expected": "Shot3 is a reverse view of Shot2.",
+   "predicate": "reverse_view_of",
+   "coordinate_frame": "camera",
+   "quantifier": "cross_shot"
+  }
+ ]
+}

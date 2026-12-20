@@ -1,0 +1,606 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "pp5vs_dzZaI_s00015_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Dark-haired woman",
+   "description": "A woman with shoulder-length dark brown hair."
+  },
+  "1": {
+   "label": "location",
+   "name": "Nighttime exterior walkway",
+   "description": "A dark, subdued, shadowy nighttime exterior walkway in dim, cool light."
+  },
+  "2": {
+   "label": "object",
+   "name": "White porch railing",
+   "description": "A white porch railing."
+  },
+  "3": {
+   "label": "object",
+   "name": "Tan hooded coat",
+   "description": "A tan hooded coat."
+  },
+  "4": {
+   "label": "object",
+   "name": "Dark-haired woman's sweater",
+   "description": "Cream high-neck striped sweater with blue, gray and dark stripes, worn by the Dark-haired woman."
+  },
+  "5": {
+   "label": "object",
+   "name": "Dark-haired woman's pendant",
+   "description": "Small pendant hanging at the chest of the Dark-haired woman."
+  },
+  "6": {
+   "label": "object",
+   "name": "Dark-haired woman's rings",
+   "description": "Rings worn on the hands of the Dark-haired woman."
+  },
+  "7": {
+   "label": "object",
+   "name": "House siding",
+   "description": "Pale house siding."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "close view",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    7
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "Her brow is furrowed.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "Her lips are slightly parted.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The woman is beside the porch railing.",
+     "predicate": "beside",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "The woman is beside the house siding.",
+     "predicate": "beside",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "Her hair falls across one cheek.",
+     "predicate": "hair_across_cheek",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      0,
+      3,
+      4
+     ],
+     "expected": "She wears the coat over the sweater.",
+     "predicate": "wearing_layers",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "She watches toward screen left, keeping her gaze there during the head lean and settling back.",
+     "predicate": "gaze_direction",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "She subtly leans her head to her own left.",
+     "predicate": "head_lean",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "She settles back from the head lean.",
+     "predicate": "settle_back",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "wider view, framed from about the waist up",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "Her lips are parted.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The woman stands.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "She is beside the railing.",
+     "predicate": "beside",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "She is on the walkway.",
+     "predicate": "on_walkway",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The railing recedes behind her toward screen right.",
+     "predicate": "railing_recession",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      3
+     ],
+     "expected": "The coat is open.",
+     "predicate": "open",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      0,
+      3,
+      4
+     ],
+     "expected": "She wears the coat over the sweater.",
+     "predicate": "wearing_layers",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-7",
+     "entities": [
+      0
+     ],
+     "expected": "She looks slightly to her own left.",
+     "predicate": "gaze_direction",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "She lowers her gaze to her coat.",
+     "predicate": "lower_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "She raises her face.",
+     "predicate": "raise_face",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "A hand crosses her chest as she raises her face.",
+     "predicate": "hand_crosses_chest",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "She bows her head again.",
+     "predicate": "bow_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "Her dark hair falls over her face as she bows her head.",
+     "predicate": "hair_falls_over_face",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "tight insert",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "Her torso and hands are centered in the frame.",
+     "predicate": "centered_body_regions",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "She is beside the porch railing.",
+     "predicate": "beside",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "Most of her head is outside the frame.",
+     "predicate": "head_cropping",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "Her head is bowed.",
+     "predicate": "head_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      4,
+      3
+     ],
+     "expected": "The sweater is visible between the coat's front panels.",
+     "predicate": "visible_between_panels",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      5,
+      3
+     ],
+     "expected": "The pendant is visible between the coat's front panels.",
+     "predicate": "visible_between_panels",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      3
+     ],
+     "expected": "The adjustment leaves the coat partly open.",
+     "predicate": "partly_open",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "She grips the coat fabric around her waist with both hands.",
+     "predicate": "grip_fabric",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "She tugs the coat fabric around her waist with both hands.",
+     "predicate": "tug_fabric",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "She changes her grip from one coat front edge to the other.",
+     "predicate": "change_grip",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "She gathers the coat panels closer.",
+     "predicate": "gather_panels",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "medium view",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "Her lips are gently parted.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "She is beside the railing.",
+     "predicate": "beside",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      3
+     ],
+     "expected": "The coat is open.",
+     "predicate": "open",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      0,
+      3,
+      4
+     ],
+     "expected": "She wears the coat over the sweater.",
+     "predicate": "wearing_layers",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      3,
+      5
+     ],
+     "expected": "The pendant is visible inside the open coat.",
+     "predicate": "pendant_inside_open_coat",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "She holds her gaze ahead and slightly toward screen left.",
+     "predicate": "held_gaze",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      0
+     ],
+     "expected": "She maintains the settled upright pose.",
+     "predicate": "maintained_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      2
+     ],
+     "expected": "The railing trails into the right background.",
+     "predicate": "railing_recession",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "She lifts her head from a bowed position.",
+     "predicate": "lift_bowed_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "Her hair shifts away from her face as she lifts her head.",
+     "predicate": "hair_shifts_away",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "She settles into an upright posture.",
+     "predicate": "settle_upright",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

@@ -1,0 +1,1080 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "MTYQT6fSzaE_s00028_n6_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Bearded man",
+   "description": "An older, light-skinned man with loose shoulder-length gray hair, a gray beard and a lined face."
+  },
+  "1": {
+   "label": "character",
+   "name": "Tied-hair person",
+   "description": "A person with light hair tied back."
+  },
+  "2": {
+   "label": "character",
+   "name": "Tall-hatted person",
+   "description": "A person identified as the Tall-hatted person."
+  },
+  "3": {
+   "label": "location",
+   "name": "Narrow alley",
+   "description": "A narrow, cobbled, dark alley at night, lit by lamps."
+  },
+  "4": {
+   "label": "object",
+   "name": "Horizontal wall bars",
+   "description": "Heavy horizontal bars."
+  },
+  "5": {
+   "label": "object",
+   "name": "Low pipe",
+   "description": "A low pipe."
+  },
+  "6": {
+   "label": "object",
+   "name": "Wall lamps",
+   "description": "Wall-mounted lamps casting warm light."
+  },
+  "7": {
+   "label": "object",
+   "name": "Bearded man's shadow",
+   "description": "The cast shadow (silhouette) of the Bearded man."
+  },
+  "8": {
+   "label": "object",
+   "name": "Low rail",
+   "description": "A low rail."
+  },
+  "9": {
+   "label": "object",
+   "name": "Slender implement",
+   "description": "A slender implement with a narrow light-catching shaft."
+  },
+  "10": {
+   "label": "object",
+   "name": "Bearded man's knit cap",
+   "description": "Black knit cap worn by the Bearded man."
+  },
+  "11": {
+   "label": "object",
+   "name": "Bearded man's coat",
+   "description": "Worn brown coat with worn brown sleeves worn by the Bearded man."
+  },
+  "12": {
+   "label": "object",
+   "name": "Bearded man's scarf",
+   "description": "Dark scarf worn by the Bearded man."
+  },
+  "13": {
+   "label": "object",
+   "name": "Tied-hair person's jacket",
+   "description": "Dark jacket with a pale raised collar worn by the Tied-hair person."
+  },
+  "14": {
+   "label": "object",
+   "name": "Tied-hair person's trousers",
+   "description": "Dark trousers worn by the Tied-hair person."
+  },
+  "15": {
+   "label": "object",
+   "name": "Tall-hatted person's hat",
+   "description": "Dark tall-crowned brimmed hat worn by the Tall-hatted person."
+  },
+  "16": {
+   "label": "object",
+   "name": "Tall-hatted person's coat",
+   "description": "Long dark coat worn by the Tall-hatted person."
+  },
+  "17": {
+   "label": "object",
+   "name": "Reinforced alley wall",
+   "description": "Reinforced wall of the alley."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "framed approximately waist-up",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    3,
+    4,
+    5,
+    7,
+    10,
+    11,
+    12,
+    17
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      3
+     ],
+     "expected": "The illumination is dim.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-app-2",
+     "entities": [
+      7
+     ],
+     "expected": "His cast shadow is enlarged.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-app-3",
+     "entities": [
+      0
+     ],
+     "expected": "He maintains a tense expression.",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S1-app-4",
+     "entities": [
+      3
+     ],
+     "expected": "The illumination is greenish.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-app-5",
+     "entities": [
+      3
+     ],
+     "expected": "The illumination is directional.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-app-6",
+     "entities": [
+      0
+     ],
+     "expected": "He maintains an attentive expression.",
+     "quantifier": "throughout"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "He stands.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0,
+      17
+     ],
+     "expected": "He is beside the wall.",
+     "predicate": "beside",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      4
+     ],
+     "expected": "The bars are horizontal.",
+     "predicate": "orientation",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      17,
+      4
+     ],
+     "expected": "The bars cross the wall.",
+     "predicate": "crossing_wall",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      17,
+      5
+     ],
+     "expected": "The pipe crosses the wall.",
+     "predicate": "pipe_crosses_wall",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      3
+     ],
+     "expected": "The alley recedes at screen left.",
+     "predicate": "receding_left",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "His shadow is cast to the right.",
+     "predicate": "shadow_direction",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-8",
+     "entities": [
+      5
+     ],
+     "expected": "The pipe is low.",
+     "predicate": "pipe_height",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "He makes small mouth movements.",
+     "predicate": "mouth_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He makes small head movements.",
+     "predicate": "head_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "He makes small hand movements.",
+     "predicate": "hand_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "wide composition of the alley",
+    "camera_movement": "holds the wide alley composition steady",
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    3,
+    6,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      3
+     ],
+     "expected": "The alley has pools of warm wall-lamp light.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-2",
+     "entities": [
+      3
+     ],
+     "expected": "The alley's shadows are deep.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-3",
+     "entities": [
+      3
+     ],
+     "expected": "The alley's shadows are green-black.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      2,
+      1
+     ],
+     "expected": "The Tall-hatted person is several paces behind the Tied-hair person.",
+     "predicate": "separation",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      17
+     ],
+     "expected": "The reinforced wall is on screen right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      6
+     ],
+     "expected": "The lamps diminish into the distance.",
+     "predicate": "distance_arrangement",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      6
+     ],
+     "expected": "The lamps are wall lamps.",
+     "predicate": "wall_mounted",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      3
+     ],
+     "expected": "Pools of wall-lamp light interrupt the shadows.",
+     "predicate": "light_shadow_distribution",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "The Tied-hair person walks toward the foreground.",
+     "predicate": "approach",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      2,
+      1
+     ],
+     "expected": "The Tall-hatted person follows the approaching Tied-hair person.",
+     "predicate": "follow",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    3,
+    4,
+    7,
+    11,
+    12,
+    17
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "His mouth is open while he spreads his hands.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-app-2",
+     "entities": [
+      0,
+      11
+     ],
+     "expected": "His sleeves catch the dim side light.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-app-3",
+     "entities": [
+      0,
+      12
+     ],
+     "expected": "His scarf remains in shadow.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-app-4",
+     "entities": [
+      0
+     ],
+     "expected": "His hair catches the dim side light.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-app-5",
+     "entities": [
+      0,
+      11
+     ],
+     "expected": "His coat front remains in shadow.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0,
+      17
+     ],
+     "expected": "The man is beside the wall.",
+     "predicate": "beside",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      4,
+      0
+     ],
+     "expected": "The bars are behind the man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      7,
+      4
+     ],
+     "expected": "His silhouette is projected across the bars.",
+     "predicate": "shadow_projection",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "He adopts a settled pose.",
+     "predicate": "settled_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "He raises both hands before his torso.",
+     "predicate": "raise_hands",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He spreads both hands.",
+     "predicate": "spread_hands",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "He lets both hands drop.",
+     "predicate": "drop_hands",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      7,
+      0
+     ],
+     "expected": "His silhouette repeats his hand gesture.",
+     "predicate": "mirrored_gesture",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": "gentle reframing to the right following the people's movement",
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    3,
+    13,
+    15,
+    16,
+    17
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      1,
+      13
+     ],
+     "expected": "The Tied-hair person's collar catches the light.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-app-2",
+     "entities": [
+      1,
+      2
+     ],
+     "expected": "Deep shadows surround their bodies.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-app-3",
+     "entities": [
+      1
+     ],
+     "expected": "The Tied-hair person's hair catches the light.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      1,
+      2
+     ],
+     "expected": "The two people are close together.",
+     "predicate": "proximity",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      1,
+      2
+     ],
+     "expected": "Both people are in the foreground.",
+     "predicate": "foreground",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      17
+     ],
+     "expected": "The wall is on screen right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      1,
+      2,
+      13,
+      16,
+      15
+     ],
+     "expected": "The lit collar and tied hair appear against the other person's long dark coat and tall hat.",
+     "predicate": "visual_juxtaposition",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      1,
+      2
+     ],
+     "expected": "Their bodies overlap in the image.",
+     "predicate": "overlap",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      1,
+      2,
+      17
+     ],
+     "expected": "The pair struggle beside the wall.",
+     "predicate": "struggle_beside_wall",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "The Tied-hair person turns.",
+     "predicate": "turn",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      2,
+      1
+     ],
+     "expected": "The Tall-hatted person closes in on the Tied-hair person.",
+     "predicate": "close_in",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      1,
+      2
+     ],
+     "expected": "Their arms meet.",
+     "predicate": "arms_meet",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      1,
+      2
+     ],
+     "expected": "They grapple.",
+     "predicate": "grapple",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-5",
+     "entities": [
+      1,
+      2,
+      17
+     ],
+     "expected": "They shift together toward the reinforced wall.",
+     "predicate": "shift_toward_wall",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot5",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    3,
+    4,
+    8,
+    10,
+    17
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S5-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "Light reveals his face.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "Light reveals his beard.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-app-3",
+     "entities": [
+      0
+     ],
+     "expected": "Light reveals his hair.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S5-spa-1",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "The man is beside the wall bars.",
+     "predicate": "beside",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-2",
+     "entities": [
+      4
+     ],
+     "expected": "The bars are horizontal.",
+     "predicate": "orientation",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-3",
+     "entities": [
+      4,
+      17
+     ],
+     "expected": "The bars are on the alley wall.",
+     "predicate": "wall_bars",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-4",
+     "entities": [
+      0,
+      8
+     ],
+     "expected": "One arm remains extended toward the low rail.",
+     "predicate": "arm_extended",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S5-spa-5",
+     "entities": [
+      8
+     ],
+     "expected": "The rail is low.",
+     "predicate": "height",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-6",
+     "entities": [
+      8
+     ],
+     "expected": "The rail is at screen right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-7",
+     "entities": [
+      0,
+      10
+     ],
+     "expected": "His loose hair emerges beneath the cap.",
+     "predicate": "hair_beneath_cap",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-8",
+     "entities": [
+      0
+     ],
+     "expected": "He holds a tense pose.",
+     "predicate": "tense_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S5-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "He remains almost motionless, allowing the specified slight facial and hair movements.",
+     "predicate": "almost_motionless",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S5-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "There are slight changes around his mouth.",
+     "predicate": "mouth_changes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "There are slight changes around his eyes.",
+     "predicate": "eye_changes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "His hair shifts slightly.",
+     "predicate": "hair_shift",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot6",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    3,
+    9,
+    15,
+    16,
+    17
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S6-app-1",
+     "entities": [
+      1,
+      2
+     ],
+     "expected": "Deep shadow surrounds their overlapping bodies.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S6-spa-1",
+     "entities": [
+      1
+     ],
+     "expected": "The Tied-hair person is already lying down at the start.",
+     "predicate": "lying",
+     "coordinate_frame": "world",
+     "quantifier": "start"
+    },
+    {
+     "id": "S6-spa-2",
+     "entities": [
+      1,
+      17
+     ],
+     "expected": "The Tied-hair person lies beside the wall at the start.",
+     "predicate": "beside_wall",
+     "coordinate_frame": "world",
+     "quantifier": "start"
+    },
+    {
+     "id": "S6-spa-3",
+     "entities": [
+      17
+     ],
+     "expected": "The wall is on screen right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-4",
+     "entities": [
+      2,
+      1
+     ],
+     "expected": "The Tall-hatted person stands over the lying Tied-hair person.",
+     "predicate": "stand_over",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-5",
+     "entities": [
+      2,
+      9
+     ],
+     "expected": "The raised arm holds the Slender implement.",
+     "predicate": "holding",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-6",
+     "entities": [
+      1,
+      2
+     ],
+     "expected": "Overlapping bodies and deep shadow obscure the precise contact; no precise contact is required to be visible.",
+     "predicate": "contact_occlusion",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-spa-7",
+     "entities": [
+      3
+     ],
+     "expected": "The alley stretches away to screen left.",
+     "predicate": "receding_left",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-8",
+     "entities": [
+      3
+     ],
+     "expected": "The stretch of alley receding to the left is empty.",
+     "predicate": "empty_background",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S6-mot-1",
+     "entities": [
+      2
+     ],
+     "expected": "The Tall-hatted person bends slightly.",
+     "predicate": "bend",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-2",
+     "entities": [
+      2
+     ],
+     "expected": "The Tall-hatted person raises one arm overhead.",
+     "predicate": "raise_arm",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-3",
+     "entities": [
+      2
+     ],
+     "expected": "The Tall-hatted person lowers the raised arm.",
+     "predicate": "lower_arm",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-4",
+     "entities": [
+      2
+     ],
+     "expected": "The Tall-hatted person leans forward again.",
+     "predicate": "lean_forward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

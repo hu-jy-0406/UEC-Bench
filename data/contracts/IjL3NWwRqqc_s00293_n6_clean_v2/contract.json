@@ -1,0 +1,923 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "IjL3NWwRqqc_s00293_n6_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Dark-sleeved hand",
+   "description": "A light-skinned hand."
+  },
+  "1": {
+   "label": "character",
+   "name": "Bespectacled man",
+   "description": "A man with short swept-up light brown hair and light stubble."
+  },
+  "2": {
+   "label": "character",
+   "name": "Dark-haired man",
+   "description": "A man with medium-length wavy brown hair and a clean-shaven face."
+  },
+  "3": {
+   "label": "location",
+   "name": "Computer workspace",
+   "description": "A dim, green computer workspace (the green room)."
+  },
+  "4": {
+   "label": "object",
+   "name": "Metal button panel",
+   "description": "A metal button panel."
+  },
+  "5": {
+   "label": "object",
+   "name": "Panel buttons",
+   "description": "A group of round metal buttons with small raised markings."
+  },
+  "6": {
+   "label": "object",
+   "name": "Lower left-column button",
+   "description": "One of the panel's buttons."
+  },
+  "7": {
+   "label": "object",
+   "name": "Workspace desk",
+   "description": "A cluttered desk in the workspace."
+  },
+  "8": {
+   "label": "object",
+   "name": "Dark-haired man's chair",
+   "description": "The chair belonging to the Dark-haired man."
+  },
+  "9": {
+   "label": "object",
+   "name": "Brain-image monitor",
+   "description": "A glowing monitor displaying a grayscale head cross-section, smaller image panes and a graph."
+  },
+  "10": {
+   "label": "object",
+   "name": "Open laptop",
+   "description": "An open laptop."
+  },
+  "11": {
+   "label": "object",
+   "name": "Narrow vertical support",
+   "description": "A narrow vertical support."
+  },
+  "12": {
+   "label": "object",
+   "name": "Vertical wall trim",
+   "description": "Vertical trim on the dark wall."
+  },
+  "13": {
+   "label": "object",
+   "name": "Large foreground monitor",
+   "description": "A large monitor with a dark back."
+  },
+  "14": {
+   "label": "object",
+   "name": "Headband apparatus",
+   "description": "A dark curved band with small temple pieces (small side pieces at the temples)."
+  },
+  "15": {
+   "label": "object",
+   "name": "Warm hanging lamps",
+   "description": "A group of warm hanging lamps."
+  },
+  "16": {
+   "label": "object",
+   "name": "Desk equipment",
+   "description": "Desk equipment."
+  },
+  "17": {
+   "label": "object",
+   "name": "Hand's dark sleeve",
+   "description": "Dark sleeve ending in a dark cuff, from which the dark-sleeved hand emerges."
+  },
+  "18": {
+   "label": "object",
+   "name": "Bespectacled man's glasses",
+   "description": "Thin dark-framed glasses worn by the Bespectacled man."
+  },
+  "19": {
+   "label": "object",
+   "name": "Bespectacled man's shirt",
+   "description": "Dark shirt patterned with fine pale plaid lines, worn by the Bespectacled man."
+  },
+  "20": {
+   "label": "object",
+   "name": "Dark-haired man's shirt",
+   "description": "Open dark blue shirt worn over a dark crew-neck top by the Dark-haired man."
+  },
+  "21": {
+   "label": "object",
+   "name": "Dark-haired man's crew-neck top",
+   "description": "Dark crew-neck top with a pale collar edge, worn under the open shirt by the Dark-haired man."
+  },
+  "22": {
+   "label": "object",
+   "name": "Workspace wall surfaces",
+   "description": "Dark, vertical wall surfaces of the workspace."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [],
+   "shot_description": {
+    "camera_view": "Oblique close-up",
+    "camera_movement": "Panel framing held steady",
+    "style": null
+   },
+   "presence": [
+    0,
+    4,
+    5,
+    6,
+    17
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      6
+     ],
+     "expected": "The identified lower left-column button is ringed in red.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-app-2",
+     "entities": [
+      4
+     ],
+     "expected": "The panel is in dim green light.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      5,
+      4
+     ],
+     "expected": "The panel's buttons sit in two columns.",
+     "predicate": "arrangement",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "The hand hides the contact area.",
+     "predicate": "occludes",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      4
+     ],
+     "expected": "The panel becomes clear of the hand's occlusion.",
+     "predicate": "unoccluded",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      6,
+      4
+     ],
+     "expected": "The identified button is lower in the panel's left column.",
+     "predicate": "position",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "The hand passes across the lower controls.",
+     "predicate": "passes_across",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The hand withdraws from view.",
+     "predicate": "withdraws",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "The vertical wall surfaces behind him remain soft and dark.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    3,
+    18,
+    19,
+    22
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "His focused expression softens almost imperceptibly.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-app-2",
+     "entities": [
+      1
+     ],
+     "expected": "Green-blue light catches one side of his face.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      1
+     ],
+     "expected": "The man sits.",
+     "predicate": "seated",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      1
+     ],
+     "expected": "His chin is slightly lowered.",
+     "predicate": "chin_position",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      1,
+      18
+     ],
+     "expected": "He looks ahead through his glasses.",
+     "predicate": "gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      22,
+      1
+     ],
+     "expected": "The wall surfaces are behind the man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "His lips shift slightly.",
+     "predicate": "lip_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    3,
+    7,
+    8,
+    9,
+    10,
+    11,
+    18,
+    20,
+    21
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      3
+     ],
+     "expected": "The room has cool screen light and subdued warm lamp light.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      1
+     ],
+     "expected": "The Bespectacled man is at the right foreground.",
+     "predicate": "position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      9
+     ],
+     "expected": "The Brain-image monitor is at the left.",
+     "predicate": "position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      10
+     ],
+     "expected": "The laptop is open.",
+     "predicate": "open",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      10,
+      7
+     ],
+     "expected": "The laptop sits farther along the desk.",
+     "predicate": "placement",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      11
+     ],
+     "expected": "The support is vertical.",
+     "predicate": "orientation",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      11
+     ],
+     "expected": "The support divides the view.",
+     "predicate": "divides_view",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      2,
+      1,
+      7
+     ],
+     "expected": "The Dark-haired man turns from the desk toward the Bespectacled man.",
+     "predicate": "turns",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      2,
+      8
+     ],
+     "expected": "The Dark-haired man leans back in his chair.",
+     "predicate": "leans_back",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      2
+     ],
+     "expected": "His lips move slightly.",
+     "predicate": "lip_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "Chest-up view of the Bespectacled man",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    3,
+    12,
+    18,
+    19,
+    22
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "He settles into an attentive look.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-app-2",
+     "entities": [
+      1,
+      18
+     ],
+     "expected": "Tiny screen reflections catch in his glasses.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-app-3",
+     "entities": [
+      3
+     ],
+     "expected": "The light is muted green-blue.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      1
+     ],
+     "expected": "His gaze is lowered at the start.",
+     "predicate": "gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "start"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      22,
+      1
+     ],
+     "expected": "The wall forms the background behind the man.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      12
+     ],
+     "expected": "The trim is vertical.",
+     "predicate": "orientation",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      12,
+      1
+     ],
+     "expected": "The trim is in the background behind the man.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "He slowly lifts his chin.",
+     "predicate": "raises_chin",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "He slowly lifts his eyes.",
+     "predicate": "raises_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "He makes small mouth movements.",
+     "predicate": "mouth_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot5",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "Wider view",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    3,
+    13,
+    14,
+    15,
+    16,
+    18,
+    20
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S5-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "He has a faint smile while glancing down.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-app-2",
+     "entities": [
+      2,
+      20
+     ],
+     "expected": "Cool light washes his face and blue layers.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-app-3",
+     "entities": [
+      3
+     ],
+     "expected": "Warm hanging lamps illuminate patches of the green room and desk equipment.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S5-spa-1",
+     "entities": [
+      2
+     ],
+     "expected": "The Dark-haired man sits.",
+     "predicate": "seated",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-2",
+     "entities": [
+      2
+     ],
+     "expected": "The Dark-haired man is at the left.",
+     "predicate": "position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-3",
+     "entities": [
+      2,
+      13
+     ],
+     "expected": "The Dark-haired man faces the large monitor.",
+     "predicate": "facing",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-4",
+     "entities": [
+      13
+     ],
+     "expected": "The monitor's back fills the right edge.",
+     "predicate": "composition",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-5",
+     "entities": [
+      1
+     ],
+     "expected": "The Bespectacled man sits.",
+     "predicate": "seated",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-6",
+     "entities": [
+      1,
+      2
+     ],
+     "expected": "The Bespectacled man sits behind the foreground Dark-haired man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-7",
+     "entities": [
+      1,
+      2
+     ],
+     "expected": "The Bespectacled man watches the Dark-haired man's activity.",
+     "predicate": "watching",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-8",
+     "entities": [
+      15
+     ],
+     "expected": "The lamps are hanging.",
+     "predicate": "hanging",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-9",
+     "entities": [
+      2,
+      14
+     ],
+     "expected": "Both hands still touch the fitted band at the end.",
+     "predicate": "hands_touch_band",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S5-mot-1",
+     "entities": [
+      2,
+      14
+     ],
+     "expected": "He lifts the apparatus over his forehead with both hands.",
+     "predicate": "lifts",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-2",
+     "entities": [
+      2,
+      14
+     ],
+     "expected": "He lowers the apparatus onto his hair.",
+     "predicate": "lowers_onto_hair",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-3",
+     "entities": [
+      2,
+      14
+     ],
+     "expected": "He begins adjusting the apparatus's sides near his temples.",
+     "predicate": "begins_adjusting",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "The Bespectacled man glances down.",
+     "predicate": "glances_down",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot6",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "Closer view of the Dark-haired man; the Bespectacled man behind him on the right is softly blurred.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    3,
+    14,
+    18
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S6-app-1",
+     "entities": [
+      2
+     ],
+     "expected": "His expression opens into a broad smile.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-app-2",
+     "entities": [
+      2
+     ],
+     "expected": "Cool blue-green light defines his face.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S6-spa-1",
+     "entities": [
+      2
+     ],
+     "expected": "Both hands are at his temples at the start.",
+     "predicate": "hand_position",
+     "coordinate_frame": "entity",
+     "quantifier": "start"
+    },
+    {
+     "id": "S6-spa-2",
+     "entities": [
+      2
+     ],
+     "expected": "He keeps looking forward.",
+     "predicate": "gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-spa-3",
+     "entities": [
+      14,
+      2
+     ],
+     "expected": "The fitted band stays in place over his hair.",
+     "predicate": "fitted_position",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S6-spa-4",
+     "entities": [
+      2,
+      14
+     ],
+     "expected": "His face is unobstructed with the band fitted.",
+     "predicate": "face_unobstructed",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-spa-5",
+     "entities": [
+      1
+     ],
+     "expected": "The Bespectacled man remains seated.",
+     "predicate": "seated",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S6-spa-6",
+     "entities": [
+      1,
+      2
+     ],
+     "expected": "The Bespectacled man is behind the Dark-haired man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-spa-7",
+     "entities": [
+      1
+     ],
+     "expected": "The Bespectacled man is on the right.",
+     "predicate": "position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S6-mot-1",
+     "entities": [
+      2,
+      14
+     ],
+     "expected": "He finishes adjusting the Headband apparatus.",
+     "predicate": "finishes_adjusting",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-2",
+     "entities": [
+      2,
+      14
+     ],
+     "expected": "He releases the small side pieces.",
+     "predicate": "releases",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-3",
+     "entities": [
+      2
+     ],
+     "expected": "He lowers his hands out of view.",
+     "predicate": "lowers_hands",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-4",
+     "entities": [
+      2
+     ],
+     "expected": "His lips shift.",
+     "predicate": "lip_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

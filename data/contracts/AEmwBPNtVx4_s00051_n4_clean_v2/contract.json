@@ -1,0 +1,589 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "AEmwBPNtVx4_s00051_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Auburn-haired person",
+   "description": "Person with shoulder-length auburn hair and red material smeared around the mouth, nose and chin."
+  },
+  "1": {
+   "label": "character",
+   "name": "Pink-shirted person",
+   "description": "Person with very long straight black hair worn loose."
+  },
+  "2": {
+   "label": "location",
+   "name": "Kitchen",
+   "description": "A warm kitchen."
+  },
+  "3": {
+   "label": "object",
+   "name": "Wood trim",
+   "description": "Warm wood trim."
+  },
+  "4": {
+   "label": "object",
+   "name": "Honey-colored cabinets",
+   "description": "Honey-colored kitchen cabinets."
+  },
+  "5": {
+   "label": "object",
+   "name": "White refrigerator",
+   "description": "White kitchen refrigerator (the white appliance) covered with photographs."
+  },
+  "6": {
+   "label": "object",
+   "name": "Refrigerator photographs",
+   "description": "Small photographs covering the refrigerator."
+  },
+  "7": {
+   "label": "object",
+   "name": "Cream paneled door",
+   "description": "Cream-colored paneled door."
+  },
+  "8": {
+   "label": "object",
+   "name": "Metallic-topped obstruction",
+   "description": "Obstruction with a metallic top."
+  },
+  "9": {
+   "label": "object",
+   "name": "Auburn-haired person's shirt",
+   "description": "White crew-neck shirt worn by the auburn-haired person."
+  },
+  "10": {
+   "label": "object",
+   "name": "Pink-shirted person's shirt",
+   "description": "Pink short-sleeved shirt worn by the pink-shirted person."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Tightly cropped view; the white appliance surfaces, warm wood trim and small refrigerator photographs in the background are soft.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    6,
+    9,
+    10
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The Auburn-haired person is beside the Obscured dark-haired person.",
+     "predicate": "beside",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "Their heads stay close together.",
+     "predicate": "heads_close",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "Auburn hair fills much of the foreground.",
+     "predicate": "foreground_hair",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The auburn hair hides both people's faces.",
+     "predicate": "faces_occluded",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "Any exact contact is hidden by the auburn hair; no particular contact is asserted.",
+     "predicate": "contact_obscured",
+     "coordinate_frame": "camera",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      5
+     ],
+     "expected": "The appliance surfaces are in the background.",
+     "predicate": "background_position",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      3
+     ],
+     "expected": "The wood trim is in the background.",
+     "predicate": "background_position",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-8",
+     "entities": [
+      6
+     ],
+     "expected": "The refrigerator photographs are in the background.",
+     "predicate": "background_position",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The Auburn-haired person bends forward.",
+     "predicate": "bend_forward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "Their heads shift slightly.",
+     "predicate": "slight_head_shifts",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Close view",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    4,
+    5,
+    9
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "The person holds a broad smile.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "The person's mouth is open while smiling.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The person starts in a bent posture.",
+     "predicate": "bent_posture",
+     "coordinate_frame": "entity",
+     "quantifier": "start"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "The person rises into a three-quarter view.",
+     "predicate": "three_quarter_view",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "The close composition keeps the person's face prominent.",
+     "predicate": "face_prominence",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "The cabinets form a backdrop behind the person.",
+     "predicate": "cabinet_backdrop",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "The edge of the white appliance is visible as part of the person's backdrop.",
+     "predicate": "appliance_edge_backdrop",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The person rises and straightens from the bent posture.",
+     "predicate": "rise_and_straighten",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      0,
+      9
+     ],
+     "expected": "The person's hair settles beside their shirt.",
+     "predicate": "hair_settling",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The person lifts their face.",
+     "predicate": "lift_face",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "The person's eyes narrow slightly.",
+     "predicate": "eyes_narrow",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Slightly canted medium-close composition; the metallic-topped obstruction at the lower edge is soft.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    8,
+    10
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "The person's mouth stays partly open.",
+     "quantifier": "throughout"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      1
+     ],
+     "expected": "The person is initially bent forward.",
+     "predicate": "bent_forward",
+     "coordinate_frame": "entity",
+     "quantifier": "start"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      1,
+      5
+     ],
+     "expected": "The person is beside the refrigerator.",
+     "predicate": "beside_refrigerator",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      1,
+      7
+     ],
+     "expected": "The person is beside the door.",
+     "predicate": "beside_door",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      6,
+      5
+     ],
+     "expected": "Photographs cover the refrigerator.",
+     "predicate": "photographs_cover_refrigerator",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      1
+     ],
+     "expected": "The person keeps one hand pressed against the side of their neck while turning and beginning to straighten.",
+     "predicate": "hand_pressed_to_neck",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      1
+     ],
+     "expected": "Loose hair crosses the person's face.",
+     "predicate": "hair_across_face",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      1
+     ],
+     "expected": "The person's loose hair hangs down their chest.",
+     "predicate": "hair_down_chest",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-8",
+     "entities": [
+      8
+     ],
+     "expected": "The obstruction occupies the lower edge of the frame.",
+     "predicate": "lower_edge_obstruction",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "The person turns toward screen left.",
+     "predicate": "turn_left",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "The person begins to straighten; completed straightening is not required.",
+     "predicate": "begin_straightening",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "The person's eyes widen.",
+     "predicate": "eyes_widen",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Close composition",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    4,
+    9
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "The person has a broad smile.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "The person's mouth is open.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The person is upright.",
+     "predicate": "upright_posture",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "The person is in front of the kitchen cabinets.",
+     "predicate": "before_cabinets",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "The person looks toward screen right.",
+     "predicate": "gaze_right",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "The face and expression are prominent in the close composition.",
+     "predicate": "face_prominence",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The person makes small head adjustments.",
+     "predicate": "small_head_adjustments",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The person's smile subtly changes.",
+     "predicate": "smile_changes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The person's open mouth subtly changes.",
+     "predicate": "mouth_changes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

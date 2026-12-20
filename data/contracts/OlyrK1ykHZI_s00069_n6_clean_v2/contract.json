@@ -1,0 +1,1009 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "OlyrK1ykHZI_s00069_n6_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Dark-shirted man",
+   "description": "A broad-built adult man with closely cropped dark hair."
+  },
+  "1": {
+   "label": "character",
+   "name": "White-shirted man",
+   "description": "A young adult man with tousled dark hair and light facial hair (a lightly bearded face)."
+  },
+  "2": {
+   "label": "location",
+   "name": "Living room",
+   "description": "A living room."
+  },
+  "3": {
+   "label": "object",
+   "name": "Woven fabric",
+   "description": "Dark woven fabric."
+  },
+  "4": {
+   "label": "object",
+   "name": "Grain-shaped pieces",
+   "description": "A collection of small white elongated grain-shaped pieces."
+  },
+  "5": {
+   "label": "object",
+   "name": "Left sofa",
+   "description": "A sofa (referred to as the left sofa)."
+  },
+  "6": {
+   "label": "object",
+   "name": "Pale backrest",
+   "description": "A pale upholstered fabric backrest."
+  },
+  "7": {
+   "label": "object",
+   "name": "Pillow",
+   "description": "A pillow."
+  },
+  "8": {
+   "label": "object",
+   "name": "Cushions",
+   "description": "A collection of cushions."
+  },
+  "9": {
+   "label": "object",
+   "name": "Wall pictures",
+   "description": "A collection of pictures on the wall."
+  },
+  "10": {
+   "label": "object",
+   "name": "Open doorway",
+   "description": "An open doorway."
+  },
+  "11": {
+   "label": "object",
+   "name": "Dark doorway",
+   "description": "A dark doorway."
+  },
+  "12": {
+   "label": "object",
+   "name": "Dark-shirted man's T-shirt",
+   "description": "Dark crew-neck T-shirt worn by the Dark-shirted man."
+  },
+  "13": {
+   "label": "object",
+   "name": "Dark-shirted man's trousers",
+   "description": "Dark trousers worn by the Dark-shirted man."
+  },
+  "14": {
+   "label": "object",
+   "name": "White-shirted man's shirt",
+   "description": "Open-collar white shirt with rolled sleeves and a loose white collar, worn by the White-shirted man."
+  },
+  "15": {
+   "label": "object",
+   "name": "White-shirted man's trousers",
+   "description": "Dark trousers worn by the White-shirted man."
+  },
+  "16": {
+   "label": "object",
+   "name": "White-shirted man's wristwatch",
+   "description": "Dark wristwatch worn by the White-shirted man."
+  },
+  "17": {
+   "label": "object",
+   "name": "Living room pale wall",
+   "description": "A pale wall of the living room."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [],
+   "shot_description": {
+    "camera_view": "Close view looking obliquely across the surface, in shallow focus (middle sharply textured, farther surface soft).",
+    "camera_movement": null,
+    "style": "monochrome, letterboxed"
+   },
+   "presence": [
+    3,
+    4
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      3,
+      4
+     ],
+     "expected": "The pieces rest on the fabric.",
+     "predicate": "rest_on",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      4
+     ],
+     "expected": "The pieces form an irregular scatter.",
+     "predicate": "distribution",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      4
+     ],
+     "expected": "The pieces are mostly around screen center and lower right.",
+     "predicate": "screen_distribution",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      4
+     ],
+     "expected": "The pieces' arrangement remains still.",
+     "predicate": "stationary",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": "monochrome, letterboxed"
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "He sits on the sofa.",
+     "predicate": "seated_on",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "He leans forward.",
+     "predicate": "lean",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      5
+     ],
+     "expected": "The sofa is on the left.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The White-shirted man is opposite the Dark-shirted man.",
+     "predicate": "opposite",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      1,
+      6
+     ],
+     "expected": "He reclines against the backrest.",
+     "predicate": "reclines_against",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      1,
+      7
+     ],
+     "expected": "He reclines against the pillow.",
+     "predicate": "reclines_against",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-7",
+     "entities": [
+      8,
+      0,
+      1
+     ],
+     "expected": "The cushions are behind the men.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-8",
+     "entities": [
+      9,
+      0,
+      1
+     ],
+     "expected": "The wall pictures are behind the men.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-9",
+     "entities": [
+      10,
+      0,
+      1
+     ],
+     "expected": "The doorway is behind the men.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-10",
+     "entities": [
+      10
+     ],
+     "expected": "The doorway is open.",
+     "predicate": "open",
+     "coordinate_frame": "none",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-11",
+     "entities": [
+      0
+     ],
+     "expected": "He holds his right palm up during the turn.",
+     "predicate": "palm_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-12",
+     "entities": [
+      1
+     ],
+     "expected": "His right hand comes to rest across his torso.",
+     "predicate": "hand_rest",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The Dark-shirted man turns toward the White-shirted man.",
+     "predicate": "turns_toward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He touches his forehead.",
+     "predicate": "touches_forehead",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "He lowers his right hand from his mouth.",
+     "predicate": "lowers_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "His gestures are restrained.",
+     "predicate": "gesture_restraint",
+     "coordinate_frame": "none",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-mot-5",
+     "entities": [
+      1
+     ],
+     "expected": "His gestures are restrained.",
+     "predicate": "gesture_restraint",
+     "coordinate_frame": "none",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-mot-6",
+     "entities": [
+      0
+     ],
+     "expected": "His facial changes are restrained.",
+     "predicate": "facial_restraint",
+     "coordinate_frame": "none",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-mot-7",
+     "entities": [
+      1
+     ],
+     "expected": "His facial changes are restrained.",
+     "predicate": "facial_restraint",
+     "coordinate_frame": "none",
+     "quantifier": "when_visible"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Close view.",
+    "camera_movement": "Hold the close view.",
+    "style": "monochrome, letterboxed"
+   },
+   "presence": [
+    1,
+    2,
+    6,
+    14
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "He keeps his mouth closed.",
+     "quantifier": "throughout"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      1
+     ],
+     "expected": "He maintains a reclined posture.",
+     "predicate": "reclined",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      6,
+      1,
+      14
+     ],
+     "expected": "The backrest fills the background behind his head and collar.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      1
+     ],
+     "expected": "He keeps his gaze lowered.",
+     "predicate": "gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "He makes only a slight natural adjustment of his head.",
+     "predicate": "head_adjustment",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "His gestures are restrained.",
+     "predicate": "gesture_restraint",
+     "coordinate_frame": "none",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "His facial changes are restrained.",
+     "predicate": "facial_restraint",
+     "coordinate_frame": "none",
+     "quantifier": "when_visible"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Medium close view.",
+    "camera_movement": null,
+    "style": "monochrome, letterboxed"
+   },
+   "presence": [
+    0,
+    2,
+    11,
+    12,
+    17
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "He is seated.",
+     "predicate": "seated",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      0,
+      17
+     ],
+     "expected": "He is beside the wall.",
+     "predicate": "beside",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      11
+     ],
+     "expected": "The doorway is at screen right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "He faces right.",
+     "predicate": "facing",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "He rests his left hand against his chin.",
+     "predicate": "hand_chin_contact",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      0
+     ],
+     "expected": "His head is slightly inclined toward his own right.",
+     "predicate": "head_inclination",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "He moves his mouth.",
+     "predicate": "mouth_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He gestures with open hands.",
+     "predicate": "hand_gestures",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "He raises his left hand beside his shoulder.",
+     "predicate": "raises_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "His gestures are restrained.",
+     "predicate": "gesture_restraint",
+     "coordinate_frame": "none",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "His facial changes are restrained.",
+     "predicate": "facial_restraint",
+     "coordinate_frame": "none",
+     "quantifier": "when_visible"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot5",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Wide view.",
+    "camera_movement": null,
+    "style": "monochrome, letterboxed"
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    12,
+    14
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S5-spa-1",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "The Dark-shirted man sits on the sofa.",
+     "predicate": "seated_on",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "He remains leaning forward.",
+     "predicate": "lean",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-3",
+     "entities": [
+      5
+     ],
+     "expected": "The sofa is on the left.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "The White-shirted man is reclining.",
+     "predicate": "reclined",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-5",
+     "entities": [
+      1
+     ],
+     "expected": "The White-shirted man is at screen right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-6",
+     "entities": [
+      10
+     ],
+     "expected": "The doorway is open.",
+     "predicate": "open",
+     "coordinate_frame": "none",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-7",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The White-shirted man watches the Dark-shirted man.",
+     "predicate": "watches",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-8",
+     "entities": [
+      1
+     ],
+     "expected": "His lowered right hand joins his other forearm across his torso.",
+     "predicate": "hand_forearm_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-9",
+     "entities": [
+      1,
+      6
+     ],
+     "expected": "He reclines against the backrest.",
+     "predicate": "supported_by",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-10",
+     "entities": [
+      1,
+      7
+     ],
+     "expected": "He reclines against the pillow.",
+     "predicate": "supported_by",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-11",
+     "entities": [
+      8,
+      0,
+      1
+     ],
+     "expected": "The cushions are behind the men in the returning view.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-12",
+     "entities": [
+      9,
+      0,
+      1
+     ],
+     "expected": "The wall pictures are behind the men in the returning view.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-13",
+     "entities": [
+      10,
+      0,
+      1
+     ],
+     "expected": "The doorway is behind the men in the returning view.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S5-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "He gestures with both hands in front of himself.",
+     "predicate": "hand_gestures",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He lifts both hands beside his head.",
+     "predicate": "lifts_hands",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-3",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "He opens both hands toward the White-shirted man.",
+     "predicate": "opens_hands_toward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "He lowers his right hand from his mouth.",
+     "predicate": "lowers_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "His gestures are restrained.",
+     "predicate": "gesture_restraint",
+     "coordinate_frame": "none",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-mot-6",
+     "entities": [
+      1
+     ],
+     "expected": "His gestures are restrained.",
+     "predicate": "gesture_restraint",
+     "coordinate_frame": "none",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-mot-7",
+     "entities": [
+      0
+     ],
+     "expected": "His facial changes are restrained.",
+     "predicate": "facial_restraint",
+     "coordinate_frame": "none",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-mot-8",
+     "entities": [
+      1
+     ],
+     "expected": "His facial changes are restrained.",
+     "predicate": "facial_restraint",
+     "coordinate_frame": "none",
+     "quantifier": "when_visible"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot6",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": "monochrome with letterboxing"
+   },
+   "presence": [
+    1,
+    2,
+    6,
+    14
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S6-spa-1",
+     "entities": [
+      1,
+      6
+     ],
+     "expected": "He reclines against the backrest.",
+     "predicate": "reclines_against",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-spa-2",
+     "entities": [
+      1,
+      14
+     ],
+     "expected": "His open collar frames his face.",
+     "predicate": "collar_composition",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-spa-3",
+     "entities": [
+      1,
+      6
+     ],
+     "expected": "His head remains supported by the backrest during the eye closure and reopening.",
+     "predicate": "head_support",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S6-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "He glances toward screen left.",
+     "predicate": "glances",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "He parts his lips.",
+     "predicate": "parts_lips",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "He closes his mouth.",
+     "predicate": "closes_mouth",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "He lets his gaze drop.",
+     "predicate": "lowers_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-5",
+     "entities": [
+      1
+     ],
+     "expected": "He closes his eyes.",
+     "predicate": "closes_eyes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-6",
+     "entities": [
+      1
+     ],
+     "expected": "He reopens his eyes.",
+     "predicate": "reopens_eyes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-7",
+     "entities": [
+      1
+     ],
+     "expected": "His gestures are restrained.",
+     "predicate": "gesture_restraint",
+     "coordinate_frame": "none",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-mot-8",
+     "entities": [
+      1
+     ],
+     "expected": "His facial changes are restrained.",
+     "predicate": "facial_restraint",
+     "coordinate_frame": "none",
+     "quantifier": "when_visible"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

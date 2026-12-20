@@ -1,0 +1,587 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "lEPfDu4pVqg_s00004_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Man in dark shirt",
+   "description": "A light-skinned middle-aged man with receding light-brown hair and a mustache extending down beside his mouth."
+  },
+  "1": {
+   "label": "character",
+   "name": "Woman wearing pearls",
+   "description": "A light-skinned older woman with voluminous short curly brown hair, pronounced eye makeup and pink lipstick."
+  },
+  "2": {
+   "label": "character",
+   "name": "Person depicted in photograph",
+   "description": "A person depicted within the framed photograph."
+  },
+  "3": {
+   "label": "location",
+   "name": "Glass-walled office",
+   "description": "A bright office."
+  },
+  "4": {
+   "label": "location",
+   "name": "Pale gray office wall setting",
+   "description": "An office setting."
+  },
+  "5": {
+   "label": "object",
+   "name": "Framed photograph",
+   "description": "A photograph in a large black frame with a broad white mat, showing a person using a camera near stocked shelves."
+  },
+  "6": {
+   "label": "object",
+   "name": "Silver easel",
+   "description": "A silver easel."
+  },
+  "7": {
+   "label": "object",
+   "name": "Depicted camera",
+   "description": "A camera depicted within the framed photograph."
+  },
+  "8": {
+   "label": "object",
+   "name": "Depicted stocked shelves",
+   "description": "Stocked shelves shown within the framed photograph."
+  },
+  "9": {
+   "label": "object",
+   "name": "Office blinds",
+   "description": "Blinds."
+  },
+  "10": {
+   "label": "object",
+   "name": "Office glass partitions",
+   "description": "Glass partitions of the office, with visible partition seams."
+  },
+  "11": {
+   "label": "object",
+   "name": "Beverage bottles",
+   "description": "A group of rounded beverage bottles with red caps."
+  },
+  "12": {
+   "label": "object",
+   "name": "White table",
+   "description": "A white table."
+  },
+  "13": {
+   "label": "object",
+   "name": "White office sign",
+   "description": "A white sign with indistinct lettering."
+  },
+  "14": {
+   "label": "object",
+   "name": "Horizontal wall recess",
+   "description": "A horizontal recess in the office wall."
+  },
+  "15": {
+   "label": "object",
+   "name": "Ceiling-light reflections",
+   "description": "Soft ceiling-light reflections."
+  },
+  "16": {
+   "label": "object",
+   "name": "Man's shirt",
+   "description": "Dark button-front shirt worn over a dark undershirt by the Man in dark shirt."
+  },
+  "17": {
+   "label": "object",
+   "name": "Man's undershirt",
+   "description": "Dark undershirt worn under the shirt by the Man in dark shirt."
+  },
+  "18": {
+   "label": "object",
+   "name": "Woman's earrings",
+   "description": "Bright stud earrings worn by the Woman wearing pearls."
+  },
+  "19": {
+   "label": "object",
+   "name": "Woman's pearls",
+   "description": "Several layered strands of white pearls forming a necklace, worn by the Woman wearing pearls."
+  },
+  "20": {
+   "label": "object",
+   "name": "Woman's top",
+   "description": "Dark navy round-neck top worn by the Woman wearing pearls."
+  },
+  "21": {
+   "label": "object",
+   "name": "Pale gray office wall",
+   "description": "Pale gray office wall."
+  },
+  "22": {
+   "label": "object",
+   "name": "Office glass walls",
+   "description": "Glass walls of the office."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "Medium-wide view with the man and the display together.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    16,
+    17,
+    22
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      3,
+      9,
+      10
+     ],
+     "expected": "Cool window light filters through the blinds and glass partitions.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The man stands.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "The man is to the right of the framed photograph.",
+     "predicate": "right_of",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      5,
+      6
+     ],
+     "expected": "The framed photograph is on the easel.",
+     "predicate": "supported_by",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      2,
+      8
+     ],
+     "expected": "Within the photograph, the person is near the shelves.",
+     "predicate": "depicted_proximity",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "The man's right-hand gesture is in front of the photograph.",
+     "predicate": "gesture_in_front_of",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      0
+     ],
+     "expected": "The man looks toward screen right.",
+     "predicate": "gaze_direction",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      11,
+      12
+     ],
+     "expected": "The bottles occupy the edge of the table.",
+     "predicate": "on_table_edge",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-8",
+     "entities": [
+      11,
+      12
+     ],
+     "expected": "The bottle-bearing table edge is at lower right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The man makes a relaxed low gesture with his right hand.",
+     "predicate": "right_hand_gesture",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The man's left hand gestures near his torso.",
+     "predicate": "left_hand_gesture",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The man lowers his right hand.",
+     "predicate": "lower_right_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    4
+   ],
+   "shot_description": {
+    "camera_view": "Close-up.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    4,
+    13,
+    14,
+    18,
+    19,
+    20,
+    21
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "The woman maintains a restrained closed-mouth smile.",
+     "quantifier": "throughout"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      1,
+      21
+     ],
+     "expected": "The office wall is behind the woman.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      13
+     ],
+     "expected": "The sign is partially cropped by the image boundary.",
+     "predicate": "partially_cropped",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      13,
+      14
+     ],
+     "expected": "The sign is above the recess.",
+     "predicate": "above",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      14
+     ],
+     "expected": "The recess is horizontal.",
+     "predicate": "orientation",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "The woman lowers her gaze.",
+     "predicate": "lower_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "The woman raises her gaze toward screen left.",
+     "predicate": "raise_gaze",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "The woman's movement is subtle.",
+     "predicate": "movement_magnitude",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "The woman's shoulders remain quiet.",
+     "predicate": "shoulders_quiet",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "Close framing around the man's head and shoulders, with the office background kept soft.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    3,
+    10,
+    15,
+    16,
+    22
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      0,
+      16
+     ],
+     "expected": "The man's dark collar is visible.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      10,
+      0
+     ],
+     "expected": "The partition seams are behind the man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      15,
+      0
+     ],
+     "expected": "The ceiling-light reflections are behind the man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The man's mouth moves naturally.",
+     "predicate": "mouth_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The man turns his head from an angle toward screen right to a more frontal position.",
+     "predicate": "head_turn",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The man's head dips toward screen left.",
+     "predicate": "head_dip",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    4
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    4,
+    13,
+    14,
+    18,
+    19,
+    20,
+    21
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "The woman holds a small, restrained closed-mouth smile.",
+     "quantifier": "throughout"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      1,
+      21
+     ],
+     "expected": "The same office wall is behind the woman.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      13
+     ],
+     "expected": "The white sign is cropped by the image boundary.",
+     "predicate": "partially_cropped",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      14
+     ],
+     "expected": "The same wall recess is horizontal.",
+     "predicate": "orientation",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      13,
+      14
+     ],
+     "expected": "The sign remains above the same recess.",
+     "predicate": "above",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      1
+     ],
+     "expected": "Initially, the woman's face angles slightly upward toward screen left.",
+     "predicate": "initial_face_orientation",
+     "coordinate_frame": "screen",
+     "quantifier": "start"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "The woman gently levels her head.",
+     "predicate": "level_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

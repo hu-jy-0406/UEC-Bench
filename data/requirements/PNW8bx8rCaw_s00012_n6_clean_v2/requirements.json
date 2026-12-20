@@ -1,0 +1,6878 @@
+{
+  "schema_version": "episode_requirements_v1",
+  "episode_id": "PNW8bx8rCaw_s00012_n6_clean_v2",
+  "source_contract": "data/contracts/PNW8bx8rCaw_s00012_n6_clean_v2/contract_with_evidence.json",
+  "source_contract_sha256": "8af860f632a433ea81268be6f35ae73cac31f224a3af7fbb8cb1d221a11a9ee2",
+  "model_contract_sha256": "76c6dd0a19adebfab6b1f4f830835744b4f521e528eca836edf7a2d0365df372",
+  "compiler": {
+    "episode_requirements.py": "bef238091e4db0317027eecafdf221128da6d88ffca624b817fd15c95767b4b6",
+    "vl_vv_branch_common.py": "fd4b96f8ccf12c7754f05eea44b2429700fc767982cfbfbdba11b764c679cacf",
+    "vl_vv_requirement_answers.py": "9387a348a74913a362c60a139a9cd477c4e3991aae870d431a57421c7fa266c3",
+    "episode_contract.py": "2eb6036da28bd4c53d960d1ebb27853ee25a4709d30e5f6f886e3f91e37b8058",
+    "run_vl_vv_detection.py": "1a1fef5ea0f2e6179d7928d56549c7c0eade1c1d536178d7a49851d0f7aee26c"
+  },
+  "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4",
+    "Shot5",
+    "Shot6"
+  ],
+  "template": [
+    {
+      "row_id": "EN:0@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "0",
+      "name": "Checked-shirt participant",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-0",
+          "kind": "entity_description",
+          "text": "Participant with a short brown bob."
+        },
+        {
+          "item_id": "S1-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Checked-shirt participant: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated_pose",
+          "expected": "Participant sits cross-legged.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hands_resting",
+          "expected": "Hands rest on the knees.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "head_shift",
+          "expected": "Head shifts subtly.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "1",
+      "name": "Curly-haired participant",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-1",
+          "kind": "entity_description",
+          "text": "Participant with dark curls partly gathered in a top knot."
+        },
+        {
+          "item_id": "S1-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Curly-haired participant: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S1-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lean_inward",
+          "expected": "Leans slightly inward.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S1-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "settle_back",
+          "expected": "Settles back.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "2",
+      "name": "Denim-clad participant",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-2",
+          "kind": "entity_description",
+          "text": "Participant with long brown hair."
+        },
+        {
+          "item_id": "S1-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Denim-clad participant: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "4",
+      "name": "Brick room",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-4",
+          "kind": "entity_description",
+          "text": "A brick room."
+        },
+        {
+          "item_id": "S1-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Brick room: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        },
+        {
+          "item_id": "S1-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Room appears dim.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "4"
+          ]
+        },
+        {
+          "item_id": "S1-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Cool blue light contrasts with warm floor candles.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "5",
+      "name": "Celestial floor cloth",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-5",
+          "kind": "entity_description",
+          "text": "Dark floor cloth with a celestial pattern."
+        },
+        {
+          "item_id": "S1-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Celestial floor cloth: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:6@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "6",
+      "name": "Circle candles",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-6",
+          "kind": "entity_description",
+          "text": "Collection of warm, glowing candles, including pillar candles."
+        },
+        {
+          "item_id": "S1-pre-6",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Circle candles: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:7@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "7",
+      "name": "Low table",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-7",
+          "kind": "entity_description",
+          "text": "Low table."
+        },
+        {
+          "item_id": "S1-pre-7",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Low table: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:8@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "8",
+      "name": "Small face poster",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-8",
+          "kind": "entity_description",
+          "text": "Small poster depicting a face."
+        },
+        {
+          "item_id": "S1-pre-8",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Small face poster: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:15@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "15",
+      "name": "Checked-shirt participant's polo shirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-15",
+          "kind": "entity_description",
+          "text": "Blue, white and dark checked polo shirt worn by the Checked-shirt participant."
+        },
+        {
+          "item_id": "S1-pre-15",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Checked-shirt participant's polo shirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:16@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "16",
+      "name": "Checked-shirt participant's trousers",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-16",
+          "kind": "entity_description",
+          "text": "Blue trousers worn by the Checked-shirt participant."
+        },
+        {
+          "item_id": "S1-pre-16",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Checked-shirt participant's trousers: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "16"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:17@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "17",
+      "name": "Curly-haired participant's clothing",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-17",
+          "kind": "entity_description",
+          "text": "Burgundy sleeves and burgundy and patterned clothing worn by the Curly-haired participant."
+        },
+        {
+          "item_id": "S1-pre-17",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Curly-haired participant's clothing: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "17"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:18@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "18",
+      "name": "Denim-clad participant's denim jacket",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-18",
+          "kind": "entity_description",
+          "text": "Blue denim jacket with pearl-decorated shoulders worn by the Denim-clad participant."
+        },
+        {
+          "item_id": "S1-pre-18",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Denim-clad participant's denim jacket: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot1",
+      "kind": "relations",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "supported_on",
+          "expected": "Checked-shirt participant sits on the floor cloth.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S1-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hair_across_face",
+          "expected": "Bob hangs across the face above the shirt.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "15"
+          ]
+        },
+        {
+          "item_id": "S1-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "flanked_composition",
+          "expected": "Checked-shirt participant is between Curly-haired participant on screen-left and Denim-clad participant's shoulder on screen-right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0",
+            "1",
+            "2"
+          ]
+        },
+        {
+          "item_id": "S1-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "on_floor",
+          "expected": "Candles are on the floor.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "6",
+            "4"
+          ]
+        },
+        {
+          "item_id": "S1-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind_participant",
+          "expected": "Low table is behind the Checked-shirt participant.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "7",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind_participant",
+          "expected": "Face poster is behind the Checked-shirt participant.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "8",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "circle_arrangement",
+          "expected": "Visible participants occupy positions in the circle.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0",
+            "1",
+            "2"
+          ]
+        },
+        {
+          "item_id": "S1-spa-10",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated",
+          "expected": "Curly-haired and Denim-clad participants are seated; full-body visibility is not required.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1",
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "1",
+      "name": "Curly-haired participant",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-1",
+          "kind": "entity_description",
+          "text": "Participant with dark curls partly gathered in a top knot."
+        },
+        {
+          "item_id": "S2-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Curly-haired participant: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Curly-haired participant is dark in the foreground.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "foreground_position",
+          "expected": "Curly-haired participant occupies the left foreground.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "2",
+      "name": "Denim-clad participant",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-2",
+          "kind": "entity_description",
+          "text": "Participant with long brown hair."
+        },
+        {
+          "item_id": "S2-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Denim-clad participant: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        },
+        {
+          "item_id": "S2-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hair_across_face",
+          "expected": "Hair falls across the face.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "3",
+      "name": "Black-clad participant",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-3",
+          "kind": "entity_description",
+          "text": "Participant with long dark wavy hair."
+        },
+        {
+          "item_id": "S2-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Black-clad participant: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        },
+        {
+          "item_id": "S2-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Smiles broadly.",
+          "quantifier": "exists",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "3"
+          ]
+        },
+        {
+          "item_id": "S2-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated_pose",
+          "expected": "Sits cross-legged.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "4",
+      "name": "Brick room",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-4",
+          "kind": "entity_description",
+          "text": "A brick room."
+        },
+        {
+          "item_id": "S2-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Brick room: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        },
+        {
+          "item_id": "S2-app-3",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Red window light fills the background.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "4"
+          ]
+        },
+        {
+          "item_id": "S2-app-4",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The circle is candlelit.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "5",
+      "name": "Celestial floor cloth",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-5",
+          "kind": "entity_description",
+          "text": "Dark floor cloth with a celestial pattern."
+        },
+        {
+          "item_id": "S2-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Celestial floor cloth: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:6@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "6",
+      "name": "Circle candles",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-6",
+          "kind": "entity_description",
+          "text": "Collection of warm, glowing candles, including pillar candles."
+        },
+        {
+          "item_id": "S2-pre-6",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Circle candles: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:9@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "9",
+      "name": "Open book",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-9",
+          "kind": "entity_description",
+          "text": "Open book."
+        },
+        {
+          "item_id": "S2-pre-9",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Open book: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:10@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "10",
+      "name": "Sheer curtains",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-10",
+          "kind": "entity_description",
+          "text": "Sheer curtains."
+        },
+        {
+          "item_id": "S2-pre-10",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Sheer curtains: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "10"
+          ]
+        },
+        {
+          "item_id": "S2-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "background_position",
+          "expected": "Curtains fill the background.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:11@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "11",
+      "name": "Circular lights",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-11",
+          "kind": "entity_description",
+          "text": "Collection of small circular warm lights."
+        },
+        {
+          "item_id": "S2-pre-11",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Circular lights: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "11"
+          ]
+        },
+        {
+          "item_id": "S2-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "background_position",
+          "expected": "Circular lights fill the background.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:18@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "18",
+      "name": "Denim-clad participant's denim jacket",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-18",
+          "kind": "entity_description",
+          "text": "Blue denim jacket with pearl-decorated shoulders worn by the Denim-clad participant."
+        },
+        {
+          "item_id": "S2-pre-18",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Denim-clad participant's denim jacket: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:19@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "19",
+      "name": "Denim-clad participant's headband",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-19",
+          "kind": "entity_description",
+          "text": "Pale embellished headband worn by the Denim-clad participant."
+        },
+        {
+          "item_id": "S2-pre-19",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Denim-clad participant's headband: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "19"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:20@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "20",
+      "name": "Denim-clad participant's trousers",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-20",
+          "kind": "entity_description",
+          "text": "Bright pink floral trousers worn by the Denim-clad participant."
+        },
+        {
+          "item_id": "S2-pre-20",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Denim-clad participant's trousers: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:21@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "21",
+      "name": "Black-clad participant's outfit",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-21",
+          "kind": "entity_description",
+          "text": "Black outfit with a mesh neckline worn by the Black-clad participant."
+        },
+        {
+          "item_id": "S2-pre-21",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Black-clad participant's outfit: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:22@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "22",
+      "name": "Black-clad participant's tights",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-22",
+          "kind": "entity_description",
+          "text": "Fishnet tights worn by the Black-clad participant."
+        },
+        {
+          "item_id": "S2-pre-22",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Black-clad participant's tights: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "22"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot2",
+      "kind": "relations",
+      "shot_id": "Shot2",
+      "items": [
+        {
+          "item_id": "S2-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beside",
+          "expected": "Denim-clad participant is beside Black-clad participant.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "2",
+            "3"
+          ]
+        },
+        {
+          "item_id": "S2-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "on_cloth",
+          "expected": "Book rests on the cloth.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "9",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S2-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "on_cloth",
+          "expected": "Candles rest on the cloth.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "6",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S2-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "circle_arrangement",
+          "expected": "Visible participants occupy positions in the circle.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "3",
+            "2",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-spa-10",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated",
+          "expected": "Denim-clad and Curly-haired participants are seated; full-body visibility is not required.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "2",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "reach_toward",
+          "expected": "Denim-clad participant reaches toward Curly-haired participant.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "2",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S2-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "meet_hand",
+          "expected": "Denim-clad participant meets Curly-haired participant's hand near knee level.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "2",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot1->Shot2",
+      "kind": "transition",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S2-cut",
+          "kind": "transition",
+          "text": "Shot1->Shot2: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "0",
+      "name": "Checked-shirt participant",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-0",
+          "kind": "entity_description",
+          "text": "Participant with a short brown bob."
+        },
+        {
+          "item_id": "S3-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Checked-shirt participant: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated_pose",
+          "expected": "Sits cross-legged.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "face_concealed",
+          "expected": "Face is concealed by the bob.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "dip_forward",
+          "expected": "Dips the upper body forward.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "rise_toward_upright",
+          "expected": "Rises toward upright; reaching fully upright is not required.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "hair_swing",
+          "expected": "Bob swings across the face.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "free_hand_opens",
+          "expected": "Free hand opens beside the other knee.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "1",
+      "name": "Curly-haired participant",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-1",
+          "kind": "entity_description",
+          "text": "Participant with dark curls partly gathered in a top knot."
+        },
+        {
+          "item_id": "S3-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Curly-haired participant: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "2",
+      "name": "Denim-clad participant",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-2",
+          "kind": "entity_description",
+          "text": "Participant with long brown hair."
+        },
+        {
+          "item_id": "S3-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Denim-clad participant: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        },
+        {
+          "item_id": "S3-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "partial_right_view",
+          "expected": "Only a partial shoulder and hair silhouette are visible at screen-right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "4",
+      "name": "Brick room",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-4",
+          "kind": "entity_description",
+          "text": "A brick room."
+        },
+        {
+          "item_id": "S3-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Brick room: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        },
+        {
+          "item_id": "S3-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The brick room is blue-lit.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "5",
+      "name": "Celestial floor cloth",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-5",
+          "kind": "entity_description",
+          "text": "Dark floor cloth with a celestial pattern."
+        },
+        {
+          "item_id": "S3-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Celestial floor cloth: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:6@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "6",
+      "name": "Circle candles",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-6",
+          "kind": "entity_description",
+          "text": "Collection of warm, glowing candles, including pillar candles."
+        },
+        {
+          "item_id": "S3-pre-6",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Circle candles: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:7@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "7",
+      "name": "Low table",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-7",
+          "kind": "entity_description",
+          "text": "Low table."
+        },
+        {
+          "item_id": "S3-pre-7",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Low table: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:15@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "15",
+      "name": "Checked-shirt participant's polo shirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-15",
+          "kind": "entity_description",
+          "text": "Blue, white and dark checked polo shirt worn by the Checked-shirt participant."
+        },
+        {
+          "item_id": "S3-pre-15",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Checked-shirt participant's polo shirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:18@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "18",
+      "name": "Denim-clad participant's denim jacket",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-18",
+          "kind": "entity_description",
+          "text": "Blue denim jacket with pearl-decorated shoulders worn by the Denim-clad participant."
+        },
+        {
+          "item_id": "S3-pre-18",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Denim-clad participant's denim jacket: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:23@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "23",
+      "name": "Wooden floor",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-23",
+          "kind": "entity_description",
+          "text": "Wooden floor of the brick room."
+        },
+        {
+          "item_id": "S3-pre-23",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Wooden floor: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "23"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot3",
+      "kind": "relations",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "between_foreground_shoulders",
+          "expected": "Checked-shirt participant is framed between the two other participants' foreground shoulders.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0",
+            "1",
+            "2"
+          ]
+        },
+        {
+          "item_id": "S3-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hand_contact",
+          "expected": "Checked-shirt participant holds Curly-haired participant's hand at image left, maintaining contact during the body dip and rise toward upright.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S3-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "on_floor",
+          "expected": "Candles are on the wooden floor.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "6",
+            "23"
+          ]
+        },
+        {
+          "item_id": "S3-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beneath_table",
+          "expected": "Candles are beneath the low table.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "6",
+            "7"
+          ]
+        },
+        {
+          "item_id": "S3-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beside_cloth",
+          "expected": "Candles are beside the cloth.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "6",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S3-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "circle_arrangement",
+          "expected": "Visible participants occupy positions in the circle.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0",
+            "1",
+            "2"
+          ]
+        },
+        {
+          "item_id": "S3-spa-10",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated",
+          "expected": "Curly-haired and Denim-clad participants are seated; full-body visibility is not required.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1",
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot2->Shot3",
+      "kind": "transition",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S3-cut",
+          "kind": "transition",
+          "text": "Shot2->Shot3: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "0",
+      "name": "Checked-shirt participant",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-0",
+          "kind": "entity_description",
+          "text": "Participant with a short brown bob."
+        },
+        {
+          "item_id": "S4-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Checked-shirt participant: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "foreground_occlusion",
+          "expected": "Checked-shirt participant's shoulder blocks the near left edge.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "1",
+      "name": "Curly-haired participant",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-1",
+          "kind": "entity_description",
+          "text": "Participant with dark curls partly gathered in a top knot."
+        },
+        {
+          "item_id": "S4-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Curly-haired participant: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S4-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "right_position",
+          "expected": "Curly-haired participant is at screen-right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S4-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "raised_hand_gesture",
+          "expected": "Makes a raised-hand gesture.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S4-mot-5",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lower_hand",
+          "expected": "Lowers the gesturing hand.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "2",
+      "name": "Denim-clad participant",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-2",
+          "kind": "entity_description",
+          "text": "Participant with long brown hair."
+        },
+        {
+          "item_id": "S4-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Denim-clad participant: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        },
+        {
+          "item_id": "S4-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "centered",
+          "expected": "Denim-clad participant is centered.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "2"
+          ]
+        },
+        {
+          "item_id": "S4-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "settle_cross_legged",
+          "expected": "Settles into a cross-legged seated pose.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "2"
+          ]
+        },
+        {
+          "item_id": "S4-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "hands_to_lap",
+          "expected": "Brings hands to the lap.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "3",
+      "name": "Black-clad participant",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-3",
+          "kind": "entity_description",
+          "text": "Participant with long dark wavy hair."
+        },
+        {
+          "item_id": "S4-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Black-clad participant: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        },
+        {
+          "item_id": "S4-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Smiles.",
+          "quantifier": "exists",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "3"
+          ]
+        },
+        {
+          "item_id": "S4-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "left_position",
+          "expected": "Black-clad participant is at screen-left.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "4",
+      "name": "Brick room",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-4",
+          "kind": "entity_description",
+          "text": "A brick room."
+        },
+        {
+          "item_id": "S4-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Brick room: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "5",
+      "name": "Celestial floor cloth",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-5",
+          "kind": "entity_description",
+          "text": "Dark floor cloth with a celestial pattern."
+        },
+        {
+          "item_id": "S4-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Celestial floor cloth: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        },
+        {
+          "item_id": "S4-spa-10",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "in_front",
+          "expected": "Cloth is in front.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:6@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "6",
+      "name": "Circle candles",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-6",
+          "kind": "entity_description",
+          "text": "Collection of warm, glowing candles, including pillar candles."
+        },
+        {
+          "item_id": "S4-pre-6",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Circle candles: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:7@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "7",
+      "name": "Low table",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-7",
+          "kind": "entity_description",
+          "text": "Low table."
+        },
+        {
+          "item_id": "S4-pre-7",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Low table: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:9@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "9",
+      "name": "Open book",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-9",
+          "kind": "entity_description",
+          "text": "Open book."
+        },
+        {
+          "item_id": "S4-pre-9",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Open book: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:12@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "12",
+      "name": "Stacked books",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-12",
+          "kind": "entity_description",
+          "text": "Books in a stack."
+        },
+        {
+          "item_id": "S4-pre-12",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Stacked books: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "12"
+          ]
+        },
+        {
+          "item_id": "S4-spa-11",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "stacked",
+          "expected": "Books form a stack.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:15@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "15",
+      "name": "Checked-shirt participant's polo shirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-15",
+          "kind": "entity_description",
+          "text": "Blue, white and dark checked polo shirt worn by the Checked-shirt participant."
+        },
+        {
+          "item_id": "S4-pre-15",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Checked-shirt participant's polo shirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:18@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "18",
+      "name": "Denim-clad participant's denim jacket",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-18",
+          "kind": "entity_description",
+          "text": "Blue denim jacket with pearl-decorated shoulders worn by the Denim-clad participant."
+        },
+        {
+          "item_id": "S4-pre-18",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Denim-clad participant's denim jacket: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:19@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "19",
+      "name": "Denim-clad participant's headband",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-19",
+          "kind": "entity_description",
+          "text": "Pale embellished headband worn by the Denim-clad participant."
+        },
+        {
+          "item_id": "S4-pre-19",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Denim-clad participant's headband: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "19"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:20@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "20",
+      "name": "Denim-clad participant's trousers",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-20",
+          "kind": "entity_description",
+          "text": "Bright pink floral trousers worn by the Denim-clad participant."
+        },
+        {
+          "item_id": "S4-pre-20",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Denim-clad participant's trousers: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:21@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "21",
+      "name": "Black-clad participant's outfit",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-21",
+          "kind": "entity_description",
+          "text": "Black outfit with a mesh neckline worn by the Black-clad participant."
+        },
+        {
+          "item_id": "S4-pre-21",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Black-clad participant's outfit: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:24@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "24",
+      "name": "Brick wall",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-24",
+          "kind": "entity_description",
+          "text": "Dark brick wall of the room."
+        },
+        {
+          "item_id": "S4-pre-24",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Brick wall: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "24"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot4",
+      "kind": "relations",
+      "shot_id": "Shot4",
+      "items": [
+        {
+          "item_id": "S4-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "against_wall",
+          "expected": "Denim-clad participant sits against the brick wall.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "2",
+            "24"
+          ]
+        },
+        {
+          "item_id": "S4-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hair_covers_face",
+          "expected": "Hair covers the face beneath the headband.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "2",
+            "19"
+          ]
+        },
+        {
+          "item_id": "S4-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "arms_extended",
+          "expected": "Denim-clad participant starts with arms extended toward both neighbors.",
+          "quantifier": "start",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "2",
+            "3",
+            "1"
+          ]
+        },
+        {
+          "item_id": "S4-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "on_cloth",
+          "expected": "Book is on the cloth.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "9",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S4-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "on_cloth",
+          "expected": "Candles are on the cloth.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "6",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S4-spa-12",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "on_table",
+          "expected": "Stacked books are on the low table.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "12",
+            "7"
+          ]
+        },
+        {
+          "item_id": "S4-spa-13",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "Low table is behind the centered Denim-clad participant.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "7",
+            "2"
+          ]
+        },
+        {
+          "item_id": "S4-spa-14",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "circle_arrangement",
+          "expected": "The participants occupy positions in the circle.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "2",
+            "3",
+            "1",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-spa-15",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated",
+          "expected": "Black-clad, Curly-haired and Checked-shirt participants are seated; full-body visibility is not required.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "3",
+            "1",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "release_hand_links",
+          "expected": "Denim-clad participant releases the hand links with both neighbors.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "2",
+            "3",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot3->Shot4",
+      "kind": "transition",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S4-cut",
+          "kind": "transition",
+          "text": "Shot3->Shot4: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "0",
+      "name": "Checked-shirt participant",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-0",
+          "kind": "entity_description",
+          "text": "Participant with a short brown bob."
+        },
+        {
+          "item_id": "S5-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Checked-shirt participant: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S5-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "left_position",
+          "expected": "Checked-shirt participant is on screen-left.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S5-spa-13",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "near_position",
+          "expected": "Checked-shirt participant occupies the near-camera side of the circle.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S5-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lower_clasped_hands",
+          "expected": "Lowers clasped hands from chest to lap.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "1",
+      "name": "Curly-haired participant",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-1",
+          "kind": "entity_description",
+          "text": "Participant with dark curls partly gathered in a top knot."
+        },
+        {
+          "item_id": "S5-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Curly-haired participant: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S5-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "right_position",
+          "expected": "Curly-haired participant is on screen-right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S5-spa-14",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "near_position",
+          "expected": "Curly-haired participant occupies the near-camera side of the circle.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S5-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "raise_hand",
+          "expected": "Raises one hand toward the circle.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "2",
+      "name": "Denim-clad participant",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-2",
+          "kind": "entity_description",
+          "text": "Participant with long brown hair."
+        },
+        {
+          "item_id": "S5-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Denim-clad participant: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "3",
+      "name": "Black-clad participant",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-3",
+          "kind": "entity_description",
+          "text": "Participant with long dark wavy hair."
+        },
+        {
+          "item_id": "S5-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Black-clad participant: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "4",
+      "name": "Brick room",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-4",
+          "kind": "entity_description",
+          "text": "A brick room."
+        },
+        {
+          "item_id": "S5-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Brick room: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "5",
+      "name": "Celestial floor cloth",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-5",
+          "kind": "entity_description",
+          "text": "Dark floor cloth with a celestial pattern."
+        },
+        {
+          "item_id": "S5-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Celestial floor cloth: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:6@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "6",
+      "name": "Circle candles",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-6",
+          "kind": "entity_description",
+          "text": "Collection of warm, glowing candles, including pillar candles."
+        },
+        {
+          "item_id": "S5-pre-6",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Circle candles: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "6"
+          ]
+        },
+        {
+          "item_id": "S5-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "central_position",
+          "expected": "Candles occupy the center of the circle.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:8@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "8",
+      "name": "Small face poster",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-8",
+          "kind": "entity_description",
+          "text": "Small poster depicting a face."
+        },
+        {
+          "item_id": "S5-pre-8",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Small face poster: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:9@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "9",
+      "name": "Open book",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-9",
+          "kind": "entity_description",
+          "text": "Open book."
+        },
+        {
+          "item_id": "S5-pre-9",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Open book: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "9"
+          ]
+        },
+        {
+          "item_id": "S5-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "central_position",
+          "expected": "Book occupies the center of the circle.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:10@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "10",
+      "name": "Sheer curtains",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-10",
+          "kind": "entity_description",
+          "text": "Sheer curtains."
+        },
+        {
+          "item_id": "S5-pre-10",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Sheer curtains: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "10"
+          ]
+        },
+        {
+          "item_id": "S5-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Curtains appear red-lit.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:11@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "11",
+      "name": "Circular lights",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-11",
+          "kind": "entity_description",
+          "text": "Collection of small circular warm lights."
+        },
+        {
+          "item_id": "S5-pre-11",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Circular lights: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:13@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "13",
+      "name": "Shallow metal bowl",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-13",
+          "kind": "entity_description",
+          "text": "Shallow metal bowl."
+        },
+        {
+          "item_id": "S5-pre-13",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Shallow metal bowl: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "13"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:14@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "14",
+      "name": "Glass containers",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-14",
+          "kind": "entity_description",
+          "text": "Collection of glass containers."
+        },
+        {
+          "item_id": "S5-pre-14",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Glass containers: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "14"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:15@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "15",
+      "name": "Checked-shirt participant's polo shirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-15",
+          "kind": "entity_description",
+          "text": "Blue, white and dark checked polo shirt worn by the Checked-shirt participant."
+        },
+        {
+          "item_id": "S5-pre-15",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Checked-shirt participant's polo shirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:17@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "17",
+      "name": "Curly-haired participant's clothing",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-17",
+          "kind": "entity_description",
+          "text": "Burgundy sleeves and burgundy and patterned clothing worn by the Curly-haired participant."
+        },
+        {
+          "item_id": "S5-pre-17",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Curly-haired participant's clothing: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "17"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:18@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "18",
+      "name": "Denim-clad participant's denim jacket",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-18",
+          "kind": "entity_description",
+          "text": "Blue denim jacket with pearl-decorated shoulders worn by the Denim-clad participant."
+        },
+        {
+          "item_id": "S5-pre-18",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Denim-clad participant's denim jacket: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:21@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "21",
+      "name": "Black-clad participant's outfit",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-21",
+          "kind": "entity_description",
+          "text": "Black outfit with a mesh neckline worn by the Black-clad participant."
+        },
+        {
+          "item_id": "S5-pre-21",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Black-clad participant's outfit: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:23@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "23",
+      "name": "Wooden floor",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-23",
+          "kind": "entity_description",
+          "text": "Wooden floor of the brick room."
+        },
+        {
+          "item_id": "S5-pre-23",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Wooden floor: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "23"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:24@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "24",
+      "name": "Brick wall",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-24",
+          "kind": "entity_description",
+          "text": "Dark brick wall of the room."
+        },
+        {
+          "item_id": "S5-pre-24",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Brick wall: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "24"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot5",
+      "kind": "relations",
+      "shot_id": "Shot5",
+      "items": [
+        {
+          "item_id": "S5-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated_circle",
+          "expected": "The four participants are seated in a circle on the wooden floor.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0",
+            "3",
+            "2",
+            "1",
+            "23"
+          ]
+        },
+        {
+          "item_id": "S5-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beyond",
+          "expected": "Black-clad participant is beyond Checked-shirt participant.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "3",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S5-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "across_cloth",
+          "expected": "Denim-clad participant is across the cloth.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "2",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S5-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "near_cloth_edge",
+          "expected": "Bowl is near the cloth's edge.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "13",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S5-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "near_cloth_edge",
+          "expected": "Glass containers are near the cloth's edge.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "14",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S5-spa-10",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "meets_wall",
+          "expected": "Curtains visually meet the brick wall.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "10",
+            "24"
+          ]
+        },
+        {
+          "item_id": "S5-spa-11",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "meets_wall",
+          "expected": "Circular lights visually meet the brick wall.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "11",
+            "24"
+          ]
+        },
+        {
+          "item_id": "S5-spa-12",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "on_wall",
+          "expected": "Face poster is on the brick wall.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "8",
+            "24"
+          ]
+        },
+        {
+          "item_id": "S5-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "small_adjustment",
+          "expected": "Makes a small adjustment near the jacket; the adjusted item is unspecified.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "2",
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot5",
+      "kind": "camera",
+      "shot_id": "Shot5",
+      "items": [
+        {
+          "item_id": "S5-cam-view",
+          "kind": "camera",
+          "text": "Wide view of the whole group"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot4->Shot5",
+      "kind": "transition",
+      "shot_id": "Shot5",
+      "from_shot": "Shot4",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S5-cut",
+          "kind": "transition",
+          "text": "Shot4->Shot5: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "0",
+      "name": "Checked-shirt participant",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-0",
+          "kind": "entity_description",
+          "text": "Participant with a short brown bob."
+        },
+        {
+          "item_id": "S6-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Checked-shirt participant: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S6-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "left_foreground",
+          "expected": "Checked-shirt participant is in the left foreground.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "1",
+      "name": "Curly-haired participant",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-1",
+          "kind": "entity_description",
+          "text": "Participant with dark curls partly gathered in a top knot."
+        },
+        {
+          "item_id": "S6-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Curly-haired participant: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S6-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "right_position",
+          "expected": "Curly-haired participant is at screen-right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S6-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lower_raised_hand",
+          "expected": "Lowers a raised hand toward the lap with a restrained gesture; reaching the lap is not required.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "2",
+      "name": "Denim-clad participant",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-2",
+          "kind": "entity_description",
+          "text": "Participant with long brown hair."
+        },
+        {
+          "item_id": "S6-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Denim-clad participant: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        },
+        {
+          "item_id": "S6-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "centered",
+          "expected": "Denim-clad participant is centered.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "2"
+          ]
+        },
+        {
+          "item_id": "S6-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "cross_legged_pose",
+          "expected": "Denim-clad participant's seated pose is cross-legged.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "2"
+          ]
+        },
+        {
+          "item_id": "S6-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hands_resting",
+          "expected": "Both hands rest on the legs.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "3",
+      "name": "Black-clad participant",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-3",
+          "kind": "entity_description",
+          "text": "Participant with long dark wavy hair."
+        },
+        {
+          "item_id": "S6-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Black-clad participant: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        },
+        {
+          "item_id": "S6-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "partial_visibility",
+          "expected": "Black-clad participant is only partially visible.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "4",
+      "name": "Brick room",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-4",
+          "kind": "entity_description",
+          "text": "A brick room."
+        },
+        {
+          "item_id": "S6-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Brick room: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        },
+        {
+          "item_id": "S6-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The brick room is candlelit.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:6@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "6",
+      "name": "Circle candles",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-6",
+          "kind": "entity_description",
+          "text": "Collection of warm, glowing candles, including pillar candles."
+        },
+        {
+          "item_id": "S6-pre-6",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Circle candles: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "6"
+          ]
+        },
+        {
+          "item_id": "S6-spa-11",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "in_front",
+          "expected": "Candles stay in front.",
+          "quantifier": "throughout",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:7@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "7",
+      "name": "Low table",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-7",
+          "kind": "entity_description",
+          "text": "Low table."
+        },
+        {
+          "item_id": "S6-pre-7",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Low table: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:8@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "8",
+      "name": "Small face poster",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-8",
+          "kind": "entity_description",
+          "text": "Small poster depicting a face."
+        },
+        {
+          "item_id": "S6-pre-8",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Small face poster: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8"
+          ]
+        },
+        {
+          "item_id": "S6-spa-16",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "wall_mounted",
+          "expected": "Poster is on the wall.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:9@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "9",
+      "name": "Open book",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-9",
+          "kind": "entity_description",
+          "text": "Open book."
+        },
+        {
+          "item_id": "S6-pre-9",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Open book: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "9"
+          ]
+        },
+        {
+          "item_id": "S6-spa-10",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "in_front",
+          "expected": "Book stays in front.",
+          "quantifier": "throughout",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:15@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "15",
+      "name": "Checked-shirt participant's polo shirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-15",
+          "kind": "entity_description",
+          "text": "Blue, white and dark checked polo shirt worn by the Checked-shirt participant."
+        },
+        {
+          "item_id": "S6-pre-15",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Checked-shirt participant's polo shirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:18@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "18",
+      "name": "Denim-clad participant's denim jacket",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-18",
+          "kind": "entity_description",
+          "text": "Blue denim jacket with pearl-decorated shoulders worn by the Denim-clad participant."
+        },
+        {
+          "item_id": "S6-pre-18",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Denim-clad participant's denim jacket: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:19@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "19",
+      "name": "Denim-clad participant's headband",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-19",
+          "kind": "entity_description",
+          "text": "Pale embellished headband worn by the Denim-clad participant."
+        },
+        {
+          "item_id": "S6-pre-19",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Denim-clad participant's headband: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "19"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:21@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "21",
+      "name": "Black-clad participant's outfit",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-21",
+          "kind": "entity_description",
+          "text": "Black outfit with a mesh neckline worn by the Black-clad participant."
+        },
+        {
+          "item_id": "S6-pre-21",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Black-clad participant's outfit: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot6",
+      "kind": "relations",
+      "shot_id": "Shot6",
+      "items": [
+        {
+          "item_id": "S6-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hair_across_face",
+          "expected": "Hair is draped across the face beneath the headband.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "2",
+            "19"
+          ]
+        },
+        {
+          "item_id": "S6-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beyond",
+          "expected": "Black-clad participant is beyond Checked-shirt participant.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "3",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S6-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "remain_seated",
+          "expected": "The group remains seated, including while the hand is lowered.",
+          "quantifier": "throughout",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ]
+        },
+        {
+          "item_id": "S6-spa-12",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beneath_table",
+          "expected": "Book is beneath the low table.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "9",
+            "7"
+          ]
+        },
+        {
+          "item_id": "S6-spa-13",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beneath_table",
+          "expected": "Candles are beneath the low table.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "6",
+            "7"
+          ]
+        },
+        {
+          "item_id": "S6-spa-14",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beneath_poster",
+          "expected": "Book is beneath the wall poster.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "9",
+            "8"
+          ]
+        },
+        {
+          "item_id": "S6-spa-15",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beneath_poster",
+          "expected": "Candles are beneath the wall poster.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "6",
+            "8"
+          ]
+        },
+        {
+          "item_id": "S6-spa-17",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "circle_arrangement",
+          "expected": "The participants occupy positions in the circle.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "2",
+            "0",
+            "3",
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot6",
+      "kind": "camera",
+      "shot_id": "Shot6",
+      "items": [
+        {
+          "item_id": "S6-cam-view",
+          "kind": "camera",
+          "text": "The Checked-shirt participant remains soft in the left foreground."
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot5->Shot6",
+      "kind": "transition",
+      "shot_id": "Shot6",
+      "from_shot": "Shot5",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S6-cut",
+          "kind": "transition",
+          "text": "Shot5->Shot6: cut"
+        }
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement_id": "S1-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Checked-shirt participant: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-0",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "text": "Participant with a short brown bob."
+    },
+    {
+      "requirement_id": "S1-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "seated_pose",
+      "expected": "Participant sits cross-legged.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "hands_resting",
+      "expected": "Hands rest on the knees.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "head_shift",
+      "expected": "Head shifts subtly.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Curly-haired participant: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-1",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "text": "Participant with dark curls partly gathered in a top knot."
+    },
+    {
+      "requirement_id": "S1-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "predicate": "lean_inward",
+      "expected": "Leans slightly inward.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "predicate": "settle_back",
+      "expected": "Settles back.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Denim-clad participant: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-2",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "2"
+      ],
+      "text": "Participant with long brown hair."
+    },
+    {
+      "requirement_id": "S1-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Brick room: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-4",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "text": "A brick room."
+    },
+    {
+      "requirement_id": "S1-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "predicate": null,
+      "expected": "Room appears dim.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S1-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "predicate": null,
+      "expected": "Cool blue light contrasts with warm floor candles.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S1-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Celestial floor cloth: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-5",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "text": "Dark floor cloth with a celestial pattern."
+    },
+    {
+      "requirement_id": "S1-pre-6",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "6"
+      ],
+      "predicate": "present",
+      "expected": "Circle candles: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-6",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "6"
+      ],
+      "text": "Collection of warm, glowing candles, including pillar candles."
+    },
+    {
+      "requirement_id": "S1-pre-7",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "7"
+      ],
+      "predicate": "present",
+      "expected": "Low table: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-7",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "7"
+      ],
+      "text": "Low table."
+    },
+    {
+      "requirement_id": "S1-pre-8",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "8"
+      ],
+      "predicate": "present",
+      "expected": "Small face poster: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-8",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "8"
+      ],
+      "text": "Small poster depicting a face."
+    },
+    {
+      "requirement_id": "S1-pre-15",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "15"
+      ],
+      "predicate": "present",
+      "expected": "Checked-shirt participant's polo shirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-15",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "15"
+      ],
+      "text": "Blue, white and dark checked polo shirt worn by the Checked-shirt participant."
+    },
+    {
+      "requirement_id": "S1-pre-16",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "16"
+      ],
+      "predicate": "present",
+      "expected": "Checked-shirt participant's trousers: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-16",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "16"
+      ],
+      "text": "Blue trousers worn by the Checked-shirt participant."
+    },
+    {
+      "requirement_id": "S1-pre-17",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "17"
+      ],
+      "predicate": "present",
+      "expected": "Curly-haired participant's clothing: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-17",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "17"
+      ],
+      "text": "Burgundy sleeves and burgundy and patterned clothing worn by the Curly-haired participant."
+    },
+    {
+      "requirement_id": "S1-pre-18",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "18"
+      ],
+      "predicate": "present",
+      "expected": "Denim-clad participant's denim jacket: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-18",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "18"
+      ],
+      "text": "Blue denim jacket with pearl-decorated shoulders worn by the Denim-clad participant."
+    },
+    {
+      "requirement_id": "S1-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0",
+        "5"
+      ],
+      "predicate": "supported_on",
+      "expected": "Checked-shirt participant sits on the floor cloth.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0",
+        "15"
+      ],
+      "predicate": "hair_across_face",
+      "expected": "Bob hangs across the face above the shirt.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0",
+        "1",
+        "2"
+      ],
+      "predicate": "flanked_composition",
+      "expected": "Checked-shirt participant is between Curly-haired participant on screen-left and Denim-clad participant's shoulder on screen-right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "6",
+        "4"
+      ],
+      "predicate": "on_floor",
+      "expected": "Candles are on the floor.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "7",
+        "0"
+      ],
+      "predicate": "behind_participant",
+      "expected": "Low table is behind the Checked-shirt participant.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S1-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "8",
+        "0"
+      ],
+      "predicate": "behind_participant",
+      "expected": "Face poster is behind the Checked-shirt participant.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S1-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0",
+        "1",
+        "2"
+      ],
+      "predicate": "circle_arrangement",
+      "expected": "Visible participants occupy positions in the circle.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-spa-10",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "1",
+        "2"
+      ],
+      "predicate": "seated",
+      "expected": "Curly-haired and Denim-clad participants are seated; full-body visibility is not required.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Curly-haired participant: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-1",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "text": "Participant with dark curls partly gathered in a top knot."
+    },
+    {
+      "requirement_id": "S2-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": null,
+      "expected": "Curly-haired participant is dark in the foreground.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S2-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "1"
+      ],
+      "predicate": "foreground_position",
+      "expected": "Curly-haired participant occupies the left foreground.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Denim-clad participant: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-2",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "2"
+      ],
+      "text": "Participant with long brown hair."
+    },
+    {
+      "requirement_id": "S2-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "2"
+      ],
+      "predicate": "hair_across_face",
+      "expected": "Hair falls across the face.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Black-clad participant: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-3",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "3"
+      ],
+      "text": "Participant with long dark wavy hair."
+    },
+    {
+      "requirement_id": "S2-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot2",
+      "entities": [
+        "3"
+      ],
+      "predicate": null,
+      "expected": "Smiles broadly.",
+      "quantifier": "exists",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S2-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "3"
+      ],
+      "predicate": "seated_pose",
+      "expected": "Sits cross-legged.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Brick room: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-4",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "4"
+      ],
+      "text": "A brick room."
+    },
+    {
+      "requirement_id": "S2-app-3",
+      "kind": "appearance",
+      "shot_id": "Shot2",
+      "entities": [
+        "4"
+      ],
+      "predicate": null,
+      "expected": "Red window light fills the background.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S2-app-4",
+      "kind": "appearance",
+      "shot_id": "Shot2",
+      "entities": [
+        "4"
+      ],
+      "predicate": null,
+      "expected": "The circle is candlelit.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S2-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Celestial floor cloth: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-5",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "5"
+      ],
+      "text": "Dark floor cloth with a celestial pattern."
+    },
+    {
+      "requirement_id": "S2-pre-6",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "6"
+      ],
+      "predicate": "present",
+      "expected": "Circle candles: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-6",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "6"
+      ],
+      "text": "Collection of warm, glowing candles, including pillar candles."
+    },
+    {
+      "requirement_id": "S2-pre-9",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "9"
+      ],
+      "predicate": "present",
+      "expected": "Open book: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-9",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "9"
+      ],
+      "text": "Open book."
+    },
+    {
+      "requirement_id": "S2-pre-10",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "10"
+      ],
+      "predicate": "present",
+      "expected": "Sheer curtains: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-10",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "10"
+      ],
+      "text": "Sheer curtains."
+    },
+    {
+      "requirement_id": "S2-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "10"
+      ],
+      "predicate": "background_position",
+      "expected": "Curtains fill the background.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S2-pre-11",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "11"
+      ],
+      "predicate": "present",
+      "expected": "Circular lights: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-11",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "11"
+      ],
+      "text": "Collection of small circular warm lights."
+    },
+    {
+      "requirement_id": "S2-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "11"
+      ],
+      "predicate": "background_position",
+      "expected": "Circular lights fill the background.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S2-pre-18",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "18"
+      ],
+      "predicate": "present",
+      "expected": "Denim-clad participant's denim jacket: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-18",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "18"
+      ],
+      "text": "Blue denim jacket with pearl-decorated shoulders worn by the Denim-clad participant."
+    },
+    {
+      "requirement_id": "S2-pre-19",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "19"
+      ],
+      "predicate": "present",
+      "expected": "Denim-clad participant's headband: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-19",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "19"
+      ],
+      "text": "Pale embellished headband worn by the Denim-clad participant."
+    },
+    {
+      "requirement_id": "S2-pre-20",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "20"
+      ],
+      "predicate": "present",
+      "expected": "Denim-clad participant's trousers: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-20",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "20"
+      ],
+      "text": "Bright pink floral trousers worn by the Denim-clad participant."
+    },
+    {
+      "requirement_id": "S2-pre-21",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "21"
+      ],
+      "predicate": "present",
+      "expected": "Black-clad participant's outfit: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-21",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "21"
+      ],
+      "text": "Black outfit with a mesh neckline worn by the Black-clad participant."
+    },
+    {
+      "requirement_id": "S2-pre-22",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "22"
+      ],
+      "predicate": "present",
+      "expected": "Black-clad participant's tights: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-22",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "22"
+      ],
+      "text": "Fishnet tights worn by the Black-clad participant."
+    },
+    {
+      "requirement_id": "S2-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "2",
+        "3"
+      ],
+      "predicate": "beside",
+      "expected": "Denim-clad participant is beside Black-clad participant.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "9",
+        "5"
+      ],
+      "predicate": "on_cloth",
+      "expected": "Book rests on the cloth.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "6",
+        "5"
+      ],
+      "predicate": "on_cloth",
+      "expected": "Candles rest on the cloth.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "3",
+        "2",
+        "1"
+      ],
+      "predicate": "circle_arrangement",
+      "expected": "Visible participants occupy positions in the circle.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-spa-10",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "2",
+        "1"
+      ],
+      "predicate": "seated",
+      "expected": "Denim-clad and Curly-haired participants are seated; full-body visibility is not required.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "2",
+        "1"
+      ],
+      "predicate": "reach_toward",
+      "expected": "Denim-clad participant reaches toward Curly-haired participant.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "2",
+        "1"
+      ],
+      "predicate": "meet_hand",
+      "expected": "Denim-clad participant meets Curly-haired participant's hand near knee level.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-cut",
+      "kind": "cut",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "entities": [],
+      "text": "Shot1->Shot2: cut"
+    },
+    {
+      "requirement_id": "S3-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Checked-shirt participant: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-0",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "text": "Participant with a short brown bob."
+    },
+    {
+      "requirement_id": "S3-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "seated_pose",
+      "expected": "Sits cross-legged.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "face_concealed",
+      "expected": "Face is concealed by the bob.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "dip_forward",
+      "expected": "Dips the upper body forward.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "rise_toward_upright",
+      "expected": "Rises toward upright; reaching fully upright is not required.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "hair_swing",
+      "expected": "Bob swings across the face.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "free_hand_opens",
+      "expected": "Free hand opens beside the other knee.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Curly-haired participant: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-1",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "1"
+      ],
+      "text": "Participant with dark curls partly gathered in a top knot."
+    },
+    {
+      "requirement_id": "S3-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Denim-clad participant: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-2",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "2"
+      ],
+      "text": "Participant with long brown hair."
+    },
+    {
+      "requirement_id": "S3-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "2"
+      ],
+      "predicate": "partial_right_view",
+      "expected": "Only a partial shoulder and hair silhouette are visible at screen-right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Brick room: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-4",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "4"
+      ],
+      "text": "A brick room."
+    },
+    {
+      "requirement_id": "S3-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot3",
+      "entities": [
+        "4"
+      ],
+      "predicate": null,
+      "expected": "The brick room is blue-lit.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S3-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Celestial floor cloth: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-5",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "5"
+      ],
+      "text": "Dark floor cloth with a celestial pattern."
+    },
+    {
+      "requirement_id": "S3-pre-6",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "6"
+      ],
+      "predicate": "present",
+      "expected": "Circle candles: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-6",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "6"
+      ],
+      "text": "Collection of warm, glowing candles, including pillar candles."
+    },
+    {
+      "requirement_id": "S3-pre-7",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "7"
+      ],
+      "predicate": "present",
+      "expected": "Low table: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-7",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "7"
+      ],
+      "text": "Low table."
+    },
+    {
+      "requirement_id": "S3-pre-15",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "15"
+      ],
+      "predicate": "present",
+      "expected": "Checked-shirt participant's polo shirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-15",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "15"
+      ],
+      "text": "Blue, white and dark checked polo shirt worn by the Checked-shirt participant."
+    },
+    {
+      "requirement_id": "S3-pre-18",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "18"
+      ],
+      "predicate": "present",
+      "expected": "Denim-clad participant's denim jacket: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-18",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "18"
+      ],
+      "text": "Blue denim jacket with pearl-decorated shoulders worn by the Denim-clad participant."
+    },
+    {
+      "requirement_id": "S3-pre-23",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "23"
+      ],
+      "predicate": "present",
+      "expected": "Wooden floor: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-23",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "23"
+      ],
+      "text": "Wooden floor of the brick room."
+    },
+    {
+      "requirement_id": "S3-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "1",
+        "2"
+      ],
+      "predicate": "between_foreground_shoulders",
+      "expected": "Checked-shirt participant is framed between the two other participants' foreground shoulders.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S3-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "1"
+      ],
+      "predicate": "hand_contact",
+      "expected": "Checked-shirt participant holds Curly-haired participant's hand at image left, maintaining contact during the body dip and rise toward upright.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "6",
+        "23"
+      ],
+      "predicate": "on_floor",
+      "expected": "Candles are on the wooden floor.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "6",
+        "7"
+      ],
+      "predicate": "beneath_table",
+      "expected": "Candles are beneath the low table.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "6",
+        "5"
+      ],
+      "predicate": "beside_cloth",
+      "expected": "Candles are beside the cloth.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "1",
+        "2"
+      ],
+      "predicate": "circle_arrangement",
+      "expected": "Visible participants occupy positions in the circle.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-spa-10",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "1",
+        "2"
+      ],
+      "predicate": "seated",
+      "expected": "Curly-haired and Denim-clad participants are seated; full-body visibility is not required.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-cut",
+      "kind": "cut",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "entities": [],
+      "text": "Shot2->Shot3: cut"
+    },
+    {
+      "requirement_id": "S4-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Checked-shirt participant: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-0",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "text": "Participant with a short brown bob."
+    },
+    {
+      "requirement_id": "S4-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "foreground_occlusion",
+      "expected": "Checked-shirt participant's shoulder blocks the near left edge.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Curly-haired participant: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-1",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "text": "Participant with dark curls partly gathered in a top knot."
+    },
+    {
+      "requirement_id": "S4-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": "right_position",
+      "expected": "Curly-haired participant is at screen-right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": "raised_hand_gesture",
+      "expected": "Makes a raised-hand gesture.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-mot-5",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "1"
+      ],
+      "predicate": "lower_hand",
+      "expected": "Lowers the gesturing hand.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Denim-clad participant: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-2",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "2"
+      ],
+      "text": "Participant with long brown hair."
+    },
+    {
+      "requirement_id": "S4-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "2"
+      ],
+      "predicate": "centered",
+      "expected": "Denim-clad participant is centered.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "2"
+      ],
+      "predicate": "settle_cross_legged",
+      "expected": "Settles into a cross-legged seated pose.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "2"
+      ],
+      "predicate": "hands_to_lap",
+      "expected": "Brings hands to the lap.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Black-clad participant: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-3",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "3"
+      ],
+      "text": "Participant with long dark wavy hair."
+    },
+    {
+      "requirement_id": "S4-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot4",
+      "entities": [
+        "3"
+      ],
+      "predicate": null,
+      "expected": "Smiles.",
+      "quantifier": "exists",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S4-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "3"
+      ],
+      "predicate": "left_position",
+      "expected": "Black-clad participant is at screen-left.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Brick room: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-4",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "4"
+      ],
+      "text": "A brick room."
+    },
+    {
+      "requirement_id": "S4-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Celestial floor cloth: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-5",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "5"
+      ],
+      "text": "Dark floor cloth with a celestial pattern."
+    },
+    {
+      "requirement_id": "S4-spa-10",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "5"
+      ],
+      "predicate": "in_front",
+      "expected": "Cloth is in front.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S4-pre-6",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "6"
+      ],
+      "predicate": "present",
+      "expected": "Circle candles: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-6",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "6"
+      ],
+      "text": "Collection of warm, glowing candles, including pillar candles."
+    },
+    {
+      "requirement_id": "S4-pre-7",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "7"
+      ],
+      "predicate": "present",
+      "expected": "Low table: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-7",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "7"
+      ],
+      "text": "Low table."
+    },
+    {
+      "requirement_id": "S4-pre-9",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "9"
+      ],
+      "predicate": "present",
+      "expected": "Open book: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-9",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "9"
+      ],
+      "text": "Open book."
+    },
+    {
+      "requirement_id": "S4-pre-12",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "12"
+      ],
+      "predicate": "present",
+      "expected": "Stacked books: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-12",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "12"
+      ],
+      "text": "Books in a stack."
+    },
+    {
+      "requirement_id": "S4-spa-11",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "12"
+      ],
+      "predicate": "stacked",
+      "expected": "Books form a stack.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-pre-15",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "15"
+      ],
+      "predicate": "present",
+      "expected": "Checked-shirt participant's polo shirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-15",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "15"
+      ],
+      "text": "Blue, white and dark checked polo shirt worn by the Checked-shirt participant."
+    },
+    {
+      "requirement_id": "S4-pre-18",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "18"
+      ],
+      "predicate": "present",
+      "expected": "Denim-clad participant's denim jacket: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-18",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "18"
+      ],
+      "text": "Blue denim jacket with pearl-decorated shoulders worn by the Denim-clad participant."
+    },
+    {
+      "requirement_id": "S4-pre-19",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "19"
+      ],
+      "predicate": "present",
+      "expected": "Denim-clad participant's headband: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-19",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "19"
+      ],
+      "text": "Pale embellished headband worn by the Denim-clad participant."
+    },
+    {
+      "requirement_id": "S4-pre-20",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "20"
+      ],
+      "predicate": "present",
+      "expected": "Denim-clad participant's trousers: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-20",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "20"
+      ],
+      "text": "Bright pink floral trousers worn by the Denim-clad participant."
+    },
+    {
+      "requirement_id": "S4-pre-21",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "21"
+      ],
+      "predicate": "present",
+      "expected": "Black-clad participant's outfit: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-21",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "21"
+      ],
+      "text": "Black outfit with a mesh neckline worn by the Black-clad participant."
+    },
+    {
+      "requirement_id": "S4-pre-24",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "24"
+      ],
+      "predicate": "present",
+      "expected": "Brick wall: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-24",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "24"
+      ],
+      "text": "Dark brick wall of the room."
+    },
+    {
+      "requirement_id": "S4-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "2",
+        "24"
+      ],
+      "predicate": "against_wall",
+      "expected": "Denim-clad participant sits against the brick wall.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "2",
+        "19"
+      ],
+      "predicate": "hair_covers_face",
+      "expected": "Hair covers the face beneath the headband.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "2",
+        "3",
+        "1"
+      ],
+      "predicate": "arms_extended",
+      "expected": "Denim-clad participant starts with arms extended toward both neighbors.",
+      "quantifier": "start",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "9",
+        "5"
+      ],
+      "predicate": "on_cloth",
+      "expected": "Book is on the cloth.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "6",
+        "5"
+      ],
+      "predicate": "on_cloth",
+      "expected": "Candles are on the cloth.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-spa-12",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "12",
+        "7"
+      ],
+      "predicate": "on_table",
+      "expected": "Stacked books are on the low table.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-spa-13",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "7",
+        "2"
+      ],
+      "predicate": "behind",
+      "expected": "Low table is behind the centered Denim-clad participant.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S4-spa-14",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "2",
+        "3",
+        "1",
+        "0"
+      ],
+      "predicate": "circle_arrangement",
+      "expected": "The participants occupy positions in the circle.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-spa-15",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "3",
+        "1",
+        "0"
+      ],
+      "predicate": "seated",
+      "expected": "Black-clad, Curly-haired and Checked-shirt participants are seated; full-body visibility is not required.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "2",
+        "3",
+        "1"
+      ],
+      "predicate": "release_hand_links",
+      "expected": "Denim-clad participant releases the hand links with both neighbors.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-cut",
+      "kind": "cut",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "entities": [],
+      "text": "Shot3->Shot4: cut"
+    },
+    {
+      "requirement_id": "S5-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Checked-shirt participant: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-0",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "0"
+      ],
+      "text": "Participant with a short brown bob."
+    },
+    {
+      "requirement_id": "S5-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "0"
+      ],
+      "predicate": "left_position",
+      "expected": "Checked-shirt participant is on screen-left.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S5-spa-13",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "0"
+      ],
+      "predicate": "near_position",
+      "expected": "Checked-shirt participant occupies the near-camera side of the circle.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S5-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot5",
+      "entities": [
+        "0"
+      ],
+      "predicate": "lower_clasped_hands",
+      "expected": "Lowers clasped hands from chest to lap.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S5-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Curly-haired participant: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-1",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "1"
+      ],
+      "text": "Participant with dark curls partly gathered in a top knot."
+    },
+    {
+      "requirement_id": "S5-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "1"
+      ],
+      "predicate": "right_position",
+      "expected": "Curly-haired participant is on screen-right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S5-spa-14",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "1"
+      ],
+      "predicate": "near_position",
+      "expected": "Curly-haired participant occupies the near-camera side of the circle.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S5-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot5",
+      "entities": [
+        "1"
+      ],
+      "predicate": "raise_hand",
+      "expected": "Raises one hand toward the circle.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S5-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Denim-clad participant: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-2",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "2"
+      ],
+      "text": "Participant with long brown hair."
+    },
+    {
+      "requirement_id": "S5-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Black-clad participant: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-3",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "3"
+      ],
+      "text": "Participant with long dark wavy hair."
+    },
+    {
+      "requirement_id": "S5-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Brick room: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-4",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "4"
+      ],
+      "text": "A brick room."
+    },
+    {
+      "requirement_id": "S5-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Celestial floor cloth: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-5",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "5"
+      ],
+      "text": "Dark floor cloth with a celestial pattern."
+    },
+    {
+      "requirement_id": "S5-pre-6",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "6"
+      ],
+      "predicate": "present",
+      "expected": "Circle candles: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-6",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "6"
+      ],
+      "text": "Collection of warm, glowing candles, including pillar candles."
+    },
+    {
+      "requirement_id": "S5-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "6"
+      ],
+      "predicate": "central_position",
+      "expected": "Candles occupy the center of the circle.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S5-pre-8",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "8"
+      ],
+      "predicate": "present",
+      "expected": "Small face poster: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-8",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "8"
+      ],
+      "text": "Small poster depicting a face."
+    },
+    {
+      "requirement_id": "S5-pre-9",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "9"
+      ],
+      "predicate": "present",
+      "expected": "Open book: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-9",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "9"
+      ],
+      "text": "Open book."
+    },
+    {
+      "requirement_id": "S5-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "9"
+      ],
+      "predicate": "central_position",
+      "expected": "Book occupies the center of the circle.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S5-pre-10",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "10"
+      ],
+      "predicate": "present",
+      "expected": "Sheer curtains: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-10",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "10"
+      ],
+      "text": "Sheer curtains."
+    },
+    {
+      "requirement_id": "S5-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot5",
+      "entities": [
+        "10"
+      ],
+      "predicate": null,
+      "expected": "Curtains appear red-lit.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S5-pre-11",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "11"
+      ],
+      "predicate": "present",
+      "expected": "Circular lights: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-11",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "11"
+      ],
+      "text": "Collection of small circular warm lights."
+    },
+    {
+      "requirement_id": "S5-pre-13",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "13"
+      ],
+      "predicate": "present",
+      "expected": "Shallow metal bowl: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-13",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "13"
+      ],
+      "text": "Shallow metal bowl."
+    },
+    {
+      "requirement_id": "S5-pre-14",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "14"
+      ],
+      "predicate": "present",
+      "expected": "Glass containers: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-14",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "14"
+      ],
+      "text": "Collection of glass containers."
+    },
+    {
+      "requirement_id": "S5-pre-15",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "15"
+      ],
+      "predicate": "present",
+      "expected": "Checked-shirt participant's polo shirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-15",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "15"
+      ],
+      "text": "Blue, white and dark checked polo shirt worn by the Checked-shirt participant."
+    },
+    {
+      "requirement_id": "S5-pre-17",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "17"
+      ],
+      "predicate": "present",
+      "expected": "Curly-haired participant's clothing: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-17",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "17"
+      ],
+      "text": "Burgundy sleeves and burgundy and patterned clothing worn by the Curly-haired participant."
+    },
+    {
+      "requirement_id": "S5-pre-18",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "18"
+      ],
+      "predicate": "present",
+      "expected": "Denim-clad participant's denim jacket: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-18",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "18"
+      ],
+      "text": "Blue denim jacket with pearl-decorated shoulders worn by the Denim-clad participant."
+    },
+    {
+      "requirement_id": "S5-pre-21",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "21"
+      ],
+      "predicate": "present",
+      "expected": "Black-clad participant's outfit: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-21",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "21"
+      ],
+      "text": "Black outfit with a mesh neckline worn by the Black-clad participant."
+    },
+    {
+      "requirement_id": "S5-pre-23",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "23"
+      ],
+      "predicate": "present",
+      "expected": "Wooden floor: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-23",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "23"
+      ],
+      "text": "Wooden floor of the brick room."
+    },
+    {
+      "requirement_id": "S5-pre-24",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "24"
+      ],
+      "predicate": "present",
+      "expected": "Brick wall: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-24",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "24"
+      ],
+      "text": "Dark brick wall of the room."
+    },
+    {
+      "requirement_id": "S5-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "0",
+        "3",
+        "2",
+        "1",
+        "23"
+      ],
+      "predicate": "seated_circle",
+      "expected": "The four participants are seated in a circle on the wooden floor.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S5-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "3",
+        "0"
+      ],
+      "predicate": "beyond",
+      "expected": "Black-clad participant is beyond Checked-shirt participant.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S5-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "2",
+        "5"
+      ],
+      "predicate": "across_cloth",
+      "expected": "Denim-clad participant is across the cloth.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S5-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "13",
+        "5"
+      ],
+      "predicate": "near_cloth_edge",
+      "expected": "Bowl is near the cloth's edge.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S5-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "14",
+        "5"
+      ],
+      "predicate": "near_cloth_edge",
+      "expected": "Glass containers are near the cloth's edge.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S5-spa-10",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "10",
+        "24"
+      ],
+      "predicate": "meets_wall",
+      "expected": "Curtains visually meet the brick wall.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S5-spa-11",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "11",
+        "24"
+      ],
+      "predicate": "meets_wall",
+      "expected": "Circular lights visually meet the brick wall.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S5-spa-12",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "8",
+        "24"
+      ],
+      "predicate": "on_wall",
+      "expected": "Face poster is on the brick wall.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S5-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot5",
+      "entities": [
+        "2",
+        "18"
+      ],
+      "predicate": "small_adjustment",
+      "expected": "Makes a small adjustment near the jacket; the adjusted item is unspecified.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S5-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot5",
+      "entities": [],
+      "text": "Wide view of the whole group"
+    },
+    {
+      "requirement_id": "S5-cut",
+      "kind": "cut",
+      "shot_id": "Shot5",
+      "from_shot": "Shot4",
+      "entities": [],
+      "text": "Shot4->Shot5: cut"
+    },
+    {
+      "requirement_id": "S6-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Checked-shirt participant: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-0",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "0"
+      ],
+      "text": "Participant with a short brown bob."
+    },
+    {
+      "requirement_id": "S6-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "0"
+      ],
+      "predicate": "left_foreground",
+      "expected": "Checked-shirt participant is in the left foreground.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S6-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Curly-haired participant: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-1",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "1"
+      ],
+      "text": "Participant with dark curls partly gathered in a top knot."
+    },
+    {
+      "requirement_id": "S6-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "1"
+      ],
+      "predicate": "right_position",
+      "expected": "Curly-haired participant is at screen-right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S6-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot6",
+      "entities": [
+        "1"
+      ],
+      "predicate": "lower_raised_hand",
+      "expected": "Lowers a raised hand toward the lap with a restrained gesture; reaching the lap is not required.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Denim-clad participant: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-2",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "2"
+      ],
+      "text": "Participant with long brown hair."
+    },
+    {
+      "requirement_id": "S6-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "2"
+      ],
+      "predicate": "centered",
+      "expected": "Denim-clad participant is centered.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S6-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "2"
+      ],
+      "predicate": "cross_legged_pose",
+      "expected": "Denim-clad participant's seated pose is cross-legged.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "2"
+      ],
+      "predicate": "hands_resting",
+      "expected": "Both hands rest on the legs.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Black-clad participant: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-3",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "3"
+      ],
+      "text": "Participant with long dark wavy hair."
+    },
+    {
+      "requirement_id": "S6-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "3"
+      ],
+      "predicate": "partial_visibility",
+      "expected": "Black-clad participant is only partially visible.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S6-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Brick room: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-4",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "4"
+      ],
+      "text": "A brick room."
+    },
+    {
+      "requirement_id": "S6-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot6",
+      "entities": [
+        "4"
+      ],
+      "predicate": null,
+      "expected": "The brick room is candlelit.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S6-pre-6",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "6"
+      ],
+      "predicate": "present",
+      "expected": "Circle candles: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-6",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "6"
+      ],
+      "text": "Collection of warm, glowing candles, including pillar candles."
+    },
+    {
+      "requirement_id": "S6-spa-11",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "6"
+      ],
+      "predicate": "in_front",
+      "expected": "Candles stay in front.",
+      "quantifier": "throughout",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S6-pre-7",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "7"
+      ],
+      "predicate": "present",
+      "expected": "Low table: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-7",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "7"
+      ],
+      "text": "Low table."
+    },
+    {
+      "requirement_id": "S6-pre-8",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "8"
+      ],
+      "predicate": "present",
+      "expected": "Small face poster: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-8",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "8"
+      ],
+      "text": "Small poster depicting a face."
+    },
+    {
+      "requirement_id": "S6-spa-16",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "8"
+      ],
+      "predicate": "wall_mounted",
+      "expected": "Poster is on the wall.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S6-pre-9",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "9"
+      ],
+      "predicate": "present",
+      "expected": "Open book: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-9",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "9"
+      ],
+      "text": "Open book."
+    },
+    {
+      "requirement_id": "S6-spa-10",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "9"
+      ],
+      "predicate": "in_front",
+      "expected": "Book stays in front.",
+      "quantifier": "throughout",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S6-pre-15",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "15"
+      ],
+      "predicate": "present",
+      "expected": "Checked-shirt participant's polo shirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-15",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "15"
+      ],
+      "text": "Blue, white and dark checked polo shirt worn by the Checked-shirt participant."
+    },
+    {
+      "requirement_id": "S6-pre-18",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "18"
+      ],
+      "predicate": "present",
+      "expected": "Denim-clad participant's denim jacket: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-18",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "18"
+      ],
+      "text": "Blue denim jacket with pearl-decorated shoulders worn by the Denim-clad participant."
+    },
+    {
+      "requirement_id": "S6-pre-19",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "19"
+      ],
+      "predicate": "present",
+      "expected": "Denim-clad participant's headband: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-19",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "19"
+      ],
+      "text": "Pale embellished headband worn by the Denim-clad participant."
+    },
+    {
+      "requirement_id": "S6-pre-21",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "21"
+      ],
+      "predicate": "present",
+      "expected": "Black-clad participant's outfit: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-21",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "21"
+      ],
+      "text": "Black outfit with a mesh neckline worn by the Black-clad participant."
+    },
+    {
+      "requirement_id": "S6-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "2",
+        "19"
+      ],
+      "predicate": "hair_across_face",
+      "expected": "Hair is draped across the face beneath the headband.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "3",
+        "0"
+      ],
+      "predicate": "beyond",
+      "expected": "Black-clad participant is beyond Checked-shirt participant.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S6-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "predicate": "remain_seated",
+      "expected": "The group remains seated, including while the hand is lowered.",
+      "quantifier": "throughout",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S6-spa-12",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "9",
+        "7"
+      ],
+      "predicate": "beneath_table",
+      "expected": "Book is beneath the low table.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S6-spa-13",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "6",
+        "7"
+      ],
+      "predicate": "beneath_table",
+      "expected": "Candles are beneath the low table.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S6-spa-14",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "9",
+        "8"
+      ],
+      "predicate": "beneath_poster",
+      "expected": "Book is beneath the wall poster.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S6-spa-15",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "6",
+        "8"
+      ],
+      "predicate": "beneath_poster",
+      "expected": "Candles are beneath the wall poster.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S6-spa-17",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "2",
+        "0",
+        "3",
+        "1"
+      ],
+      "predicate": "circle_arrangement",
+      "expected": "The participants occupy positions in the circle.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S6-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot6",
+      "entities": [],
+      "text": "The Checked-shirt participant remains soft in the left foreground."
+    },
+    {
+      "requirement_id": "S6-cut",
+      "kind": "cut",
+      "shot_id": "Shot6",
+      "from_shot": "Shot5",
+      "entities": [],
+      "text": "Shot5->Shot6: cut"
+    }
+  ],
+  "prompt_registry_sha256": "4d4ee168c71235914a82b17b4aa93247e2d4b717418ef6b4e842b4bdcfdaf34d",
+  "narrative_sha256": "9055e0507d708d97bf078835724a45dd81117087c584f15cdc2052d61fc680ab"
+}

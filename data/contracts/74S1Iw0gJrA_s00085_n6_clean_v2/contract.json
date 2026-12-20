@@ -1,0 +1,877 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "74S1Iw0gJrA_s00085_n6_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Bearded man",
+   "description": "Man with short curly black hair, a full beard and thick eyebrows."
+  },
+  "1": {
+   "label": "location",
+   "name": "Living room",
+   "description": "A dim, muted living room with warm, subdued light and lived-in clutter."
+  },
+  "2": {
+   "label": "object",
+   "name": "Shaded lamp",
+   "description": "A warm shaded lamp (a lamp with a lampshade)."
+  },
+  "3": {
+   "label": "object",
+   "name": "Beige sofa",
+   "description": "A beige sofa."
+  },
+  "4": {
+   "label": "object",
+   "name": "Clothes on sofa",
+   "description": "A collection of clothes."
+  },
+  "5": {
+   "label": "object",
+   "name": "Coffee table",
+   "description": "A wooden coffee table."
+  },
+  "6": {
+   "label": "object",
+   "name": "Open black laptop",
+   "description": "An open black laptop."
+  },
+  "7": {
+   "label": "object",
+   "name": "Clear bottle",
+   "description": "A clear bottle."
+  },
+  "8": {
+   "label": "object",
+   "name": "Snack packaging",
+   "description": "Snack packaging."
+  },
+  "9": {
+   "label": "object",
+   "name": "Dark smartphone",
+   "description": "A dark smartphone."
+  },
+  "10": {
+   "label": "object",
+   "name": "Wooden side surface",
+   "description": "A wooden side surface."
+  },
+  "11": {
+   "label": "object",
+   "name": "Lidded cup",
+   "description": "A clear lidded cup."
+  },
+  "12": {
+   "label": "object",
+   "name": "Bearded man's T-shirt",
+   "description": "Faded blue-gray T-shirt worn by the Bearded man."
+  },
+  "13": {
+   "label": "object",
+   "name": "Bearded man's trousers",
+   "description": "Beige trousers worn by the Bearded man."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "wide view",
+    "camera_movement": "steady camera",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    12,
+    13
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The man is on the sofa.",
+     "predicate": "on_sofa",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      4,
+      3
+     ],
+     "expected": "Clothes are strewn on the sofa.",
+     "predicate": "strewn_on",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      6
+     ],
+     "expected": "The laptop is open.",
+     "predicate": "open",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      5,
+      6
+     ],
+     "expected": "The coffee table holds the laptop.",
+     "predicate": "supports",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      5,
+      7
+     ],
+     "expected": "The coffee table holds the bottle.",
+     "predicate": "supports",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      5,
+      8
+     ],
+     "expected": "The coffee table holds the snack packaging.",
+     "predicate": "supports",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      0,
+      9
+     ],
+     "expected": "He looks down at the smartphone.",
+     "predicate": "looks_at",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-8",
+     "entities": [
+      0,
+      9
+     ],
+     "expected": "The smartphone is held before his torso.",
+     "predicate": "held_before_torso",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-9",
+     "entities": [
+      0
+     ],
+     "expected": "His free hand rests near his thigh.",
+     "predicate": "free_hand_position",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0,
+      9
+     ],
+     "expected": "He raises the phone in his left hand to his left ear.",
+     "predicate": "raise_phone",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He leans forward.",
+     "predicate": "lean_forward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "close-up; the wooden side surface and clear lidded cup are softly blurred (out of focus)",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    3,
+    9,
+    10,
+    11
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "His brows are slightly drawn.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "He is on the sofa.",
+     "predicate": "on_sofa",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "He remains leaning forward.",
+     "predicate": "leaning_forward",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      0,
+      9
+     ],
+     "expected": "He keeps the phone against his left ear with his left hand.",
+     "predicate": "phone_at_ear",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "His face is viewed obliquely.",
+     "predicate": "oblique_face_view",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "His gaze angles downward and ahead.",
+     "predicate": "gaze_direction",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      10,
+      0
+     ],
+     "expected": "The side surface is behind him.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-7",
+     "entities": [
+      11,
+      0
+     ],
+     "expected": "The cup is behind him.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "He makes a small eye shift.",
+     "predicate": "eye_shift",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He makes a slight lip movement.",
+     "predicate": "lip_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "The beige sofa is softly blurred (out of focus).",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    9,
+    12
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      2
+     ],
+     "expected": "The lamp glows.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0,
+      9
+     ],
+     "expected": "His left hand keeps the phone against his left ear throughout.",
+     "predicate": "phone_at_ear",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "He is seen from the front.",
+     "predicate": "frontal_view",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0,
+      12,
+      3
+     ],
+     "expected": "The sofa forms the background behind his shirt and beard.",
+     "predicate": "sofa_backdrop",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      2,
+      0
+     ],
+     "expected": "The lamp is behind him.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      2,
+      0
+     ],
+     "expected": "The lamp appears to the man's screen-right.",
+     "predicate": "right_in_view",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "His eyes shift sideways.",
+     "predicate": "sideways_eye_shift",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He lowers his gaze.",
+     "predicate": "lower_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "He lowers his chin.",
+     "predicate": "lower_chin",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "He looks forward again.",
+     "predicate": "return_gaze_forward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "His facial movement is restrained.",
+     "predicate": "restrained_face_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [],
+   "shot_description": {
+    "camera_view": "extreme close-up isolating his eyes, thick eyebrows, nose and upper cheeks",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    9
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "He keeps both eyes closed.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "His skin has natural texture.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-app-3",
+     "entities": [
+      0
+     ],
+     "expected": "Small reflections are visible in his eyes.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      9
+     ],
+     "expected": "Only a sliver of the smartphone is visible.",
+     "predicate": "partial_visibility",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      9,
+      0
+     ],
+     "expected": "The phone is beside his left cheek.",
+     "predicate": "beside_cheek",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      9
+     ],
+     "expected": "The phone sliver appears at the lower-right edge.",
+     "predicate": "frame_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "He holds his gaze.",
+     "predicate": "hold_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He slowly closes both eyes.",
+     "predicate": "close_eyes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "He opens his eyes again.",
+     "predicate": "reopen_eyes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "His head remains nearly still.",
+     "predicate": "nearly_still_head",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot5",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "close view; the wooden side surface and its lidded cup are softly blurred (out of focus)",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    3,
+    9,
+    10,
+    11
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S5-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "He is viewed obliquely.",
+     "predicate": "oblique_view",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-2",
+     "entities": [
+      0,
+      9
+     ],
+     "expected": "Initially he holds the phone against his left ear.",
+     "predicate": "phone_at_ear",
+     "coordinate_frame": "entity",
+     "quantifier": "start"
+    },
+    {
+     "id": "S5-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "He remains leaning forward.",
+     "predicate": "leaning_forward",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S5-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "His eyes are directed down.",
+     "predicate": "downward_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-5",
+     "entities": [
+      10,
+      0
+     ],
+     "expected": "The wooden side surface is behind him.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-6",
+     "entities": [
+      11,
+      0
+     ],
+     "expected": "The lidded cup is behind him.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-7",
+     "entities": [
+      11,
+      10
+     ],
+     "expected": "The cup is with the wooden side surface.",
+     "predicate": "at_side_surface",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S5-mot-1",
+     "entities": [
+      0,
+      9
+     ],
+     "expected": "He lowers his left hand and phone below the frame.",
+     "predicate": "lower_hand_and_phone",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He lets his gaze fall.",
+     "predicate": "lower_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "His mouth settles closed.",
+     "predicate": "mouth_closes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot6",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "The warm shaded lamp is blurred (out of focus).",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    12
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S6-spa-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "He sits on the sofa.",
+     "predicate": "sitting_on",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "He sits forward.",
+     "predicate": "forward_posture",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "He is seen from the front.",
+     "predicate": "frontal_view",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-4",
+     "entities": [
+      2,
+      0
+     ],
+     "expected": "The lamp is behind his shoulder.",
+     "predicate": "behind_shoulder",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "His gaze is lowered.",
+     "predicate": "lowered_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-6",
+     "entities": [
+      0
+     ],
+     "expected": "His head is bowed at the end.",
+     "predicate": "head_bowed",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    },
+    {
+     "id": "S6-spa-7",
+     "entities": [
+      0
+     ],
+     "expected": "At the end his right hand still covers his eyes and the bridge of his nose.",
+     "predicate": "hand_covers_face",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    },
+    {
+     "id": "S6-spa-8",
+     "entities": [
+      12,
+      1
+     ],
+     "expected": "At the end, the room forms the backdrop to his shirt.",
+     "predicate": "room_backdrop",
+     "coordinate_frame": "camera",
+     "quantifier": "end"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S6-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "He bows his head farther.",
+     "predicate": "bow_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He brings his right hand up.",
+     "predicate": "raise_right_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "He presses his right fingers across his eyes and the bridge of his nose.",
+     "predicate": "press_fingers_to_face",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

@@ -1,0 +1,698 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "KFuxHDKp2oc_s00008_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Bespectacled man",
+   "description": "A light-skinned adult man with short dark hair."
+  },
+  "1": {
+   "label": "character",
+   "name": "Dark-shirted man",
+   "description": "A light-skinned adult man with spiky black hair and slight facial hair."
+  },
+  "2": {
+   "label": "location",
+   "name": "Communal washroom",
+   "description": "A communal washroom."
+  },
+  "3": {
+   "label": "object",
+   "name": "Pale door",
+   "description": "A pale washroom door bearing lettering."
+  },
+  "4": {
+   "label": "object",
+   "name": "Washroom doorway",
+   "description": "The entrance doorway of the washroom, including its threshold."
+  },
+  "5": {
+   "label": "object",
+   "name": "Washroom sinks",
+   "description": "The sinks of the washroom, treated as one group."
+  },
+  "6": {
+   "label": "object",
+   "name": "Wall notices",
+   "description": "Colored notices on the washroom wall, treated as one group."
+  },
+  "7": {
+   "label": "object",
+   "name": "Washroom mirror",
+   "description": "A broad mirror with a white frame (white surround)."
+  },
+  "8": {
+   "label": "object",
+   "name": "High divided windows",
+   "description": "High windows divided into sections, treated as one group."
+  },
+  "9": {
+   "label": "object",
+   "name": "Caged wall light",
+   "description": "A round wall light with a cage."
+  },
+  "10": {
+   "label": "object",
+   "name": "Bespectacled man's glasses",
+   "description": "Thin metal-framed glasses worn by the Bespectacled man."
+  },
+  "11": {
+   "label": "object",
+   "name": "Bespectacled man's jacket",
+   "description": "Oversized dark jacket worn by the Bespectacled man."
+  },
+  "12": {
+   "label": "object",
+   "name": "Bespectacled man's shirt",
+   "description": "Blue collared shirt worn by the Bespectacled man."
+  },
+  "13": {
+   "label": "object",
+   "name": "Bespectacled man's knit layer",
+   "description": "Brown knit layer worn by the Bespectacled man."
+  },
+  "14": {
+   "label": "object",
+   "name": "Dark-shirted man's necklace",
+   "description": "Thin dark necklace worn by the Dark-shirted man."
+  },
+  "15": {
+   "label": "object",
+   "name": "Dark-shirted man's shirt",
+   "description": "Glossy nearly black shirt, open at the chest (open-collared), worn by the Dark-shirted man."
+  },
+  "16": {
+   "label": "object",
+   "name": "Washroom wall",
+   "description": "Washroom wall lined with white rectangular tiles."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Medium view.",
+    "camera_movement": "Hold the medium view (camera held).",
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12,
+    13,
+    16
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      2
+     ],
+     "expected": "The washroom is dim.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "His brows are drawn together.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-app-3",
+     "entities": [
+      2,
+      3
+     ],
+     "expected": "Warm light from behind the door contrasts with the cooler washroom.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      4
+     ],
+     "expected": "The doorway is right of center.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      16
+     ],
+     "expected": "The tiled wall is on the left.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "He looks into the washroom.",
+     "predicate": "gaze",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      3
+     ],
+     "expected": "The door swings farther open.",
+     "predicate": "swing_open",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "He emerges through the doorway.",
+     "predicate": "emerge",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "He pauses at the doorway threshold.",
+     "predicate": "pause",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "His lips part.",
+     "predicate": "part_lips",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    5,
+    6,
+    7,
+    8,
+    14,
+    15
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "His eyes are wide.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      1,
+      2
+     ],
+     "expected": "The Dark-shirted man is inside the washroom.",
+     "predicate": "inside",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      1
+     ],
+     "expected": "He looks down.",
+     "predicate": "gaze_down",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      1
+     ],
+     "expected": "His back faces the viewer during the turn.",
+     "predicate": "back_to_viewer",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "He faces toward his own right.",
+     "predicate": "face_right",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      1,
+      5
+     ],
+     "expected": "He is beside the sinks.",
+     "predicate": "beside",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      1
+     ],
+     "expected": "He fixes his gaze ahead.",
+     "predicate": "gaze_ahead",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-7",
+     "entities": [
+      6
+     ],
+     "expected": "The notices are on the wall.",
+     "predicate": "wall_placement",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-8",
+     "entities": [
+      7,
+      8
+     ],
+     "expected": "The mirror is beneath the windows.",
+     "predicate": "beneath",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-9",
+     "entities": [
+      8
+     ],
+     "expected": "The windows are high in the washroom.",
+     "predicate": "height",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "He stands.",
+     "predicate": "stand",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "He turns and swings around.",
+     "predicate": "turn",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "He lifts one hand in a quick emphatic gesture.",
+     "predicate": "lift_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "He lowers his arms.",
+     "predicate": "lower_arms",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-5",
+     "entities": [
+      1
+     ],
+     "expected": "He settles into a physical pause.",
+     "predicate": "pause",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Over-the-shoulder view looking past the Dark-shirted man's back and left shoulder toward the Bespectacled man.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15,
+    16
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "He has an intent expression.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "He has a tense expression.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "He is near the door.",
+     "predicate": "near",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The Bespectacled man remains facing the Dark-shirted man as his hands lower.",
+     "predicate": "facing",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      9,
+      16
+     ],
+     "expected": "The light is on the wall.",
+     "predicate": "wall_mounting",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      9
+     ],
+     "expected": "The wall light is visible to the right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      5
+     ],
+     "expected": "The visible sink edge is to the right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The Bespectacled man stands.",
+     "predicate": "stand",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The Bespectacled man advances toward the Dark-shirted man, closing the distance.",
+     "predicate": "approach",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "He extends one pointing hand.",
+     "predicate": "point",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "He brings both hands forward in animated gestures.",
+     "predicate": "gesture_forward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "His hands lower as he approaches.",
+     "predicate": "lower_hands",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "View onto the Dark-shirted man",
+    "camera_movement": "Hold on the Dark-shirted man for the remaining moment of the shot.",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    7,
+    8,
+    10,
+    11,
+    14,
+    15
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "His eyes are wide.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-app-2",
+     "entities": [
+      1
+     ],
+     "expected": "His expression is alert.",
+     "quantifier": "end"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      1,
+      7
+     ],
+     "expected": "The Dark-shirted man is beside the washroom mirror.",
+     "predicate": "beside",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      0,
+      10,
+      11
+     ],
+     "expected": "His glasses, cheek, and dark jacket are cropped in the right foreground.",
+     "predicate": "cropped_foreground",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The Dark-shirted man faces the Bespectacled man.",
+     "predicate": "facing",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      8
+     ],
+     "expected": "The windows are high in the washroom.",
+     "predicate": "height",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "He stands upright.",
+     "predicate": "stand_upright",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "His lips move.",
+     "predicate": "move_lips",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "His lips close.",
+     "predicate": "close_lips",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "His facial expression is still in the remaining moment.",
+     "predicate": "still_expression",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    }
+   ]
+  }
+ ],
+ "cross_shot": [
+  {
+   "id": "X-1",
+   "shot_ids": [
+    "Shot3",
+    "Shot4"
+   ],
+   "dimension": "spatial",
+   "entities": [
+    1,
+    0
+   ],
+   "expected": "Shot4 is a reverse view of Shot3.",
+   "predicate": "reverse_view_of",
+   "coordinate_frame": "camera",
+   "quantifier": "cross_shot"
+  }
+ ]
+}

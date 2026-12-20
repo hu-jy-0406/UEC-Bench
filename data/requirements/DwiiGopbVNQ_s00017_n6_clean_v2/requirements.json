@@ -1,0 +1,4744 @@
+{
+  "schema_version": "episode_requirements_v1",
+  "episode_id": "DwiiGopbVNQ_s00017_n6_clean_v2",
+  "source_contract": "data/contracts/DwiiGopbVNQ_s00017_n6_clean_v2/contract_with_evidence.json",
+  "source_contract_sha256": "29eb0d802c7d5af6a18d55c497c393d81631479f2109886005397ed82dd79304",
+  "model_contract_sha256": "7f8973ab4c51d0daafc81b84f6881f6368789b2cf58a07e34c7e140172725594",
+  "compiler": {
+    "episode_requirements.py": "bef238091e4db0317027eecafdf221128da6d88ffca624b817fd15c95767b4b6",
+    "vl_vv_branch_common.py": "fd4b96f8ccf12c7754f05eea44b2429700fc767982cfbfbdba11b764c679cacf",
+    "vl_vv_requirement_answers.py": "9387a348a74913a362c60a139a9cd477c4e3991aae870d431a57421c7fa266c3",
+    "episode_contract.py": "2eb6036da28bd4c53d960d1ebb27853ee25a4709d30e5f6f886e3f91e37b8058",
+    "run_vl_vv_detection.py": "1a1fef5ea0f2e6179d7928d56549c7c0eade1c1d536178d7a49851d0f7aee26c"
+  },
+  "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4",
+    "Shot5",
+    "Shot6"
+  ],
+  "template": [
+    {
+      "row_id": "EN:0@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "0",
+      "name": "Plaid-shirt man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-0",
+          "kind": "entity_description",
+          "text": "Man with short dark hair and a moustache with light stubble."
+        },
+        {
+          "item_id": "S1-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Plaid-shirt man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "bent_pose",
+          "expected": "The man begins bent forward.",
+          "quantifier": "start",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-spa-10",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "side_visible",
+          "expected": "The man is shown from the side.",
+          "quantifier": "throughout",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-spa-11",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "standing",
+          "expected": "The man is standing, not necessarily upright.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "bend",
+          "expected": "The man bends forward.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "2",
+      "name": "Kitchen",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-2",
+          "kind": "entity_description",
+          "text": "Kitchen with amber-and-teal coloration."
+        },
+        {
+          "item_id": "S1-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Kitchen: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "4",
+      "name": "Built-in oven",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-4",
+          "kind": "entity_description",
+          "text": "Pale built-in oven."
+        },
+        {
+          "item_id": "S1-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Built-in oven: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        },
+        {
+          "item_id": "S1-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "installation",
+          "expected": "The oven is built in.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "5",
+      "name": "Rounded archway",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-5",
+          "kind": "entity_description",
+          "text": "Rounded archway that glows with warm amber light."
+        },
+        {
+          "item_id": "S1-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Rounded archway: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:6@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "6",
+      "name": "Oven door",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-6",
+          "kind": "entity_description",
+          "text": "Glass oven door, hinged at the bottom."
+        },
+        {
+          "item_id": "S1-pre-6",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Oven door: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "6"
+          ]
+        },
+        {
+          "item_id": "S1-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hinge_position",
+          "expected": "The door is hinged at its bottom.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:7@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "7",
+      "name": "Oven window",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-7",
+          "kind": "entity_description",
+          "text": "Glass oven window that glows."
+        },
+        {
+          "item_id": "S1-pre-7",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Oven window: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:20@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "20",
+      "name": "Plaid-shirt man's glasses",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-20",
+          "kind": "entity_description",
+          "text": "Black rectangular glasses worn by the plaid-shirt man."
+        },
+        {
+          "item_id": "S1-pre-20",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Plaid-shirt man's glasses: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:21@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "21",
+      "name": "Plaid-shirt man's ear stud",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-21",
+          "kind": "entity_description",
+          "text": "Dark ear stud worn by the plaid-shirt man."
+        },
+        {
+          "item_id": "S1-pre-21",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Plaid-shirt man's ear stud: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:22@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "22",
+      "name": "Plaid-shirt man's shirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-22",
+          "kind": "entity_description",
+          "text": "Dark-and-white plaid shirt worn by the plaid-shirt man."
+        },
+        {
+          "item_id": "S1-pre-22",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Plaid-shirt man's shirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "22"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:23@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "23",
+      "name": "Plaid-shirt man's tie",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-23",
+          "kind": "entity_description",
+          "text": "Narrow dark tie worn by the plaid-shirt man."
+        },
+        {
+          "item_id": "S1-pre-23",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Plaid-shirt man's tie: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "23"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:24@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "24",
+      "name": "Plaid-shirt man's wristwatch",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-24",
+          "kind": "entity_description",
+          "text": "Round wristwatch worn by the plaid-shirt man."
+        },
+        {
+          "item_id": "S1-pre-24",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Plaid-shirt man's wristwatch: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "24"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot1",
+      "kind": "relations",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "left_of",
+          "expected": "The man is left of the oven.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0",
+            "4"
+          ]
+        },
+        {
+          "item_id": "S1-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beside",
+          "expected": "The oven is beside the archway.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "4",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S1-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "arms_inside",
+          "expected": "His arms begin inside the oven.",
+          "quantifier": "start",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "4"
+          ]
+        },
+        {
+          "item_id": "S1-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "open",
+          "expected": "The oven door is open initially.",
+          "quantifier": "start",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "4",
+            "6"
+          ]
+        },
+        {
+          "item_id": "S1-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "peer_through",
+          "expected": "The man peers through the oven window.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "7"
+          ]
+        },
+        {
+          "item_id": "S1-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "The archway remains behind the man.",
+          "quantifier": "throughout",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "5",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S1-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "withdraw_arms",
+          "expected": "The man withdraws his arms from the oven.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "4"
+          ]
+        },
+        {
+          "item_id": "S1-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "close_door",
+          "expected": "The man raises the oven door until it closes.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0",
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot1",
+      "kind": "camera",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-cam-view",
+          "kind": "camera",
+          "text": "Medium shot"
+        },
+        {
+          "item_id": "S1-cam-move",
+          "kind": "camera",
+          "text": "The framing is retained throughout the shot"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "0",
+      "name": "Plaid-shirt man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-0",
+          "kind": "entity_description",
+          "text": "Man with short dark hair and a moustache with light stubble."
+        },
+        {
+          "item_id": "S2-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Plaid-shirt man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "bent_pose",
+          "expected": "The man is bent forward.",
+          "quantifier": "start",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "profile",
+          "expected": "The man's face is seen in profile.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lower_hands",
+          "expected": "The man lowers his hands.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "raise_face",
+          "expected": "The man raises his face slightly.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "2",
+      "name": "Kitchen",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-2",
+          "kind": "entity_description",
+          "text": "Kitchen with amber-and-teal coloration."
+        },
+        {
+          "item_id": "S2-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Kitchen: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        },
+        {
+          "item_id": "S2-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The kitchen is orange-lit.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "4",
+      "name": "Built-in oven",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-4",
+          "kind": "entity_description",
+          "text": "Pale built-in oven."
+        },
+        {
+          "item_id": "S2-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Built-in oven: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        },
+        {
+          "item_id": "S2-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "closed",
+          "expected": "The oven is closed.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "4"
+          ]
+        },
+        {
+          "item_id": "S2-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "installation",
+          "expected": "The oven is built in.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:7@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "7",
+      "name": "Oven window",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-7",
+          "kind": "entity_description",
+          "text": "Glass oven window that glows."
+        },
+        {
+          "item_id": "S2-pre-7",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Oven window: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "7"
+          ]
+        },
+        {
+          "item_id": "S2-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "screen_right",
+          "expected": "The window is on the right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:8@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "8",
+      "name": "Oven handle",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-8",
+          "kind": "entity_description",
+          "text": "Pale oven handle."
+        },
+        {
+          "item_id": "S2-pre-8",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Oven handle: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8"
+          ]
+        },
+        {
+          "item_id": "S2-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "screen_right",
+          "expected": "The handle is on the right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:20@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "20",
+      "name": "Plaid-shirt man's glasses",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-20",
+          "kind": "entity_description",
+          "text": "Black rectangular glasses worn by the plaid-shirt man."
+        },
+        {
+          "item_id": "S2-pre-20",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Plaid-shirt man's glasses: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "20"
+          ]
+        },
+        {
+          "item_id": "S2-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The man's glasses are visible.",
+          "quantifier": "exists",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:22@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "22",
+      "name": "Plaid-shirt man's shirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-22",
+          "kind": "entity_description",
+          "text": "Dark-and-white plaid shirt worn by the plaid-shirt man."
+        },
+        {
+          "item_id": "S2-pre-22",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Plaid-shirt man's shirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "22"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:24@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "24",
+      "name": "Plaid-shirt man's wristwatch",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-24",
+          "kind": "entity_description",
+          "text": "Round wristwatch worn by the plaid-shirt man."
+        },
+        {
+          "item_id": "S2-pre-24",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Plaid-shirt man's wristwatch: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "24"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot2",
+      "kind": "relations",
+      "shot_id": "Shot2",
+      "items": [
+        {
+          "item_id": "S2-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "close_to",
+          "expected": "The man is close to the oven.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "4"
+          ]
+        },
+        {
+          "item_id": "S2-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "gaze",
+          "expected": "The man keeps looking toward the oven during his gestures.",
+          "quantifier": "throughout",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "4"
+          ]
+        },
+        {
+          "item_id": "S2-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hands_near_watch",
+          "expected": "His hands are near his wristwatch as he brings them together.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "24"
+          ]
+        },
+        {
+          "item_id": "S2-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "join_hands",
+          "expected": "The man brings his hands together.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "24"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot2",
+      "kind": "camera",
+      "shot_id": "Shot2",
+      "items": [
+        {
+          "item_id": "S2-cam-view",
+          "kind": "camera",
+          "text": "Tight framing"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot1->Shot2",
+      "kind": "transition",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S2-cut",
+          "kind": "transition",
+          "text": "Shot1->Shot2: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "0",
+      "name": "Plaid-shirt man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-0",
+          "kind": "entity_description",
+          "text": "Man with short dark hair and a moustache with light stubble."
+        },
+        {
+          "item_id": "S3-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Plaid-shirt man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "upright_stance",
+          "expected": "The man stands upright.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hands_together",
+          "expected": "The man holds his hands together.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lower_arm",
+          "expected": "The man lowers his arm.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "2",
+      "name": "Kitchen",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-2",
+          "kind": "entity_description",
+          "text": "Kitchen with amber-and-teal coloration."
+        },
+        {
+          "item_id": "S3-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Kitchen: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "4",
+      "name": "Built-in oven",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-4",
+          "kind": "entity_description",
+          "text": "Pale built-in oven."
+        },
+        {
+          "item_id": "S3-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Built-in oven: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        },
+        {
+          "item_id": "S3-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "closed",
+          "expected": "The oven is closed.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "4"
+          ]
+        },
+        {
+          "item_id": "S3-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "installation",
+          "expected": "The oven is built in.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "5",
+      "name": "Rounded archway",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-5",
+          "kind": "entity_description",
+          "text": "Rounded archway that glows with warm amber light."
+        },
+        {
+          "item_id": "S3-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Rounded archway: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:9@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "9",
+      "name": "Kitchen cabinetry",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-9",
+          "kind": "entity_description",
+          "text": "Pale cabinetry."
+        },
+        {
+          "item_id": "S3-pre-9",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Kitchen cabinetry: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:10@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "10",
+      "name": "Round oven control",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-10",
+          "kind": "entity_description",
+          "text": "Round oven control."
+        },
+        {
+          "item_id": "S3-pre-10",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Round oven control: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:22@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "22",
+      "name": "Plaid-shirt man's shirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-22",
+          "kind": "entity_description",
+          "text": "Dark-and-white plaid shirt worn by the plaid-shirt man."
+        },
+        {
+          "item_id": "S3-pre-22",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Plaid-shirt man's shirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "22"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot3",
+      "kind": "relations",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beside",
+          "expected": "The man is beside the oven.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0",
+            "4"
+          ]
+        },
+        {
+          "item_id": "S3-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "The archway is behind the man.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "5",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "above",
+          "expected": "The cabinetry is above the oven.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "9",
+            "4"
+          ]
+        },
+        {
+          "item_id": "S3-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "attention_direction",
+          "expected": "The man's attention remains directed at the oven.",
+          "quantifier": "throughout",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "4"
+          ]
+        },
+        {
+          "item_id": "S3-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "reach",
+          "expected": "The man reaches toward the oven control.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "10"
+          ]
+        },
+        {
+          "item_id": "S3-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "release",
+          "expected": "The man releases the control.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "10"
+          ]
+        },
+        {
+          "item_id": "S3-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "grasp",
+          "expected": "The man grasps one oven control.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot2->Shot3",
+      "kind": "transition",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S3-cut",
+          "kind": "transition",
+          "text": "Shot2->Shot3: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "0",
+      "name": "Plaid-shirt man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-0",
+          "kind": "entity_description",
+          "text": "Man with short dark hair and a moustache with light stubble."
+        },
+        {
+          "item_id": "S4-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Plaid-shirt man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The man's profile is teal-shadowed.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "profile",
+          "expected": "The man is seen in profile.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hands_near_chest",
+          "expected": "His hands are held near his chest.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "shift_fingers",
+          "expected": "The man shifts his clasped fingers.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "rub_palms",
+          "expected": "The man gently rubs his palms together.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "2",
+      "name": "Kitchen",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-2",
+          "kind": "entity_description",
+          "text": "Kitchen with amber-and-teal coloration."
+        },
+        {
+          "item_id": "S4-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Kitchen: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "4",
+      "name": "Built-in oven",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-4",
+          "kind": "entity_description",
+          "text": "Pale built-in oven."
+        },
+        {
+          "item_id": "S4-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Built-in oven: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        },
+        {
+          "item_id": "S4-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "closed",
+          "expected": "The oven is closed.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "5",
+      "name": "Rounded archway",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-5",
+          "kind": "entity_description",
+          "text": "Rounded archway that glows with warm amber light."
+        },
+        {
+          "item_id": "S4-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Rounded archway: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:7@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "7",
+      "name": "Oven window",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-7",
+          "kind": "entity_description",
+          "text": "Glass oven window that glows."
+        },
+        {
+          "item_id": "S4-pre-7",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Oven window: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:22@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "22",
+      "name": "Plaid-shirt man's shirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-22",
+          "kind": "entity_description",
+          "text": "Dark-and-white plaid shirt worn by the plaid-shirt man."
+        },
+        {
+          "item_id": "S4-pre-22",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Plaid-shirt man's shirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "22"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:24@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "24",
+      "name": "Plaid-shirt man's wristwatch",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-24",
+          "kind": "entity_description",
+          "text": "Round wristwatch worn by the plaid-shirt man."
+        },
+        {
+          "item_id": "S4-pre-24",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Plaid-shirt man's wristwatch: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "24"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot4",
+      "kind": "relations",
+      "shot_id": "Shot4",
+      "items": [
+        {
+          "item_id": "S4-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "lean_toward",
+          "expected": "The man leans toward the oven window.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "7"
+          ]
+        },
+        {
+          "item_id": "S4-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "The archway is behind the man's profile.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "5",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "watch_beneath_hands",
+          "expected": "His watch is visible beneath his hands.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "24"
+          ]
+        },
+        {
+          "item_id": "S4-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "gaze",
+          "expected": "The man keeps his eyes toward the oven.",
+          "quantifier": "throughout",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot3->Shot4",
+      "kind": "transition",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S4-cut",
+          "kind": "transition",
+          "text": "Shot3->Shot4: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "0",
+      "name": "Plaid-shirt man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-0",
+          "kind": "entity_description",
+          "text": "Man with short dark hair and a moustache with light stubble."
+        },
+        {
+          "item_id": "S5-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Plaid-shirt man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S5-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The man's profile appears intent.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S5-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "profile",
+          "expected": "The man is shown from the side in profile.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S5-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "bent_torso",
+          "expected": "The man's torso is bent forward.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S5-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "slight_head_movement",
+          "expected": "The man makes head movements that are only slight.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S5-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "part_lips",
+          "expected": "The man parts his lips.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "2",
+      "name": "Kitchen",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-2",
+          "kind": "entity_description",
+          "text": "Kitchen with amber-and-teal coloration."
+        },
+        {
+          "item_id": "S5-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Kitchen: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        },
+        {
+          "item_id": "S5-app-3",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The kitchen glows orange.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "4",
+      "name": "Built-in oven",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-4",
+          "kind": "entity_description",
+          "text": "Pale built-in oven."
+        },
+        {
+          "item_id": "S5-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Built-in oven: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        },
+        {
+          "item_id": "S5-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "closed",
+          "expected": "The oven is closed.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "4"
+          ]
+        },
+        {
+          "item_id": "S5-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "installation",
+          "expected": "The oven is built in.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:7@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "7",
+      "name": "Oven window",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-7",
+          "kind": "entity_description",
+          "text": "Glass oven window that glows."
+        },
+        {
+          "item_id": "S5-pre-7",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Oven window: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:20@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "20",
+      "name": "Plaid-shirt man's glasses",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-20",
+          "kind": "entity_description",
+          "text": "Black rectangular glasses worn by the plaid-shirt man."
+        },
+        {
+          "item_id": "S5-pre-20",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Plaid-shirt man's glasses: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "20"
+          ]
+        },
+        {
+          "item_id": "S5-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The man's glasses are visible.",
+          "quantifier": "exists",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:22@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "22",
+      "name": "Plaid-shirt man's shirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-22",
+          "kind": "entity_description",
+          "text": "Dark-and-white plaid shirt worn by the plaid-shirt man."
+        },
+        {
+          "item_id": "S5-pre-22",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Plaid-shirt man's shirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "22"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot5",
+      "kind": "relations",
+      "shot_id": "Shot5",
+      "items": [
+        {
+          "item_id": "S5-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "opposite",
+          "expected": "The man's profile is opposite the oven window.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "7"
+          ]
+        },
+        {
+          "item_id": "S5-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "background",
+          "expected": "The kitchen is visible behind the man.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "2",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S5-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "peer_through",
+          "expected": "The man peers through the oven window.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot5",
+      "kind": "camera",
+      "shot_id": "Shot5",
+      "items": [
+        {
+          "item_id": "S5-cam-view",
+          "kind": "camera",
+          "text": "Close shot"
+        },
+        {
+          "item_id": "S5-cam-move",
+          "kind": "camera",
+          "text": "A close side view holds the plaid-shirt man's glasses and intent profile (static camera)."
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot4->Shot5",
+      "kind": "transition",
+      "shot_id": "Shot5",
+      "from_shot": "Shot4",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S5-cut",
+          "kind": "transition",
+          "text": "Shot4->Shot5: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "0",
+      "name": "Plaid-shirt man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-0",
+          "kind": "entity_description",
+          "text": "Man with short dark hair and a moustache with light stubble."
+        },
+        {
+          "item_id": "S6-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Plaid-shirt man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S6-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated",
+          "expected": "The man is seated.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "1",
+      "name": "White cat",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-1",
+          "kind": "entity_description",
+          "text": "Short-haired white cat with a curved tail."
+        },
+        {
+          "item_id": "S6-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "White cat: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "3",
+      "name": "Dining area",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-3",
+          "kind": "entity_description",
+          "text": "Warmly lit dining area."
+        },
+        {
+          "item_id": "S6-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Dining area: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:11@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "11",
+      "name": "Dining table",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-11",
+          "kind": "entity_description",
+          "text": "Wooden dining table."
+        },
+        {
+          "item_id": "S6-pre-11",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Dining table: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:12@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "12",
+      "name": "Dining knife",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-12",
+          "kind": "entity_description",
+          "text": "Dining knife."
+        },
+        {
+          "item_id": "S6-pre-12",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Dining knife: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:13@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "13",
+      "name": "Fork",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-13",
+          "kind": "entity_description",
+          "text": "Fork."
+        },
+        {
+          "item_id": "S6-pre-13",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Fork: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "13"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:14@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "14",
+      "name": "Plate",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-14",
+          "kind": "entity_description",
+          "text": "Plate with a light center and a dark rim."
+        },
+        {
+          "item_id": "S6-pre-14",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Plate: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "14"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:15@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "15",
+      "name": "Drinking glass",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-15",
+          "kind": "entity_description",
+          "text": "Drinking glass."
+        },
+        {
+          "item_id": "S6-pre-15",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Drinking glass: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:16@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "16",
+      "name": "Potted plant",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-16",
+          "kind": "entity_description",
+          "text": "Potted plant with broad leaves."
+        },
+        {
+          "item_id": "S6-pre-16",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Potted plant: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "16"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:17@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "17",
+      "name": "Fruit bowl",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-17",
+          "kind": "entity_description",
+          "text": "Clear fruit bowl."
+        },
+        {
+          "item_id": "S6-pre-17",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Fruit bowl: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "17"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:18@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "18",
+      "name": "Radiator",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-18",
+          "kind": "entity_description",
+          "text": "Radiator."
+        },
+        {
+          "item_id": "S6-pre-18",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Radiator: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:19@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "19",
+      "name": "Lamp",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-19",
+          "kind": "entity_description",
+          "text": "Glowing lamp with a dark shade."
+        },
+        {
+          "item_id": "S6-pre-19",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Lamp: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "19"
+          ]
+        },
+        {
+          "item_id": "S6-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "right_foreground",
+          "expected": "The lamp fills the right foreground.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "19"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:22@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "22",
+      "name": "Plaid-shirt man's shirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-22",
+          "kind": "entity_description",
+          "text": "Dark-and-white plaid shirt worn by the plaid-shirt man."
+        },
+        {
+          "item_id": "S6-pre-22",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Plaid-shirt man's shirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "22"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot6",
+      "kind": "relations",
+      "shot_id": "Shot6",
+      "items": [
+        {
+          "item_id": "S6-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "left_end",
+          "expected": "The man is at the left end of the table.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0",
+            "11"
+          ]
+        },
+        {
+          "item_id": "S6-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "tail_raised",
+          "expected": "The cat carries its tail raised while walking on the table.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "11"
+          ]
+        },
+        {
+          "item_id": "S6-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "mouth_open",
+          "expected": "The man's mouth is open as he brings the forkful toward it.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "13"
+          ]
+        },
+        {
+          "item_id": "S6-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "on_table",
+          "expected": "The drinking glass is on the table.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "15",
+            "11"
+          ]
+        },
+        {
+          "item_id": "S6-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "on_table",
+          "expected": "The potted plant is on the table.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "16",
+            "11"
+          ]
+        },
+        {
+          "item_id": "S6-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "on_table",
+          "expected": "The fruit bowl is on the table.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "17",
+            "11"
+          ]
+        },
+        {
+          "item_id": "S6-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "behind",
+          "expected": "The radiator is behind the table.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "18",
+            "11"
+          ]
+        },
+        {
+          "item_id": "S6-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "work_with_knife",
+          "expected": "The man works with the dining knife over his plate.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "12",
+            "14"
+          ]
+        },
+        {
+          "item_id": "S6-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "work_with_fork",
+          "expected": "The man works with the fork over his plate.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "13",
+            "14"
+          ]
+        },
+        {
+          "item_id": "S6-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "walk_across_table",
+          "expected": "The cat walks across the tabletop toward its right-front edge.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1",
+            "11"
+          ]
+        },
+        {
+          "item_id": "S6-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lower_head",
+          "expected": "The cat lowers its head over the table edge.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "11"
+          ]
+        },
+        {
+          "item_id": "S6-mot-5",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lower_forequarters",
+          "expected": "The cat lowers its forequarters over the table edge.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "11"
+          ]
+        },
+        {
+          "item_id": "S6-mot-6",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "disappear_below_table",
+          "expected": "The cat moves below the tabletop and disappears out of view.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1",
+            "11"
+          ]
+        },
+        {
+          "item_id": "S6-mot-7",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "raise_forkful",
+          "expected": "The man brings a forkful toward his mouth, without a required completed bite.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "13"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot6",
+      "kind": "camera",
+      "shot_id": "Shot6",
+      "items": [
+        {
+          "item_id": "S6-cam-view",
+          "kind": "camera",
+          "text": "Wide shot"
+        },
+        {
+          "item_id": "S6-cam-move",
+          "kind": "camera",
+          "text": "Steady view (camera held steady)"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot5->Shot6",
+      "kind": "transition",
+      "shot_id": "Shot6",
+      "from_shot": "Shot5",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S6-cut",
+          "kind": "transition",
+          "text": "Shot5->Shot6: cut"
+        }
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement_id": "S1-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Plaid-shirt man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-0",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "text": "Man with short dark hair and a moustache with light stubble."
+    },
+    {
+      "requirement_id": "S1-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "bent_pose",
+      "expected": "The man begins bent forward.",
+      "quantifier": "start",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-spa-10",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "side_visible",
+      "expected": "The man is shown from the side.",
+      "quantifier": "throughout",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S1-spa-11",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "standing",
+      "expected": "The man is standing, not necessarily upright.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "0"
+      ],
+      "predicate": "bend",
+      "expected": "The man bends forward.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Kitchen: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-2",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "2"
+      ],
+      "text": "Kitchen with amber-and-teal coloration."
+    },
+    {
+      "requirement_id": "S1-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Built-in oven: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-4",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "text": "Pale built-in oven."
+    },
+    {
+      "requirement_id": "S1-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "predicate": "installation",
+      "expected": "The oven is built in.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Rounded archway: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-5",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "text": "Rounded archway that glows with warm amber light."
+    },
+    {
+      "requirement_id": "S1-pre-6",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "6"
+      ],
+      "predicate": "present",
+      "expected": "Oven door: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-6",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "6"
+      ],
+      "text": "Glass oven door, hinged at the bottom."
+    },
+    {
+      "requirement_id": "S1-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "6"
+      ],
+      "predicate": "hinge_position",
+      "expected": "The door is hinged at its bottom.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-pre-7",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "7"
+      ],
+      "predicate": "present",
+      "expected": "Oven window: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-7",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "7"
+      ],
+      "text": "Glass oven window that glows."
+    },
+    {
+      "requirement_id": "S1-pre-20",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "20"
+      ],
+      "predicate": "present",
+      "expected": "Plaid-shirt man's glasses: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-20",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "20"
+      ],
+      "text": "Black rectangular glasses worn by the plaid-shirt man."
+    },
+    {
+      "requirement_id": "S1-pre-21",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "21"
+      ],
+      "predicate": "present",
+      "expected": "Plaid-shirt man's ear stud: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-21",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "21"
+      ],
+      "text": "Dark ear stud worn by the plaid-shirt man."
+    },
+    {
+      "requirement_id": "S1-pre-22",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "22"
+      ],
+      "predicate": "present",
+      "expected": "Plaid-shirt man's shirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-22",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "22"
+      ],
+      "text": "Dark-and-white plaid shirt worn by the plaid-shirt man."
+    },
+    {
+      "requirement_id": "S1-pre-23",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "23"
+      ],
+      "predicate": "present",
+      "expected": "Plaid-shirt man's tie: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-23",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "23"
+      ],
+      "text": "Narrow dark tie worn by the plaid-shirt man."
+    },
+    {
+      "requirement_id": "S1-pre-24",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "24"
+      ],
+      "predicate": "present",
+      "expected": "Plaid-shirt man's wristwatch: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-24",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "24"
+      ],
+      "text": "Round wristwatch worn by the plaid-shirt man."
+    },
+    {
+      "requirement_id": "S1-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0",
+        "4"
+      ],
+      "predicate": "left_of",
+      "expected": "The man is left of the oven.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "4",
+        "5"
+      ],
+      "predicate": "beside",
+      "expected": "The oven is beside the archway.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0",
+        "4"
+      ],
+      "predicate": "arms_inside",
+      "expected": "His arms begin inside the oven.",
+      "quantifier": "start",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "4",
+        "6"
+      ],
+      "predicate": "open",
+      "expected": "The oven door is open initially.",
+      "quantifier": "start",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "0",
+        "7"
+      ],
+      "predicate": "peer_through",
+      "expected": "The man peers through the oven window.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "5",
+        "0"
+      ],
+      "predicate": "behind",
+      "expected": "The archway remains behind the man.",
+      "quantifier": "throughout",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S1-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "0",
+        "4"
+      ],
+      "predicate": "withdraw_arms",
+      "expected": "The man withdraws his arms from the oven.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "0",
+        "6"
+      ],
+      "predicate": "close_door",
+      "expected": "The man raises the oven door until it closes.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot1",
+      "entities": [],
+      "text": "Medium shot"
+    },
+    {
+      "requirement_id": "S1-cam-move",
+      "kind": "camera_movement",
+      "shot_id": "Shot1",
+      "entities": [],
+      "text": "The framing is retained throughout the shot"
+    },
+    {
+      "requirement_id": "S2-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Plaid-shirt man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-0",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "text": "Man with short dark hair and a moustache with light stubble."
+    },
+    {
+      "requirement_id": "S2-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "bent_pose",
+      "expected": "The man is bent forward.",
+      "quantifier": "start",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "profile",
+      "expected": "The man's face is seen in profile.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S2-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "lower_hands",
+      "expected": "The man lowers his hands.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "raise_face",
+      "expected": "The man raises his face slightly.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Kitchen: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-2",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "2"
+      ],
+      "text": "Kitchen with amber-and-teal coloration."
+    },
+    {
+      "requirement_id": "S2-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot2",
+      "entities": [
+        "2"
+      ],
+      "predicate": null,
+      "expected": "The kitchen is orange-lit.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S2-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Built-in oven: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-4",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "4"
+      ],
+      "text": "Pale built-in oven."
+    },
+    {
+      "requirement_id": "S2-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "4"
+      ],
+      "predicate": "closed",
+      "expected": "The oven is closed.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "4"
+      ],
+      "predicate": "installation",
+      "expected": "The oven is built in.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-pre-7",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "7"
+      ],
+      "predicate": "present",
+      "expected": "Oven window: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-7",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "7"
+      ],
+      "text": "Glass oven window that glows."
+    },
+    {
+      "requirement_id": "S2-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "7"
+      ],
+      "predicate": "screen_right",
+      "expected": "The window is on the right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-pre-8",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "8"
+      ],
+      "predicate": "present",
+      "expected": "Oven handle: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-8",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "8"
+      ],
+      "text": "Pale oven handle."
+    },
+    {
+      "requirement_id": "S2-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "8"
+      ],
+      "predicate": "screen_right",
+      "expected": "The handle is on the right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-pre-20",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "20"
+      ],
+      "predicate": "present",
+      "expected": "Plaid-shirt man's glasses: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-20",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "20"
+      ],
+      "text": "Black rectangular glasses worn by the plaid-shirt man."
+    },
+    {
+      "requirement_id": "S2-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot2",
+      "entities": [
+        "20"
+      ],
+      "predicate": null,
+      "expected": "The man's glasses are visible.",
+      "quantifier": "exists",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S2-pre-22",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "22"
+      ],
+      "predicate": "present",
+      "expected": "Plaid-shirt man's shirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-22",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "22"
+      ],
+      "text": "Dark-and-white plaid shirt worn by the plaid-shirt man."
+    },
+    {
+      "requirement_id": "S2-pre-24",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "24"
+      ],
+      "predicate": "present",
+      "expected": "Plaid-shirt man's wristwatch: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-24",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "24"
+      ],
+      "text": "Round wristwatch worn by the plaid-shirt man."
+    },
+    {
+      "requirement_id": "S2-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0",
+        "4"
+      ],
+      "predicate": "close_to",
+      "expected": "The man is close to the oven.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0",
+        "4"
+      ],
+      "predicate": "gaze",
+      "expected": "The man keeps looking toward the oven during his gestures.",
+      "quantifier": "throughout",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0",
+        "24"
+      ],
+      "predicate": "hands_near_watch",
+      "expected": "His hands are near his wristwatch as he brings them together.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "0",
+        "24"
+      ],
+      "predicate": "join_hands",
+      "expected": "The man brings his hands together.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot2",
+      "entities": [],
+      "text": "Tight framing"
+    },
+    {
+      "requirement_id": "S2-cut",
+      "kind": "cut",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "entities": [],
+      "text": "Shot1->Shot2: cut"
+    },
+    {
+      "requirement_id": "S3-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Plaid-shirt man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-0",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "text": "Man with short dark hair and a moustache with light stubble."
+    },
+    {
+      "requirement_id": "S3-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "upright_stance",
+      "expected": "The man stands upright.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "hands_together",
+      "expected": "The man holds his hands together.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "lower_arm",
+      "expected": "The man lowers his arm.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Kitchen: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-2",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "2"
+      ],
+      "text": "Kitchen with amber-and-teal coloration."
+    },
+    {
+      "requirement_id": "S3-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Built-in oven: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-4",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "4"
+      ],
+      "text": "Pale built-in oven."
+    },
+    {
+      "requirement_id": "S3-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "4"
+      ],
+      "predicate": "closed",
+      "expected": "The oven is closed.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "4"
+      ],
+      "predicate": "installation",
+      "expected": "The oven is built in.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Rounded archway: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-5",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "5"
+      ],
+      "text": "Rounded archway that glows with warm amber light."
+    },
+    {
+      "requirement_id": "S3-pre-9",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "9"
+      ],
+      "predicate": "present",
+      "expected": "Kitchen cabinetry: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-9",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "9"
+      ],
+      "text": "Pale cabinetry."
+    },
+    {
+      "requirement_id": "S3-pre-10",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "10"
+      ],
+      "predicate": "present",
+      "expected": "Round oven control: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-10",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "10"
+      ],
+      "text": "Round oven control."
+    },
+    {
+      "requirement_id": "S3-pre-22",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "22"
+      ],
+      "predicate": "present",
+      "expected": "Plaid-shirt man's shirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-22",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "22"
+      ],
+      "text": "Dark-and-white plaid shirt worn by the plaid-shirt man."
+    },
+    {
+      "requirement_id": "S3-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "4"
+      ],
+      "predicate": "beside",
+      "expected": "The man is beside the oven.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "5",
+        "0"
+      ],
+      "predicate": "behind",
+      "expected": "The archway is behind the man.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S3-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "9",
+        "4"
+      ],
+      "predicate": "above",
+      "expected": "The cabinetry is above the oven.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "4"
+      ],
+      "predicate": "attention_direction",
+      "expected": "The man's attention remains directed at the oven.",
+      "quantifier": "throughout",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "10"
+      ],
+      "predicate": "reach",
+      "expected": "The man reaches toward the oven control.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "10"
+      ],
+      "predicate": "release",
+      "expected": "The man releases the control.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "10"
+      ],
+      "predicate": "grasp",
+      "expected": "The man grasps one oven control.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-cut",
+      "kind": "cut",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "entities": [],
+      "text": "Shot2->Shot3: cut"
+    },
+    {
+      "requirement_id": "S4-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Plaid-shirt man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-0",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "text": "Man with short dark hair and a moustache with light stubble."
+    },
+    {
+      "requirement_id": "S4-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": null,
+      "expected": "The man's profile is teal-shadowed.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S4-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "profile",
+      "expected": "The man is seen in profile.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S4-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "hands_near_chest",
+      "expected": "His hands are held near his chest.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "shift_fingers",
+      "expected": "The man shifts his clasped fingers.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "rub_palms",
+      "expected": "The man gently rubs his palms together.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Kitchen: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-2",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "2"
+      ],
+      "text": "Kitchen with amber-and-teal coloration."
+    },
+    {
+      "requirement_id": "S4-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Built-in oven: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-4",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "4"
+      ],
+      "text": "Pale built-in oven."
+    },
+    {
+      "requirement_id": "S4-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "4"
+      ],
+      "predicate": "closed",
+      "expected": "The oven is closed.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Rounded archway: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-5",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "5"
+      ],
+      "text": "Rounded archway that glows with warm amber light."
+    },
+    {
+      "requirement_id": "S4-pre-7",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "7"
+      ],
+      "predicate": "present",
+      "expected": "Oven window: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-7",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "7"
+      ],
+      "text": "Glass oven window that glows."
+    },
+    {
+      "requirement_id": "S4-pre-22",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "22"
+      ],
+      "predicate": "present",
+      "expected": "Plaid-shirt man's shirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-22",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "22"
+      ],
+      "text": "Dark-and-white plaid shirt worn by the plaid-shirt man."
+    },
+    {
+      "requirement_id": "S4-pre-24",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "24"
+      ],
+      "predicate": "present",
+      "expected": "Plaid-shirt man's wristwatch: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-24",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "24"
+      ],
+      "text": "Round wristwatch worn by the plaid-shirt man."
+    },
+    {
+      "requirement_id": "S4-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "0",
+        "7"
+      ],
+      "predicate": "lean_toward",
+      "expected": "The man leans toward the oven window.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "5",
+        "0"
+      ],
+      "predicate": "behind",
+      "expected": "The archway is behind the man's profile.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S4-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "0",
+        "24"
+      ],
+      "predicate": "watch_beneath_hands",
+      "expected": "His watch is visible beneath his hands.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "0",
+        "4"
+      ],
+      "predicate": "gaze",
+      "expected": "The man keeps his eyes toward the oven.",
+      "quantifier": "throughout",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-cut",
+      "kind": "cut",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "entities": [],
+      "text": "Shot3->Shot4: cut"
+    },
+    {
+      "requirement_id": "S5-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Plaid-shirt man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-0",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "0"
+      ],
+      "text": "Man with short dark hair and a moustache with light stubble."
+    },
+    {
+      "requirement_id": "S5-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot5",
+      "entities": [
+        "0"
+      ],
+      "predicate": null,
+      "expected": "The man's profile appears intent.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S5-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "0"
+      ],
+      "predicate": "profile",
+      "expected": "The man is shown from the side in profile.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S5-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "0"
+      ],
+      "predicate": "bent_torso",
+      "expected": "The man's torso is bent forward.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S5-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot5",
+      "entities": [
+        "0"
+      ],
+      "predicate": "slight_head_movement",
+      "expected": "The man makes head movements that are only slight.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S5-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot5",
+      "entities": [
+        "0"
+      ],
+      "predicate": "part_lips",
+      "expected": "The man parts his lips.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S5-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Kitchen: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-2",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "2"
+      ],
+      "text": "Kitchen with amber-and-teal coloration."
+    },
+    {
+      "requirement_id": "S5-app-3",
+      "kind": "appearance",
+      "shot_id": "Shot5",
+      "entities": [
+        "2"
+      ],
+      "predicate": null,
+      "expected": "The kitchen glows orange.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S5-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Built-in oven: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-4",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "4"
+      ],
+      "text": "Pale built-in oven."
+    },
+    {
+      "requirement_id": "S5-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "4"
+      ],
+      "predicate": "closed",
+      "expected": "The oven is closed.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S5-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "4"
+      ],
+      "predicate": "installation",
+      "expected": "The oven is built in.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S5-pre-7",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "7"
+      ],
+      "predicate": "present",
+      "expected": "Oven window: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-7",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "7"
+      ],
+      "text": "Glass oven window that glows."
+    },
+    {
+      "requirement_id": "S5-pre-20",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "20"
+      ],
+      "predicate": "present",
+      "expected": "Plaid-shirt man's glasses: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-20",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "20"
+      ],
+      "text": "Black rectangular glasses worn by the plaid-shirt man."
+    },
+    {
+      "requirement_id": "S5-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot5",
+      "entities": [
+        "20"
+      ],
+      "predicate": null,
+      "expected": "The man's glasses are visible.",
+      "quantifier": "exists",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S5-pre-22",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "22"
+      ],
+      "predicate": "present",
+      "expected": "Plaid-shirt man's shirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-22",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "22"
+      ],
+      "text": "Dark-and-white plaid shirt worn by the plaid-shirt man."
+    },
+    {
+      "requirement_id": "S5-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "0",
+        "7"
+      ],
+      "predicate": "opposite",
+      "expected": "The man's profile is opposite the oven window.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S5-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "2",
+        "0"
+      ],
+      "predicate": "background",
+      "expected": "The kitchen is visible behind the man.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S5-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "0",
+        "7"
+      ],
+      "predicate": "peer_through",
+      "expected": "The man peers through the oven window.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S5-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot5",
+      "entities": [],
+      "text": "Close shot"
+    },
+    {
+      "requirement_id": "S5-cam-move",
+      "kind": "camera_movement",
+      "shot_id": "Shot5",
+      "entities": [],
+      "text": "A close side view holds the plaid-shirt man's glasses and intent profile (static camera)."
+    },
+    {
+      "requirement_id": "S5-cut",
+      "kind": "cut",
+      "shot_id": "Shot5",
+      "from_shot": "Shot4",
+      "entities": [],
+      "text": "Shot4->Shot5: cut"
+    },
+    {
+      "requirement_id": "S6-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Plaid-shirt man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-0",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "0"
+      ],
+      "text": "Man with short dark hair and a moustache with light stubble."
+    },
+    {
+      "requirement_id": "S6-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "0"
+      ],
+      "predicate": "seated",
+      "expected": "The man is seated.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S6-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "White cat: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-1",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "1"
+      ],
+      "text": "Short-haired white cat with a curved tail."
+    },
+    {
+      "requirement_id": "S6-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Dining area: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-3",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "3"
+      ],
+      "text": "Warmly lit dining area."
+    },
+    {
+      "requirement_id": "S6-pre-11",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "11"
+      ],
+      "predicate": "present",
+      "expected": "Dining table: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-11",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "11"
+      ],
+      "text": "Wooden dining table."
+    },
+    {
+      "requirement_id": "S6-pre-12",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "12"
+      ],
+      "predicate": "present",
+      "expected": "Dining knife: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-12",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "12"
+      ],
+      "text": "Dining knife."
+    },
+    {
+      "requirement_id": "S6-pre-13",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "13"
+      ],
+      "predicate": "present",
+      "expected": "Fork: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-13",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "13"
+      ],
+      "text": "Fork."
+    },
+    {
+      "requirement_id": "S6-pre-14",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "14"
+      ],
+      "predicate": "present",
+      "expected": "Plate: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-14",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "14"
+      ],
+      "text": "Plate with a light center and a dark rim."
+    },
+    {
+      "requirement_id": "S6-pre-15",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "15"
+      ],
+      "predicate": "present",
+      "expected": "Drinking glass: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-15",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "15"
+      ],
+      "text": "Drinking glass."
+    },
+    {
+      "requirement_id": "S6-pre-16",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "16"
+      ],
+      "predicate": "present",
+      "expected": "Potted plant: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-16",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "16"
+      ],
+      "text": "Potted plant with broad leaves."
+    },
+    {
+      "requirement_id": "S6-pre-17",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "17"
+      ],
+      "predicate": "present",
+      "expected": "Fruit bowl: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-17",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "17"
+      ],
+      "text": "Clear fruit bowl."
+    },
+    {
+      "requirement_id": "S6-pre-18",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "18"
+      ],
+      "predicate": "present",
+      "expected": "Radiator: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-18",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "18"
+      ],
+      "text": "Radiator."
+    },
+    {
+      "requirement_id": "S6-pre-19",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "19"
+      ],
+      "predicate": "present",
+      "expected": "Lamp: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-19",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "19"
+      ],
+      "text": "Glowing lamp with a dark shade."
+    },
+    {
+      "requirement_id": "S6-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "19"
+      ],
+      "predicate": "right_foreground",
+      "expected": "The lamp fills the right foreground.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S6-pre-22",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "22"
+      ],
+      "predicate": "present",
+      "expected": "Plaid-shirt man's shirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-22",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "22"
+      ],
+      "text": "Dark-and-white plaid shirt worn by the plaid-shirt man."
+    },
+    {
+      "requirement_id": "S6-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "0",
+        "11"
+      ],
+      "predicate": "left_end",
+      "expected": "The man is at the left end of the table.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S6-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "1",
+        "11"
+      ],
+      "predicate": "tail_raised",
+      "expected": "The cat carries its tail raised while walking on the table.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "0",
+        "13"
+      ],
+      "predicate": "mouth_open",
+      "expected": "The man's mouth is open as he brings the forkful toward it.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "15",
+        "11"
+      ],
+      "predicate": "on_table",
+      "expected": "The drinking glass is on the table.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S6-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "16",
+        "11"
+      ],
+      "predicate": "on_table",
+      "expected": "The potted plant is on the table.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S6-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "17",
+        "11"
+      ],
+      "predicate": "on_table",
+      "expected": "The fruit bowl is on the table.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S6-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "18",
+        "11"
+      ],
+      "predicate": "behind",
+      "expected": "The radiator is behind the table.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S6-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot6",
+      "entities": [
+        "0",
+        "12",
+        "14"
+      ],
+      "predicate": "work_with_knife",
+      "expected": "The man works with the dining knife over his plate.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot6",
+      "entities": [
+        "0",
+        "13",
+        "14"
+      ],
+      "predicate": "work_with_fork",
+      "expected": "The man works with the fork over his plate.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot6",
+      "entities": [
+        "1",
+        "11"
+      ],
+      "predicate": "walk_across_table",
+      "expected": "The cat walks across the tabletop toward its right-front edge.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S6-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot6",
+      "entities": [
+        "1",
+        "11"
+      ],
+      "predicate": "lower_head",
+      "expected": "The cat lowers its head over the table edge.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-mot-5",
+      "kind": "motion",
+      "shot_id": "Shot6",
+      "entities": [
+        "1",
+        "11"
+      ],
+      "predicate": "lower_forequarters",
+      "expected": "The cat lowers its forequarters over the table edge.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-mot-6",
+      "kind": "motion",
+      "shot_id": "Shot6",
+      "entities": [
+        "1",
+        "11"
+      ],
+      "predicate": "disappear_below_table",
+      "expected": "The cat moves below the tabletop and disappears out of view.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S6-mot-7",
+      "kind": "motion",
+      "shot_id": "Shot6",
+      "entities": [
+        "0",
+        "13"
+      ],
+      "predicate": "raise_forkful",
+      "expected": "The man brings a forkful toward his mouth, without a required completed bite.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot6",
+      "entities": [],
+      "text": "Wide shot"
+    },
+    {
+      "requirement_id": "S6-cam-move",
+      "kind": "camera_movement",
+      "shot_id": "Shot6",
+      "entities": [],
+      "text": "Steady view (camera held steady)"
+    },
+    {
+      "requirement_id": "S6-cut",
+      "kind": "cut",
+      "shot_id": "Shot6",
+      "from_shot": "Shot5",
+      "entities": [],
+      "text": "Shot5->Shot6: cut"
+    }
+  ],
+  "prompt_registry_sha256": "3bb014187b821c7bbd881086cf561b08e1744f01266c3ba9ca8ed24867878cd5",
+  "narrative_sha256": "e1a848b9f2d4802540b4e82ab1586bf7b630722749d7a7fe99e5e6a1d2b1d396"
+}

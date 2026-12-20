@@ -1,0 +1,3406 @@
+{
+  "schema_version": "episode_requirements_v1",
+  "episode_id": "jhQ75OV4VRs_s00284_n4_clean_v2",
+  "source_contract": "data/contracts/jhQ75OV4VRs_s00284_n4_clean_v2/contract_with_evidence.json",
+  "source_contract_sha256": "07aca949addc96022b1fbbfe37920bf86dfd63b36072a8c96519bfa02bde61e7",
+  "model_contract_sha256": "60f7164b4cd2d58edc38da42f807e1836f74116ed092c5389e4b8b454121d8db",
+  "compiler": {
+    "episode_requirements.py": "bef238091e4db0317027eecafdf221128da6d88ffca624b817fd15c95767b4b6",
+    "vl_vv_branch_common.py": "fd4b96f8ccf12c7754f05eea44b2429700fc767982cfbfbdba11b764c679cacf",
+    "vl_vv_requirement_answers.py": "9387a348a74913a362c60a139a9cd477c4e3991aae870d431a57421c7fa266c3",
+    "episode_contract.py": "2eb6036da28bd4c53d960d1ebb27853ee25a4709d30e5f6f886e3f91e37b8058",
+    "run_vl_vv_detection.py": "1a1fef5ea0f2e6179d7928d56549c7c0eade1c1d536178d7a49851d0f7aee26c"
+  },
+  "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4"
+  ],
+  "template": [
+    {
+      "row_id": "EN:1@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "1",
+      "name": "Waterscape",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-1",
+          "kind": "entity_description",
+          "text": "Luminous golden waterscape, richly textured and rendered in grainy ochre and brown washes."
+        },
+        {
+          "item_id": "S1-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Waterscape: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "3",
+      "name": "Sun-like disc",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-3",
+          "kind": "entity_description",
+          "text": "Pale, glowing, sun-like disc."
+        },
+        {
+          "item_id": "S1-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Sun-like disc: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        },
+        {
+          "item_id": "S1-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "near_center",
+          "expected": "The disc is near the image center.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:4@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "4",
+      "name": "Disc reflection",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-4",
+          "kind": "entity_description",
+          "text": "Soft vertical reflection of the disc."
+        },
+        {
+          "item_id": "S1-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Disc reflection: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        },
+        {
+          "item_id": "S1-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "vertical",
+          "expected": "The reflection extends vertically.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "5",
+      "name": "Light bands",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-5",
+          "kind": "entity_description",
+          "text": "Loose horizontal bands of light."
+        },
+        {
+          "item_id": "S1-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Light bands: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        },
+        {
+          "item_id": "S1-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "horizontal",
+          "expected": "The light bands run horizontally.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:6@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "6",
+      "name": "Left pointed silhouette",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-6",
+          "kind": "entity_description",
+          "text": "Tiny dark pointed silhouette, taller than the right silhouette."
+        },
+        {
+          "item_id": "S1-pre-6",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Left pointed silhouette: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "6"
+          ]
+        },
+        {
+          "item_id": "S1-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "lower_half",
+          "expected": "The left silhouette is in the lower half of the image.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:7@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "7",
+      "name": "Right pointed silhouette",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-7",
+          "kind": "entity_description",
+          "text": "Tiny dark pointed silhouette."
+        },
+        {
+          "item_id": "S1-pre-7",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Right pointed silhouette: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "7"
+          ]
+        },
+        {
+          "item_id": "S1-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "lower_half",
+          "expected": "The right silhouette is in the lower half of the image.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot1",
+      "kind": "relations",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beneath",
+          "expected": "The reflection is beneath the disc.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "4",
+            "3"
+          ]
+        },
+        {
+          "item_id": "S1-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "far_apart",
+          "expected": "The two silhouettes are far apart.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "6",
+            "7"
+          ]
+        },
+        {
+          "item_id": "S1-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "left_of",
+          "expected": "The taller silhouette is screen-left of the other silhouette.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "6",
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot1",
+      "kind": "camera",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-cam-view",
+          "kind": "camera",
+          "text": "Broad composition"
+        },
+        {
+          "item_id": "S1-cam-move",
+          "kind": "camera",
+          "text": "Hold this quiet, broad composition (static camera)."
+        }
+      ]
+    },
+    {
+      "row_id": "ST:Shot1",
+      "kind": "style",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-sty",
+          "kind": "style",
+          "text": "grainy ochre and brown washes"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "0",
+      "name": "Stocky figure",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-0",
+          "kind": "entity_description",
+          "text": "Stocky figure with a pale lined face and a heavy rounded muzzle-like lower face."
+        },
+        {
+          "item_id": "S2-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Stocky figure: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The figure has lowered eyelids while leaning forward.",
+          "quantifier": "exists",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "stand",
+          "expected": "The figure stands.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lean_forward",
+          "expected": "The figure leans forward.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "head_shift",
+          "expected": "The figure makes a small downward head shift.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "settle_back",
+          "expected": "The figure settles back into a drooping profile.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "2",
+      "name": "Room",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-2",
+          "kind": "entity_description",
+          "text": "Golden, densely textured room."
+        },
+        {
+          "item_id": "S2-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Room: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:8@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "8",
+      "name": "Wooden window",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-8",
+          "kind": "entity_description",
+          "text": "Tall wooden window."
+        },
+        {
+          "item_id": "S2-pre-8",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Wooden window: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:9@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "9",
+      "name": "Window casements",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-9",
+          "kind": "entity_description",
+          "text": "Open casements of the tall wooden window."
+        },
+        {
+          "item_id": "S2-pre-9",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Window casements: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:10@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "10",
+      "name": "Window shutters",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-10",
+          "kind": "entity_description",
+          "text": "Weathered brown slatted shutters."
+        },
+        {
+          "item_id": "S2-pre-10",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Window shutters: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:11@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "11",
+      "name": "Small pictures",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-11",
+          "kind": "entity_description",
+          "text": "Small framed pictures."
+        },
+        {
+          "item_id": "S2-pre-11",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Small pictures: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:25@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "25",
+      "name": "Stocky figure's cap",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-25",
+          "kind": "entity_description",
+          "text": "Tiny reddish cap worn by the stocky figure."
+        },
+        {
+          "item_id": "S2-pre-25",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Stocky figure's cap: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "25"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:26@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "26",
+      "name": "Stocky figure's top",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-26",
+          "kind": "entity_description",
+          "text": "Bright red buttoned top worn by the stocky figure."
+        },
+        {
+          "item_id": "S2-pre-26",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Stocky figure's top: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "26"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:27@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "27",
+      "name": "Stocky figure's trousers",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-27",
+          "kind": "entity_description",
+          "text": "High green trousers worn by the stocky figure."
+        },
+        {
+          "item_id": "S2-pre-27",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Stocky figure's trousers: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "27"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:28@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "28",
+      "name": "Picture wall",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-28",
+          "kind": "entity_description",
+          "text": "Dim wall of small framed pictures."
+        },
+        {
+          "item_id": "S2-pre-28",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Picture wall: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "28"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot2",
+      "kind": "relations",
+      "shot_id": "Shot2",
+      "items": [
+        {
+          "item_id": "S2-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "open_casements",
+          "expected": "The window's casements are open.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "9",
+            "8"
+          ]
+        },
+        {
+          "item_id": "S2-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "just_inside",
+          "expected": "The figure is just inside the room at the window.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "8",
+            "2"
+          ]
+        },
+        {
+          "item_id": "S2-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "on_wall",
+          "expected": "The pictures are on the dim wall.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "11",
+            "28"
+          ]
+        },
+        {
+          "item_id": "S2-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "wall_backdrop",
+          "expected": "The figure is seen against the dim picture wall.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0",
+            "28"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot2",
+      "kind": "camera",
+      "shot_id": "Shot2",
+      "items": [
+        {
+          "item_id": "S2-cam-view",
+          "kind": "camera",
+          "text": "View through the tall wooden window's open casements, between the shutters"
+        },
+        {
+          "item_id": "S2-cam-move",
+          "kind": "camera",
+          "text": "Window framing held steady throughout the shot"
+        }
+      ]
+    },
+    {
+      "row_id": "ST:Shot2",
+      "kind": "style",
+      "shot_id": "Shot2",
+      "items": [
+        {
+          "item_id": "S2-sty",
+          "kind": "style",
+          "text": "warm, grainy ochre illustration"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot1->Shot2",
+      "kind": "transition",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S2-cut",
+          "kind": "transition",
+          "text": "Shot1->Shot2: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "0",
+      "name": "Stocky figure",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-0",
+          "kind": "entity_description",
+          "text": "Stocky figure with a pale lined face and a heavy rounded muzzle-like lower face."
+        },
+        {
+          "item_id": "S3-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Stocky figure: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "bend_forward",
+          "expected": "The figure bends forward.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "2",
+      "name": "Room",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-2",
+          "kind": "entity_description",
+          "text": "Golden, densely textured room."
+        },
+        {
+          "item_id": "S3-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Room: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        },
+        {
+          "item_id": "S3-spa-11",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "stable_room",
+          "expected": "The room's arrangement remains stable.",
+          "quantifier": "throughout",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:8@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "8",
+      "name": "Wooden window",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-8",
+          "kind": "entity_description",
+          "text": "Tall wooden window."
+        },
+        {
+          "item_id": "S3-pre-8",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Wooden window: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:11@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "11",
+      "name": "Small pictures",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-11",
+          "kind": "entity_description",
+          "text": "Small framed pictures."
+        },
+        {
+          "item_id": "S3-pre-11",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Small pictures: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:12@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "12",
+      "name": "Narrow bed",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-12",
+          "kind": "entity_description",
+          "text": "Narrow bed."
+        },
+        {
+          "item_id": "S3-pre-12",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Narrow bed: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:13@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "13",
+      "name": "Shelves",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-13",
+          "kind": "entity_description",
+          "text": "Shelves."
+        },
+        {
+          "item_id": "S3-pre-13",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Shelves: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "13"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:14@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "14",
+      "name": "Hanging lamp",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-14",
+          "kind": "entity_description",
+          "text": "Large dark hanging lamp."
+        },
+        {
+          "item_id": "S3-pre-14",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Hanging lamp: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "14"
+          ]
+        },
+        {
+          "item_id": "S3-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hanging",
+          "expected": "The lamp hangs suspended.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "14"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:15@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "15",
+      "name": "Striped dining table",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-15",
+          "kind": "entity_description",
+          "text": "Round dining table with red-and-cream stripes."
+        },
+        {
+          "item_id": "S3-pre-15",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Striped dining table: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "15"
+          ]
+        },
+        {
+          "item_id": "S3-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "foreground",
+          "expected": "The dining table is in the foreground.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:16@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "16",
+      "name": "Meal plate",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-16",
+          "kind": "entity_description",
+          "text": "Pale meal plate."
+        },
+        {
+          "item_id": "S3-pre-16",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Meal plate: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "16"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:25@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "25",
+      "name": "Stocky figure's cap",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-25",
+          "kind": "entity_description",
+          "text": "Tiny reddish cap worn by the stocky figure."
+        },
+        {
+          "item_id": "S3-pre-25",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Stocky figure's cap: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "25"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:26@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "26",
+      "name": "Stocky figure's top",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-26",
+          "kind": "entity_description",
+          "text": "Bright red buttoned top worn by the stocky figure."
+        },
+        {
+          "item_id": "S3-pre-26",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Stocky figure's top: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "26"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:27@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "27",
+      "name": "Stocky figure's trousers",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-27",
+          "kind": "entity_description",
+          "text": "High green trousers worn by the stocky figure."
+        },
+        {
+          "item_id": "S3-pre-27",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Stocky figure's trousers: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "27"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:28@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "28",
+      "name": "Picture wall",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-28",
+          "kind": "entity_description",
+          "text": "Dim wall of small framed pictures."
+        },
+        {
+          "item_id": "S3-pre-28",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Picture wall: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "28"
+          ]
+        },
+        {
+          "item_id": "S3-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "left_side",
+          "expected": "The picture-covered wall is on the left of the view.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "28"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:29@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "29",
+      "name": "Right wall",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-29",
+          "kind": "entity_description",
+          "text": "Right wall of the room, lit by the tall wooden window."
+        },
+        {
+          "item_id": "S3-pre-29",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Right wall: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "29"
+          ]
+        },
+        {
+          "item_id": "S3-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "right_side",
+          "expected": "The illuminated wall is on the right of the view.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "29"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot3",
+      "kind": "relations",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "illuminates",
+          "expected": "Light from the window illuminates the right wall.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "8",
+            "29"
+          ]
+        },
+        {
+          "item_id": "S3-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "crowd_wall",
+          "expected": "The pictures crowd the left wall.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "11",
+            "28"
+          ]
+        },
+        {
+          "item_id": "S3-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "fill_back_corner",
+          "expected": "The shelves fill the room's back corner.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "13",
+            "2"
+          ]
+        },
+        {
+          "item_id": "S3-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "partly_occludes",
+          "expected": "The lamp partly masks the dining table.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "14",
+            "15"
+          ]
+        },
+        {
+          "item_id": "S3-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "turn_from",
+          "expected": "The figure turns from the shelves.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "13"
+          ]
+        },
+        {
+          "item_id": "S3-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "carry_to_table",
+          "expected": "The figure carries the plate to the table, taking a few short steps.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0",
+            "16",
+            "15"
+          ]
+        },
+        {
+          "item_id": "S3-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "set_plate_down",
+          "expected": "The figure sets the plate on the table's red-and-cream striped surface.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "16",
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot3",
+      "kind": "camera",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-cam-view",
+          "kind": "camera",
+          "text": "High oblique angle"
+        },
+        {
+          "item_id": "S3-cam-move",
+          "kind": "camera",
+          "text": "Camera position held stable"
+        }
+      ]
+    },
+    {
+      "row_id": "ST:Shot3",
+      "kind": "style",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-sty",
+          "kind": "style",
+          "text": "golden illustrated style"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot2->Shot3",
+      "kind": "transition",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S3-cut",
+          "kind": "transition",
+          "text": "Shot2->Shot3: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:15@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "15",
+      "name": "Striped dining table",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-15",
+          "kind": "entity_description",
+          "text": "Round dining table with red-and-cream stripes."
+        },
+        {
+          "item_id": "S4-pre-15",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Striped dining table: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "15"
+          ]
+        },
+        {
+          "item_id": "S4-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "fills_frame",
+          "expected": "The dining table fills the frame.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:16@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "16",
+      "name": "Meal plate",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-16",
+          "kind": "entity_description",
+          "text": "Pale meal plate."
+        },
+        {
+          "item_id": "S4-pre-16",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Meal plate: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "16"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:17@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "17",
+      "name": "Whole fish",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-17",
+          "kind": "entity_description",
+          "text": "Whole fish."
+        },
+        {
+          "item_id": "S4-pre-17",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Whole fish: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "17"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:18@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "18",
+      "name": "Small food pieces",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-18",
+          "kind": "entity_description",
+          "text": "Several small pale food pieces."
+        },
+        {
+          "item_id": "S4-pre-18",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Small food pieces: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:19@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "19",
+      "name": "Fork",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-19",
+          "kind": "entity_description",
+          "text": "Fork with a dark handle."
+        },
+        {
+          "item_id": "S4-pre-19",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Fork: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "19"
+          ]
+        },
+        {
+          "item_id": "S4-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "diagonal",
+          "expected": "The fork rests diagonally.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "19"
+          ]
+        },
+        {
+          "item_id": "S4-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "lower_left",
+          "expected": "The fork rests at the lower left of the view.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "19"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:20@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "20",
+      "name": "Little tin",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-20",
+          "kind": "entity_description",
+          "text": "Open little tin."
+        },
+        {
+          "item_id": "S4-pre-20",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Little tin: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "20"
+          ]
+        },
+        {
+          "item_id": "S4-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "open",
+          "expected": "The tin is open.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "20"
+          ]
+        },
+        {
+          "item_id": "S4-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "left_side",
+          "expected": "The tin sits to the left in the composition.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:21@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "21",
+      "name": "Slender utensil",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-21",
+          "kind": "entity_description",
+          "text": "Slender utensil."
+        },
+        {
+          "item_id": "S4-pre-21",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Slender utensil: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "21"
+          ]
+        },
+        {
+          "item_id": "S4-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "extends_right",
+          "expected": "The utensil extends toward screen-right.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:22@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "22",
+      "name": "Stemmed glass",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-22",
+          "kind": "entity_description",
+          "text": "Clear stemmed glass."
+        },
+        {
+          "item_id": "S4-pre-22",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Stemmed glass: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "22"
+          ]
+        },
+        {
+          "item_id": "S4-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The glass is initially empty.",
+          "quantifier": "start",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "22"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:23@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "23",
+      "name": "Bottle",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-23",
+          "kind": "entity_description",
+          "text": "Dark bottle with a pale label."
+        },
+        {
+          "item_id": "S4-pre-23",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Bottle: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "23"
+          ]
+        },
+        {
+          "item_id": "S4-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "enter_upper_right",
+          "expected": "The bottle enters the frame from the upper right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "23"
+          ]
+        },
+        {
+          "item_id": "S4-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "tip",
+          "expected": "The bottle tips to pour.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "23"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:24@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "24",
+      "name": "Red drink",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-24",
+          "kind": "entity_description",
+          "text": "Red drink."
+        },
+        {
+          "item_id": "S4-pre-24",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Red drink: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "24"
+          ]
+        },
+        {
+          "item_id": "S4-app-3",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The poured drink forms a short stream.",
+          "quantifier": "exists",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "24"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot4",
+      "kind": "relations",
+      "shot_id": "Shot4",
+      "items": [
+        {
+          "item_id": "S4-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The glass is left partially filled with the poured drink.",
+          "quantifier": "end",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "22",
+            "24"
+          ]
+        },
+        {
+          "item_id": "S4-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "on_plate",
+          "expected": "The fish is on the meal plate.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "17",
+            "16"
+          ]
+        },
+        {
+          "item_id": "S4-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "on_plate",
+          "expected": "The food pieces are on the meal plate.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "18",
+            "16"
+          ]
+        },
+        {
+          "item_id": "S4-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "above_fish",
+          "expected": "The food pieces appear above the fish in the view.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "18",
+            "17"
+          ]
+        },
+        {
+          "item_id": "S4-spa-10",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beside_plate",
+          "expected": "The glass is beside the plate.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "22",
+            "16"
+          ]
+        },
+        {
+          "item_id": "S4-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "pour_into_glass",
+          "expected": "The drink streams from the bottle into the glass.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "23",
+            "24",
+            "22"
+          ]
+        },
+        {
+          "item_id": "S4-mot-4",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lift_away",
+          "expected": "The bottle lifts away from the glass.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "23",
+            "22"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot4",
+      "kind": "camera",
+      "shot_id": "Shot4",
+      "items": [
+        {
+          "item_id": "S4-cam-view",
+          "kind": "camera",
+          "text": "Close-up"
+        }
+      ]
+    },
+    {
+      "row_id": "ST:Shot4",
+      "kind": "style",
+      "shot_id": "Shot4",
+      "items": [
+        {
+          "item_id": "S4-sty",
+          "kind": "style",
+          "text": "warm, grainy painted"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot3->Shot4",
+      "kind": "transition",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S4-cut",
+          "kind": "transition",
+          "text": "Shot3->Shot4: cut"
+        }
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement_id": "S1-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Waterscape: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-1",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "1"
+      ],
+      "text": "Luminous golden waterscape, richly textured and rendered in grainy ochre and brown washes."
+    },
+    {
+      "requirement_id": "S1-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Sun-like disc: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-3",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "3"
+      ],
+      "text": "Pale, glowing, sun-like disc."
+    },
+    {
+      "requirement_id": "S1-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "3"
+      ],
+      "predicate": "near_center",
+      "expected": "The disc is near the image center.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Disc reflection: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-4",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "text": "Soft vertical reflection of the disc."
+    },
+    {
+      "requirement_id": "S1-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "predicate": "vertical",
+      "expected": "The reflection extends vertically.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Light bands: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-5",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "text": "Loose horizontal bands of light."
+    },
+    {
+      "requirement_id": "S1-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "predicate": "horizontal",
+      "expected": "The light bands run horizontally.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-pre-6",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "6"
+      ],
+      "predicate": "present",
+      "expected": "Left pointed silhouette: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-6",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "6"
+      ],
+      "text": "Tiny dark pointed silhouette, taller than the right silhouette."
+    },
+    {
+      "requirement_id": "S1-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "6"
+      ],
+      "predicate": "lower_half",
+      "expected": "The left silhouette is in the lower half of the image.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-pre-7",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "7"
+      ],
+      "predicate": "present",
+      "expected": "Right pointed silhouette: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-7",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "7"
+      ],
+      "text": "Tiny dark pointed silhouette."
+    },
+    {
+      "requirement_id": "S1-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "7"
+      ],
+      "predicate": "lower_half",
+      "expected": "The right silhouette is in the lower half of the image.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "4",
+        "3"
+      ],
+      "predicate": "beneath",
+      "expected": "The reflection is beneath the disc.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "6",
+        "7"
+      ],
+      "predicate": "far_apart",
+      "expected": "The two silhouettes are far apart.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "6",
+        "7"
+      ],
+      "predicate": "left_of",
+      "expected": "The taller silhouette is screen-left of the other silhouette.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S1-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot1",
+      "entities": [],
+      "text": "Broad composition"
+    },
+    {
+      "requirement_id": "S1-cam-move",
+      "kind": "camera_movement",
+      "shot_id": "Shot1",
+      "entities": [],
+      "text": "Hold this quiet, broad composition (static camera)."
+    },
+    {
+      "requirement_id": "S1-sty",
+      "kind": "style",
+      "shot_id": "Shot1",
+      "entities": [],
+      "text": "grainy ochre and brown washes"
+    },
+    {
+      "requirement_id": "S2-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Stocky figure: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-0",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "text": "Stocky figure with a pale lined face and a heavy rounded muzzle-like lower face."
+    },
+    {
+      "requirement_id": "S2-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": null,
+      "expected": "The figure has lowered eyelids while leaning forward.",
+      "quantifier": "exists",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S2-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "stand",
+      "expected": "The figure stands.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "lean_forward",
+      "expected": "The figure leans forward.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "head_shift",
+      "expected": "The figure makes a small downward head shift.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "settle_back",
+      "expected": "The figure settles back into a drooping profile.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Room: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-2",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "2"
+      ],
+      "text": "Golden, densely textured room."
+    },
+    {
+      "requirement_id": "S2-pre-8",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "8"
+      ],
+      "predicate": "present",
+      "expected": "Wooden window: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-8",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "8"
+      ],
+      "text": "Tall wooden window."
+    },
+    {
+      "requirement_id": "S2-pre-9",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "9"
+      ],
+      "predicate": "present",
+      "expected": "Window casements: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-9",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "9"
+      ],
+      "text": "Open casements of the tall wooden window."
+    },
+    {
+      "requirement_id": "S2-pre-10",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "10"
+      ],
+      "predicate": "present",
+      "expected": "Window shutters: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-10",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "10"
+      ],
+      "text": "Weathered brown slatted shutters."
+    },
+    {
+      "requirement_id": "S2-pre-11",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "11"
+      ],
+      "predicate": "present",
+      "expected": "Small pictures: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-11",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "11"
+      ],
+      "text": "Small framed pictures."
+    },
+    {
+      "requirement_id": "S2-pre-25",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "25"
+      ],
+      "predicate": "present",
+      "expected": "Stocky figure's cap: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-25",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "25"
+      ],
+      "text": "Tiny reddish cap worn by the stocky figure."
+    },
+    {
+      "requirement_id": "S2-pre-26",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "26"
+      ],
+      "predicate": "present",
+      "expected": "Stocky figure's top: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-26",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "26"
+      ],
+      "text": "Bright red buttoned top worn by the stocky figure."
+    },
+    {
+      "requirement_id": "S2-pre-27",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "27"
+      ],
+      "predicate": "present",
+      "expected": "Stocky figure's trousers: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-27",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "27"
+      ],
+      "text": "High green trousers worn by the stocky figure."
+    },
+    {
+      "requirement_id": "S2-pre-28",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "28"
+      ],
+      "predicate": "present",
+      "expected": "Picture wall: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-28",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "28"
+      ],
+      "text": "Dim wall of small framed pictures."
+    },
+    {
+      "requirement_id": "S2-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "9",
+        "8"
+      ],
+      "predicate": "open_casements",
+      "expected": "The window's casements are open.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0",
+        "8",
+        "2"
+      ],
+      "predicate": "just_inside",
+      "expected": "The figure is just inside the room at the window.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "11",
+        "28"
+      ],
+      "predicate": "on_wall",
+      "expected": "The pictures are on the dim wall.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0",
+        "28"
+      ],
+      "predicate": "wall_backdrop",
+      "expected": "The figure is seen against the dim picture wall.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S2-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot2",
+      "entities": [],
+      "text": "View through the tall wooden window's open casements, between the shutters"
+    },
+    {
+      "requirement_id": "S2-cam-move",
+      "kind": "camera_movement",
+      "shot_id": "Shot2",
+      "entities": [],
+      "text": "Window framing held steady throughout the shot"
+    },
+    {
+      "requirement_id": "S2-sty",
+      "kind": "style",
+      "shot_id": "Shot2",
+      "entities": [],
+      "text": "warm, grainy ochre illustration"
+    },
+    {
+      "requirement_id": "S2-cut",
+      "kind": "cut",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "entities": [],
+      "text": "Shot1->Shot2: cut"
+    },
+    {
+      "requirement_id": "S3-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Stocky figure: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-0",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "text": "Stocky figure with a pale lined face and a heavy rounded muzzle-like lower face."
+    },
+    {
+      "requirement_id": "S3-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "bend_forward",
+      "expected": "The figure bends forward.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Room: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-2",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "2"
+      ],
+      "text": "Golden, densely textured room."
+    },
+    {
+      "requirement_id": "S3-spa-11",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "2"
+      ],
+      "predicate": "stable_room",
+      "expected": "The room's arrangement remains stable.",
+      "quantifier": "throughout",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-pre-8",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "8"
+      ],
+      "predicate": "present",
+      "expected": "Wooden window: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-8",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "8"
+      ],
+      "text": "Tall wooden window."
+    },
+    {
+      "requirement_id": "S3-pre-11",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "11"
+      ],
+      "predicate": "present",
+      "expected": "Small pictures: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-11",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "11"
+      ],
+      "text": "Small framed pictures."
+    },
+    {
+      "requirement_id": "S3-pre-12",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "12"
+      ],
+      "predicate": "present",
+      "expected": "Narrow bed: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-12",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "12"
+      ],
+      "text": "Narrow bed."
+    },
+    {
+      "requirement_id": "S3-pre-13",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "13"
+      ],
+      "predicate": "present",
+      "expected": "Shelves: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-13",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "13"
+      ],
+      "text": "Shelves."
+    },
+    {
+      "requirement_id": "S3-pre-14",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "14"
+      ],
+      "predicate": "present",
+      "expected": "Hanging lamp: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-14",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "14"
+      ],
+      "text": "Large dark hanging lamp."
+    },
+    {
+      "requirement_id": "S3-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "14"
+      ],
+      "predicate": "hanging",
+      "expected": "The lamp hangs suspended.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-pre-15",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "15"
+      ],
+      "predicate": "present",
+      "expected": "Striped dining table: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-15",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "15"
+      ],
+      "text": "Round dining table with red-and-cream stripes."
+    },
+    {
+      "requirement_id": "S3-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "15"
+      ],
+      "predicate": "foreground",
+      "expected": "The dining table is in the foreground.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S3-pre-16",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "16"
+      ],
+      "predicate": "present",
+      "expected": "Meal plate: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-16",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "16"
+      ],
+      "text": "Pale meal plate."
+    },
+    {
+      "requirement_id": "S3-pre-25",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "25"
+      ],
+      "predicate": "present",
+      "expected": "Stocky figure's cap: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-25",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "25"
+      ],
+      "text": "Tiny reddish cap worn by the stocky figure."
+    },
+    {
+      "requirement_id": "S3-pre-26",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "26"
+      ],
+      "predicate": "present",
+      "expected": "Stocky figure's top: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-26",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "26"
+      ],
+      "text": "Bright red buttoned top worn by the stocky figure."
+    },
+    {
+      "requirement_id": "S3-pre-27",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "27"
+      ],
+      "predicate": "present",
+      "expected": "Stocky figure's trousers: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-27",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "27"
+      ],
+      "text": "High green trousers worn by the stocky figure."
+    },
+    {
+      "requirement_id": "S3-pre-28",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "28"
+      ],
+      "predicate": "present",
+      "expected": "Picture wall: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-28",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "28"
+      ],
+      "text": "Dim wall of small framed pictures."
+    },
+    {
+      "requirement_id": "S3-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "28"
+      ],
+      "predicate": "left_side",
+      "expected": "The picture-covered wall is on the left of the view.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-pre-29",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "29"
+      ],
+      "predicate": "present",
+      "expected": "Right wall: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-29",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "29"
+      ],
+      "text": "Right wall of the room, lit by the tall wooden window."
+    },
+    {
+      "requirement_id": "S3-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "29"
+      ],
+      "predicate": "right_side",
+      "expected": "The illuminated wall is on the right of the view.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "8",
+        "29"
+      ],
+      "predicate": "illuminates",
+      "expected": "Light from the window illuminates the right wall.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "11",
+        "28"
+      ],
+      "predicate": "crowd_wall",
+      "expected": "The pictures crowd the left wall.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "13",
+        "2"
+      ],
+      "predicate": "fill_back_corner",
+      "expected": "The shelves fill the room's back corner.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S3-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "14",
+        "15"
+      ],
+      "predicate": "partly_occludes",
+      "expected": "The lamp partly masks the dining table.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S3-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "13"
+      ],
+      "predicate": "turn_from",
+      "expected": "The figure turns from the shelves.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "16",
+        "15"
+      ],
+      "predicate": "carry_to_table",
+      "expected": "The figure carries the plate to the table, taking a few short steps.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S3-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "16",
+        "15"
+      ],
+      "predicate": "set_plate_down",
+      "expected": "The figure sets the plate on the table's red-and-cream striped surface.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot3",
+      "entities": [],
+      "text": "High oblique angle"
+    },
+    {
+      "requirement_id": "S3-cam-move",
+      "kind": "camera_movement",
+      "shot_id": "Shot3",
+      "entities": [],
+      "text": "Camera position held stable"
+    },
+    {
+      "requirement_id": "S3-sty",
+      "kind": "style",
+      "shot_id": "Shot3",
+      "entities": [],
+      "text": "golden illustrated style"
+    },
+    {
+      "requirement_id": "S3-cut",
+      "kind": "cut",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "entities": [],
+      "text": "Shot2->Shot3: cut"
+    },
+    {
+      "requirement_id": "S4-pre-15",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "15"
+      ],
+      "predicate": "present",
+      "expected": "Striped dining table: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-15",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "15"
+      ],
+      "text": "Round dining table with red-and-cream stripes."
+    },
+    {
+      "requirement_id": "S4-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "15"
+      ],
+      "predicate": "fills_frame",
+      "expected": "The dining table fills the frame.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-pre-16",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "16"
+      ],
+      "predicate": "present",
+      "expected": "Meal plate: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-16",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "16"
+      ],
+      "text": "Pale meal plate."
+    },
+    {
+      "requirement_id": "S4-pre-17",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "17"
+      ],
+      "predicate": "present",
+      "expected": "Whole fish: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-17",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "17"
+      ],
+      "text": "Whole fish."
+    },
+    {
+      "requirement_id": "S4-pre-18",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "18"
+      ],
+      "predicate": "present",
+      "expected": "Small food pieces: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-18",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "18"
+      ],
+      "text": "Several small pale food pieces."
+    },
+    {
+      "requirement_id": "S4-pre-19",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "19"
+      ],
+      "predicate": "present",
+      "expected": "Fork: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-19",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "19"
+      ],
+      "text": "Fork with a dark handle."
+    },
+    {
+      "requirement_id": "S4-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "19"
+      ],
+      "predicate": "diagonal",
+      "expected": "The fork rests diagonally.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "19"
+      ],
+      "predicate": "lower_left",
+      "expected": "The fork rests at the lower left of the view.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-pre-20",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "20"
+      ],
+      "predicate": "present",
+      "expected": "Little tin: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-20",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "20"
+      ],
+      "text": "Open little tin."
+    },
+    {
+      "requirement_id": "S4-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "20"
+      ],
+      "predicate": "open",
+      "expected": "The tin is open.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "20"
+      ],
+      "predicate": "left_side",
+      "expected": "The tin sits to the left in the composition.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-pre-21",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "21"
+      ],
+      "predicate": "present",
+      "expected": "Slender utensil: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-21",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "21"
+      ],
+      "text": "Slender utensil."
+    },
+    {
+      "requirement_id": "S4-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "21"
+      ],
+      "predicate": "extends_right",
+      "expected": "The utensil extends toward screen-right.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-pre-22",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "22"
+      ],
+      "predicate": "present",
+      "expected": "Stemmed glass: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-22",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "22"
+      ],
+      "text": "Clear stemmed glass."
+    },
+    {
+      "requirement_id": "S4-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot4",
+      "entities": [
+        "22"
+      ],
+      "predicate": null,
+      "expected": "The glass is initially empty.",
+      "quantifier": "start",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S4-pre-23",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "23"
+      ],
+      "predicate": "present",
+      "expected": "Bottle: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-23",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "23"
+      ],
+      "text": "Dark bottle with a pale label."
+    },
+    {
+      "requirement_id": "S4-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "23"
+      ],
+      "predicate": "enter_upper_right",
+      "expected": "The bottle enters the frame from the upper right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "23"
+      ],
+      "predicate": "tip",
+      "expected": "The bottle tips to pour.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-pre-24",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "24"
+      ],
+      "predicate": "present",
+      "expected": "Red drink: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-24",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "24"
+      ],
+      "text": "Red drink."
+    },
+    {
+      "requirement_id": "S4-app-3",
+      "kind": "appearance",
+      "shot_id": "Shot4",
+      "entities": [
+        "24"
+      ],
+      "predicate": null,
+      "expected": "The poured drink forms a short stream.",
+      "quantifier": "exists",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S4-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot4",
+      "entities": [
+        "22",
+        "24"
+      ],
+      "predicate": null,
+      "expected": "The glass is left partially filled with the poured drink.",
+      "quantifier": "end",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S4-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "17",
+        "16"
+      ],
+      "predicate": "on_plate",
+      "expected": "The fish is on the meal plate.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "18",
+        "16"
+      ],
+      "predicate": "on_plate",
+      "expected": "The food pieces are on the meal plate.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "18",
+        "17"
+      ],
+      "predicate": "above_fish",
+      "expected": "The food pieces appear above the fish in the view.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-spa-10",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "22",
+        "16"
+      ],
+      "predicate": "beside_plate",
+      "expected": "The glass is beside the plate.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "23",
+        "24",
+        "22"
+      ],
+      "predicate": "pour_into_glass",
+      "expected": "The drink streams from the bottle into the glass.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-mot-4",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "23",
+        "22"
+      ],
+      "predicate": "lift_away",
+      "expected": "The bottle lifts away from the glass.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot4",
+      "entities": [],
+      "text": "Close-up"
+    },
+    {
+      "requirement_id": "S4-sty",
+      "kind": "style",
+      "shot_id": "Shot4",
+      "entities": [],
+      "text": "warm, grainy painted"
+    },
+    {
+      "requirement_id": "S4-cut",
+      "kind": "cut",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "entities": [],
+      "text": "Shot3->Shot4: cut"
+    }
+  ],
+  "prompt_registry_sha256": "6f5998673119ed4814bb3b6cc1c3438db2b6c948fdf64edd149baca2d2bf3a15",
+  "narrative_sha256": "474d95d3c7947af2b60c3eace553e97023a39a798da545641bceed3658c05e80"
+}

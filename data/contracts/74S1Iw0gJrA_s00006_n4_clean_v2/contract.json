@@ -1,0 +1,532 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "74S1Iw0gJrA_s00006_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Bearded man",
+   "description": "A man with medium-brown skin, short curly black hair, a thick, full beard and a thick mustache."
+  },
+  "1": {
+   "label": "location",
+   "name": "Warm room",
+   "description": "A dim, warmly lit room."
+  },
+  "2": {
+   "label": "object",
+   "name": "Beige sofa",
+   "description": "A beige sofa with a rounded back."
+  },
+  "3": {
+   "label": "object",
+   "name": "Wooden doorway",
+   "description": "A wooden doorway."
+  },
+  "4": {
+   "label": "object",
+   "name": "Dark foreground shape",
+   "description": "A dark, blurred shape of unidentified nature."
+  },
+  "5": {
+   "label": "object",
+   "name": "Wooden background",
+   "description": "A wooden background in warm, dark wood tones."
+  },
+  "6": {
+   "label": "object",
+   "name": "Bearded man's T-shirt",
+   "description": "Faded blue-gray T-shirt with small outlined chest lettering worn by the Bearded man."
+  },
+  "7": {
+   "label": "object",
+   "name": "Room walls",
+   "description": "Pale walls of the warm room."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "Medium view; wooden doorway softly visible and dark shape blurred",
+    "camera_movement": "Medium view held (camera held)",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "He keeps his mouth closed.",
+     "quantifier": "throughout"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The man sits back on the sofa.",
+     "predicate": "seated_on",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "His arms rest low.",
+     "predicate": "arm_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "The man is left of center.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      3,
+      0
+     ],
+     "expected": "The doorway is behind the man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      4
+     ],
+     "expected": "The shape is at the right edge of the frame.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      4
+     ],
+     "expected": "The shape is in the foreground.",
+     "predicate": "depth_position",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      0
+     ],
+     "expected": "His gaze is initially lowered.",
+     "predicate": "gaze_direction",
+     "coordinate_frame": "entity",
+     "quantifier": "start"
+    },
+    {
+     "id": "S1-spa-8",
+     "entities": [
+      0
+     ],
+     "expected": "He keeps his torso relaxed.",
+     "predicate": "torso_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "He lifts his lowered gaze toward screen right.",
+     "predicate": "lift_gaze",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "closer oblique view; background softly blurred",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    5,
+    6
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "His lips are closed as he settles back.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The man is seated on the same sofa.",
+     "predicate": "seated_on",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      5,
+      0
+     ],
+     "expected": "The warm wood tones form the background behind the man.",
+     "predicate": "background_to",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "His arms remain crossed as he settles back.",
+     "predicate": "arms_crossed",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "He makes a small mouth movement.",
+     "predicate": "move_mouth",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He lowers his gaze.",
+     "predicate": "lower_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "He tilts his head slightly.",
+     "predicate": "tilt_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "He tilts his upper body slightly.",
+     "predicate": "tilt_upper_body",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "He folds his arms across his chest.",
+     "predicate": "fold_arms",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-6",
+     "entities": [
+      0
+     ],
+     "expected": "He settles back.",
+     "predicate": "settle_back",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "Medium view; dark shape blurred",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6,
+    7
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The man sits against the sofa.",
+     "predicate": "seated_against",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "His arms stay firmly crossed over his shirt.",
+     "predicate": "arms_crossed_steady",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      3,
+      0
+     ],
+     "expected": "The doorway remains behind the man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      4
+     ],
+     "expected": "The shape stays at the right edge of the frame.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      4
+     ],
+     "expected": "The shape stays in the foreground.",
+     "predicate": "depth_position",
+     "coordinate_frame": "camera",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      0
+     ],
+     "expected": "His eyes are initially lowered.",
+     "predicate": "eyes_lowered",
+     "coordinate_frame": "entity",
+     "quantifier": "start"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "He opens his initially lowered eyes.",
+     "predicate": "open_eyes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He glances toward screen left.",
+     "predicate": "glance_left",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "He returns his gaze toward the front and slightly right.",
+     "predicate": "return_gaze",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "He keeps his seated posture steady.",
+     "predicate": "maintain_seated_posture",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "Close view from an oblique angle; sofa back and background softly blurred",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    5
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The man remains seated on the same sofa.",
+     "predicate": "remain_on_sofa",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      5
+     ],
+     "expected": "The wooden surface occupies the background.",
+     "predicate": "depth_position",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "His arms are crossed at the start.",
+     "predicate": "arms_crossed",
+     "coordinate_frame": "entity",
+     "quantifier": "start"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "His gaze is lowered at the start.",
+     "predicate": "gaze_lowered",
+     "coordinate_frame": "entity",
+     "quantifier": "start"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "He raises his chin slightly.",
+     "predicate": "raise_chin",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He makes small, nonspecific mouth movements.",
+     "predicate": "move_mouth",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "His head is in an ongoing forward lean at the end.",
+     "predicate": "lean_head_forward",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "His upper torso is in an ongoing forward lean at the end.",
+     "predicate": "lean_upper_torso_forward",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

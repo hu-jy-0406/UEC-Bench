@@ -1,0 +1,975 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "l1B1_jQnlFk_s00028_n6_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Shirtless man",
+   "description": "A shirtless, muscular, dark-skinned man with a shaved head, trimmed facial hair, and a dark tattoo on his upper left back."
+  },
+  "1": {
+   "label": "character",
+   "name": "Olive-shirted man",
+   "description": "A light-skinned adult man with swept-back brown hair."
+  },
+  "2": {
+   "label": "location",
+   "name": "Washroom",
+   "description": "A washroom lit by fluorescent light, with gray-green square tiles."
+  },
+  "3": {
+   "label": "object",
+   "name": "Mirrored sink counter",
+   "description": "A mirrored metal sink counter."
+  },
+  "4": {
+   "label": "object",
+   "name": "Red signs",
+   "description": "Red signs with white lettering."
+  },
+  "5": {
+   "label": "object",
+   "name": "Metal basins",
+   "description": "Metal basins."
+  },
+  "6": {
+   "label": "object",
+   "name": "Red handled container",
+   "description": "A handled container; the prompt's wording is \"a red handled container\"."
+  },
+  "7": {
+   "label": "object",
+   "name": "Toiletries",
+   "description": "Toiletries."
+  },
+  "8": {
+   "label": "object",
+   "name": "Toiletry ledge",
+   "description": "A ledge."
+  },
+  "9": {
+   "label": "object",
+   "name": "Washroom mirror",
+   "description": "A washroom mirror."
+  },
+  "10": {
+   "label": "object",
+   "name": "Tiled partition",
+   "description": "A tiled partition."
+  },
+  "11": {
+   "label": "object",
+   "name": "Fluorescent ceiling light",
+   "description": "A fluorescent ceiling light."
+  },
+  "12": {
+   "label": "object",
+   "name": "Toiletry containers",
+   "description": "Toiletry containers."
+  },
+  "13": {
+   "label": "object",
+   "name": "Shirtless man's gold necklaces",
+   "description": "Layered gold necklaces (gold chains) worn by the Shirtless man."
+  },
+  "14": {
+   "label": "object",
+   "name": "Shirtless man's ear stud",
+   "description": "Ear stud worn by the Shirtless man."
+  },
+  "15": {
+   "label": "object",
+   "name": "Olive-shirted man's shirt",
+   "description": "Dark olive collared shirt with an open collar, worn by the Olive-shirted man."
+  },
+  "16": {
+   "label": "object",
+   "name": "Olive-shirted man's undershirt",
+   "description": "White undershirt worn by the Olive-shirted man under his shirt."
+  },
+  "17": {
+   "label": "object",
+   "name": "Olive-shirted man's sunglasses",
+   "description": "Dark sunglasses hanging at the chest from the shirt opening of the Olive-shirted man."
+  },
+  "18": {
+   "label": "object",
+   "name": "Washroom tiled wall",
+   "description": "Square-tiled wall of the washroom."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Medium framing.",
+    "camera_movement": "The medium framing is maintained (held steady) for the shot.",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    13,
+    14,
+    15
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "His expression is serious.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "Shirtless man is at center-right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "Shirtless man stands.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "His arms hang down.",
+     "predicate": "arm_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "Olive-shirted man's back is toward the viewer.",
+     "predicate": "back_to_camera",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The two men maintain face-to-face positions while both are visible.",
+     "predicate": "face_to_face",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "Shirtless man looks directly at the Olive-shirted man.",
+     "predicate": "gaze_target",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "Olive-shirted man enters the left foreground.",
+     "predicate": "enter",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "Olive-shirted man raises an open hand.",
+     "predicate": "raise_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "Shirtless man closes his eyes.",
+     "predicate": "close_eyes",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Slightly elevated medium close-up.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    3,
+    5,
+    6,
+    7,
+    8,
+    15,
+    16,
+    17
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "His eyes are wide.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-app-2",
+     "entities": [
+      1
+     ],
+     "expected": "His brows are furrowed.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      1
+     ],
+     "expected": "He looks upward toward screen-right.",
+     "predicate": "gaze_direction",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      5,
+      3,
+      1
+     ],
+     "expected": "Behind the man, basins recede into depth along the counter.",
+     "predicate": "receding_arrangement",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      6,
+      3
+     ],
+     "expected": "Container is on the counter surface.",
+     "predicate": "supported_on",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      7,
+      8
+     ],
+     "expected": "Toiletries are on the ledge.",
+     "predicate": "supported_on",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      6,
+      1
+     ],
+     "expected": "The red handled container is behind the Olive-shirted man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      7,
+      8,
+      1
+     ],
+     "expected": "The ledge with toiletries is behind the Olive-shirted man.",
+     "predicate": "background_position",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "He brings both hands toward his chest.",
+     "predicate": "bring_hands_in",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "He extends both hands forward with open palms.",
+     "predicate": "extend_hands",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "His mouth moves expressively.",
+     "predicate": "mouth_movement",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    4,
+    9,
+    13,
+    15,
+    18
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "His brows are raised.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "His mouth is closed.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "Shirtless man faces the Olive-shirted man, who is seen from the back.",
+     "predicate": "facing",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      1
+     ],
+     "expected": "Olive-shirted man's back is in the left foreground.",
+     "predicate": "foreground_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      4,
+      0
+     ],
+     "expected": "Signs are behind the Shirtless man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      9,
+      0
+     ],
+     "expected": "Mirror is behind the Shirtless man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      18,
+      0
+     ],
+     "expected": "Tiled wall is behind the Shirtless man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      0
+     ],
+     "expected": "Shirtless man holds an upright posture.",
+     "predicate": "upright_pose",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "His face opens into a broad, toothy smile.",
+     "predicate": "smile_develops",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "Shirtless man leans slightly forward toward the Olive-shirted man.",
+     "predicate": "lean_toward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Camera positioned behind the Shirtless man.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    10,
+    13,
+    15
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "His brows are raised.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-app-2",
+     "entities": [
+      1
+     ],
+     "expected": "His mouth is slightly open.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "Shirtless man is seen from behind.",
+     "predicate": "back_to_camera",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "His back occupies the right foreground.",
+     "predicate": "foreground_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "Olive-shirted man is across from the Shirtless man.",
+     "predicate": "opposing_position",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "Olive-shirted man looks up.",
+     "predicate": "gaze_direction",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "Olive-shirted man's open hands are held between the men at chest height.",
+     "predicate": "hand_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      10,
+      0,
+      1
+     ],
+     "expected": "Partition is visible around the men.",
+     "predicate": "surrounding_position",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      3,
+      0,
+      1
+     ],
+     "expected": "Sink counter is visible around the men.",
+     "predicate": "surrounding_position",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "Olive-shirted man gradually straightens.",
+     "predicate": "straighten",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "He keeps his hand gesture small while straightening.",
+     "predicate": "gesture_amplitude",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "Shirtless man makes a slight head-and-shoulder adjustment.",
+     "predicate": "head_shoulder_adjustment",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot5",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    13,
+    15
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S5-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "Shirtless man has a broad smile.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "His expression is animated.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S5-spa-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "Shirtless man is beside the washroom counter.",
+     "predicate": "beside",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-2",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "Shirtless man faces the Olive-shirted man.",
+     "predicate": "facing",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-3",
+     "entities": [
+      1
+     ],
+     "expected": "Olive-shirted man's visible back remains at the left edge.",
+     "predicate": "edge_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S5-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "He dips his head and shoulders.",
+     "predicate": "dip",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He covers his mouth and nose with both hands.",
+     "predicate": "cover_face",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "He straightens.",
+     "predicate": "straighten",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "He lowers his hands from his face.",
+     "predicate": "lower_hands",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "He lifts one index finger upright near chest height.",
+     "predicate": "raise_one_index_finger",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-6",
+     "entities": [
+      0
+     ],
+     "expected": "He lifts both index fingers upright near chest height.",
+     "predicate": "raise_both_index_fingers",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-7",
+     "entities": [
+      0
+     ],
+     "expected": "His mouth moves.",
+     "predicate": "mouth_movement",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot6",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Chest-up view.",
+    "camera_movement": "The view is held on the subject.",
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    3,
+    10,
+    11,
+    12,
+    15,
+    16,
+    17
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S6-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "He sustains wide eyes.",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S6-app-2",
+     "entities": [
+      1
+     ],
+     "expected": "He sustains lifted brows.",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S6-app-3",
+     "entities": [
+      1
+     ],
+     "expected": "He sustains parted lips.",
+     "quantifier": "throughout"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S6-spa-1",
+     "entities": [
+      1
+     ],
+     "expected": "Olive-shirted man is the only visible person.",
+     "predicate": "sole_visible_person",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S6-spa-2",
+     "entities": [
+      11
+     ],
+     "expected": "Light is at the ceiling.",
+     "predicate": "ceiling_position",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-3",
+     "entities": [
+      10,
+      1
+     ],
+     "expected": "Partition is behind the Olive-shirted man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-4",
+     "entities": [
+      11,
+      1
+     ],
+     "expected": "Ceiling light is behind the Olive-shirted man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-5",
+     "entities": [
+      3,
+      1
+     ],
+     "expected": "Counter is behind the Olive-shirted man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-6",
+     "entities": [
+      12,
+      3
+     ],
+     "expected": "Toiletry containers are at the mirrored counter.",
+     "predicate": "at_counter",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-7",
+     "entities": [
+      12,
+      1
+     ],
+     "expected": "Toiletry containers are behind the Olive-shirted man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S6-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "He makes small gaze adjustments.",
+     "predicate": "gaze_adjustments",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "He makes small head adjustments.",
+     "predicate": "head_adjustments",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "He makes no movements other than gaze and head adjustments.",
+     "predicate": "exclude_other_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ]
+  }
+ ],
+ "cross_shot": [
+  {
+   "id": "X-1",
+   "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4",
+    "Shot5",
+    "Shot6"
+   ],
+   "dimension": "appearance",
+   "entities": [
+    0,
+    1
+   ],
+   "expected": "Preserve each man's established physical appearance and attire across his visible shots, allowing the specified changing expressions.",
+   "quantifier": "cross_shot"
+  }
+ ]
+}

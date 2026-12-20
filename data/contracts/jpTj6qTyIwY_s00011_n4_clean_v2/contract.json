@@ -1,0 +1,837 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "jpTj6qTyIwY_s00011_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Fedora man",
+   "description": "A light-skinned adult."
+  },
+  "1": {
+   "label": "character",
+   "name": "Bald worker",
+   "description": "A bald worker with a deeply mottled face."
+  },
+  "2": {
+   "label": "character",
+   "name": "Background workers",
+   "description": "A group of workers; individual membership is unspecified."
+  },
+  "3": {
+   "label": "character",
+   "name": "Other bending worker",
+   "description": "Another worker, distinct from the bald worker."
+  },
+  "4": {
+   "label": "character",
+   "name": "Dark-haired worker",
+   "description": "A worker with dark hair."
+  },
+  "5": {
+   "label": "character",
+   "name": "Shoulder-length-haired worker",
+   "description": "A worker with shoulder-length hair."
+  },
+  "6": {
+   "label": "location",
+   "name": "Machinery room",
+   "description": "An industrial machinery room, dim and filled with red backlight and haze."
+  },
+  "7": {
+   "label": "object",
+   "name": "Shotgun",
+   "description": "A long dark shotgun."
+  },
+  "8": {
+   "label": "object",
+   "name": "Right-side pipes",
+   "description": "A collection of pale pipes."
+  },
+  "9": {
+   "label": "object",
+   "name": "Right-side pipe valves",
+   "description": "A collection of worn valves on the pipes."
+  },
+  "10": {
+   "label": "object",
+   "name": "Orange motor",
+   "description": "An orange motor."
+  },
+  "11": {
+   "label": "object",
+   "name": "Circular wall fan",
+   "description": "A large circular wall fan."
+  },
+  "12": {
+   "label": "object",
+   "name": "Machinery",
+   "description": "The machinery of the room, described collectively."
+  },
+  "13": {
+   "label": "object",
+   "name": "Elbow pipe",
+   "description": "A thick pale pipe with an elbow bend."
+  },
+  "14": {
+   "label": "object",
+   "name": "Rust-darkened valve",
+   "description": "A rust-darkened valve."
+  },
+  "15": {
+   "label": "object",
+   "name": "Overhead lamps",
+   "description": "A collection of metal lamps."
+  },
+  "16": {
+   "label": "object",
+   "name": "Fedora man's fedora",
+   "description": "Dark fedora worn by Fedora man."
+  },
+  "17": {
+   "label": "object",
+   "name": "Fedora man's overcoat",
+   "description": "Tan overcoat worn by Fedora man."
+  },
+  "18": {
+   "label": "object",
+   "name": "Fedora man's shirt",
+   "description": "Pale open-collar shirt worn by Fedora man."
+  },
+  "19": {
+   "label": "object",
+   "name": "Bald worker's uniform",
+   "description": "Dark uniform with a gray shoulder panel and a circular emblem, worn by the bald worker."
+  },
+  "20": {
+   "label": "object",
+   "name": "Bald worker's collar",
+   "description": "Metallic collar with red points, worn by the bald worker."
+  },
+  "21": {
+   "label": "object",
+   "name": "Background workers' uniforms",
+   "description": "Dark uniforms worn by the background workers."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    6
+   ],
+   "shot_description": {
+    "camera_view": "Wide room composition",
+    "camera_movement": "Hold the wide room composition for the whole shot",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      11
+     ],
+     "expected": "The wall fan appears silhouetted.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "Fedora man holds the shotgun in both hands.",
+     "predicate": "two_handed_hold",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "Fedora man holds the shotgun low.",
+     "predicate": "held_low",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      8,
+      9
+     ],
+     "expected": "The valves belong to the pipes.",
+     "predicate": "valves_on_pipes",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      8
+     ],
+     "expected": "The pipes crowd the right side of the view.",
+     "predicate": "crowd_right",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      10
+     ],
+     "expected": "The motor sits low at the left.",
+     "predicate": "low_left",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      11,
+      0
+     ],
+     "expected": "The wall fan is behind Fedora man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      2,
+      6
+     ],
+     "expected": "The workers occupy narrow spaces in the room.",
+     "predicate": "narrow_spaces",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-8",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "Bald worker obscures Fedora man.",
+     "predicate": "occludes",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      6
+     ],
+     "expected": "The room's haze drifts.",
+     "predicate": "haze_drifts",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "Bald worker crosses from the left foreground toward center-right.",
+     "predicate": "crosses",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "Bald worker turns his back toward the viewer.",
+     "predicate": "turns_back",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-4",
+     "entities": [
+      3,
+      12
+     ],
+     "expected": "The other worker bends toward the machinery.",
+     "predicate": "bends_toward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    6
+   ],
+   "shot_description": {
+    "camera_view": "Chest-up view filled by the bald worker; the background machinery is softly visible.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    6,
+    12,
+    13,
+    14,
+    19,
+    20
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "He holds a strained facial expression.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-app-2",
+     "entities": [
+      1
+     ],
+     "expected": "His bald scalp and deeply mottled face catch muted reddish light.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      1,
+      13
+     ],
+     "expected": "The pipe is close beside Bald worker's head.",
+     "predicate": "pipe_beside_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      1,
+      14
+     ],
+     "expected": "Bald worker is beside the valve.",
+     "predicate": "beside_valve",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      12
+     ],
+     "expected": "Machinery is visible in the background.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "He slowly lifts his lowered face toward the camera side.",
+     "predicate": "lifts_face",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "He furrows his brow.",
+     "predicate": "furrows_brow",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "He parts his mouth.",
+     "predicate": "parts_mouth",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "His mouth moves slightly while he holds the strained expression.",
+     "predicate": "mouth_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    6
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    6,
+    7,
+    11,
+    12,
+    16,
+    17,
+    18
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "Fedora man's expression is tense.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-app-2",
+     "entities": [
+      2
+     ],
+     "expected": "The background workers appear shadowed.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-app-3",
+     "entities": [
+      6
+     ],
+     "expected": "Red haze visibly softens the room.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "Fedora man stands.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0,
+      11
+     ],
+     "expected": "Fedora man is in front of the wall fan.",
+     "predicate": "in_front_of",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "The shotgun is held across Fedora man's lower torso.",
+     "predicate": "gun_across_lower_torso",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "Bald worker's head and shoulders obscure part of the foreground.",
+     "predicate": "foreground_occlusion",
+     "coordinate_frame": "camera",
+     "quantifier": "start"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "Bald worker's movement reveals Fedora man's face.",
+     "predicate": "reveals_face",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "Fedora man keeps both hands on the shotgun.",
+     "predicate": "two_handed_hold",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      0
+     ],
+     "expected": "Fedora man looks to his own left.",
+     "predicate": "looks_left",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-8",
+     "entities": [
+      2,
+      12
+     ],
+     "expected": "The workers remain near the machinery.",
+     "predicate": "near_machinery",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-9",
+     "entities": [
+      0,
+      17,
+      7
+     ],
+     "expected": "Fedora man's coat is visible above the shotgun.",
+     "predicate": "coat_above_gun",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-10",
+     "entities": [
+      0,
+      18,
+      7
+     ],
+     "expected": "Fedora man's shirt is visible above the shotgun.",
+     "predicate": "shirt_above_gun",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      11
+     ],
+     "expected": "The wall fan rotates.",
+     "predicate": "rotates",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "Bald worker shifts to his own right.",
+     "predicate": "shifts_right",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "Bald worker turns away.",
+     "predicate": "turns_away",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "Fedora man's facial expression changes.",
+     "predicate": "expression_changes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "Fedora man dips his head slightly.",
+     "predicate": "dips_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-6",
+     "entities": [
+      0
+     ],
+     "expected": "Fedora man dips his shoulders slightly.",
+     "predicate": "dips_shoulders",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    6
+   ],
+   "shot_description": {
+    "camera_view": "Wider view of the machinery room",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    15,
+    16
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      6
+     ],
+     "expected": "The room is red-hazed.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      8
+     ],
+     "expected": "The pipes run along the right side.",
+     "predicate": "right_side",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      8,
+      9
+     ],
+     "expected": "The pipes have valves.",
+     "predicate": "valves_on_pipes",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      11
+     ],
+     "expected": "The wall fan is behind the foreground scene.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      15
+     ],
+     "expected": "The lamps are overhead.",
+     "predicate": "overhead",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      4,
+      12
+     ],
+     "expected": "The dark-haired worker is bent over machinery.",
+     "predicate": "bent_over",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      4,
+      12
+     ],
+     "expected": "The worker and the machinery he bends over are at the right.",
+     "predicate": "right_side",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "Fedora man holds the shotgun across his waist.",
+     "predicate": "gun_across_waist",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-8",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "Fedora man holds the shotgun in both hands.",
+     "predicate": "two_handed_hold",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-9",
+     "entities": [
+      5,
+      0
+     ],
+     "expected": "The shoulder-length-haired worker is beside Fedora man.",
+     "predicate": "beside",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-10",
+     "entities": [
+      1
+     ],
+     "expected": "Bald worker is farther back in the scene.",
+     "predicate": "farther_back",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-11",
+     "entities": [
+      1
+     ],
+     "expected": "Bald worker has his back turned toward the viewer.",
+     "predicate": "back_turned",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-12",
+     "entities": [
+      6
+     ],
+     "expected": "The room's visible arrangement has crowded spacing.",
+     "predicate": "crowded_spacing",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "Fedora man makes a small turn toward the dark-haired worker.",
+     "predicate": "turns_toward_worker",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "Fedora man lifts the shotgun's barrel diagonally upward with a small movement.",
+     "predicate": "lifts_barrel",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "Fedora man turns his head to his own left with a small movement.",
+     "predicate": "turns_head_left",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      5
+     ],
+     "expected": "The shoulder-length-haired worker straightens with a small movement.",
+     "predicate": "straightens",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

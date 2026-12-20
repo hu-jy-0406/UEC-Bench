@@ -1,0 +1,1071 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "PcQULt6JI-g_s00034_n6_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Camper",
+   "description": "Camper with a dark mustache and short stubble around the mouth, and short dark hair at the nape."
+  },
+  "1": {
+   "label": "location",
+   "name": "Woodland",
+   "description": "Dense green woodland (forest) containing the campsite and its leaf-covered clearing."
+  },
+  "2": {
+   "label": "location",
+   "name": "Clearing",
+   "description": "Leaf-covered clearing within the woodland campsite."
+  },
+  "3": {
+   "label": "object",
+   "name": "Fallen seating trunk",
+   "description": "Broad, mossy fallen trunk with a weathered surface."
+  },
+  "4": {
+   "label": "object",
+   "name": "Camping knife",
+   "description": "Camping knife with a dark banded handle."
+  },
+  "5": {
+   "label": "object",
+   "name": "Knife sheath",
+   "description": "Dark stitched knife sheath."
+  },
+  "6": {
+   "label": "object",
+   "name": "Covered canteen",
+   "description": "Canteen with an olive cover."
+  },
+  "7": {
+   "label": "object",
+   "name": "Dome tent",
+   "description": "Small blue dome tent."
+  },
+  "8": {
+   "label": "object",
+   "name": "Branch tripod",
+   "description": "Tripod made from branches."
+  },
+  "9": {
+   "label": "object",
+   "name": "Suspended vessel",
+   "description": "Vessel suspended from the branch tripod."
+  },
+  "10": {
+   "label": "object",
+   "name": "Ground leaves",
+   "description": "Dry leaves covering the ground."
+  },
+  "11": {
+   "label": "object",
+   "name": "Camping pot",
+   "description": "Small dark gray camping pot with a bright metal rim."
+  },
+  "12": {
+   "label": "object",
+   "name": "Meal spoon",
+   "description": "Metal meal spoon used by the camper."
+  },
+  "13": {
+   "label": "object",
+   "name": "Branches behind seated camper",
+   "description": "Thin branches."
+  },
+  "14": {
+   "label": "object",
+   "name": "Rear-view leafy branches",
+   "description": "Leafy woodland branches."
+  },
+  "15": {
+   "label": "object",
+   "name": "Standing tree",
+   "description": "Thick standing tree."
+  },
+  "16": {
+   "label": "object",
+   "name": "Camper's coat",
+   "description": "Bright yellow coat (raincoat) with a yellow hood that has a pale lining, worn by the camper."
+  },
+  "17": {
+   "label": "object",
+   "name": "Camper's cap",
+   "description": "Gray-green camouflage cap worn by the camper."
+  },
+  "18": {
+   "label": "object",
+   "name": "Camper's trousers",
+   "description": "Gray trousers worn by the camper."
+  },
+  "19": {
+   "label": "object",
+   "name": "Camper's boots",
+   "description": "Dark boots worn by the camper."
+  },
+  "20": {
+   "label": "object",
+   "name": "Camper's shirt",
+   "description": "White shirt worn by the camper, showing at the collar."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "Begins close to the fallen seating trunk.",
+    "camera_movement": "Tilts upward past the seated camper's back to his cap, then reveals the tent and the branch tripod.",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    16,
+    17
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "The woodland campsite is shaded.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-app-2",
+     "entities": [
+      16
+     ],
+     "expected": "The camper's coat is bright yellow.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-app-3",
+     "entities": [
+      1
+     ],
+     "expected": "The daylight is cool and green.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      3
+     ],
+     "expected": "The seating trunk is fallen.",
+     "predicate": "fallen",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      4
+     ],
+     "expected": "The camping knife is upright.",
+     "predicate": "upright",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      4,
+      3
+     ],
+     "expected": "The knife is embedded in the trunk's surface.",
+     "predicate": "embedded_in",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      5,
+      4,
+      3
+     ],
+     "expected": "The sheath lies on the trunk beside the knife.",
+     "predicate": "lies_beside",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      6
+     ],
+     "expected": "The canteen stands upright.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      6,
+      4,
+      5
+     ],
+     "expected": "The canteen is near the knife and sheath.",
+     "predicate": "nearby",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The camper is seated on the fallen seating trunk.",
+     "predicate": "seated_on",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-8",
+     "entities": [
+      0
+     ],
+     "expected": "The camper is viewed from behind.",
+     "predicate": "back_visible",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-9",
+     "entities": [
+      16
+     ],
+     "expected": "The camper's hood hangs down.",
+     "predicate": "hood_down",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-10",
+     "entities": [
+      7,
+      2
+     ],
+     "expected": "The tent is across the clearing.",
+     "predicate": "across_clearing",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-11",
+     "entities": [
+      10,
+      2
+     ],
+     "expected": "Leaves cover the clearing's ground.",
+     "predicate": "covers_ground",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-12",
+     "entities": [
+      9,
+      8
+     ],
+     "expected": "The vessel is suspended from the branch tripod.",
+     "predicate": "suspended_from",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The camper bends his right arm.",
+     "predicate": "bend_arm",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The camper brings his right hand near his face.",
+     "predicate": "bring_hand_near_face",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "Wide view.",
+    "camera_movement": "Camera held steady.",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    3,
+    10,
+    11,
+    12,
+    16,
+    18,
+    19
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The camper sits sideways on the trunk.",
+     "predicate": "seated_sideways",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      3
+     ],
+     "expected": "The trunk is fallen.",
+     "predicate": "fallen",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      18,
+      19,
+      10
+     ],
+     "expected": "The camper's trousers and boots are visible against the leaves.",
+     "predicate": "visible_against_leaves",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "The camper is viewed from the side.",
+     "predicate": "side_view",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      3,
+      0
+     ],
+     "expected": "The trunk extends from the foreground toward the camper.",
+     "predicate": "foreground_leading_line",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      0,
+      11
+     ],
+     "expected": "The camper holds the pot in his left hand.",
+     "predicate": "held_in_left_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-7",
+     "entities": [
+      0
+     ],
+     "expected": "The camper looks down while lowering his right hand.",
+     "predicate": "gaze_down",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      0,
+      12,
+      11
+     ],
+     "expected": "The camper lowers the spoon from his mouth toward the pot.",
+     "predicate": "lower_spoon",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      0,
+      16
+     ],
+     "expected": "The camper lowers his right hand to his raincoat pocket area.",
+     "predicate": "lower_right_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "Close view.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    4,
+    11,
+    12,
+    16,
+    17,
+    20
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The woodland forms the background behind the camper.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0,
+      11
+     ],
+     "expected": "The camper looks down at the pot.",
+     "predicate": "gaze_at_pot",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0,
+      11
+     ],
+     "expected": "The camper holds the pot in his left hand.",
+     "predicate": "held_in_left_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      0,
+      17
+     ],
+     "expected": "The cap shades the camper's eyes.",
+     "predicate": "cap_shades_eyes",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "The camper is viewed from the front.",
+     "predicate": "frontal_view",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      4
+     ],
+     "expected": "The knife is upright.",
+     "predicate": "upright",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      4
+     ],
+     "expected": "Only a small portion of the knife's handle is visible at the bottom edge.",
+     "predicate": "cropped_at_bottom",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0,
+      12,
+      11
+     ],
+     "expected": "The camper works the spoon inside the pot.",
+     "predicate": "work_spoon_in_pot",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0,
+      12,
+      11
+     ],
+     "expected": "The camper scoops a spoonful from the pot.",
+     "predicate": "scoop_spoonful",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0,
+      12
+     ],
+     "expected": "The camper raises the spoonful to his mouth.",
+     "predicate": "raise_spoonful_to_mouth",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "The camper leans forward slightly.",
+     "predicate": "lean_forward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "Wide view.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    3,
+    10,
+    11,
+    12,
+    13,
+    16,
+    19
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The camper remains seated on the trunk.",
+     "predicate": "seated_on",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      3
+     ],
+     "expected": "The trunk is fallen.",
+     "predicate": "fallen",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      13,
+      0
+     ],
+     "expected": "The branches lean behind the camper's back.",
+     "predicate": "leaning_behind",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      10,
+      1
+     ],
+     "expected": "Leaves cover the ground.",
+     "predicate": "covers_ground",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      19,
+      10
+     ],
+     "expected": "The camper's boots are near the leaf-covered ground.",
+     "predicate": "boots_near_ground",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      3
+     ],
+     "expected": "The trunk runs diagonally in the image.",
+     "predicate": "diagonal_composition",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      0,
+      11
+     ],
+     "expected": "The camper holds the pot steady.",
+     "predicate": "hold_steady",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      0,
+      12
+     ],
+     "expected": "The camper lowers the spoon from his mouth.",
+     "predicate": "lower_spoon",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The camper lifts his chin toward the clearing; the clearing itself need not be visible.",
+     "predicate": "lift_chin",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "The camper looks back down.",
+     "predicate": "look_back_down",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-5",
+     "entities": [
+      0,
+      12
+     ],
+     "expected": "The camper brings another spoonful toward his mouth.",
+     "predicate": "bring_spoonful_toward_mouth",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot5",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "Frontal composition in the closing view.",
+    "camera_movement": "Camera holds briefly on the woodland and the pot, knife and sheath.",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    11,
+    12,
+    16
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S5-spa-1",
+     "entities": [
+      3,
+      0
+     ],
+     "expected": "The trunk is at the camper's side as he turns toward it.",
+     "predicate": "at_side",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-2",
+     "entities": [
+      3
+     ],
+     "expected": "The trunk is fallen.",
+     "predicate": "fallen",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-3",
+     "entities": [
+      11,
+      4
+     ],
+     "expected": "The placed pot is to screen left of the knife.",
+     "predicate": "screen_left_of",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-4",
+     "entities": [
+      4
+     ],
+     "expected": "The knife is upright.",
+     "predicate": "upright",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-5",
+     "entities": [
+      5
+     ],
+     "expected": "The sheath lies flat.",
+     "predicate": "lies_flat",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-6",
+     "entities": [
+      5,
+      4
+     ],
+     "expected": "The sheath lies beside the knife.",
+     "predicate": "beside",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-7",
+     "entities": [
+      11,
+      3
+     ],
+     "expected": "The pot rests on the trunk in the closing view.",
+     "predicate": "resting_on",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    },
+    {
+     "id": "S5-spa-8",
+     "entities": [
+      4,
+      3
+     ],
+     "expected": "The upright knife is supported by the trunk in the closing view.",
+     "predicate": "supported_by_trunk",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    },
+    {
+     "id": "S5-spa-9",
+     "entities": [
+      5,
+      3
+     ],
+     "expected": "The sheath rests on the trunk in the closing view.",
+     "predicate": "resting_on",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S5-mot-1",
+     "entities": [
+      0,
+      12,
+      11
+     ],
+     "expected": "The camper lowers the spoon into the pot.",
+     "predicate": "lower_spoon_into_pot",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-2",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The camper turns toward the fallen trunk.",
+     "predicate": "turn_toward_trunk",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-3",
+     "entities": [
+      0,
+      11,
+      3
+     ],
+     "expected": "The camper sets the pot down on the trunk's wood.",
+     "predicate": "place_pot_on_trunk",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-4",
+     "entities": [
+      0,
+      12,
+      11
+     ],
+     "expected": "The camper leaves the spoon with the pot.",
+     "predicate": "leave_spoon_with_pot",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "The camper rises to stand.",
+     "predicate": "rise",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-6",
+     "entities": [
+      0
+     ],
+     "expected": "The camper passes close to the camera.",
+     "predicate": "pass_close_to_camera",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-7",
+     "entities": [
+      0
+     ],
+     "expected": "The camper exits the frame to the right.",
+     "predicate": "exit_right",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot6",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "Close view.",
+    "camera_movement": "Camera sustains the same view for the whole shot.",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    14,
+    15,
+    16,
+    17
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S6-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The camper is viewed from behind.",
+     "predicate": "rear_view",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-2",
+     "entities": [
+      0,
+      14
+     ],
+     "expected": "The camper is among the woodland branches.",
+     "predicate": "among_branches",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-3",
+     "entities": [
+      0,
+      15
+     ],
+     "expected": "The camper is beside the standing tree.",
+     "predicate": "beside_tree",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-4",
+     "entities": [
+      15
+     ],
+     "expected": "The tree is standing.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-spa-5",
+     "entities": [
+      0,
+      16
+     ],
+     "expected": "The hood hangs broadly across the camper's shoulders.",
+     "predicate": "hood_across_shoulders",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-spa-6",
+     "entities": [
+      1
+     ],
+     "expected": "The forest fills the background.",
+     "predicate": "fills_background",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S6-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The camper subtly shifts his shoulders.",
+     "predicate": "shift_shoulders",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The camper lifts his head a little.",
+     "predicate": "lift_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The camper lowers his head again.",
+     "predicate": "lower_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": [
+  {
+   "id": "X-1",
+   "shot_ids": [
+    "Shot2",
+    "Shot4"
+   ],
+   "dimension": "spatial",
+   "entities": [
+    0
+   ],
+   "expected": "Shot4 returns to the wide view of Shot2.",
+   "predicate": "same_view_as",
+   "coordinate_frame": "camera",
+   "quantifier": "cross_shot"
+  }
+ ]
+}

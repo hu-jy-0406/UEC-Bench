@@ -1,0 +1,735 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "dR0_tMYKwXE_s00001_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Woman in checked cap",
+   "description": "A woman with long straight ash-blonde hair."
+  },
+  "1": {
+   "label": "character",
+   "name": "Man in dark jacket",
+   "description": "A man with short, side-parted sandy hair and sideburns."
+  },
+  "2": {
+   "label": "character",
+   "name": "Background people",
+   "description": "A few people in the background; no exact count is specified."
+  },
+  "3": {
+   "label": "location",
+   "name": "Terminal interior",
+   "description": "A terminal interior, also described as a terminal hall."
+  },
+  "4": {
+   "label": "object",
+   "name": "Honey-colored panel",
+   "description": "A honey-colored vertical panel."
+  },
+  "5": {
+   "label": "object",
+   "name": "Dark recess",
+   "description": "A dark recess."
+  },
+  "6": {
+   "label": "object",
+   "name": "Bright windows",
+   "description": "Bright windows."
+  },
+  "7": {
+   "label": "object",
+   "name": "Information board",
+   "description": "A dark information board."
+  },
+  "8": {
+   "label": "object",
+   "name": "Red-and-gold partition",
+   "description": "A partition of a red framework with closely spaced gold-toned slats."
+  },
+  "9": {
+   "label": "object",
+   "name": "Woman's checked cap",
+   "description": "Large gray-brown checked peaked cap worn by the Woman in checked cap."
+  },
+  "10": {
+   "label": "object",
+   "name": "Woman's green top",
+   "description": "Sleeveless green top worn by the Woman in checked cap."
+  },
+  "11": {
+   "label": "object",
+   "name": "Woman's pendant",
+   "description": "Delicate circular pendant worn by the Woman in checked cap."
+  },
+  "12": {
+   "label": "object",
+   "name": "Woman's beige coat",
+   "description": "Beige coat draped over the right forearm of the Woman in checked cap."
+  },
+  "13": {
+   "label": "object",
+   "name": "Man's dark jacket",
+   "description": "Dark jacket worn by the Man in dark jacket."
+  },
+  "14": {
+   "label": "object",
+   "name": "Man's white shirt",
+   "description": "White shirt open at the collar worn by the Man in dark jacket."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "Close framing of the woman; the man appears softly out of focus.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    9,
+    10,
+    11,
+    13,
+    14
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      3
+     ],
+     "expected": "The terminal interior is warmly lit.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The woman faces the man.",
+     "predicate": "faces",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      1
+     ],
+     "expected": "The man occupies the left foreground.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      4
+     ],
+     "expected": "The panel is vertical.",
+     "predicate": "orientation",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "The woman is framed against the panel.",
+     "predicate": "backdrop",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "The woman is framed against the recess.",
+     "predicate": "backdrop",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The woman drops her gaze.",
+     "predicate": "lowers_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The woman looks back up at the man.",
+     "predicate": "raises_gaze_to",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The woman forms a small closed-mouth smile.",
+     "predicate": "forms_smile",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    3,
+    8,
+    9,
+    13,
+    14
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "The man's brow is slightly furrowed.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-app-2",
+     "entities": [
+      1
+     ],
+     "expected": "The man has a restrained, serious expression.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The man faces the woman.",
+     "predicate": "faces",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      0,
+      9
+     ],
+     "expected": "The woman's cap and long hair occupy the right foreground.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      8
+     ],
+     "expected": "The slats are closely spaced.",
+     "predicate": "spacing",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      8,
+      1
+     ],
+     "expected": "The framework is behind the man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      8,
+      1
+     ],
+     "expected": "The slats are behind the man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The man holds the woman's gaze.",
+     "predicate": "holds_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "The man opens his mouth.",
+     "predicate": "opens_mouth",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "The man closes his mouth.",
+     "predicate": "closes_mouth",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "The man's profile is blurred (out of focus).",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    9,
+    10,
+    11,
+    13
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "The woman has a faint smile.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "The woman is against the panel as her backdrop.",
+     "predicate": "backdrop",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "The recess is part of the woman's backdrop.",
+     "predicate": "backdrop",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The woman looks toward the man.",
+     "predicate": "looks_toward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "The man is seen in profile.",
+     "predicate": "profile_view",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      1
+     ],
+     "expected": "The man's profile remains at the left edge.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      0
+     ],
+     "expected": "The woman ends with her gaze down.",
+     "predicate": "gaze_direction",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The woman's faint smile gives way to small mouth movements.",
+     "predicate": "mouth_movements",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The woman lowers her eyes.",
+     "predicate": "lowers_eyes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The woman lowers her chin.",
+     "predicate": "lowers_chin",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "Medium two-shot, showing the terminal hall around the pair.",
+    "camera_movement": "Camera held steady.",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    7,
+    8,
+    9,
+    12,
+    13
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      12
+     ],
+     "expected": "The coat is beige.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      1
+     ],
+     "expected": "The man is standing.",
+     "predicate": "standing_pose",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "The woman is standing.",
+     "predicate": "standing_pose",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      1
+     ],
+     "expected": "The man is on the left.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "The woman is on the right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      6,
+      0,
+      1
+     ],
+     "expected": "The windows are behind the pair.",
+     "predicate": "behind_pair",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      7,
+      0,
+      1
+     ],
+     "expected": "The information board is behind the pair.",
+     "predicate": "behind_pair",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      2,
+      0,
+      1
+     ],
+     "expected": "The background people are behind the pair.",
+     "predicate": "behind_pair",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-8",
+     "entities": [
+      8,
+      0,
+      1
+     ],
+     "expected": "The partition is behind the pair.",
+     "predicate": "behind_pair",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-9",
+     "entities": [
+      0,
+      12
+     ],
+     "expected": "The coat stays draped over the woman's right forearm.",
+     "predicate": "draped_over_forearm",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-10",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The pair face each other with their hands joined in a handshake.",
+     "predicate": "face_each_other_with_joined_hands",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-11",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "Their hands remain joined in the handshake while they turn their faces outward.",
+     "predicate": "hand_contact_during_turn",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-12",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "Their hands are still clasped at the end.",
+     "predicate": "hands_clasped",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    },
+    {
+     "id": "S4-spa-13",
+     "entities": [
+      0
+     ],
+     "expected": "The woman glances outward toward the camera side of the hall.",
+     "predicate": "gaze_direction",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-14",
+     "entities": [
+      1
+     ],
+     "expected": "The man glances outward toward the camera side of the hall.",
+     "predicate": "gaze_direction",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The woman offers her right hand.",
+     "predicate": "offers_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "The man glances down.",
+     "predicate": "glances_down",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The man reaches to clasp the woman's offered right hand.",
+     "predicate": "reaches_to_clasp",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "The woman turns her face outward toward the camera side of the hall.",
+     "predicate": "turns_face_outward",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-5",
+     "entities": [
+      1
+     ],
+     "expected": "The man turns his face outward toward the camera side of the hall.",
+     "predicate": "turns_face_outward",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-6",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The man clasps the woman's offered right hand.",
+     "predicate": "clasps_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": [
+  {
+   "id": "X-1",
+   "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4"
+   ],
+   "dimension": "spatial",
+   "entities": [
+    0,
+    1
+   ],
+   "expected": "Shot4 is wider than the preceding shots.",
+   "predicate": "wider_view_than",
+   "coordinate_frame": "camera",
+   "quantifier": "cross_shot"
+  }
+ ]
+}

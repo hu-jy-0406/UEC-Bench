@@ -1,0 +1,756 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "B4ad96d2Qwc_s00001_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Reclining man",
+   "description": "Man with short brown hair and light stubble."
+  },
+  "1": {
+   "label": "character",
+   "name": "Blue-shirted woman",
+   "description": "Adult woman with a short dark bob."
+  },
+  "2": {
+   "label": "location",
+   "name": "Bedroom",
+   "description": "A dim, warmly lit bedroom."
+  },
+  "3": {
+   "label": "object",
+   "name": "Pillowed bed",
+   "description": "A pillowed bed."
+  },
+  "4": {
+   "label": "object",
+   "name": "White pillows",
+   "description": "Large white pillows, as a group."
+  },
+  "5": {
+   "label": "object",
+   "name": "Dark handgun",
+   "description": "A dark handgun."
+  },
+  "6": {
+   "label": "object",
+   "name": "Wooden headboard",
+   "description": "A wooden headboard."
+  },
+  "7": {
+   "label": "object",
+   "name": "Grid-pattern light",
+   "description": "A warm light with a grid pattern."
+  },
+  "8": {
+   "label": "object",
+   "name": "Hanging lamp",
+   "description": "A glowing, warm hanging lamp."
+  },
+  "9": {
+   "label": "object",
+   "name": "Cluttered counter",
+   "description": "A cluttered counter."
+  },
+  "10": {
+   "label": "object",
+   "name": "Wall decoration",
+   "description": "A wall decoration."
+  },
+  "11": {
+   "label": "object",
+   "name": "Reclining man's shirt",
+   "description": "Open dark patterned shirt worn by the reclining man."
+  },
+  "12": {
+   "label": "object",
+   "name": "Reclining man's undershirt",
+   "description": "Pale ribbed undershirt with several dark reddish chest marks, worn by the reclining man."
+  },
+  "13": {
+   "label": "object",
+   "name": "Reclining man's trousers",
+   "description": "Dark trousers worn by the reclining man."
+  },
+  "14": {
+   "label": "object",
+   "name": "Reclining man's belt",
+   "description": "Belt worn by the reclining man."
+  },
+  "15": {
+   "label": "object",
+   "name": "Reclining man's necklace",
+   "description": "Thin necklace worn by the reclining man."
+  },
+  "16": {
+   "label": "object",
+   "name": "Reclining man's wristwatch",
+   "description": "Wristwatch worn by the reclining man."
+  },
+  "17": {
+   "label": "object",
+   "name": "Woman's blue shirt",
+   "description": "Blue button-front shirt worn by the woman over a dark red top."
+  },
+  "18": {
+   "label": "object",
+   "name": "Woman's dark red top",
+   "description": "Dark red top worn by the woman under her blue shirt."
+  },
+  "19": {
+   "label": "object",
+   "name": "Bedroom walls",
+   "description": "Warm brown walls."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Soft (out-of-focus) foreground",
+    "camera_movement": "Gradually tighten the framing toward the man's upper body",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "The man's lips remain slightly parted.",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S1-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "The man's gaze is tense.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The man lies on the bed.",
+     "predicate": "on_bed",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "The man lies against the pillows.",
+     "predicate": "against_pillows",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      4,
+      3
+     ],
+     "expected": "The pillows are on the bed.",
+     "predicate": "on_bed",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "The man's legs are extended.",
+     "predicate": "legs_extended",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      0,
+      14
+     ],
+     "expected": "One of the man's hands rests near his belt.",
+     "predicate": "hand_resting_near_belt",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      1
+     ],
+     "expected": "The woman's sleeve and hands occupy the screen-right foreground.",
+     "predicate": "right_foreground",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      5
+     ],
+     "expected": "The handgun occupies the screen-right foreground.",
+     "predicate": "right_foreground",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-8",
+     "entities": [
+      1,
+      5
+     ],
+     "expected": "The woman's hands hold the handgun.",
+     "predicate": "holds",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-9",
+     "entities": [
+      5,
+      0
+     ],
+     "expected": "The handgun is aimed toward the man.",
+     "predicate": "aimed_at",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-10",
+     "entities": [
+      7
+     ],
+     "expected": "The grid-pattern light appears at the side of the view; no particular side is specified.",
+     "predicate": "at_side",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-11",
+     "entities": [
+      0
+     ],
+     "expected": "The man remains reclined throughout the shot.",
+     "predicate": "reclined",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": []
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Background softly blurred",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    5,
+    8,
+    9,
+    17,
+    18,
+    19
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "The woman's brow is deeply furrowed.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-2",
+     "entities": [
+      1
+     ],
+     "expected": "The woman's lips stay slightly parted.",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S2-app-3",
+     "entities": [
+      1
+     ],
+     "expected": "The woman's face looks anxious.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      1,
+      5
+     ],
+     "expected": "The woman holds the handgun in both hands.",
+     "predicate": "two_handed_hold",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      1
+     ],
+     "expected": "The woman's arms extend toward the foreground.",
+     "predicate": "arms_extended",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      5
+     ],
+     "expected": "The handgun maintains its established aim toward the man, who need not be visible.",
+     "predicate": "maintained_aim",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "The woman's face is prominent above her hands.",
+     "predicate": "face_composition",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      8
+     ],
+     "expected": "The lamp hangs.",
+     "predicate": "hanging",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      19,
+      1
+     ],
+     "expected": "The walls are behind the woman.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-7",
+     "entities": [
+      8,
+      1
+     ],
+     "expected": "The hanging lamp is behind the woman.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-8",
+     "entities": [
+      9,
+      1
+     ],
+     "expected": "The counter is behind the woman.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "The woman's facial expression shifts subtly.",
+     "predicate": "expression_changes",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Close view; foreground blurred",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    11,
+    12,
+    13,
+    14,
+    15,
+    17,
+    18
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "The man's expression is tense.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "The man's lips are slightly parted.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The man is on the bed.",
+     "predicate": "on_bed",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "The man is reclining.",
+     "predicate": "reclined",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      4,
+      0
+     ],
+     "expected": "The pillows frame the man's head.",
+     "predicate": "frame_head",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "The woman's sleeve occupies the screen-right foreground.",
+     "predicate": "right_foreground",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      5
+     ],
+     "expected": "The handgun occupies the screen-right foreground.",
+     "predicate": "right_foreground",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      5,
+      0
+     ],
+     "expected": "The handgun is still aimed toward the man.",
+     "predicate": "aimed_at",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      1,
+      5
+     ],
+     "expected": "The woman holds the handgun.",
+     "predicate": "holds",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The man's facial expression remains nearly motionless.",
+     "predicate": "nearly_motionless_expression",
+     "coordinate_frame": "none",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      1,
+      5
+     ],
+     "expected": "The woman's handgun hold makes only a small natural shift.",
+     "predicate": "small_hold_shift",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Background blurred",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    5,
+    8,
+    9,
+    10,
+    17,
+    18
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "The woman's brow is tightly furrowed.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      1
+     ],
+     "expected": "The woman's bob frames her brow.",
+     "predicate": "hair_frames_brow",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      1,
+      5
+     ],
+     "expected": "Initially, the woman holds the handgun in both hands.",
+     "predicate": "two_handed_hold",
+     "coordinate_frame": "entity",
+     "quantifier": "start"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      1,
+      5
+     ],
+     "expected": "Initially, the woman holds the handgun forward.",
+     "predicate": "held_forward",
+     "coordinate_frame": "entity",
+     "quantifier": "start"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "The woman's eyes remain fixed ahead.",
+     "predicate": "gaze_ahead",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      1,
+      5
+     ],
+     "expected": "The woman's hands and handgun remain together during their descent.",
+     "predicate": "together_during_descent",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      8
+     ],
+     "expected": "The lamp hangs.",
+     "predicate": "hanging",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      8,
+      1
+     ],
+     "expected": "The retained hanging lamp is behind the woman.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-8",
+     "entities": [
+      9,
+      1
+     ],
+     "expected": "The counter is behind the woman.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-9",
+     "entities": [
+      10,
+      1
+     ],
+     "expected": "The wall decoration is behind the woman.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "The woman's expression becomes more strained.",
+     "predicate": "expression_strains",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "The woman's lips draw back, exposing her teeth.",
+     "predicate": "lips_retract",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "The woman's mouth opens wider.",
+     "predicate": "mouth_opens_wider",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      1,
+      5
+     ],
+     "expected": "The woman's joined hands and handgun descend toward her lower torso.",
+     "predicate": "hands_and_gun_descend",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": [
+  {
+   "id": "X-1",
+   "shot_ids": [
+    "Shot1",
+    "Shot2"
+   ],
+   "dimension": "spatial",
+   "entities": [
+    1,
+    0
+   ],
+   "expected": "Shot2 is a reverse view of Shot1.",
+   "predicate": "reverse_view_of",
+   "coordinate_frame": "camera",
+   "quantifier": "cross_shot"
+  }
+ ]
+}

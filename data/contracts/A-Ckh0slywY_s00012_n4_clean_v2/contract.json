@@ -1,0 +1,689 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "A-Ckh0slywY_s00012_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Child",
+   "description": "Dark-haired child with a tousled black bob and large dark eyes."
+  },
+  "1": {
+   "label": "character",
+   "name": "People",
+   "description": "People (human figures)."
+  },
+  "2": {
+   "label": "location",
+   "name": "Rooftop",
+   "description": "Stylized 3D animated rooftop at night."
+  },
+  "3": {
+   "label": "object",
+   "name": "Wooden crate",
+   "description": "Large slatted wooden crate with uneven planks, visible wood grain and broad dark gaps."
+  },
+  "4": {
+   "label": "object",
+   "name": "Purple sky",
+   "description": "Muted purple sky."
+  },
+  "5": {
+   "label": "object",
+   "name": "City towers",
+   "description": "City towers that glow through yellow windows."
+  },
+  "6": {
+   "label": "object",
+   "name": "Tower windows",
+   "description": "Warm yellow windows of the city towers."
+  },
+  "7": {
+   "label": "object",
+   "name": "Parapet",
+   "description": "Low dark rooftop parapet."
+  },
+  "8": {
+   "label": "object",
+   "name": "Pipe stubs",
+   "description": "Several narrow pipe stubs."
+  },
+  "9": {
+   "label": "object",
+   "name": "Metal rail",
+   "description": "Curved metal rail."
+  },
+  "10": {
+   "label": "object",
+   "name": "Rooftop fixture",
+   "description": "Blocky rooftop fixture."
+  },
+  "11": {
+   "label": "object",
+   "name": "Child's shirt",
+   "description": "Red short-sleeved shirt worn by the child."
+  },
+  "12": {
+   "label": "object",
+   "name": "Child's trousers",
+   "description": "Blue trousers worn by the child."
+  },
+  "13": {
+   "label": "object",
+   "name": "Child's shoes",
+   "description": "Bulky blue-gray shoes with pale soles worn by the child."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "low, wide view",
+    "camera_movement": null,
+    "style": "stylized 3D animated"
+   },
+   "presence": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    11,
+    12,
+    13
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "The child has a startled, wide-eyed expression.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-app-2",
+     "entities": [
+      2
+     ],
+     "expected": "The rooftop shadows are cool blue.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-app-3",
+     "entities": [
+      5
+     ],
+     "expected": "The towers are shown in warm orange-pink light.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      5
+     ],
+     "expected": "The towers are densely packed.",
+     "predicate": "packing",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      5,
+      6
+     ],
+     "expected": "The windows belong to the towers.",
+     "predicate": "part_of",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The child is beside the crate.",
+     "predicate": "beside",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "The child sits with feet out.",
+     "predicate": "seated_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "The child has an arm extended while shifting for balance.",
+     "predicate": "balancing_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The child lowers from a forward crouch into sitting.",
+     "predicate": "lower_to_sit",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The child gathers the knees inward.",
+     "predicate": "gather_knees",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The child shifts toward the right side of the crate.",
+     "predicate": "shift_toward_crate_right",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "closer view",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    3,
+    11
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "The child's brows look worried.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "The child's lips are slightly parted.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-3",
+     "entities": [
+      0
+     ],
+     "expected": "Soft blue highlights appear on the child's black hair.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-4",
+     "entities": [
+      0
+     ],
+     "expected": "Faint warm light falls on the child's face.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The child is beside the crate.",
+     "predicate": "beside",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "The child keeps one knee drawn up.",
+     "predicate": "knee_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "A hand is pressed to the child's upper chest.",
+     "predicate": "hand_contact",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      3
+     ],
+     "expected": "The crate's uneven planks and dark gaps fill the background.",
+     "predicate": "background_fill",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The child shifts into view from the left edge of the frame.",
+     "predicate": "shift_into_view",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The child settles low against the crate's wood.",
+     "predicate": "settle_against",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The child dips the head.",
+     "predicate": "dip_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "The child raises the face.",
+     "predicate": "raise_face",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "The child turns to look toward screen right.",
+     "predicate": "turn_to_look",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "view across the parapet, with the city towers softly focused",
+    "camera_movement": "held view",
+    "style": null
+   },
+   "presence": [
+    2,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+   ],
+   "absent": [
+    1
+   ],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      8
+     ],
+     "expected": "Cool blue light traces the pipe stubs' edges.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-app-2",
+     "entities": [
+      9
+     ],
+     "expected": "Cool blue light traces the rail's edges.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-app-3",
+     "entities": [
+      10
+     ],
+     "expected": "Cool blue light traces the blocky fixture's edges.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      7,
+      2
+     ],
+     "expected": "The parapet belongs to the rooftop.",
+     "predicate": "part_of",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      8
+     ],
+     "expected": "The pipe stubs project upward to uneven heights.",
+     "predicate": "height_variation",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      8
+     ],
+     "expected": "Some pipe stubs are slightly tilted.",
+     "predicate": "tilt",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      9
+     ],
+     "expected": "The rail sits at the left edge of the frame.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      10
+     ],
+     "expected": "The blocky fixture sits at the left edge of the frame.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      5,
+      8,
+      9,
+      10
+     ],
+     "expected": "The city towers lie beyond the foreground pipe stubs, rail and rooftop fixture.",
+     "predicate": "beyond_foreground",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      5,
+      6
+     ],
+     "expected": "The windows are scattered across the city towers.",
+     "predicate": "window_distribution",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-8",
+     "entities": [
+      5,
+      4
+     ],
+     "expected": "The city towers appear beneath the sky.",
+     "predicate": "beneath",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      8
+     ],
+     "expected": "The foreground pipe stubs remain still.",
+     "predicate": "stationary",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      9
+     ],
+     "expected": "The foreground rail remains still.",
+     "predicate": "stationary",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      10
+     ],
+     "expected": "The foreground blocky fixture remains still.",
+     "predicate": "stationary",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "close-up",
+    "camera_movement": "steady camera",
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    3,
+    11
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      2
+     ],
+     "expected": "The rooftop is dim.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "The child's eyes look alert.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-app-3",
+     "entities": [
+      0
+     ],
+     "expected": "The child's brows look worried.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-app-4",
+     "entities": [
+      0
+     ],
+     "expected": "The child's lips are slightly parted.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-app-5",
+     "entities": [
+      0
+     ],
+     "expected": "Cool blue highlights skim the child's hair.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The child is seated.",
+     "predicate": "pose",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The child is against the crate.",
+     "predicate": "against",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "The child has a raised knee.",
+     "predicate": "knee_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "The child's hand is near the chest.",
+     "predicate": "hand_position",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "The child initially looks screen right.",
+     "predicate": "gaze_direction",
+     "coordinate_frame": "screen",
+     "quantifier": "start"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      3,
+      0
+     ],
+     "expected": "The crate's grain and gaps are visible behind the child's face.",
+     "predicate": "visible_behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The child's eyes shift left.",
+     "predicate": "shift_eyes",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The child glances screen right again.",
+     "predicate": "glance",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The child finishes with a distinct head turn toward screen left.",
+     "predicate": "turn_head",
+     "coordinate_frame": "screen",
+     "quantifier": "end"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

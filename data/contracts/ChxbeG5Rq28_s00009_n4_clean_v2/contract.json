@@ -1,0 +1,632 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "ChxbeG5Rq28_s00009_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Elderly man",
+   "description": "Elderly man with a bald crown, short gray side hair, thick white eyebrows, blue eyes and a large pink nose."
+  },
+  "1": {
+   "label": "location",
+   "name": "Outdoor setting",
+   "description": "Sunlit, stylized 3D outdoor setting with warm sunlight."
+  },
+  "2": {
+   "label": "object",
+   "name": "Turquoise bench",
+   "description": "Weathered turquoise bench with cracked paint exposing broad patches of brown wood."
+  },
+  "3": {
+   "label": "object",
+   "name": "Curved-handle cane",
+   "description": "Polished brown cane with a curved handle."
+  },
+  "4": {
+   "label": "object",
+   "name": "Building",
+   "description": "Yellow and cream building with a facade."
+  },
+  "5": {
+   "label": "object",
+   "name": "Dark doorway",
+   "description": "Dark doorway of the building."
+  },
+  "6": {
+   "label": "object",
+   "name": "White-trimmed windows",
+   "description": "Collection of windows with white trim."
+  },
+  "7": {
+   "label": "object",
+   "name": "Newspaper",
+   "description": "Newspaper with cream pages carrying dense black Italian print, bold section headings and small photographs."
+  },
+  "8": {
+   "label": "object",
+   "name": "Photographed chess pieces",
+   "description": "Chess pieces depicted in a photograph on the newly revealed newspaper spread."
+  },
+  "9": {
+   "label": "object",
+   "name": "Photographed ball",
+   "description": "Dark ball depicted in a photograph on the newly revealed newspaper spread."
+  },
+  "10": {
+   "label": "object",
+   "name": "Photographed appliance",
+   "description": "Large appliance depicted in a photograph on the newly revealed newspaper spread."
+  },
+  "11": {
+   "label": "object",
+   "name": "Elderly man's glasses",
+   "description": "Oversized rectangular metal-framed reflective glasses worn by the man."
+  },
+  "12": {
+   "label": "object",
+   "name": "Elderly man's shirt",
+   "description": "Pale mint checked button-up shirt worn by the man."
+  },
+  "13": {
+   "label": "object",
+   "name": "Elderly man's trousers",
+   "description": "Dark trousers worn by the man."
+  },
+  "14": {
+   "label": "object",
+   "name": "Elderly man's belt",
+   "description": "Belt worn by the man with his trousers."
+  },
+  "15": {
+   "label": "object",
+   "name": "Elderly man's watch",
+   "description": "Watch worn on the man's wrist."
+  },
+  "16": {
+   "label": "object",
+   "name": "Elderly man's ring",
+   "description": "Gold-colored ring worn on the man's hand."
+  },
+  "17": {
+   "label": "object",
+   "name": "Paving",
+   "description": "Paving of the outdoor setting."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "frontal medium view, with the background building softly blurred",
+    "camera_movement": "camera held steady",
+    "style": "stylized 3D"
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    11,
+    12
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "His mouth remains downturned.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The man sits on the bench.",
+     "predicate": "sits_on",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The man's shadow falls across the bench.",
+     "predicate": "shadow_across",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      4,
+      0
+     ],
+     "expected": "The building is behind the man.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "He shifts the cane from near his lap to his side at screen right.",
+     "predicate": "shift_cane",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "He withdraws his hand from the cane.",
+     "predicate": "withdraw_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "He straightens slightly.",
+     "predicate": "straighten",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "He raises his gaze.",
+     "predicate": "raise_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "close framing in which the man's face fills the view, with the background facade and doorway blurred",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    4,
+    5,
+    11
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "His eyebrows remain raised toward the center.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "His mouth is downturned.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      0,
+      11
+     ],
+     "expected": "His white eyebrows and blue eyes are visible behind his glasses.",
+     "predicate": "visible_behind_glasses",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      4,
+      0
+     ],
+     "expected": "The facade is behind the man.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "He holds the sideways look toward screen right.",
+     "predicate": "hold_sideways_look",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      5,
+      0
+     ],
+     "expected": "The doorway is behind the man.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "He blinks.",
+     "predicate": "blink",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He turns his head toward screen right.",
+     "predicate": "turn_head",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "He parts his mouth just enough to show a little of his teeth.",
+     "predicate": "part_mouth",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    12,
+    13,
+    14,
+    15
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The man sits centrally on the bench.",
+     "predicate": "seated_centrally",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      12,
+      13
+     ],
+     "expected": "His shirt is tucked into his trousers.",
+     "predicate": "shirt_tucked",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      3,
+      0
+     ],
+     "expected": "The cane stays beside the man at screen right.",
+     "predicate": "stays_beside",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      4,
+      0
+     ],
+     "expected": "The building is behind the man.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      4,
+      6
+     ],
+     "expected": "The windows belong to the building.",
+     "predicate": "building_windows",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "He holds one side of the newspaper in each hand.",
+     "predicate": "hold_sides",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "His face remains visible above the newspaper.",
+     "predicate": "face_above_paper",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-8",
+     "entities": [
+      4,
+      5
+     ],
+     "expected": "The doorway belongs to the building.",
+     "predicate": "building_doorway",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "He leans forward.",
+     "predicate": "lean_forward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He reaches below the lower edge of the view.",
+     "predicate": "reach_below_frame",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "He brings the folded newspaper up in both hands.",
+     "predicate": "raise_newspaper",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "He turns the newspaper upright.",
+     "predicate": "turn_upright",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-5",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "He opens the newspaper across his torso.",
+     "predicate": "open_newspaper",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "over-the-shoulder view of the open newspaper, with focus kept on the paper; the man's head and the edge of his glasses at screen right are softly blurred",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    7,
+    8,
+    9,
+    10,
+    11,
+    16,
+    17
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "He holds the newspaper open in his hands.",
+     "predicate": "hold_open_paper",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      0,
+      11
+     ],
+     "expected": "His head and the edge of his glasses appear at screen right.",
+     "predicate": "head_and_glasses_right",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      17,
+      7
+     ],
+     "expected": "Paving is visible beyond the newspaper.",
+     "predicate": "beyond_paper",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      7
+     ],
+     "expected": "The newspaper pages fill most of the composition.",
+     "predicate": "fills_most_frame",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      8,
+      7
+     ],
+     "expected": "The chess pieces are depicted in photographs on the newspaper spread revealed by the sheet turn.",
+     "predicate": "depicted_on_revealed_spread",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      9,
+      7
+     ],
+     "expected": "The ball is depicted in a photograph on the newspaper spread revealed by the sheet turn.",
+     "predicate": "depicted_on_revealed_spread",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      10,
+      7
+     ],
+     "expected": "The appliance is depicted in a photograph on the newspaper spread revealed by the sheet turn.",
+     "predicate": "depicted_on_revealed_spread",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "He turns one sheet, revealing another spread.",
+     "predicate": "turn_sheet",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      0,
+      7,
+      16
+     ],
+     "expected": "His ring-bearing hand settles against the lower middle of the newly opened page.",
+     "predicate": "settle_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "His hand movements are small and natural.",
+     "predicate": "hand_movement_manner",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

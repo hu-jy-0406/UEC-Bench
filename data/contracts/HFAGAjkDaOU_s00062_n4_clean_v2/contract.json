@@ -1,0 +1,757 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "HFAGAjkDaOU_s00062_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Orange-shirted mouse",
+   "description": "A small brown mouse with enormous round ears, a cream muzzle, a reddish nose, small teeth, small hands and a thin, long tail."
+  },
+  "1": {
+   "label": "character",
+   "name": "Blue-clad cat",
+   "description": "A cat with pointed ears, pointed teeth, a broad brown whiskered face, a dark nose and a brown hand."
+  },
+  "2": {
+   "label": "location",
+   "name": "Root-lined alcove",
+   "description": "A dim alcove lined with roots."
+  },
+  "3": {
+   "label": "object",
+   "name": "Reflective surface",
+   "description": "A tall, curved, reflective, hazy surface that glows with a muted blue and gold haze and has a translucent, glasslike blue-gold sheen."
+  },
+  "4": {
+   "label": "object",
+   "name": "Surrounding roots",
+   "description": "Thick, ridged brown roots."
+  },
+  "5": {
+   "label": "object",
+   "name": "Mouse's patched shirt",
+   "description": "Orange patched shirt with orange sleeves worn by the Orange-shirted mouse."
+  },
+  "6": {
+   "label": "object",
+   "name": "Mouse's waist band",
+   "description": "Black waist band worn by the Orange-shirted mouse."
+  },
+  "7": {
+   "label": "object",
+   "name": "Mouse's trousers",
+   "description": "Loose, gathered blue trousers worn by the Orange-shirted mouse."
+  },
+  "8": {
+   "label": "object",
+   "name": "Cat's blue garment",
+   "description": "Blue garment with a gold clasp worn by the Blue-clad cat."
+  },
+  "9": {
+   "label": "object",
+   "name": "Cat's white sleeves",
+   "description": "White puffed, billowing sleeves worn by the Blue-clad cat."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": "hand-drawn animated"
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "The cat displays a toothy grin.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      4,
+      2
+     ],
+     "expected": "Roots form the alcove's surrounding lining.",
+     "predicate": "lines_alcove",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      3
+     ],
+     "expected": "The surface is at screen-left.",
+     "predicate": "screen_left",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The mouse is beside the surface's right edge.",
+     "predicate": "beside_right_edge",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "The mouse holds its limbs against the roots.",
+     "predicate": "limbs_against_roots",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      1,
+      3
+     ],
+     "expected": "The cat appears as an image in the surface.",
+     "predicate": "image_in_surface",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The cat image is much larger than the mouse.",
+     "predicate": "relative_size",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      3
+     ],
+     "expected": "The surface remains steady in the composition.",
+     "predicate": "composition_stationary",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S1-spa-8",
+     "entities": [
+      4
+     ],
+     "expected": "The surrounding roots remain steady in the composition.",
+     "predicate": "composition_stationary",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S1-spa-9",
+     "entities": [
+      0
+     ],
+     "expected": "The mouse holds its limbs bent.",
+     "predicate": "bent_limbs",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The mouse raises its chin.",
+     "predicate": "raises_chin",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The mouse leans back slightly.",
+     "predicate": "leans_back",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The mouse opens its mouth.",
+     "predicate": "opens_mouth",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "The mouse flexes its tail.",
+     "predicate": "flexes_tail",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-5",
+     "entities": [
+      1
+     ],
+     "expected": "The cat image shifts its eyes.",
+     "predicate": "shifts_eyes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-6",
+     "entities": [
+      1
+     ],
+     "expected": "The cat image changes its grin.",
+     "predicate": "shifts_grin",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Tight layered view; the layered composition is maintained.",
+    "camera_movement": null,
+    "style": "animated"
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    8
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "The cat image is hazy.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-2",
+     "entities": [
+      1
+     ],
+     "expected": "The cat image displays a broad grin.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-app-3",
+     "entities": [
+      0
+     ],
+     "expected": "The mouse has wide eyes.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-app-4",
+     "entities": [
+      0
+     ],
+     "expected": "The mouse's lips are parted.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      4,
+      2
+     ],
+     "expected": "The roots line the alcove.",
+     "predicate": "lines_alcove",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      1
+     ],
+     "expected": "The cat's solid cropped head and shoulder occupy the extreme screen-left foreground.",
+     "predicate": "solid_foreground_crop",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      1,
+      3
+     ],
+     "expected": "The cat's large image fills the center of the layered surface view.",
+     "predicate": "image_fills_center",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The cat image overlaps the mouse's face.",
+     "predicate": "image_overlaps_mouse",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "The mouse's face is at screen-right.",
+     "predicate": "face_at_right",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The mouse watches the cat image.",
+     "predicate": "watches_cat",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "The cat image changes its grin to an open mouth.",
+     "predicate": "opens_mouth",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "The cat image narrows its eyes.",
+     "predicate": "narrows_eyes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "The cat image bares its teeth.",
+     "predicate": "bares_teeth",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "The mouse lowers its brows.",
+     "predicate": "lowers_brows",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "The mouse bares its teeth.",
+     "predicate": "bares_teeth",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Layered close-up.",
+    "camera_movement": null,
+    "style": "animated"
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "The cat has lowered brows while clenching its teeth.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      4,
+      2
+     ],
+     "expected": "The roots line the same alcove.",
+     "predicate": "lines_alcove",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "The mouse fills the right foreground.",
+     "predicate": "right_foreground",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "The mouse is seen from the side and back.",
+     "predicate": "side_back_view",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "One mouse hand stays in contact with the surface.",
+     "predicate": "hand_contact",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      1,
+      3
+     ],
+     "expected": "The cat's enlarged face fills the left side, seen through the surface's sheen.",
+     "predicate": "enlarged_face_left",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      0,
+      1,
+      3
+     ],
+     "expected": "The mouse's and cat image's noses stay nearly aligned across the surface.",
+     "predicate": "noses_aligned",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      0
+     ],
+     "expected": "The mouse's contacting hand stays spread.",
+     "predicate": "hand_spread",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0,
+      3,
+      1
+     ],
+     "expected": "The mouse leans its muzzle closer toward the cat image at the surface.",
+     "predicate": "leans_closer",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The mouse narrows its eyes.",
+     "predicate": "narrows_eyes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "The cat image opens its mouth, revealing teeth.",
+     "predicate": "opens_mouth",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "The cat image clenches its teeth.",
+     "predicate": "clenches_teeth",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Wider view.",
+    "camera_movement": null,
+    "style": "animated"
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      3
+     ],
+     "expected": "The surface is at screen-left.",
+     "predicate": "screen_left",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      4
+     ],
+     "expected": "The roots are at screen-right in the background.",
+     "predicate": "right_background",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      4,
+      2
+     ],
+     "expected": "The roots line the alcove.",
+     "predicate": "lines_alcove",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The mouse is close against the surface's right edge.",
+     "predicate": "close_to_right_edge",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      1,
+      9,
+      3
+     ],
+     "expected": "The cat's large image remains visible in the surface haze while its hand and sleeve reach around the edge.",
+     "predicate": "image_visible_during_reach",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      0
+     ],
+     "expected": "The mouse's body hangs head-down.",
+     "predicate": "hangs_head_down",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      0
+     ],
+     "expected": "The mouse's tail curves beside its hanging body.",
+     "predicate": "tail_curves_beside_body",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-8",
+     "entities": [
+      0,
+      9,
+      1
+     ],
+     "expected": "The mouse ends in a compact suspended pose beside the cat's white sleeve.",
+     "predicate": "compact_suspended_end_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      1,
+      9,
+      3
+     ],
+     "expected": "The cat's hand and sleeve reach around the surface's right edge.",
+     "predicate": "reaches_around_edge",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The mouse shifts downward.",
+     "predicate": "shifts_down",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The cat lifts the mouse by one lower leg.",
+     "predicate": "lifts_by_lower_leg",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      0,
+      1,
+      9
+     ],
+     "expected": "The mouse curls upward beside the cat's white sleeve.",
+     "predicate": "curls_upward",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-5",
+     "entities": [
+      3
+     ],
+     "expected": "The curved surface stays stationary.",
+     "predicate": "stationary",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-mot-6",
+     "entities": [
+      4
+     ],
+     "expected": "The root background stays stationary.",
+     "predicate": "stationary",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

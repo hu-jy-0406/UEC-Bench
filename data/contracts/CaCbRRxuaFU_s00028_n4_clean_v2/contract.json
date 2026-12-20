@@ -1,0 +1,826 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "CaCbRRxuaFU_s00028_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Plaid-shirted woman",
+   "description": "Woman with brown hair pinned in a loose bun."
+  },
+  "1": {
+   "label": "character",
+   "name": "Top-hatted man",
+   "description": "Man with a long angular, sharply angled face, a long nose, thick heavy dark eyebrows and pointed dark sideburns."
+  },
+  "2": {
+   "label": "location",
+   "name": "Woodland clearing",
+   "description": "A painterly, dusky woodland clearing lit by warm, mottled patches of light."
+  },
+  "3": {
+   "label": "object",
+   "name": "Woodland trees",
+   "description": "Collective woodland trees with rough trunks."
+  },
+  "4": {
+   "label": "object",
+   "name": "Woodland foliage",
+   "description": "Woodland leaves and foliage in mauve-brown, purple-brown and muted mauve tones."
+  },
+  "5": {
+   "label": "object",
+   "name": "Man's top hat",
+   "description": "A tall black top hat with a brim."
+  },
+  "6": {
+   "label": "object",
+   "name": "Ornate handled object",
+   "description": "An ornate handled object with a brown shaft and a pale, irregular decorative head."
+  },
+  "7": {
+   "label": "object",
+   "name": "Broad tree beside the pair",
+   "description": "A broad, rough-barked tree."
+  },
+  "8": {
+   "label": "object",
+   "name": "Tree trunk beside the man",
+   "description": "A rough tree trunk."
+  },
+  "9": {
+   "label": "object",
+   "name": "Shallow pool",
+   "description": "A shallow brown pool."
+  },
+  "10": {
+   "label": "object",
+   "name": "Pool-edge reeds",
+   "description": "Reeds."
+  },
+  "11": {
+   "label": "object",
+   "name": "Pale flower",
+   "description": "A pale flower."
+  },
+  "12": {
+   "label": "object",
+   "name": "Pool bank",
+   "description": "A bank."
+  },
+  "13": {
+   "label": "object",
+   "name": "Immense right-hand trunk",
+   "description": "An immense rough trunk."
+  },
+  "14": {
+   "label": "object",
+   "name": "Plaid-shirted woman's shirt",
+   "description": "Checked plaid shirt worn by the plaid-shirted woman."
+  },
+  "15": {
+   "label": "object",
+   "name": "Plaid-shirted woman's pendant",
+   "description": "Small pale pendant worn by the plaid-shirted woman."
+  },
+  "16": {
+   "label": "object",
+   "name": "Plaid-shirted woman's apron",
+   "description": "Light apron worn by the plaid-shirted woman."
+  },
+  "17": {
+   "label": "object",
+   "name": "Plaid-shirted woman's trousers",
+   "description": "Dark trousers rolled below the knees, worn by the plaid-shirted woman."
+  },
+  "18": {
+   "label": "object",
+   "name": "Top-hatted man's coat",
+   "description": "Long dark brown coat edged in pale piping, worn by the top-hatted man."
+  },
+  "19": {
+   "label": "object",
+   "name": "Top-hatted man's neckcloth",
+   "description": "Olive-gold neckcloth worn by the top-hatted man under his coat."
+  },
+  "20": {
+   "label": "object",
+   "name": "Pale ground grasses",
+   "description": "Pale grasses on the ground of the woodland."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Continuous over-the-shoulder view.",
+    "camera_movement": null,
+    "style": "painterly 3D animation"
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    14,
+    18,
+    19,
+    20
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The woman fills the foreground, seen from behind.",
+     "predicate": "foreground_back_view",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man is beyond the foreground woman.",
+     "predicate": "depth_order",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      1,
+      5
+     ],
+     "expected": "The man wears the top hat.",
+     "predicate": "worn_on_head",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      1,
+      18,
+      19
+     ],
+     "expected": "His coat is worn over the neckcloth.",
+     "predicate": "garment_layering",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      1,
+      0,
+      6
+     ],
+     "expected": "The man extends the handled object toward the woman.",
+     "predicate": "extend_object",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The man moves from screen left behind the woman's foreground silhouette and emerges on screen right.",
+     "predicate": "lateral_passage",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      1,
+      6
+     ],
+     "expected": "The man lowers the handled object.",
+     "predicate": "lower_object",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-4",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The man approaches the woman.",
+     "predicate": "approach",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Close view.",
+    "camera_movement": null,
+    "style": "painterly"
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    5,
+    7,
+    14,
+    15
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "Her mouth conveys an uneasy expression as she looks toward the man.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-app-2",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "Her mouth is slightly parted as she looks toward the man.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-app-3",
+     "entities": [
+      1
+     ],
+     "expected": "The raised hand is loosely bent.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "The woman is beside the broad tree.",
+     "predicate": "beside_tree",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "The woman's face is visible on screen left.",
+     "predicate": "face_screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      1,
+      5
+     ],
+     "expected": "The man's nose, sideburns and hat brim fill the right foreground in profile.",
+     "predicate": "right_foreground_profile",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      1,
+      5
+     ],
+     "expected": "The man wears the top hat.",
+     "predicate": "worn_on_head",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The pair are close together.",
+     "predicate": "proximity",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      7
+     ],
+     "expected": "The tree trunk borders the left side of the image.",
+     "predicate": "left_border",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-7",
+     "entities": [
+      2,
+      0,
+      1
+     ],
+     "expected": "The woodland is visible behind the pair.",
+     "predicate": "woodland_background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The woman glances down.",
+     "predicate": "glance_down",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The woman lifts her eyes toward the man.",
+     "predicate": "lift_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "The man subtly turns his head.",
+     "predicate": "head_turn",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "He raises a hand near his mouth.",
+     "predicate": "raise_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    8,
+    14,
+    18,
+    19
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The woman's hair and cheek form the left foreground.",
+     "predicate": "left_foreground",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The woman faces the man.",
+     "predicate": "facing",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      1,
+      8
+     ],
+     "expected": "The man is beside the rough tree trunk.",
+     "predicate": "beside_trunk",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      8
+     ],
+     "expected": "The trunk is on screen right.",
+     "predicate": "right_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      1,
+      18,
+      19
+     ],
+     "expected": "His coat, neckcloth, angled face and brows are clearly visible.",
+     "predicate": "feature_visibility",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      1
+     ],
+     "expected": "His hand is raised near his face for the opening gesture.",
+     "predicate": "raised_hand_position",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      1,
+      5
+     ],
+     "expected": "The hat stays on the man's head.",
+     "predicate": "hat_on_head",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-8",
+     "entities": [
+      1,
+      5
+     ],
+     "expected": "His fingers touch the front hat brim at the shot's end.",
+     "predicate": "brim_contact",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    },
+    {
+     "id": "S3-spa-9",
+     "entities": [
+      4,
+      1
+     ],
+     "expected": "The foliage is behind the man.",
+     "predicate": "foliage_background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "He opens his raised hand in an expressive gesture.",
+     "predicate": "open_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "He lowers the raised hand.",
+     "predicate": "lower_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "He leans toward the woman.",
+     "predicate": "lean_toward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      1,
+      5
+     ],
+     "expected": "He brings his fingers to the front brim of his hat.",
+     "predicate": "bring_fingers_to_brim",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Wide view of both figures.",
+    "camera_movement": "Steady camera.",
+    "style": "painterly"
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    16,
+    17,
+    18,
+    20
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      4
+     ],
+     "expected": "The foliage is muted mauve.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      2,
+      9
+     ],
+     "expected": "The woodland clearing is beside the pool.",
+     "predicate": "beside_pool",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      10,
+      9
+     ],
+     "expected": "Reeds are at the pool edges.",
+     "predicate": "pool_edges",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      20,
+      0,
+      1
+     ],
+     "expected": "The pale grasses are underfoot beneath the pair.",
+     "predicate": "underfoot",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      11,
+      12
+     ],
+     "expected": "The flower is near the bank.",
+     "predicate": "near_bank",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      12
+     ],
+     "expected": "The referenced bank is at the lower left of the image.",
+     "predicate": "lower_left_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      13
+     ],
+     "expected": "The immense trunk is on screen right.",
+     "predicate": "right_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      0
+     ],
+     "expected": "The woman stands.",
+     "predicate": "standing_pose",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-8",
+     "entities": [
+      0
+     ],
+     "expected": "The woman is on screen left.",
+     "predicate": "left_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-9",
+     "entities": [
+      1
+     ],
+     "expected": "The man stands.",
+     "predicate": "standing_pose",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-10",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The woman stays beside the man.",
+     "predicate": "remain_beside",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-11",
+     "entities": [
+      1,
+      5
+     ],
+     "expected": "The man wears his top hat.",
+     "predicate": "worn_on_head",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-12",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The man is inclined toward the woman at the start.",
+     "predicate": "inclined_toward",
+     "coordinate_frame": "entity",
+     "quantifier": "start"
+    },
+    {
+     "id": "S4-spa-13",
+     "entities": [
+      1,
+      5
+     ],
+     "expected": "His fingers are at his hat brim at the start.",
+     "predicate": "fingers_at_brim",
+     "coordinate_frame": "entity",
+     "quantifier": "start"
+    },
+    {
+     "id": "S4-spa-14",
+     "entities": [
+      3
+     ],
+     "expected": "The indicated trees are on screen right.",
+     "predicate": "right_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-15",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The woman watches the man.",
+     "predicate": "watching",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "The man straightens.",
+     "predicate": "straighten",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      1,
+      5
+     ],
+     "expected": "He lowers his hand from the brim.",
+     "predicate": "lower_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      1,
+      3
+     ],
+     "expected": "He extends one arm toward the trees on screen right.",
+     "predicate": "extend_arm",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "He lets the extended arm fall.",
+     "predicate": "let_arm_fall",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "The woman makes small arm adjustments.",
+     "predicate": "arm_adjustments",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

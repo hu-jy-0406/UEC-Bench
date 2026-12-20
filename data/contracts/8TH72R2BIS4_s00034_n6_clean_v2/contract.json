@@ -1,0 +1,980 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "8TH72R2BIS4_s00034_n6_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Armored man",
+   "description": "Light-skinned adult man with shoulder-length blond hair."
+  },
+  "1": {
+   "label": "character",
+   "name": "Yellow-clad baby",
+   "description": "Light-haired baby with small hands and arms."
+  },
+  "2": {
+   "label": "character",
+   "name": "Curly-haired woman",
+   "description": "Light-skinned adult woman with voluminous dark brown curls."
+  },
+  "3": {
+   "label": "location",
+   "name": "Storage interior",
+   "description": "Dim, cluttered storage interior."
+  },
+  "4": {
+   "label": "location",
+   "name": "Woman's interior",
+   "description": "Dim interior with pale vertical surfaces."
+  },
+  "5": {
+   "label": "object",
+   "name": "Ornate frames",
+   "description": "Ornate frames."
+  },
+  "6": {
+   "label": "object",
+   "name": "Overturned furniture",
+   "description": "Overturned furniture."
+  },
+  "7": {
+   "label": "object",
+   "name": "Wooden shipping crate",
+   "description": "Large marked wooden shipping crate."
+  },
+  "8": {
+   "label": "object",
+   "name": "Pale partition",
+   "description": "Fabric-draped pale partition."
+  },
+  "9": {
+   "label": "object",
+   "name": "Pale quilt",
+   "description": "Pale quilt."
+  },
+  "10": {
+   "label": "object",
+   "name": "Fluted column",
+   "description": "Pale fluted column."
+  },
+  "11": {
+   "label": "object",
+   "name": "Gray storage furniture",
+   "description": "Gray storage furniture."
+  },
+  "12": {
+   "label": "object",
+   "name": "Black ribbed hose",
+   "description": "Curved black ribbed hose."
+  },
+  "13": {
+   "label": "object",
+   "name": "Armored man's armor",
+   "description": "Richly textured burgundy-brown studded armor with broad shoulder pieces and V-shaped silver studs, worn by the armored man."
+  },
+  "14": {
+   "label": "object",
+   "name": "Armored man's forearm guards",
+   "description": "Studded forearm guards worn by the armored man."
+  },
+  "15": {
+   "label": "object",
+   "name": "Armored man's leg armor",
+   "description": "Dark armor on the armored man's legs."
+  },
+  "16": {
+   "label": "object",
+   "name": "Yellow-clad baby's one-piece",
+   "description": "Textured yellow one-piece worn by the baby."
+  },
+  "17": {
+   "label": "object",
+   "name": "Curly-haired woman's shirt",
+   "description": "Green checked collared shirt worn by the woman."
+  },
+  "18": {
+   "label": "object",
+   "name": "Storage-room floor",
+   "description": "Floor of the storage room."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "wide view",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    3,
+    5,
+    6,
+    7,
+    8,
+    9,
+    13,
+    16
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      3
+     ],
+     "expected": "The storage interior is warmly lit.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The man faces away from the camera.",
+     "predicate": "facing_away",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "The man is on the right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      5
+     ],
+     "expected": "The frames lean.",
+     "predicate": "leaning",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      6
+     ],
+     "expected": "The furniture is overturned.",
+     "predicate": "overturned",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      5,
+      6,
+      7,
+      8
+     ],
+     "expected": "The frames and overturned furniture surround the crate and partition.",
+     "predicate": "surround",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      0,
+      7,
+      8
+     ],
+     "expected": "The crate and partition move without visible contact from the man.",
+     "predicate": "no_visible_contact",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      7,
+      8
+     ],
+     "expected": "A gap opens between the crate and partition.",
+     "predicate": "gap_opens",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-8",
+     "entities": [
+      1,
+      9
+     ],
+     "expected": "The baby sits on the quilt.",
+     "predicate": "seated_on",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-9",
+     "entities": [
+      1,
+      9,
+      7,
+      8
+     ],
+     "expected": "The baby on the quilt is beyond the crate and partition.",
+     "predicate": "beyond",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-10",
+     "entities": [
+      0
+     ],
+     "expected": "The man's arms are lowered at the end.",
+     "predicate": "arms_lowered",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    },
+    {
+     "id": "S1-spa-11",
+     "entities": [
+      1
+     ],
+     "expected": "The baby is clearly visible at the end.",
+     "predicate": "clearly_visible",
+     "coordinate_frame": "camera",
+     "quantifier": "end"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The man raises his arms.",
+     "predicate": "raise_arms",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The man spreads his arms.",
+     "predicate": "spread_arms",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      7
+     ],
+     "expected": "The crate slides left.",
+     "predicate": "slide_left",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-4",
+     "entities": [
+      8
+     ],
+     "expected": "The partition slides right.",
+     "predicate": "slide_right",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "medium view",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    3,
+    10,
+    13
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      0,
+      13
+     ],
+     "expected": "The studs catch warm light.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "The man has a reserved expression before smiling.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The man faces forward toward the camera.",
+     "predicate": "faces_forward",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "The man's hair frames his face.",
+     "predicate": "hair_frames_face",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      10,
+      0
+     ],
+     "expected": "The column stands behind the man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "The man fills more of the frame.",
+     "predicate": "frame_occupancy_increases",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "The resulting composition crops the man's upper face.",
+     "predicate": "upper_face_cropped",
+     "coordinate_frame": "screen",
+     "quantifier": "end"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The man's expression opens into a broad smile.",
+     "predicate": "smile",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The man moves closer to the camera.",
+     "predicate": "approach",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "Low view focused on the baby; foreground soft.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    3,
+    7,
+    9,
+    11,
+    13,
+    15,
+    16,
+    18
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      9
+     ],
+     "expected": "The quilt is rumpled.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-app-2",
+     "entities": [
+      0,
+      15
+     ],
+     "expected": "The man's armored legs appear dark.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      1,
+      9
+     ],
+     "expected": "The baby sits on the quilt and remains seated.",
+     "predicate": "seated_on",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      1
+     ],
+     "expected": "The baby's seated torso is upright.",
+     "predicate": "upright",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      9,
+      18
+     ],
+     "expected": "The quilt is on the storage-room floor.",
+     "predicate": "on_floor",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "The baby's body is angled away from the camera.",
+     "predicate": "body_angled_away",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      1
+     ],
+     "expected": "The baby's hands are close to its torso.",
+     "predicate": "hands_near_torso",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      11
+     ],
+     "expected": "The storage furniture fills the background.",
+     "predicate": "fills_background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      0,
+      15,
+      7
+     ],
+     "expected": "The man's legs are beside the crate.",
+     "predicate": "beside",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0,
+      15
+     ],
+     "expected": "The man's legs move into the left foreground.",
+     "predicate": "enter_left_foreground",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "The baby turns its face slightly farther back.",
+     "predicate": "turn_face_back",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "The baby lifts its gaze upward and toward its own left.",
+     "predicate": "lift_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    4
+   ],
+   "shot_description": {
+    "camera_view": "close-up with blurred background",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    2,
+    4,
+    12,
+    17
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      2
+     ],
+     "expected": "The woman's facial reaction appears tense.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      2,
+      12
+     ],
+     "expected": "The woman is beside the hose.",
+     "predicate": "beside",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      4,
+      2
+     ],
+     "expected": "The pale surfaces are behind the woman.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      2
+     ],
+     "expected": "The woman looks upward toward screen left.",
+     "predicate": "gaze_direction",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      2
+     ],
+     "expected": "The woman widens her eyes.",
+     "predicate": "widen_eyes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      2
+     ],
+     "expected": "The woman tightens her brow.",
+     "predicate": "tighten_brow",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      2
+     ],
+     "expected": "The woman's lips part.",
+     "predicate": "part_lips",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      2
+     ],
+     "expected": "The woman's lips settle, without requiring complete closure.",
+     "predicate": "lips_settle",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-5",
+     "entities": [
+      2
+     ],
+     "expected": "The woman's lips open again.",
+     "predicate": "reopen_lips",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot5",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "medium side view",
+    "camera_movement": "Camera follows upward into a medium side view.",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    3,
+    7,
+    9,
+    13,
+    14,
+    16
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S5-spa-1",
+     "entities": [
+      9,
+      3
+     ],
+     "expected": "The quilt is on the storage-room floor.",
+     "predicate": "on_floor",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-2",
+     "entities": [
+      0,
+      7,
+      9
+     ],
+     "expected": "The man is beside the crate and floor quilt.",
+     "predicate": "beside_props",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-3",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man supports the baby's upper torso with both hands.",
+     "predicate": "two_hand_support",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-4",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The lifted baby faces the man.",
+     "predicate": "faces_man",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    },
+    {
+     "id": "S5-spa-5",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The baby is held near the man's face height.",
+     "predicate": "near_face_height",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    },
+    {
+     "id": "S5-spa-6",
+     "entities": [
+      1,
+      16
+     ],
+     "expected": "The baby's outfit hangs loosely down its legs.",
+     "predicate": "loose_outfit_drape",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-7",
+     "entities": [
+      1,
+      0,
+      14
+     ],
+     "expected": "The baby's arms lie along the man's forearm guards.",
+     "predicate": "arms_along_guards",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-8",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man holds the baby supported at the end.",
+     "predicate": "supported_hold",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S5-mot-1",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man bends over the baby.",
+     "predicate": "bend_over",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-2",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man lifts the baby upright.",
+     "predicate": "lift_upright",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The man straightens.",
+     "predicate": "straighten",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "The man extends his arms.",
+     "predicate": "extend_arms",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot6",
+   "locations": [
+    4
+   ],
+   "shot_description": {
+    "camera_view": "close-up with softly blurred background",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    2,
+    4,
+    12,
+    17
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S6-app-1",
+     "entities": [
+      2
+     ],
+     "expected": "The woman has drawn brows.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-app-2",
+     "entities": [
+      2
+     ],
+     "expected": "The woman's lips are parted while she looks upward toward screen left.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-app-3",
+     "entities": [
+      2
+     ],
+     "expected": "The woman's mouth is still slightly open as she turns back.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S6-spa-1",
+     "entities": [
+      2,
+      12
+     ],
+     "expected": "The woman is beside the hose.",
+     "predicate": "beside",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-2",
+     "entities": [
+      4,
+      2
+     ],
+     "expected": "The pale surfaces form the background behind the woman.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-3",
+     "entities": [
+      2,
+      17
+     ],
+     "expected": "The woman's collar is visible beneath her curls.",
+     "predicate": "collar_beneath_curls",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-4",
+     "entities": [
+      2
+     ],
+     "expected": "The woman looks upward toward screen left.",
+     "predicate": "gaze_upper_left",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-5",
+     "entities": [
+      2
+     ],
+     "expected": "The woman's curls obscure her face during the turn.",
+     "predicate": "face_obscured",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-6",
+     "entities": [
+      2
+     ],
+     "expected": "The woman's eyes are raised as she turns back.",
+     "predicate": "eyes_raised_on_return",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S6-mot-1",
+     "entities": [
+      2
+     ],
+     "expected": "The woman dips her head.",
+     "predicate": "dip_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-2",
+     "entities": [
+      2
+     ],
+     "expected": "The woman turns toward screen right.",
+     "predicate": "turn_right",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-3",
+     "entities": [
+      2
+     ],
+     "expected": "The woman turns back.",
+     "predicate": "turn_back",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

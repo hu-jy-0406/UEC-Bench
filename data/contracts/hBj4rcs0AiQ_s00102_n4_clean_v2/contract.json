@@ -1,0 +1,777 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "hBj4rcs0AiQ_s00102_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Beanie-wearing young person",
+   "description": "A watchful young person with light skin and a brown fringe swept across the forehead, wearing dark fabric around the shoulders."
+  },
+  "1": {
+   "label": "character",
+   "name": "Unresolved doorway figure",
+   "description": "A resolved figure in the space beyond the doorway, which the prompt states is not shown in the hallway shot."
+  },
+  "2": {
+   "label": "location",
+   "name": "Teal interior",
+   "description": "A dim, cool teal interior."
+  },
+  "3": {
+   "label": "location",
+   "name": "Narrow hallway",
+   "description": "A narrow, dark, dim hallway lit weakly in green-blue light."
+  },
+  "4": {
+   "label": "location",
+   "name": "Space beyond doorway",
+   "description": "The space beyond the far doorway, unreadably dark and deeply shadowed."
+  },
+  "5": {
+   "label": "object",
+   "name": "Hallway baseboard",
+   "description": "A low baseboard of the hallway."
+  },
+  "6": {
+   "label": "object",
+   "name": "Far door leaf",
+   "description": "The open far door of the hallway, with its leaf and a small knob."
+  },
+  "7": {
+   "label": "object",
+   "name": "Far door knob",
+   "description": "The small knob of the far door."
+  },
+  "8": {
+   "label": "object",
+   "name": "Far doorway opening",
+   "description": "The rectangular, almost black doorway opening of the far door."
+  },
+  "9": {
+   "label": "object",
+   "name": "Right-side trim",
+   "description": "Pale trim along the hallway's right wall."
+  },
+  "10": {
+   "label": "object",
+   "name": "Curved trim fitting",
+   "description": "A curved, dark fitting on the pale right-side trim."
+  },
+  "11": {
+   "label": "object",
+   "name": "Young person's beanie",
+   "description": "Dark knit beanie worn by the beanie-wearing young person."
+  },
+  "12": {
+   "label": "object",
+   "name": "Young person's hoodie",
+   "description": "Gray hoodie with black drawstrings worn by the beanie-wearing young person."
+  },
+  "13": {
+   "label": "object",
+   "name": "Teal interior wall",
+   "description": "Softly blurred wall behind the young person that falls into shadow at the sides."
+  },
+  "14": {
+   "label": "object",
+   "name": "Hallway walls",
+   "description": "Rough pale walls of the hallway."
+  },
+  "15": {
+   "label": "object",
+   "name": "Hallway right wall",
+   "description": "Right wall of the hallway, bordered by pale trim."
+  },
+  "16": {
+   "label": "object",
+   "name": "Hallway floor",
+   "description": "Dark foreground floor of the hallway."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Frontal chest-up view with the background wall softly blurred.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    11,
+    12,
+    13
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      13
+     ],
+     "expected": "The wall falls into shadow at the sides.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "The person has a tense, watchful expression.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-app-3",
+     "entities": [
+      0
+     ],
+     "expected": "The person's eyes are wide.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0,
+      11
+     ],
+     "expected": "The fringe is swept across the forehead beneath the beanie.",
+     "predicate": "fringe_arrangement",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The young person is in the teal interior.",
+     "predicate": "located_in",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      13,
+      0
+     ],
+     "expected": "The wall is behind the person.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "The person holds their gaze slightly above the lens.",
+     "predicate": "gaze_direction",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The person presses initially parted lips together.",
+     "predicate": "press_lips",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The person parts their lips again.",
+     "predicate": "part_lips",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The person makes only small head shifts.",
+     "predicate": "small_head_shifts",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "The person makes only small shoulder shifts.",
+     "predicate": "small_shoulder_shifts",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "The person's facial changes are restrained.",
+     "predicate": "restrained_facial_changes",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "Low, slightly canted view looking down the hallway.",
+    "camera_movement": "Sustain (hold) the view.",
+    "style": null
+   },
+   "presence": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    14,
+    15
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      3
+     ],
+     "expected": "The hallway is narrow.",
+     "predicate": "narrow",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      5
+     ],
+     "expected": "The baseboard is low.",
+     "predicate": "low_baseboard",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      14,
+      6
+     ],
+     "expected": "The walls converge in view toward the far door.",
+     "predicate": "perspective_convergence",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      5,
+      6
+     ],
+     "expected": "The baseboard converges in view toward the far door.",
+     "predicate": "perspective_convergence",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      6,
+      8
+     ],
+     "expected": "The door leaf sits to the left of the opening.",
+     "predicate": "left_of_opening",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      7,
+      8
+     ],
+     "expected": "The knob sits to the left of the opening.",
+     "predicate": "left_of_opening",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-7",
+     "entities": [
+      7,
+      6
+     ],
+     "expected": "The knob belongs to the far door.",
+     "predicate": "attached_to",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-8",
+     "entities": [
+      9,
+      15
+     ],
+     "expected": "The trim borders the right wall.",
+     "predicate": "borders_right_wall",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-9",
+     "entities": [
+      9,
+      6
+     ],
+     "expected": "The trim is nearer the camera than the far door.",
+     "predicate": "nearer_camera",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-10",
+     "entities": [
+      10,
+      9
+     ],
+     "expected": "The curved fitting is associated with the trim.",
+     "predicate": "fitting_on_trim",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-11",
+     "entities": [
+      6
+     ],
+     "expected": "The far door is held open.",
+     "predicate": "held_open",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S2-spa-12",
+     "entities": [
+      4,
+      8
+     ],
+     "expected": "The unreadable space lies beyond the doorway opening.",
+     "predicate": "beyond_opening",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-13",
+     "entities": [
+      6
+     ],
+     "expected": "The door is at the far end of the hallway view.",
+     "predicate": "distant",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": []
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Close framing: close enough that the face, dark beanie, gray hoodie collar and black drawstrings dominate the image, with the background kept softly blurred.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    11,
+    12
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "The person's eyes are wide.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "The expression is taut and watchful.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The person is in the teal interior.",
+     "predicate": "located_in",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0,
+      11
+     ],
+     "expected": "The fringe crosses the forehead beneath the beanie.",
+     "predicate": "fringe_arrangement",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "The eyes remain fixed slightly upward.",
+     "predicate": "fixed_upward_gaze",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      2,
+      0
+     ],
+     "expected": "The interior wall forms the background behind the person.",
+     "predicate": "background_wall",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The head is almost still.",
+     "predicate": "head_almost_still",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The person closes their parted lips.",
+     "predicate": "close_lips",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The person holds their lips together.",
+     "predicate": "hold_lips_together",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "The person opens their lips slightly again.",
+     "predicate": "reopen_lips_slightly",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "The person's facial changes are restrained.",
+     "predicate": "restrained_facial_changes",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": "Hold the corridor view.",
+    "style": null
+   },
+   "presence": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    14,
+    16
+   ],
+   "absent": [
+    1
+   ],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      7
+     ],
+     "expected": "The knob faintly catches cool light.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      3
+     ],
+     "expected": "The hallway is narrow.",
+     "predicate": "narrow",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      16
+     ],
+     "expected": "The visible floor is in the foreground.",
+     "predicate": "foreground_position",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      5
+     ],
+     "expected": "The baseboard is on the left.",
+     "predicate": "left_side",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      5
+     ],
+     "expected": "The baseboard is low.",
+     "predicate": "low_baseboard",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      9,
+      3
+     ],
+     "expected": "The trim remains along the right wall.",
+     "predicate": "borders_right_wall",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      10,
+      9
+     ],
+     "expected": "The fitting remains associated with the right-side trim.",
+     "predicate": "fitting_on_trim",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      6
+     ],
+     "expected": "The far door remains open.",
+     "predicate": "remains_open",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-8",
+     "entities": [
+      6,
+      8
+     ],
+     "expected": "The door leaf is angled along the left of the distant opening.",
+     "predicate": "angled_left_of_opening",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-9",
+     "entities": [
+      8
+     ],
+     "expected": "The opening is distant from the camera.",
+     "predicate": "distant",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-10",
+     "entities": [
+      7,
+      6
+     ],
+     "expected": "The knob belongs to the far door.",
+     "predicate": "attached_to",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-11",
+     "entities": [
+      4,
+      8
+     ],
+     "expected": "The shadowed space is beyond the doorway.",
+     "predicate": "beyond_opening",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      4
+     ],
+     "expected": "No new physical action appears in the space beyond the doorway.",
+     "predicate": "no_new_action",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    }
+   ]
+  }
+ ],
+ "cross_shot": [
+  {
+   "id": "X-1",
+   "shot_ids": [
+    "Shot2",
+    "Shot4"
+   ],
+   "dimension": "spatial",
+   "entities": [
+    3
+   ],
+   "expected": "A little more of the foreground floor is visible in Shot4 than in the preceding hallway view.",
+   "predicate": "more_floor_visible",
+   "coordinate_frame": "screen",
+   "quantifier": "cross_shot"
+  },
+  {
+   "id": "X-2",
+   "shot_ids": [
+    "Shot2",
+    "Shot4"
+   ],
+   "dimension": "spatial",
+   "entities": [
+    3
+   ],
+   "expected": "The hallway walls retain their positions on the return.",
+   "predicate": "retained_position",
+   "coordinate_frame": "world",
+   "quantifier": "cross_shot"
+  },
+  {
+   "id": "X-3",
+   "shot_ids": [
+    "Shot2",
+    "Shot4"
+   ],
+   "dimension": "spatial",
+   "entities": [
+    5
+   ],
+   "expected": "The baseboard retains its position on the return.",
+   "predicate": "retained_position",
+   "coordinate_frame": "world",
+   "quantifier": "cross_shot"
+  },
+  {
+   "id": "X-4",
+   "shot_ids": [
+    "Shot2",
+    "Shot4"
+   ],
+   "dimension": "spatial",
+   "entities": [
+    9
+   ],
+   "expected": "The right-side trim retains its position on the return.",
+   "predicate": "retained_position",
+   "coordinate_frame": "world",
+   "quantifier": "cross_shot"
+  },
+  {
+   "id": "X-5",
+   "shot_ids": [
+    "Shot2",
+    "Shot4"
+   ],
+   "dimension": "spatial",
+   "entities": [
+    10
+   ],
+   "expected": "The curved fitting retains its position on the return.",
+   "predicate": "retained_position",
+   "coordinate_frame": "world",
+   "quantifier": "cross_shot"
+  }
+ ]
+}

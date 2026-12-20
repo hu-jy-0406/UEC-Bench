@@ -1,0 +1,751 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "m5n7XpAv46A_s00008_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Blue-shirted young man",
+   "description": "Young man with short swept brown hair."
+  },
+  "1": {
+   "label": "character",
+   "name": "Red-jacketed boy",
+   "description": "Boy with straight brown hair."
+  },
+  "2": {
+   "label": "location",
+   "name": "Forest clearing",
+   "description": "A dim, cool, shaded, fern-lined forest clearing."
+  },
+  "3": {
+   "label": "object",
+   "name": "Evergreen vegetation",
+   "description": "Dark evergreen foliage and branches."
+  },
+  "4": {
+   "label": "object",
+   "name": "Pale tree trunk",
+   "description": "A pale tree trunk."
+  },
+  "5": {
+   "label": "object",
+   "name": "Clearing ferns",
+   "description": "Low, dense ferns."
+  },
+  "6": {
+   "label": "object",
+   "name": "Boy's red baseball glove",
+   "description": "A red baseball glove."
+  },
+  "7": {
+   "label": "object",
+   "name": "Diagonal fallen branches",
+   "description": "Fallen branches."
+  },
+  "8": {
+   "label": "object",
+   "name": "White ball",
+   "description": "A white ball."
+  },
+  "9": {
+   "label": "object",
+   "name": "Blue-shirted young man's T-shirt",
+   "description": "Light blue T-shirt worn over off-white long sleeves by the Blue-shirted young man."
+  },
+  "10": {
+   "label": "object",
+   "name": "Blue-shirted young man's long-sleeved shirt",
+   "description": "Off-white long sleeves worn beneath the T-shirt by the Blue-shirted young man."
+  },
+  "11": {
+   "label": "object",
+   "name": "Blue-shirted young man's trousers",
+   "description": "Dark trousers worn by the Blue-shirted young man."
+  },
+  "12": {
+   "label": "object",
+   "name": "Blue-shirted young man's baseball glove",
+   "description": "Dark baseball glove of the Blue-shirted young man."
+  },
+  "13": {
+   "label": "object",
+   "name": "Red-jacketed boy's jacket",
+   "description": "Open dark red jacket worn by the Red-jacketed boy."
+  },
+  "14": {
+   "label": "object",
+   "name": "Red-jacketed boy's shirt",
+   "description": "Pale shirt with a dark neckline worn by the Red-jacketed boy."
+  },
+  "15": {
+   "label": "object",
+   "name": "Red-jacketed boy's jeans",
+   "description": "Blue jeans worn by the Red-jacketed boy."
+  },
+  "16": {
+   "label": "object",
+   "name": "Red-jacketed boy's shoes",
+   "description": "Red shoes with pale toe caps worn by the Red-jacketed boy."
+  },
+  "17": {
+   "label": "object",
+   "name": "Mossy ground",
+   "description": "Mossy ground of the forest clearing."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "medium view",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    3,
+    4,
+    9,
+    10,
+    12
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "The young man has a subdued expression.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-app-2",
+     "entities": [
+      2
+     ],
+     "expected": "The woodland light is soft.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The young man stands.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "The young man is left of center.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The young man is in the forest clearing.",
+     "predicate": "in_setting",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      3
+     ],
+     "expected": "Evergreen foliage fills the background.",
+     "predicate": "background_extent",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      4
+     ],
+     "expected": "The tree trunk is to the right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      0,
+      12
+     ],
+     "expected": "The glove remains partly visible.",
+     "predicate": "partial_visibility",
+     "coordinate_frame": "camera",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      0,
+      12
+     ],
+     "expected": "The glove remains near the lower edge.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "He subtly tilts his head.",
+     "predicate": "head_tilt",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He moves one arm outward.",
+     "predicate": "arm_extension",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "He settles his arms back near his body.",
+     "predicate": "arms_settle",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "over-the-shoulder view toward the boy, past the young man's blurred left shoulder in the foreground",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    9,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      5,
+      2
+     ],
+     "expected": "Ferns line the clearing.",
+     "predicate": "lining",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      1
+     ],
+     "expected": "The boy stands.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The boy is several paces away from the young man.",
+     "predicate": "separation",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "The boy is on the right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      6,
+      1
+     ],
+     "expected": "The glove stays on the boy's left hand.",
+     "predicate": "worn_on_left_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      7
+     ],
+     "expected": "The branches are fallen.",
+     "predicate": "fallen_state",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-7",
+     "entities": [
+      7
+     ],
+     "expected": "The fallen branches appear diagonal.",
+     "predicate": "diagonal_orientation",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-8",
+     "entities": [
+      7,
+      1
+     ],
+     "expected": "The fallen branches are behind the boy.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "The boy draws up his right arm.",
+     "predicate": "arm_raise",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "He makes an overarm throwing gesture with his right arm.",
+     "predicate": "throwing_gesture",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "He steps forward.",
+     "predicate": "forward_step",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "He follows through on the throwing gesture.",
+     "predicate": "follow_through",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-5",
+     "entities": [
+      1
+     ],
+     "expected": "He returns to standing upright.",
+     "predicate": "return_upright",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-6",
+     "entities": [
+      6,
+      1
+     ],
+     "expected": "The glove drops beside the boy as he settles.",
+     "predicate": "glove_drop",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "wider view",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    8,
+    9,
+    10,
+    11,
+    12,
+    17
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The young man stands.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The young man is in the same forest clearing.",
+     "predicate": "in_setting",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "The young man is seen frontally.",
+     "predicate": "frontal_presentation",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      0,
+      12
+     ],
+     "expected": "The glove hangs from the young man's left hand.",
+     "predicate": "held_hanging",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      0,
+      12
+     ],
+     "expected": "The glove is beside his thigh.",
+     "predicate": "beside_thigh",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "The young man is amid the ferns.",
+     "predicate": "amid_ferns",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      4
+     ],
+     "expected": "The trunk is upright.",
+     "predicate": "orientation",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-8",
+     "entities": [
+      4,
+      0
+     ],
+     "expected": "The trunk is behind the young man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-9",
+     "entities": [
+      3,
+      0
+     ],
+     "expected": "The evergreen branches are behind the young man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-10",
+     "entities": [
+      0,
+      17
+     ],
+     "expected": "The young man is amid the moss.",
+     "predicate": "amid_moss",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0,
+      8
+     ],
+     "expected": "The man repeatedly tosses the ball a short distance vertically upward from his right hand.",
+     "predicate": "short_vertical_tosses",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0,
+      8
+     ],
+     "expected": "The man receives the ball back during the repeated tosses.",
+     "predicate": "receive_ball",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The young man stays planted without stepping away.",
+     "predicate": "stays_planted",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "over-the-shoulder composition in which the young man's soft foreground shoulder frames the boy",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    5,
+    6,
+    7,
+    9,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The boy is several paces away from the young man.",
+     "predicate": "separation",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      7
+     ],
+     "expected": "The branches are fallen.",
+     "predicate": "fallen_state",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      7
+     ],
+     "expected": "The fallen branches appear diagonal.",
+     "predicate": "diagonal_orientation",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      17
+     ],
+     "expected": "The mossy space is narrow.",
+     "predicate": "width",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      17,
+      0,
+      1
+     ],
+     "expected": "The mossy space lies between the young man and the boy.",
+     "predicate": "between",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      5,
+      17
+     ],
+     "expected": "Ferns surround the narrow mossy space.",
+     "predicate": "surround",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      7,
+      17
+     ],
+     "expected": "Fallen branches surround the narrow mossy space.",
+     "predicate": "surround",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      1,
+      6
+     ],
+     "expected": "The boy raises his glove in front of his face.",
+     "predicate": "glove_raise",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      1,
+      6
+     ],
+     "expected": "He lowers the glove toward his chest.",
+     "predicate": "glove_lower_chest",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      1,
+      6
+     ],
+     "expected": "He lowers the glove toward his waist.",
+     "predicate": "glove_lower_waist",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The boy takes a step toward the young man.",
+     "predicate": "step_toward_man",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-5",
+     "entities": [
+      1,
+      6
+     ],
+     "expected": "The glove drops beside the boy's left leg as he steps.",
+     "predicate": "glove_drop",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

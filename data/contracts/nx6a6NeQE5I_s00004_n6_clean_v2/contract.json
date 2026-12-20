@@ -1,0 +1,974 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "nx6a6NeQE5I_s00004_n6_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Curly-haired man",
+   "description": "Curly-haired man with a dark beard."
+  },
+  "1": {
+   "label": "location",
+   "name": "Car interior",
+   "description": "Car interior with warm lighting."
+  },
+  "2": {
+   "label": "object",
+   "name": "Headrest",
+   "description": "Gray-brown cloth headrest, textured."
+  },
+  "3": {
+   "label": "object",
+   "name": "Grass",
+   "description": "Grass."
+  },
+  "4": {
+   "label": "object",
+   "name": "Trees",
+   "description": "Green trees."
+  },
+  "5": {
+   "label": "object",
+   "name": "Car window",
+   "description": "The car's window."
+  },
+  "6": {
+   "label": "object",
+   "name": "Car pillar",
+   "description": "Tan car pillar."
+  },
+  "7": {
+   "label": "object",
+   "name": "Cased smartphone",
+   "description": "Cased smartphone with a black screen."
+  },
+  "8": {
+   "label": "object",
+   "name": "Steering wheel",
+   "description": "Dark steering wheel."
+  },
+  "9": {
+   "label": "object",
+   "name": "Dashboard surfaces",
+   "description": "Tan dashboard surfaces."
+  },
+  "10": {
+   "label": "object",
+   "name": "Outside branches",
+   "description": "Sunlit branches outside the car."
+  },
+  "11": {
+   "label": "object",
+   "name": "Car seat",
+   "description": "Gray-brown cloth car seat."
+  },
+  "12": {
+   "label": "object",
+   "name": "Bouquet",
+   "description": "Wrapped bouquet with long green stems and red flowers with yellow edges."
+  },
+  "13": {
+   "label": "object",
+   "name": "Bouquet wrapping",
+   "description": "Crinkled clear wrapping that reflects warm light."
+  },
+  "14": {
+   "label": "object",
+   "name": "Red envelope",
+   "description": "Large red envelope."
+  },
+  "15": {
+   "label": "object",
+   "name": "Bottle",
+   "description": "Dark bottle with a cream label."
+  },
+  "16": {
+   "label": "object",
+   "name": "Instrument panel",
+   "description": "Shadowed analog instrument panel of the car."
+  },
+  "17": {
+   "label": "object",
+   "name": "Speedometer",
+   "description": "Large speedometer gauge."
+  },
+  "18": {
+   "label": "object",
+   "name": "Tachometer",
+   "description": "Large tachometer gauge."
+  },
+  "19": {
+   "label": "object",
+   "name": "Small gauges",
+   "description": "Collection of small gauges."
+  },
+  "20": {
+   "label": "object",
+   "name": "Warning indicators",
+   "description": "Collection of red and amber warning symbols and lamps."
+  },
+  "21": {
+   "label": "object",
+   "name": "Digital readout",
+   "description": "Small digital readout."
+  },
+  "22": {
+   "label": "object",
+   "name": "Curly-haired man's septum ring",
+   "description": "Septum ring worn by the curly-haired man."
+  },
+  "23": {
+   "label": "object",
+   "name": "Curly-haired man's earrings",
+   "description": "Earrings worn by the curly-haired man, including a dangling cross earring."
+  },
+  "24": {
+   "label": "object",
+   "name": "Curly-haired man's necklace",
+   "description": "Dark necklace worn by the curly-haired man."
+  },
+  "25": {
+   "label": "object",
+   "name": "Curly-haired man's shirt",
+   "description": "Loose shirt with broad muted teal, pink, olive and cream stripes worn by the curly-haired man over a pale undershirt."
+  },
+  "26": {
+   "label": "object",
+   "name": "Curly-haired man's undershirt",
+   "description": "Pale undershirt worn by the curly-haired man under the shirt."
+  },
+  "27": {
+   "label": "object",
+   "name": "Curly-haired man's wristband",
+   "description": "Dark wristband worn by the curly-haired man."
+  },
+  "28": {
+   "label": "object",
+   "name": "Curly-haired man's watch",
+   "description": "Metal watch worn by the curly-haired man."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    22,
+    23,
+    24,
+    25,
+    26
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "The car interior is in warm golden daylight.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "The man has a slightly furrowed expression.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The man sits against the headrest.",
+     "predicate": "seated_against",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      3,
+      5
+     ],
+     "expected": "Grass shows through the window.",
+     "predicate": "visible_through",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      4,
+      5
+     ],
+     "expected": "Trees show through the window.",
+     "predicate": "visible_through",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      6
+     ],
+     "expected": "The pillar diagonally frames the upper right.",
+     "predicate": "frame_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "The man holds the phone upright before his chest.",
+     "predicate": "hold_phone",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "The man looks down at the phone screen.",
+     "predicate": "gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "The man lowers the phone from beside his ear.",
+     "predicate": "lower_phone",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "close over-shoulder view",
+    "camera_movement": "camera holds on the phone screen",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    7,
+    8,
+    9,
+    27
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      27
+     ],
+     "expected": "The man's dark wristband is visible.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-app-2",
+     "entities": [
+      7
+     ],
+     "expected": "The screen shows an almost empty battery outline.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-3",
+     "entities": [
+      7
+     ],
+     "expected": "The screen shows a lightning symbol and a charging-cable graphic.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-4",
+     "entities": [
+      7
+     ],
+     "expected": "The phone display remains readable.",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S2-app-5",
+     "entities": [
+      7
+     ],
+     "expected": "The battery graphic has a tiny remaining segment.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-6",
+     "entities": [
+      7
+     ],
+     "expected": "The remaining battery segment is red.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      7
+     ],
+     "expected": "The smartphone is centered in the view.",
+     "predicate": "centered",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      7,
+      0
+     ],
+     "expected": "The phone is upright in the man's hand.",
+     "predicate": "held_upright",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      8
+     ],
+     "expected": "The steering wheel curves along the left edge.",
+     "predicate": "frame_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      9,
+      7
+     ],
+     "expected": "Dashboard surfaces surround the phone in the view.",
+     "predicate": "surround",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "A soft edge of the man's curls surrounds the phone in the view.",
+     "predicate": "hair_framing",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      7
+     ],
+     "expected": "The lightning symbol is above the charging-cable graphic.",
+     "predicate": "graphic_layout",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The man's hand makes only small natural adjustments.",
+     "predicate": "hand_adjustments",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "tight close-up",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    10,
+    22,
+    23
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      23
+     ],
+     "expected": "The cross earring catches warm light.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-app-2",
+     "entities": [
+      22
+     ],
+     "expected": "The septum ring catches warm light.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The man fills the tight view.",
+     "predicate": "frame_occupancy",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      2
+     ],
+     "expected": "The headrest is at the left.",
+     "predicate": "frame_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      10,
+      1
+     ],
+     "expected": "The branches are outside the car.",
+     "predicate": "outside",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The man turns slightly from profile.",
+     "predicate": "turn",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The man breaks into a broad toothy smile.",
+     "predicate": "smile",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The man shifts his head forward.",
+     "predicate": "head_forward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "The man's smile settles.",
+     "predicate": "smile_settles",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "The man closes his mouth.",
+     "predicate": "mouth_closes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-6",
+     "entities": [
+      0
+     ],
+     "expected": "The man lowers his gaze.",
+     "predicate": "gaze_lowers",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "looking down onto the seat",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    5,
+    7,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      12,
+      11
+     ],
+     "expected": "The bouquet lies on the seat.",
+     "predicate": "support",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      12
+     ],
+     "expected": "The bouquet lies diagonally, stems toward the lower left and flowers toward the upper right.",
+     "predicate": "diagonal_orientation",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      12,
+      13
+     ],
+     "expected": "The wrapping encloses the bouquet.",
+     "predicate": "wrapped",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      14,
+      12
+     ],
+     "expected": "The envelope sits partly underneath the bouquet.",
+     "predicate": "partly_under",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      15
+     ],
+     "expected": "The bottle is cropped along the lower edge.",
+     "predicate": "cropping",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      7
+     ],
+     "expected": "The smartphone rests face-up.",
+     "predicate": "orientation",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      7,
+      12
+     ],
+     "expected": "The phone is to the right of the bouquet.",
+     "predicate": "right_of",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-8",
+     "entities": [
+      7,
+      14
+     ],
+     "expected": "The phone rests partly over the envelope.",
+     "predicate": "partly_over",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-9",
+     "entities": [
+      7,
+      5
+     ],
+     "expected": "The phone screen reflects the window.",
+     "predicate": "reflection",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      12,
+      13,
+      14,
+      15,
+      7
+     ],
+     "expected": "The bouquet, wrapping, envelope, bottle and phone remain in the described arrangement.",
+     "predicate": "stationary_arrangement",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot5",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    4,
+    5,
+    6,
+    8,
+    25,
+    28
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S5-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "The car interior is sunlit.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "Warm patches of sunlight fall across the man's cheek.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-app-3",
+     "entities": [
+      0
+     ],
+     "expected": "Warm patches of sunlight fall across the man's forearm.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S5-spa-1",
+     "entities": [
+      0,
+      8
+     ],
+     "expected": "The man sits beside the steering wheel.",
+     "predicate": "seated_beside",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-2",
+     "entities": [
+      4,
+      5
+     ],
+     "expected": "The trees are visible beyond the window.",
+     "predicate": "beyond_window",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "The man looks downward while dipping his face closer.",
+     "predicate": "downward_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-4",
+     "entities": [
+      0,
+      8
+     ],
+     "expected": "The man keeps his hand on the wheel while dipping closer and easing back.",
+     "predicate": "maintain_hand_contact",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S5-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The man lifts his gaze from below frame.",
+     "predicate": "gaze_lifts",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The man leans forward.",
+     "predicate": "lean_forward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-3",
+     "entities": [
+      0,
+      28,
+      8
+     ],
+     "expected": "The man rests his watch-wearing hand on top of the steering wheel.",
+     "predicate": "rest_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "The man dips his face closer; the reference target is unspecified.",
+     "predicate": "dip_face",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "The man eases back slightly.",
+     "predicate": "ease_back",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot6",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "close view",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    8,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S6-app-1",
+     "entities": [
+      20
+     ],
+     "expected": "Warning symbols glow.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-app-2",
+     "entities": [
+      21
+     ],
+     "expected": "The digital readout changes; no particular values are specified.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-app-3",
+     "entities": [
+      20
+     ],
+     "expected": "Most central and right-side warning lamps go dark.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-app-4",
+     "entities": [
+      20
+     ],
+     "expected": "A few indicators near the edges remain illuminated after most central and right-side lamps go dark.",
+     "quantifier": "end"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S6-spa-1",
+     "entities": [
+      17
+     ],
+     "expected": "The speedometer is on the left.",
+     "predicate": "frame_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-2",
+     "entities": [
+      18
+     ],
+     "expected": "The tachometer is on the right.",
+     "predicate": "frame_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-3",
+     "entities": [
+      19,
+      16
+     ],
+     "expected": "The small gauges are at the sides of the panel.",
+     "predicate": "side_positions",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-4",
+     "entities": [
+      8
+     ],
+     "expected": "The steering-wheel rim runs along the bottom.",
+     "predicate": "frame_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-5",
+     "entities": [
+      20,
+      16
+     ],
+     "expected": "The warning symbols are distributed across the panel.",
+     "predicate": "distribution",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-6",
+     "entities": [
+      17
+     ],
+     "expected": "The speedometer needle stays near zero.",
+     "predicate": "needle_position",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S6-spa-7",
+     "entities": [
+      18
+     ],
+     "expected": "The tachometer needle stays near zero.",
+     "predicate": "needle_position",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": []
+  }
+ ],
+ "cross_shot": []
+}

@@ -1,0 +1,755 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "u_4L7Dx1rIg_s00025_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Cardigan man",
+   "description": "Man with short parted dark hair and a clean-shaven face."
+  },
+  "1": {
+   "label": "character",
+   "name": "Tousle-haired suited man",
+   "description": "Suited man with swept-back brown hair and stubble."
+  },
+  "2": {
+   "label": "character",
+   "name": "Neatly groomed suited man",
+   "description": "Suited man with short combed brown hair."
+  },
+  "3": {
+   "label": "character",
+   "name": "Distant suited figure",
+   "description": "Figure seen at a distance."
+  },
+  "4": {
+   "label": "location",
+   "name": "Warm interior",
+   "description": "Warm, warmly lit interior in beige and cream-and-gold tones."
+  },
+  "5": {
+   "label": "object",
+   "name": "Doorway",
+   "description": "Beige doorway."
+  },
+  "6": {
+   "label": "object",
+   "name": "Posted notices",
+   "description": "Posted notices."
+  },
+  "7": {
+   "label": "object",
+   "name": "Pale clipboard",
+   "description": "Cream clipboard."
+  },
+  "8": {
+   "label": "object",
+   "name": "Gold wall stars",
+   "description": "Gold wall stars."
+  },
+  "9": {
+   "label": "object",
+   "name": "Large gold star outline",
+   "description": "Large gold star outline that glows."
+  },
+  "10": {
+   "label": "object",
+   "name": "Cardigan man's polo",
+   "description": "Light blue polo worn by the Cardigan man."
+  },
+  "11": {
+   "label": "object",
+   "name": "Cardigan man's cardigan",
+   "description": "Dark shawl-collar cardigan worn by the Cardigan man."
+  },
+  "12": {
+   "label": "object",
+   "name": "Tousle-haired suited man's suit",
+   "description": "Dark suit (dark jacket) worn by the Tousle-haired suited man."
+  },
+  "13": {
+   "label": "object",
+   "name": "Tousle-haired suited man's shirt",
+   "description": "Pale finely striped shirt worn by the Tousle-haired suited man."
+  },
+  "14": {
+   "label": "object",
+   "name": "Tousle-haired suited man's tie",
+   "description": "Loosened dark diagonally striped tie worn by the Tousle-haired suited man."
+  },
+  "15": {
+   "label": "object",
+   "name": "Neatly groomed suited man's suit",
+   "description": "Charcoal suit worn by the Neatly groomed suited man."
+  },
+  "16": {
+   "label": "object",
+   "name": "Neatly groomed suited man's shirt",
+   "description": "White shirt with a white collar worn by the Neatly groomed suited man."
+  },
+  "17": {
+   "label": "object",
+   "name": "Neatly groomed suited man's tie",
+   "description": "Gray tie worn by the Neatly groomed suited man."
+  },
+  "18": {
+   "label": "object",
+   "name": "Cream wall",
+   "description": "Cream wall of the warm interior."
+  },
+  "19": {
+   "label": "object",
+   "name": "Distant suited figure's suit",
+   "description": "Suit worn by the distant suited figure."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    4
+   ],
+   "shot_description": {
+    "camera_view": "Eye-level camera angle, with soft foreground shoulders of the two suited men.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    10,
+    11,
+    12,
+    15,
+    16
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0,
+      1,
+      2,
+      5
+     ],
+     "expected": "The men are beside the doorway.",
+     "predicate": "exchange_beside_doorway",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      6,
+      5
+     ],
+     "expected": "Notices are posted at the doorway.",
+     "predicate": "notices_posted",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      0,
+      1,
+      2
+     ],
+     "expected": "Cardigan man faces the two suited men.",
+     "predicate": "faces_pair",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      10,
+      11
+     ],
+     "expected": "His polo is beneath his cardigan.",
+     "predicate": "clothing_layers",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      0,
+      1,
+      2
+     ],
+     "expected": "Cardigan man is between the suited men's foreground shoulders, Tousle-haired suited man on screen left and Neatly groomed suited man on screen right.",
+     "predicate": "foreground_framing",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "Cardigan man holds the clipboard against his lower torso.",
+     "predicate": "holds_against_torso",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      7,
+      0
+     ],
+     "expected": "The clipboard is diagonally oriented relative to Cardigan man's torso.",
+     "predicate": "diagonal_orientation",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "He makes small mouth movements.",
+     "predicate": "mouth_movements",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He raises his eyebrows.",
+     "predicate": "raises_eyebrows",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      0,
+      1,
+      2
+     ],
+     "expected": "He shifts his gaze between the two suited men.",
+     "predicate": "shifts_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-4",
+     "entities": [
+      7
+     ],
+     "expected": "Clipboard changes tilt slightly.",
+     "predicate": "tilt_change",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    4
+   ],
+   "shot_description": {
+    "camera_view": "View with the Tousle-haired suited man in focus and the Cardigan man's head and shawl collar softly blurred; the distant suited figure behind him is blurred.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    3,
+    4,
+    8,
+    11,
+    12,
+    13,
+    14,
+    19
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "His eyes are closed at the beginning.",
+     "quantifier": "start"
+    },
+    {
+     "id": "S2-app-2",
+     "entities": [
+      1
+     ],
+     "expected": "He finishes with a lightly furrowed brow.",
+     "quantifier": "end"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "Tousle-haired suited man faces Cardigan man.",
+     "predicate": "facing",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "Cardigan man's head and shawl collar occupy the screen-right edge.",
+     "predicate": "right_edge",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      13,
+      14,
+      12
+     ],
+     "expected": "His shirt and tie show beneath his jacket.",
+     "predicate": "visible_clothing_layers",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      8,
+      4
+     ],
+     "expected": "The gold stars are on the supporting wall.",
+     "predicate": "wall_placement",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      8,
+      1
+     ],
+     "expected": "Wall stars are behind Tousle-haired suited man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      3,
+      1
+     ],
+     "expected": "Suited figure is distant in the background behind Tousle-haired suited man.",
+     "predicate": "distant_background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "He opens his eyes.",
+     "predicate": "opens_eyes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "He subtly changes his head tilt.",
+     "predicate": "head_tilt_change",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "He makes small mouth movements toward Cardigan man.",
+     "predicate": "mouth_movements",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    4
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    11,
+    12,
+    15
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      6,
+      5
+     ],
+     "expected": "Notices are posted at the doorway.",
+     "predicate": "notices_posted",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0,
+      1,
+      2,
+      5
+     ],
+     "expected": "The men are beside the doorway.",
+     "predicate": "exchange_beside_doorway",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "Cardigan man stands.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      0,
+      1,
+      2
+     ],
+     "expected": "Cardigan man is between Tousle-haired suited man at the screen-left foreground edge and Neatly groomed suited man on screen right.",
+     "predicate": "flanking_composition",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      7,
+      0
+     ],
+     "expected": "Clipboard is initially visible against Cardigan man's lower torso.",
+     "predicate": "initial_clipboard_position",
+     "coordinate_frame": "entity",
+     "quantifier": "start"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      0
+     ],
+     "expected": "The shot ends on his turn with the back of his head visible.",
+     "predicate": "back_of_head_visible",
+     "coordinate_frame": "camera",
+     "quantifier": "end"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      0,
+      1,
+      2
+     ],
+     "expected": "Both suited men still frame Cardigan man at the end.",
+     "predicate": "final_framing",
+     "coordinate_frame": "screen",
+     "quantifier": "end"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      7
+     ],
+     "expected": "Clipboard lowers out through the bottom of the composition.",
+     "predicate": "lowers_out_of_frame",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He makes small mouth changes.",
+     "predicate": "mouth_changes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "He makes small gaze changes.",
+     "predicate": "gaze_changes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "He turns his head toward screen right.",
+     "predicate": "head_turn",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "He turns his shoulders toward screen right.",
+     "predicate": "shoulder_turn",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    4
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    4,
+    9,
+    12,
+    15,
+    16,
+    17,
+    18
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "His brow is creased during the glance.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      2
+     ],
+     "expected": "Neatly groomed suited man stands.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      1
+     ],
+     "expected": "Tousle-haired suited man stands.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      2,
+      1
+     ],
+     "expected": "The two suited men stand shoulder to shoulder.",
+     "predicate": "shoulder_to_shoulder",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      2,
+      1
+     ],
+     "expected": "Neatly groomed suited man is on the screen-left side of the pair.",
+     "predicate": "pair_screen_order",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      9,
+      18
+     ],
+     "expected": "Star outline is on the cream wall.",
+     "predicate": "on_wall",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      18,
+      2,
+      1
+     ],
+     "expected": "Cream wall is behind the suited pair.",
+     "predicate": "wall_behind_pair",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      2
+     ],
+     "expected": "Neatly groomed suited man looks down.",
+     "predicate": "downward_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      2,
+      1
+     ],
+     "expected": "Neatly groomed suited man turns toward Tousle-haired suited man.",
+     "predicate": "turns_toward_companion",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      1,
+      2
+     ],
+     "expected": "Tousle-haired suited man returns his companion's glance.",
+     "predicate": "returns_glance",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "He lowers his eyes.",
+     "predicate": "lowers_eyes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "He makes a small mouth movement.",
+     "predicate": "mouth_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-5",
+     "entities": [
+      1
+     ],
+     "expected": "He begins moving out through the screen-right edge; completed exit is not required.",
+     "predicate": "begins_exiting_right",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-6",
+     "entities": [
+      2
+     ],
+     "expected": "He shifts slightly toward the screen-left edge.",
+     "predicate": "shifts_left",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": [
+  {
+   "id": "X-1",
+   "shot_ids": [
+    "Shot1",
+    "Shot2"
+   ],
+   "dimension": "spatial",
+   "entities": [
+    1,
+    0
+   ],
+   "expected": "Shot2 is a reverse view of Shot1.",
+   "predicate": "reverse_view_of",
+   "coordinate_frame": "camera",
+   "quantifier": "cross_shot"
+  }
+ ]
+}

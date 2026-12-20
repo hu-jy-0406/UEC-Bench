@@ -1,0 +1,862 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "e0qpJCNLViQ_s00011_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Gray-shirt boy",
+   "description": "A small child with brown skin, a small frame and close-cropped dark hair."
+  },
+  "1": {
+   "label": "character",
+   "name": "Leather-jacket man",
+   "description": "A tall, light-skinned adult with short tousled dark hair."
+  },
+  "2": {
+   "label": "character",
+   "name": "Navy-jersey boy",
+   "description": "A boy identified as the Navy-jersey boy."
+  },
+  "3": {
+   "label": "character",
+   "name": "Green-jersey boy",
+   "description": "A boy identified as the Green-jersey boy."
+  },
+  "4": {
+   "label": "character",
+   "name": "Other gathered children",
+   "description": "A group of children gathered around the main characters; the separately named children are not part of this group."
+  },
+  "5": {
+   "label": "character",
+   "name": "Child with arm around taller child",
+   "description": "A child other than the separately named children; the prompt states no appearance attributes for this child."
+  },
+  "6": {
+   "label": "character",
+   "name": "Taller child in gray",
+   "description": "A child wearing gray who is taller than the child keeping an arm around them."
+  },
+  "7": {
+   "label": "location",
+   "name": "Ballfield",
+   "description": "A sunlit, sunny, grassy ballfield."
+  },
+  "8": {
+   "label": "object",
+   "name": "Tall brick apartment building",
+   "description": "A tall brick apartment building."
+  },
+  "9": {
+   "label": "object",
+   "name": "Green scoreboard",
+   "description": "A green scoreboard."
+  },
+  "10": {
+   "label": "object",
+   "name": "Background brick buildings",
+   "description": "Several brick buildings."
+  },
+  "11": {
+   "label": "object",
+   "name": "Gray-shirt boy's shirt",
+   "description": "Oversized light-gray long-sleeved shirt with loose sleeves worn by the Gray-shirt boy."
+  },
+  "12": {
+   "label": "object",
+   "name": "Leather-jacket man's leather jacket",
+   "description": "Black leather jacket worn by the Leather-jacket man."
+  },
+  "13": {
+   "label": "object",
+   "name": "Leather-jacket man's pale shirt",
+   "description": "Open pale shirt worn by the Leather-jacket man."
+  },
+  "14": {
+   "label": "object",
+   "name": "Leather-jacket man's T-shirt",
+   "description": "White T-shirt worn by the Leather-jacket man."
+  },
+  "15": {
+   "label": "object",
+   "name": "Navy-jersey boy's jersey",
+   "description": "Navy jersey with broad pale sleeve bands and large silver numerals worn by the Navy-jersey boy."
+  },
+  "16": {
+   "label": "object",
+   "name": "Navy-jersey boy's red cap",
+   "description": "Red cap worn by the Navy-jersey boy."
+  },
+  "17": {
+   "label": "object",
+   "name": "Green-jersey boy's green jersey",
+   "description": "Green jersey worn over gray sleeves by the Green-jersey boy."
+  },
+  "18": {
+   "label": "object",
+   "name": "Green-jersey boy's gray sleeves",
+   "description": "Gray sleeves worn under the green jersey by the Green-jersey boy."
+  },
+  "19": {
+   "label": "object",
+   "name": "Green-jersey boy's headband",
+   "description": "Broad white headband worn by the Green-jersey boy."
+  },
+  "20": {
+   "label": "object",
+   "name": "Other children's dark shirts",
+   "description": "Dark casual shirts worn by the other gathered children."
+  },
+  "21": {
+   "label": "object",
+   "name": "Ballfield grass",
+   "description": "Sunlit grass of the ballfield."
+  },
+  "22": {
+   "label": "object",
+   "name": "Dirt playing area",
+   "description": "A dirt playing area of the ballfield."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    7
+   ],
+   "shot_description": {
+    "camera_view": "slightly elevated medium close view",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    3,
+    4,
+    7,
+    11,
+    15,
+    17,
+    18,
+    20,
+    21
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "The boy's brows are knitted.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The boy looks upward.",
+     "predicate": "gaze_upward",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0,
+      2,
+      3,
+      4
+     ],
+     "expected": "The children crowd closely behind the Gray-shirt boy.",
+     "predicate": "crowded_behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      2,
+      3,
+      4
+     ],
+     "expected": "The background children's faces are mostly above the frame.",
+     "predicate": "faces_cropped",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      3
+     ],
+     "expected": "The Green-jersey boy is at the right.",
+     "predicate": "screen_right",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      4,
+      20
+     ],
+     "expected": "The other children's shirts fill the remaining background.",
+     "predicate": "background_fill",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      7,
+      4,
+      21
+     ],
+     "expected": "Grass is glimpsed between the background figures in dark shirts.",
+     "predicate": "grass_glimpses",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The boy moves his mouth expressively.",
+     "predicate": "mouth_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The boy shifts his head from side to side.",
+     "predicate": "head_shifts",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The boy shifts his shoulders from side to side.",
+     "predicate": "shoulder_shifts",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    7
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    4,
+    7,
+    8,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      1
+     ],
+     "expected": "The man stands.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      1,
+      0,
+      2,
+      4
+     ],
+     "expected": "The man is amid the children.",
+     "predicate": "amid_children",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      8,
+      1
+     ],
+     "expected": "The apartment building is behind the man.",
+     "predicate": "building_behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "The man's hands stay low near his waist.",
+     "predicate": "hands_low",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The man maintains his downward gaze toward the Gray-shirt boy.",
+     "predicate": "downward_gaze",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      0
+     ],
+     "expected": "The Gray-shirt boy is seen from behind.",
+     "predicate": "rear_view",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-7",
+     "entities": [
+      0
+     ],
+     "expected": "The Gray-shirt boy occupies the lower foreground.",
+     "predicate": "lower_foreground",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-8",
+     "entities": [
+      2,
+      4
+     ],
+     "expected": "Children's heads and shoulders frame the view.",
+     "predicate": "frame_view",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-9",
+     "entities": [
+      2,
+      16
+     ],
+     "expected": "The Navy-jersey boy is at the left.",
+     "predicate": "screen_left",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-10",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The Leather-jacket man faces the Gray-shirt boy.",
+     "predicate": "faces_boy",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The boy dips his head to his own left.",
+     "predicate": "head_dip_left",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The boy brings his head back toward center, without requiring arrival at center or identifying center with the screen's center.",
+     "predicate": "head_return",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "The man's expression changes slightly.",
+     "predicate": "expression_change",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    7
+   ],
+   "shot_description": {
+    "camera_view": "Attention kept on the boy's face and arm gesture.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    3,
+    4,
+    7,
+    11,
+    15,
+    17,
+    18,
+    20
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "The boy keeps his brows furrowed.",
+     "quantifier": "throughout"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0,
+      2,
+      3,
+      4
+     ],
+     "expected": "The Gray-shirt boy is among closely packed children.",
+     "predicate": "closely_packed",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "The boy keeps his gaze raised.",
+     "predicate": "gaze_raised",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0,
+      11
+     ],
+     "expected": "The boy's sleeves hang around his frame.",
+     "predicate": "sleeves_hang",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      2,
+      0
+     ],
+     "expected": "The Navy-jersey boy remains behind the Gray-shirt boy.",
+     "predicate": "behind_boy",
+     "coordinate_frame": "camera",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      3,
+      17,
+      18
+     ],
+     "expected": "The Green-jersey boy's torso and sleeve fill the right side.",
+     "predicate": "fills_right",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      4,
+      20
+     ],
+     "expected": "The other children's shirts crowd the background.",
+     "predicate": "background_crowding",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The boy moves his mouth.",
+     "predicate": "mouth_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The boy tilts his head expressively.",
+     "predicate": "head_tilting",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The boy lifts his bent left arm outward.",
+     "predicate": "left_arm_lift",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "The boy lowers his left arm.",
+     "predicate": "left_arm_lower",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "The boy shifts his head again.",
+     "predicate": "head_shift",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    7
+   ],
+   "shot_description": {
+    "camera_view": "wider side view",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    12,
+    15,
+    16,
+    17,
+    19,
+    21,
+    22
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      3,
+      19
+     ],
+     "expected": "The Green-jersey boy is clearly visible wearing a broad white headband.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      1
+     ],
+     "expected": "The man is on the right.",
+     "predicate": "screen_right",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "expected": "The Gray-shirt boy and the gathered children occupy the left.",
+     "predicate": "gathered_left",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      1,
+      0,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "expected": "The man faces the Gray-shirt boy and the gathered children.",
+     "predicate": "faces_children",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      21,
+      22
+     ],
+     "expected": "The grass meets the dirt playing area.",
+     "predicate": "adjoining",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      9,
+      7
+     ],
+     "expected": "The scoreboard is beyond the playing area.",
+     "predicate": "scoreboard_beyond",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      10,
+      7
+     ],
+     "expected": "The brick buildings are beyond the playing area.",
+     "predicate": "buildings_beyond",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The boy looks up at the man.",
+     "predicate": "looks_up_at_man",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-8",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The man is much taller than the small boy.",
+     "predicate": "relative_height",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-9",
+     "entities": [
+      0
+     ],
+     "expected": "The boy ends the shot leaning upward.",
+     "predicate": "lean_upward",
+     "coordinate_frame": "world",
+     "quantifier": "end"
+    },
+    {
+     "id": "S4-spa-10",
+     "entities": [
+      0
+     ],
+     "expected": "The boy ends the shot with both arms spread outward.",
+     "predicate": "both_arms_out",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    },
+    {
+     "id": "S4-spa-11",
+     "entities": [
+      1
+     ],
+     "expected": "The man stays upright.",
+     "predicate": "upright",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-12",
+     "entities": [
+      1
+     ],
+     "expected": "The man keeps his arms low.",
+     "predicate": "arms_low",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-13",
+     "entities": [
+      2,
+      3,
+      0
+     ],
+     "expected": "The Navy-jersey boy and Green-jersey boy are behind the Gray-shirt boy.",
+     "predicate": "behind_small_boy",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-14",
+     "entities": [
+      2,
+      3
+     ],
+     "expected": "Both jersey boys stand.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-15",
+     "entities": [
+      2,
+      3
+     ],
+     "expected": "The two jersey boys are shoulder to shoulder.",
+     "predicate": "shoulder_to_shoulder",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-16",
+     "entities": [
+      2,
+      3
+     ],
+     "expected": "The two jersey boys have arms draped across their shoulders; exact arm ownership is unspecified.",
+     "predicate": "arms_draped",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-17",
+     "entities": [
+      5,
+      6
+     ],
+     "expected": "The other child keeps an arm around the taller child in gray.",
+     "predicate": "arm_around",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-18",
+     "entities": [
+      6,
+      5
+     ],
+     "expected": "The child in gray is taller than the child with an arm around them.",
+     "predicate": "relative_height",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The Gray-shirt boy shifts his upper body.",
+     "predicate": "upper_body_shift",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      1,
+      0,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "expected": "The man makes a small head turn toward the group.",
+     "predicate": "small_head_turn",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

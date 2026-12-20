@@ -1,0 +1,772 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "ueZdjaapq40_s00047_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Bob-haired woman",
+   "description": "A woman with a dark chin-length bob."
+  },
+  "1": {
+   "label": "character",
+   "name": "Dark-jacketed man",
+   "description": "A man with short dark hair and light facial hair."
+  },
+  "2": {
+   "label": "character",
+   "name": "Indistinct foreground figure",
+   "description": "An indistinct figure."
+  },
+  "3": {
+   "label": "location",
+   "name": "Storage interior",
+   "description": "A dim storage interior with subdued, muted lighting, filled with wrapped bales, with a spacious aisle."
+  },
+  "4": {
+   "label": "object",
+   "name": "Pale bale stacks",
+   "description": "A collection of pale wrapped bales with dark straps, forming stacks."
+  },
+  "5": {
+   "label": "object",
+   "name": "Tall orange bale stacks",
+   "description": "A collection of orange wrapped bales with dark straps, forming tall stacks."
+  },
+  "6": {
+   "label": "object",
+   "name": "Low orange seating bales",
+   "description": "A collection of low orange wrapped bales."
+  },
+  "7": {
+   "label": "object",
+   "name": "Bob-haired woman's top",
+   "description": "Orange-yellow patterned short-sleeved top with reddish-purple streaks and lightly ruffled sleeve edges, worn by the Bob-haired woman."
+  },
+  "8": {
+   "label": "object",
+   "name": "Bob-haired woman's trousers",
+   "description": "Loose white trousers worn by the Bob-haired woman."
+  },
+  "9": {
+   "label": "object",
+   "name": "Bob-haired woman's sneakers",
+   "description": "White sneakers worn by the Bob-haired woman."
+  },
+  "10": {
+   "label": "object",
+   "name": "Bob-haired woman's pendant necklace",
+   "description": "Necklace with a small round pendant worn by the Bob-haired woman."
+  },
+  "11": {
+   "label": "object",
+   "name": "Dark-jacketed man's jacket",
+   "description": "Open dark hooded jacket worn by the Dark-jacketed man."
+  },
+  "12": {
+   "label": "object",
+   "name": "Dark-jacketed man's T-shirt",
+   "description": "White T-shirt with a small chest graphic worn by the Dark-jacketed man."
+  },
+  "13": {
+   "label": "object",
+   "name": "Dark-jacketed man's shorts",
+   "description": "Black knee-length shorts worn by the Dark-jacketed man."
+  },
+  "14": {
+   "label": "object",
+   "name": "Dark-jacketed man's shoes",
+   "description": "Dark shoes worn by the Dark-jacketed man."
+  },
+  "15": {
+   "label": "object",
+   "name": "Open dark floor",
+   "description": "Open dark floor of the storage interior."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "Wide view",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      4
+     ],
+     "expected": "The pale bales form tall stacks.",
+     "predicate": "tall_stacks",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      5
+     ],
+     "expected": "The orange bales form tall stacks.",
+     "predicate": "tall_stacks",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      3,
+      4,
+      5
+     ],
+     "expected": "Bale stacks fill the storage interior.",
+     "predicate": "filled_with_bales",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "The woman is at screen left.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "The woman stands.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      0
+     ],
+     "expected": "Her hands are behind her back.",
+     "predicate": "hands_behind_back",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      0,
+      1,
+      15
+     ],
+     "expected": "The woman faces the man across the open floor.",
+     "predicate": "facing_across_floor",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-8",
+     "entities": [
+      15
+     ],
+     "expected": "The floor area is open.",
+     "predicate": "open_floor",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-9",
+     "entities": [
+      1,
+      6
+     ],
+     "expected": "The man sits on the low orange bales.",
+     "predicate": "seated_on",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-10",
+     "entities": [
+      6
+     ],
+     "expected": "The seating bales are low.",
+     "predicate": "low_height",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-11",
+     "entities": [
+      1
+     ],
+     "expected": "The man is at screen right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-12",
+     "entities": [
+      1
+     ],
+     "expected": "He keeps his hands near his lap.",
+     "predicate": "hands_near_lap",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-13",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The man looks toward the woman.",
+     "predicate": "gaze_toward",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-14",
+     "entities": [
+      3
+     ],
+     "expected": "The aisle is spacious.",
+     "predicate": "spacious",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-15",
+     "entities": [
+      11,
+      12
+     ],
+     "expected": "His jacket is worn over his T-shirt.",
+     "predicate": "clothing_layering",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-16",
+     "entities": [
+      6
+     ],
+     "expected": "The seating bales are at screen right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-17",
+     "entities": [
+      0,
+      4,
+      5
+     ],
+     "expected": "The woman is among the bale stacks.",
+     "predicate": "among_bale_stacks",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-18",
+     "entities": [
+      1,
+      4,
+      5
+     ],
+     "expected": "The man is among the bale stacks.",
+     "predicate": "among_bale_stacks",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The woman makes a small head adjustment.",
+     "predicate": "head_adjustment",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The woman makes a small posture adjustment.",
+     "predicate": "posture_adjustment",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The woman retains her position despite her small adjustments.",
+     "predicate": "retain_position",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S1-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "The man retains his position.",
+     "predicate": "retain_position",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "Medium close view; the bale markings are softly visible",
+    "camera_movement": "Steady view (camera held steady)",
+    "style": null
+   },
+   "presence": [
+    0,
+    3,
+    4,
+    7,
+    10
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "She keeps a serious expression.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-app-3",
+     "entities": [
+      3
+     ],
+     "expected": "Shadows are muted and greenish.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The woman stands.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "The woman is positioned against a backdrop of pale bale stacks.",
+     "predicate": "bale_backdrop",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      4
+     ],
+     "expected": "The pale bales are tightly stacked.",
+     "predicate": "tightly_stacked",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "She looks toward screen right.",
+     "predicate": "gaze_right",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "She turns her head toward screen left.",
+     "predicate": "head_turn_left",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "She returns to a nearly forward gaze.",
+     "predicate": "gaze_return",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "Her bob shifts slightly with her head turns.",
+     "predicate": "hair_shift",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "Her gaze and head movements are restrained.",
+     "predicate": "restrained_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": "Camera holds on the Dark-jacketed man",
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    11,
+    12,
+    13
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      1,
+      6
+     ],
+     "expected": "The man sits on the low orange wrapped bales.",
+     "predicate": "seated_on",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      6
+     ],
+     "expected": "The seating bales are low.",
+     "predicate": "low_height",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      1
+     ],
+     "expected": "He sits with his knees apart.",
+     "predicate": "knees_apart",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "His hands rest between his thighs.",
+     "predicate": "hands_between_thighs",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      1
+     ],
+     "expected": "He looks slightly toward screen left.",
+     "predicate": "gaze_left",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      5,
+      1
+     ],
+     "expected": "The orange bales rise behind the man.",
+     "predicate": "rising_backdrop",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      5
+     ],
+     "expected": "The rising orange bales are at screen right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-8",
+     "entities": [
+      4,
+      5
+     ],
+     "expected": "The pale stacks are farther screen left than the orange stacks.",
+     "predicate": "farther_left",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-9",
+     "entities": [
+      2
+     ],
+     "expected": "The foreground figure stands.",
+     "predicate": "standing",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-10",
+     "entities": [
+      2
+     ],
+     "expected": "The figure softly obscures the left foreground.",
+     "predicate": "foreground_occlusion",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-11",
+     "entities": [
+      1
+     ],
+     "expected": "The man's face remains clearly visible.",
+     "predicate": "face_clear",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-12",
+     "entities": [
+      1
+     ],
+     "expected": "The man's seated posture remains clearly visible.",
+     "predicate": "posture_clear",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-13",
+     "entities": [
+      11,
+      12
+     ],
+     "expected": "His jacket frames the visible T-shirt.",
+     "predicate": "shirt_framed_by_jacket",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "He makes restrained changes around his mouth.",
+     "predicate": "mouth_changes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "Framing keeps her upper body visible",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    3,
+    4,
+    7,
+    10
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "Her face has a serious expression.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "The woman is again positioned against the pale bale stacks.",
+     "predicate": "bale_backdrop",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "The woman remains upright.",
+     "predicate": "upright",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "She looks toward screen left.",
+     "predicate": "gaze_left",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      0,
+      10
+     ],
+     "expected": "Her round pendant is visible.",
+     "predicate": "pendant_visible",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "She turns her face slightly toward screen right.",
+     "predicate": "turn_right",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "She lowers her chin.",
+     "predicate": "lower_chin",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "She lowers her eyes to look down.",
+     "predicate": "lower_eyes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "She brings her head nearly forward again.",
+     "predicate": "head_return",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "Her movements are small.",
+     "predicate": "small_movements",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

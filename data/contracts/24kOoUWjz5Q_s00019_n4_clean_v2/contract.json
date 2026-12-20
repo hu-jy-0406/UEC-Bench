@@ -1,0 +1,661 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "24kOoUWjz5Q_s00019_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Reception woman",
+   "description": "A woman with long light-brown hair pulled back at the sides."
+  },
+  "1": {
+   "label": "character",
+   "name": "Striped-polo visitor",
+   "description": "A light-skinned blond man with softly tousled hair."
+  },
+  "2": {
+   "label": "location",
+   "name": "Reception area",
+   "description": "A warmly lit reception area."
+  },
+  "3": {
+   "label": "object",
+   "name": "Reception counter",
+   "description": "A tall counter with a glossy black top and a textured gray front."
+  },
+  "4": {
+   "label": "object",
+   "name": "Reception wall paneling",
+   "description": "Dark, reddish, polished wall panels."
+  },
+  "5": {
+   "label": "object",
+   "name": "Metallic trim",
+   "description": "Thin metallic trim, appearing as a thin horizontal metallic strip."
+  },
+  "6": {
+   "label": "object",
+   "name": "Waiting chairs",
+   "description": "A collection of green waiting chairs."
+  },
+  "7": {
+   "label": "object",
+   "name": "Potted plant",
+   "description": "A tall potted plant."
+  },
+  "8": {
+   "label": "object",
+   "name": "Shadowed leaves",
+   "description": "Shadowed leaves."
+  },
+  "9": {
+   "label": "object",
+   "name": "Reception woman's knit top",
+   "description": "Pale lavender knit top worn by the Reception woman."
+  },
+  "10": {
+   "label": "object",
+   "name": "Reception woman's headset",
+   "description": "Small microphone headset with a slim, curved microphone beside her cheek, worn by the Reception woman."
+  },
+  "11": {
+   "label": "object",
+   "name": "Visitor's polo",
+   "description": "Finely striped red polo with a red striped collar, worn by the Striped-polo visitor."
+  },
+  "12": {
+   "label": "object",
+   "name": "Visitor's undershirt",
+   "description": "White undershirt worn by the Striped-polo visitor."
+  },
+  "13": {
+   "label": "object",
+   "name": "Visitor's trousers",
+   "description": "Dark trousers worn by the Striped-polo visitor."
+  },
+  "14": {
+   "label": "object",
+   "name": "Visitor's backpack",
+   "description": "Large dark backpack with shoulder straps, carried on the Striped-polo visitor's back."
+  },
+  "15": {
+   "label": "object",
+   "name": "Reception area cream wall",
+   "description": "Plain cream wall of the reception area, with a vertical edge."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "Woman's reflection is visible in the counter.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-app-2",
+     "entities": [
+      1,
+      3
+     ],
+     "expected": "Visitor's reflection is visible in the counter.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "Woman is seated.",
+     "predicate": "seated",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "Woman is behind the counter.",
+     "predicate": "behind",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      4,
+      0
+     ],
+     "expected": "Wall panels are behind the woman.",
+     "predicate": "behind",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      5,
+      0
+     ],
+     "expected": "Trim is behind the woman.",
+     "predicate": "behind",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      6,
+      2
+     ],
+     "expected": "Waiting chairs occupy the visitor side.",
+     "predicate": "visitor_side",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      7,
+      2
+     ],
+     "expected": "Potted plant occupies the visitor side.",
+     "predicate": "visitor_side",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      11,
+      12
+     ],
+     "expected": "Polo is worn over the undershirt.",
+     "predicate": "clothing_layering",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-8",
+     "entities": [
+      1,
+      3
+     ],
+     "expected": "Visitor's raised hands are near the counter.",
+     "predicate": "hands_near_counter",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-9",
+     "entities": [
+      0
+     ],
+     "expected": "Woman remains on screen left.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S1-spa-10",
+     "entities": [
+      1
+     ],
+     "expected": "Visitor remains on screen right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      1,
+      3
+     ],
+     "expected": "Visitor takes the final steps from screen right to the counter.",
+     "predicate": "approaches",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "Woman looks up.",
+     "predicate": "looks_up",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "Visitor raises his hands slightly.",
+     "predicate": "raises_hands",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Close-up that holds on the visitor.",
+    "camera_movement": "Holds on the visitor.",
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    11,
+    12,
+    14,
+    15
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "Visitor has a toothy smile.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      1,
+      11,
+      14
+     ],
+     "expected": "Polo collar is visible between backpack shoulder straps.",
+     "predicate": "collar_between_straps",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      1,
+      12,
+      14
+     ],
+     "expected": "Undershirt is visible between backpack shoulder straps.",
+     "predicate": "undershirt_between_straps",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      15
+     ],
+     "expected": "Visible wall edge is vertical.",
+     "predicate": "edge_orientation",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      1,
+      15
+     ],
+     "expected": "Visitor is seen against the wall.",
+     "predicate": "wall_background",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      1
+     ],
+     "expected": "Visitor looks slightly left of camera.",
+     "predicate": "gaze",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "Visitor's smile softens.",
+     "predicate": "smile_softens",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "Visitor makes small mouth movements.",
+     "predicate": "mouth_movements",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "Visitor's smile opens into a broad smile again.",
+     "predicate": "smile_broadens",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "Visitor maintains subtle head movement throughout the shot.",
+     "predicate": "head_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    4,
+    5,
+    8,
+    9,
+    10
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "Woman has an open, friendly smile.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "Woman keeps her gaze slightly lifted.",
+     "predicate": "upward_gaze",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "Woman looks toward screen right.",
+     "predicate": "gaze_right",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0,
+      9
+     ],
+     "expected": "Woman's hair falls over her top.",
+     "predicate": "hair_over_top",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      4,
+      0
+     ],
+     "expected": "Paneling is behind the woman.",
+     "predicate": "behind",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      5
+     ],
+     "expected": "Strip is horizontal.",
+     "predicate": "orientation",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      5,
+      0
+     ],
+     "expected": "Strip is behind the woman.",
+     "predicate": "behind",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      8,
+      0
+     ],
+     "expected": "Leaves are behind the woman.",
+     "predicate": "behind",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "Woman makes small mouth movements.",
+     "predicate": "mouth_movements",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "Woman makes a slight head tilt.",
+     "predicate": "head_tilt",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "Woman settles into a gentle closed-mouth smile.",
+     "predicate": "settles_smile",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Head-and-shoulders view.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    11,
+    14,
+    15
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      1,
+      15
+     ],
+     "expected": "Visitor appears against the reception wall.",
+     "predicate": "wall_background",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      1,
+      11,
+      14
+     ],
+     "expected": "Backpack straps remain over the visitor's polo.",
+     "predicate": "straps_over_polo",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      1
+     ],
+     "expected": "Visitor looks slightly left of camera.",
+     "predicate": "gaze",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "Visitor develops a toothy smile.",
+     "predicate": "develops_smile",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "Visitor raises his eyebrows.",
+     "predicate": "raises_eyebrows",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "Visitor widens his eyes.",
+     "predicate": "widens_eyes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "Visitor relaxes into a smaller smile.",
+     "predicate": "relaxes_smile",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": [
+  {
+   "id": "X-1",
+   "shot_ids": [
+    "Shot2",
+    "Shot4"
+   ],
+   "dimension": "spatial",
+   "entities": [
+    1
+   ],
+   "expected": "Visitor's Shot4 position matches his previous Shot2 position.",
+   "predicate": "matching_position",
+   "coordinate_frame": "camera",
+   "quantifier": "cross_shot"
+  }
+ ]
+}

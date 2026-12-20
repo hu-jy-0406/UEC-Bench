@@ -1,0 +1,1272 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "l1B1_jQnlFk_s00005_n8_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Olive-shirted man",
+   "description": "Light-skinned man with short swept-back brown hair."
+  },
+  "1": {
+   "label": "character",
+   "name": "Shirtless man",
+   "description": "Muscular, dark-skinned, shirtless man with a bare chest, a shaved head, shaped mustache and facial hair around his mouth."
+  },
+  "2": {
+   "label": "location",
+   "name": "Communal washroom",
+   "description": "Gray-tiled communal washroom lit by cool light."
+  },
+  "3": {
+   "label": "object",
+   "name": "Stainless counter",
+   "description": "Long stainless-steel counter."
+  },
+  "4": {
+   "label": "object",
+   "name": "Washroom mirror",
+   "description": "Broad washroom mirror."
+  },
+  "5": {
+   "label": "object",
+   "name": "Mirror ledge",
+   "description": "Ledge at the mirror that supports the toiletry cans."
+  },
+  "6": {
+   "label": "object",
+   "name": "Toiletry cans",
+   "description": "Toiletry cans."
+  },
+  "7": {
+   "label": "object",
+   "name": "Red signs",
+   "description": "Red signs with white lettering."
+  },
+  "8": {
+   "label": "object",
+   "name": "Gold necklace pair",
+   "description": "Two gold necklaces, including an 85 pendant."
+  },
+  "9": {
+   "label": "object",
+   "name": "Reflected doorway",
+   "description": "Doorway that appears reflected in the mirror."
+  },
+  "10": {
+   "label": "object",
+   "name": "Round basins",
+   "description": "Round sink basins."
+  },
+  "11": {
+   "label": "object",
+   "name": "Chrome taps",
+   "description": "Chrome taps."
+  },
+  "12": {
+   "label": "object",
+   "name": "Tiled partition",
+   "description": "Gray tiled partition."
+  },
+  "13": {
+   "label": "object",
+   "name": "Red doorway",
+   "description": "Red doorway."
+  },
+  "14": {
+   "label": "object",
+   "name": "Olive-shirted man's shirt",
+   "description": "Olive collared shirt with an open collar worn by the olive-shirted man over a white undershirt."
+  },
+  "15": {
+   "label": "object",
+   "name": "Olive-shirted man's undershirt",
+   "description": "White undershirt worn by the olive-shirted man beneath the olive collared shirt."
+  },
+  "16": {
+   "label": "object",
+   "name": "Olive-shirted man's sunglasses",
+   "description": "Dark sunglasses hanging from the shirt opening against the white undershirt of the olive-shirted man."
+  },
+  "17": {
+   "label": "object",
+   "name": "Olive-shirted man's watch",
+   "description": "Watch worn on one hand of the olive-shirted man."
+  },
+  "18": {
+   "label": "object",
+   "name": "Olive-shirted man's trousers",
+   "description": "Dark trousers worn by the olive-shirted man."
+  },
+  "19": {
+   "label": "object",
+   "name": "Shirtless man's ear stud",
+   "description": "Small ear stud worn by the shirtless man."
+  },
+  "20": {
+   "label": "object",
+   "name": "Washroom tiled walls",
+   "description": "Tiled walls of the washroom."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Chest-up view",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    14,
+    15,
+    16
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "Lips are parted.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "Raised hand has loosely curled fingers.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "Man is beside the counter.",
+     "predicate": "beside",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "Man looks offscreen right.",
+     "predicate": "gaze",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      6,
+      5
+     ],
+     "expected": "Toiletry cans remain on the mirror ledge.",
+     "predicate": "supported_on",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      5,
+      0
+     ],
+     "expected": "Mirror ledge is behind the man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      9,
+      4
+     ],
+     "expected": "Doorway appears in the mirror reflection in the earlier view referenced by Shot3.",
+     "predicate": "reflected_in",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "Man is beside the mirror.",
+     "predicate": "beside",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "Man gradually closes his eyes.",
+     "predicate": "close_eyes",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "Man inclines his head.",
+     "predicate": "incline_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "Man lifts one hand beside his shoulder.",
+     "predicate": "lift_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "Lifted hand settles slightly lower.",
+     "predicate": "lower_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Slightly low upper-chest view",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    4,
+    7,
+    8,
+    19
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "Lips are pressed together.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      1,
+      4
+     ],
+     "expected": "Mirror is behind the man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      1,
+      8
+     ],
+     "expected": "Man wears the necklaces.",
+     "predicate": "worn",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      1
+     ],
+     "expected": "Man keeps his gaze offscreen left.",
+     "predicate": "gaze",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "Man holds upright.",
+     "predicate": "posture",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      1,
+      7
+     ],
+     "expected": "Signs are behind the man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "Man makes a small head adjustment.",
+     "predicate": "adjust_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "Man makes a small shoulder adjustment.",
+     "predicate": "adjust_shoulders",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    14,
+    15,
+    16,
+    17
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "Both raised hands are loosely curled.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "Man has an emphatic facial expression.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "Man is beside the counter.",
+     "predicate": "beside",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "Man looks offscreen right.",
+     "predicate": "gaze",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "One hand is raised beside his face.",
+     "predicate": "hand_position",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      6,
+      5
+     ],
+     "expected": "Toiletries are on the mirror ledge.",
+     "predicate": "supported_on",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      9,
+      4
+     ],
+     "expected": "Doorway is reflected in the mirror.",
+     "predicate": "reflected_in",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0,
+      17
+     ],
+     "expected": "Man lifts his watch-wearing hand near his head.",
+     "predicate": "lift_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "Man leans forward.",
+     "predicate": "lean_forward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "Man brings both hands up near his chest.",
+     "predicate": "raise_hands",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "Man furrows his brow.",
+     "predicate": "furrow_brow",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "Man moves his mouth.",
+     "predicate": "move_mouth",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-6",
+     "entities": [
+      0
+     ],
+     "expected": "Thumb and fingers draw into a small pinching gesture.",
+     "predicate": "pinching_gesture",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    4,
+    7,
+    8
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      1,
+      2
+     ],
+     "expected": "Tile grid forms the man's background.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      8,
+      1
+     ],
+     "expected": "Necklaces rest on his chest.",
+     "predicate": "resting_on",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "Man looks offscreen left.",
+     "predicate": "gaze",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      1,
+      7
+     ],
+     "expected": "Signs form the man's background.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "Man stands upright.",
+     "predicate": "stand",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "Man narrows his eyes.",
+     "predicate": "narrow_eyes",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "One corner of his mouth lifts slightly.",
+     "predicate": "lift_mouth_corner",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "Man parts his lips.",
+     "predicate": "part_lips",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-5",
+     "entities": [
+      1
+     ],
+     "expected": "The man turns his head a little farther to his own left.",
+     "predicate": "turn_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot5",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    3,
+    4,
+    14,
+    15,
+    16
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S5-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "Brow stays furrowed.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "Thumb and fingers are loosely gathered.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S5-spa-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "Man is beside the counter.",
+     "predicate": "beside",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "Man holds a small raised-hand gesture.",
+     "predicate": "hand_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "Head is slightly inclined.",
+     "predicate": "head_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "Eyes are directed offscreen right.",
+     "predicate": "gaze",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S5-spa-5",
+     "entities": [
+      0,
+      14,
+      15,
+      2
+     ],
+     "expected": "Gray tiles form the background behind the man's visible clothing.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-6",
+     "entities": [
+      0,
+      14,
+      15,
+      3
+     ],
+     "expected": "Stainless counter surfaces form the background behind the man's visible clothing.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-7",
+     "entities": [
+      0,
+      16,
+      2
+     ],
+     "expected": "Sunglasses are visible against the gray-tile background.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-spa-8",
+     "entities": [
+      0,
+      16,
+      3
+     ],
+     "expected": "Sunglasses are visible against the stainless-surface background.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S5-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "Man makes a restrained finger adjustment.",
+     "predicate": "adjust_fingers",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "Lips change shape.",
+     "predicate": "change_lip_shape",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S5-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "Man holds the adjusted pose.",
+     "predicate": "hold_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot6",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Upper-chest composition",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    4,
+    7,
+    8
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S6-spa-1",
+     "entities": [
+      1,
+      4
+     ],
+     "expected": "Mirror forms the man's background.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-spa-2",
+     "entities": [
+      1
+     ],
+     "expected": "Man keeps his eyes directed offscreen left.",
+     "predicate": "gaze",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-spa-3",
+     "entities": [
+      1
+     ],
+     "expected": "Shoulders remain broadly squared.",
+     "predicate": "shoulder_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-spa-4",
+     "entities": [
+      8,
+      1
+     ],
+     "expected": "Necklaces stay visible against his chest.",
+     "predicate": "against_chest",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S6-spa-5",
+     "entities": [
+      1,
+      7
+     ],
+     "expected": "Signs form the man's background.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S6-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "Man closes his parted lips.",
+     "predicate": "close_lips",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "Head shifts slightly forward.",
+     "predicate": "shift_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "Man forms a pronounced rounded mouth shape.",
+     "predicate": "round_mouth",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S6-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "Man presses his lips together again.",
+     "predicate": "press_lips",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot7",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Wider composition that exposes the man's trousers and shirt",
+    "camera_movement": "Framing shifts left with the man's movement in a continuous view",
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    3,
+    4,
+    10,
+    11,
+    12,
+    13,
+    14,
+    18
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S7-spa-1",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "Man begins beside the counter.",
+     "predicate": "beside",
+     "coordinate_frame": "world",
+     "quantifier": "start"
+    },
+    {
+     "id": "S7-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "One hand is raised at the start.",
+     "predicate": "hand_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "start"
+    },
+    {
+     "id": "S7-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "His back comes to face the camera.",
+     "predicate": "facing",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S7-spa-4",
+     "entities": [
+      3,
+      10
+     ],
+     "expected": "Basins are fitted along the counter.",
+     "predicate": "fixtures",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S7-spa-5",
+     "entities": [
+      3,
+      11
+     ],
+     "expected": "Taps are fitted at the counter.",
+     "predicate": "fixtures",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S7-spa-6",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "Man is still beside the counter at the end.",
+     "predicate": "beside",
+     "coordinate_frame": "world",
+     "quantifier": "end"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S7-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "Man lowers the raised hand.",
+     "predicate": "lower_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S7-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "Man moves back.",
+     "predicate": "move_back",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S7-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "Man turns toward screen left.",
+     "predicate": "turn",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S7-mot-4",
+     "entities": [
+      0,
+      10
+     ],
+     "expected": "Man walks away along the sinks.",
+     "predicate": "walk_along",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S7-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "Man opens his arms outward.",
+     "predicate": "open_arms",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot8",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    4,
+    7,
+    8,
+    20
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S8-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "Mouth is wide open during the forward lean.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S8-app-2",
+     "entities": [
+      1
+     ],
+     "expected": "Brow is tightly drawn.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S8-app-3",
+     "entities": [
+      1
+     ],
+     "expected": "Lips are closed at the end.",
+     "quantifier": "end"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S8-spa-1",
+     "entities": [
+      1,
+      20
+     ],
+     "expected": "Man appears in the recurring tiled-wall view.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S8-spa-2",
+     "entities": [
+      1
+     ],
+     "expected": "Thrust arm extends beyond the frame edge.",
+     "predicate": "extends_out_of_frame",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S8-spa-3",
+     "entities": [
+      1
+     ],
+     "expected": "Man ends with a fixed offscreen-left gaze.",
+     "predicate": "gaze",
+     "coordinate_frame": "screen",
+     "quantifier": "end"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S8-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "Man leans forward.",
+     "predicate": "lean_forward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S8-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "Man closes his mouth.",
+     "predicate": "close_mouth",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S8-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "Man thrusts one arm toward the upper-left foreground.",
+     "predicate": "thrust_arm",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S8-mot-4",
+     "entities": [
+      1
+     ],
+     "expected": "Man opens his mouth again.",
+     "predicate": "open_mouth",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S8-mot-5",
+     "entities": [
+      8,
+      1
+     ],
+     "expected": "Necklaces shift against his chest with the gesture.",
+     "predicate": "shift_against_chest",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S8-mot-6",
+     "entities": [
+      1
+     ],
+     "expected": "Man brings the arm back out of the foreground.",
+     "predicate": "withdraw_arm",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": [
+  {
+   "id": "X-1",
+   "shot_ids": [
+    "Shot1",
+    "Shot3"
+   ],
+   "dimension": "appearance",
+   "entities": [
+    2
+   ],
+   "expected": "The gray tiles retain their appearance from the earlier view.",
+   "quantifier": "cross_shot"
+  },
+  {
+   "id": "X-2",
+   "shot_ids": [
+    "Shot1",
+    "Shot3"
+   ],
+   "dimension": "appearance",
+   "entities": [
+    6
+   ],
+   "expected": "The mirror-ledge toiletries retain their appearance from the earlier view.",
+   "quantifier": "cross_shot"
+  },
+  {
+   "id": "X-3",
+   "shot_ids": [
+    "Shot1",
+    "Shot3"
+   ],
+   "dimension": "appearance",
+   "entities": [
+    9
+   ],
+   "expected": "The reflected doorway retains its appearance from the earlier view.",
+   "quantifier": "cross_shot"
+  },
+  {
+   "id": "X-4",
+   "shot_ids": [
+    "Shot2",
+    "Shot6"
+   ],
+   "dimension": "spatial",
+   "entities": [
+    1
+   ],
+   "expected": "Shot6 preserves the upper-chest composition established in Shot2.",
+   "predicate": "same_composition_as",
+   "coordinate_frame": "camera",
+   "quantifier": "cross_shot"
+  }
+ ]
+}

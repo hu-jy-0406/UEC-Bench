@@ -1,0 +1,779 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "WItUr-qHHBw_s00042_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Man in dark cap",
+   "description": "A light-skinned adult man with short stubble."
+  },
+  "1": {
+   "label": "location",
+   "name": "Domestic dining interior",
+   "description": "A dim domestic dining area with low, cool illumination and deep shadows, the same dim interior in all four shots."
+  },
+  "2": {
+   "label": "object",
+   "name": "Rounded dining table",
+   "description": "A wooden dining table with a rounded, heavily grained tabletop and a curved edge."
+  },
+  "3": {
+   "label": "object",
+   "name": "Two tabletop specks",
+   "description": "Two tiny dark specks."
+  },
+  "4": {
+   "label": "object",
+   "name": "Baby doll",
+   "description": "A doll with a bald, pale, molded head, rounded cheeks, dark eyes, and a pale blue-gray fabric torso."
+  },
+  "5": {
+   "label": "object",
+   "name": "Handheld flashlight",
+   "description": "A small, dark handheld flashlight, lit, with a glowing cool blue-white lens and a strap."
+  },
+  "6": {
+   "label": "object",
+   "name": "White-framed double doors",
+   "description": "A set of double doors with white frames."
+  },
+  "7": {
+   "label": "object",
+   "name": "Door blinds",
+   "description": "Blinds that cover the white-framed double doors."
+  },
+  "8": {
+   "label": "object",
+   "name": "Kitchen cabinet",
+   "description": "A pale kitchen cabinet."
+  },
+  "9": {
+   "label": "object",
+   "name": "Dining chairs",
+   "description": "A group of wooden dining chairs."
+  },
+  "10": {
+   "label": "object",
+   "name": "Narrow framed wall picture",
+   "description": "A narrow, vertical picture in a frame, hung on a wall."
+  },
+  "11": {
+   "label": "object",
+   "name": "Pleated-shade lamp",
+   "description": "A lamp with a pleated cream shade and a tall brown base."
+  },
+  "12": {
+   "label": "object",
+   "name": "Wooden staircase",
+   "description": "A wooden staircase."
+  },
+  "13": {
+   "label": "object",
+   "name": "Side table",
+   "description": "A side table."
+  },
+  "14": {
+   "label": "object",
+   "name": "Doll's red chair",
+   "description": "A small red wooden chair."
+  },
+  "15": {
+   "label": "object",
+   "name": "White interior doors",
+   "description": "White interior doors."
+  },
+  "16": {
+   "label": "object",
+   "name": "Man's cap",
+   "description": "Dark baseball cap worn by the man."
+  },
+  "17": {
+   "label": "object",
+   "name": "Man's jacket",
+   "description": "Open dark jacket worn by the man."
+  },
+  "18": {
+   "label": "object",
+   "name": "Man's shirt",
+   "description": "Light, partly unbuttoned open-neck shirt worn by the man."
+  },
+  "19": {
+   "label": "object",
+   "name": "Man's trousers",
+   "description": "Brown trousers worn by the man."
+  },
+  "20": {
+   "label": "object",
+   "name": "Room wall",
+   "description": "Wall of the room on the right of the view, on which the narrow picture hangs."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "Begins close to the tabletop; shallow focus transfers from the wood to the doll's face.",
+    "camera_movement": "Gentle reframe over the shot.",
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      4
+     ],
+     "expected": "The doll has cool teal highlights and deep shadows.",
+     "quantifier": "throughout"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      3,
+      2
+     ],
+     "expected": "The specks are on the tabletop surface.",
+     "predicate": "on_surface",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      4,
+      2
+     ],
+     "expected": "The doll is behind the tabletop.",
+     "predicate": "behind_table",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      4
+     ],
+     "expected": "The doll is seated.",
+     "predicate": "seated",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      2
+     ],
+     "expected": "The curved table edge recedes toward the right side of the image as the view changes, without requiring table movement.",
+     "predicate": "edge_recedes_screen_right",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      4
+     ],
+     "expected": "More of the doll becomes visible as the view changes.",
+     "predicate": "increased_reveal",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      4
+     ],
+     "expected": "The doll remains still.",
+     "predicate": "still",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The man stands.",
+     "predicate": "standing",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "The man holds the flashlight in his right hand.",
+     "predicate": "right_hand_hold",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      5,
+      0
+     ],
+     "expected": "The flashlight is beside the man's cheek.",
+     "predicate": "beside_cheek",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      5,
+      1
+     ],
+     "expected": "The flashlight's glowing lens is directed toward the room.",
+     "predicate": "light_toward_room",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      5,
+      0
+     ],
+     "expected": "The man keeps the flashlight raised.",
+     "predicate": "kept_raised",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      7
+     ],
+     "expected": "The blinds are closed.",
+     "predicate": "closed",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-7",
+     "entities": [
+      7,
+      6
+     ],
+     "expected": "The blinds cover the double doors.",
+     "predicate": "cover_doors",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-8",
+     "entities": [
+      6,
+      0
+     ],
+     "expected": "The double doors are behind the man.",
+     "predicate": "behind_man",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-9",
+     "entities": [
+      8
+     ],
+     "expected": "The kitchen cabinet sits to the left in the view.",
+     "predicate": "left_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-10",
+     "entities": [
+      9
+     ],
+     "expected": "The dining chairs sit to the left in the view.",
+     "predicate": "left_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-11",
+     "entities": [
+      10,
+      20
+     ],
+     "expected": "The framed picture is on the wall on the right of the view.",
+     "predicate": "right_wall",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-12",
+     "entities": [
+      11
+     ],
+     "expected": "The lamp shade obscures part of the left foreground.",
+     "predicate": "foreground_occlusion",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The man subtly shifts his stance.",
+     "predicate": "stance_shift",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The man adjusts his head angle.",
+     "predicate": "head_adjustment",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "The man adjusts the flashlight angle.",
+     "predicate": "flashlight_angle_adjustment",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    9,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      11
+     ],
+     "expected": "The lamp glows.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-app-2",
+     "entities": [
+      11,
+      1
+     ],
+     "expected": "The lamp's warm pool of light sits within the room's cool, deep shadows.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      11,
+      13
+     ],
+     "expected": "The lamp's base stands on the side table.",
+     "predicate": "supported_on_side_table",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      4,
+      14
+     ],
+     "expected": "The doll sits on the small red chair.",
+     "predicate": "seated_on_chair",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      14,
+      2
+     ],
+     "expected": "The doll's chair is beside the dining table.",
+     "predicate": "beside_table",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The man's movement takes place beside the dining table.",
+     "predicate": "movement_beside_table",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "The man holds the flashlight near his face while moving.",
+     "predicate": "holds_near_face",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      5,
+      0
+     ],
+     "expected": "The flashlight strap hangs below the man's hand.",
+     "predicate": "hangs_below_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      0
+     ],
+     "expected": "The man holds a side-on stance.",
+     "predicate": "side_on_stance",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-8",
+     "entities": [
+      9,
+      1
+     ],
+     "expected": "The dining chairs frame the depicted room space.",
+     "predicate": "frames_space",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-9",
+     "entities": [
+      15,
+      1
+     ],
+     "expected": "The white interior doors frame the depicted room space.",
+     "predicate": "frames_space",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-10",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "The man's movement remains separate from the seated doll, with no contact.",
+     "predicate": "separate_without_contact",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      4
+     ],
+     "expected": "The doll remains still.",
+     "predicate": "still",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The man moves a short distance from the right toward center-left of the view.",
+     "predicate": "short_right_to_center_left_move",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man turns his head toward the left side of the room, without requiring a screen-left turn.",
+     "predicate": "head_turn_left",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The man turns his upper body toward the left side of the room, without requiring a screen-left turn.",
+     "predicate": "upper_body_turn_left",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "Frontal view of the room.",
+    "camera_movement": "Gentle rightward reframe following the man.",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    5,
+    6,
+    7,
+    10,
+    11,
+    16,
+    17,
+    18
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      7,
+      6
+     ],
+     "expected": "The blinds cover the doors.",
+     "predicate": "cover_doors",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      10
+     ],
+     "expected": "The wall picture is vertically oriented.",
+     "predicate": "vertical_orientation",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      10,
+      1
+     ],
+     "expected": "The picture is on the room's wall.",
+     "predicate": "on_wall",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      6,
+      0
+     ],
+     "expected": "The blind-covered doors are behind the man.",
+     "predicate": "behind_man",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      10,
+      0
+     ],
+     "expected": "The wall picture is behind the man.",
+     "predicate": "behind_man",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      11
+     ],
+     "expected": "Only a portion of the lamp appears at the far left of the image.",
+     "predicate": "partial_far_left",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      5,
+      0
+     ],
+     "expected": "The man keeps the flashlight beside his cheek and shoulder during his approach.",
+     "predicate": "kept_beside_cheek_and_shoulder",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-spa-8",
+     "entities": [
+      1
+     ],
+     "expected": "The room background shifts left in the image as the view reframes; this does not require physical room movement.",
+     "predicate": "background_shifts_screen_left",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-9",
+     "entities": [
+      0
+     ],
+     "expected": "The man's upper body fills more of the image as he approaches.",
+     "predicate": "upper_body_larger_in_frame",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-10",
+     "entities": [
+      0
+     ],
+     "expected": "The man finishes partly cropped at the right image edge.",
+     "predicate": "partly_cropped_right",
+     "coordinate_frame": "screen",
+     "quantifier": "end"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "The man approaches, continuing forward toward the camera.",
+     "predicate": "approaches_forward",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The man moves toward screen right.",
+     "predicate": "moves_screen_right",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "The man lowers his gaze while moving forward.",
+     "predicate": "lowers_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": [
+  {
+   "id": "X-1",
+   "shot_ids": [
+    "Shot2",
+    "Shot3"
+   ],
+   "dimension": "spatial",
+   "entities": [
+    1
+   ],
+   "expected": "Shot3 shows a wider view of the same room than the preceding shot.",
+   "predicate": "wider_view_than",
+   "coordinate_frame": "camera",
+   "quantifier": "cross_shot"
+  }
+ ]
+}

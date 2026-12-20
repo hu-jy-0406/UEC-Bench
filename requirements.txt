@@ -1,0 +1,30 @@
+# One Python 3.12 environment for the whole evaluator (pipeline, WeDetect, Grounding DINO, DINOv2).
+# These are the versions the paper's evaluation used where they matter. Install torch first:
+#   pip install torch==2.7.1 torchvision==0.22.1 --index-url https://download.pytorch.org/whl/cu126
+# then:  pip install -r requirements.txt
+# then Grounding DINO from source (needs nvcc / CUDA_HOME for its CUDA op):
+#   pip install --no-build-isolation git+https://github.com/IDEA-Research/GroundingDINO.git
+numpy==1.26.4
+pillow==11.3.0
+opencv-python==4.11.0.86
+onnxruntime
+transformers==5.5.4
+tokenizers==0.22.2
+accelerate==1.13.0
+safetensors
+huggingface_hub
+timm==1.0.27
+supervision==0.22.0
+addict==2.4.0
+yapf==0.40.2
+pycocotools==2.0.11
+scipy==1.16.3
+scikit-image==0.26.0
+pandas
+jsonschema==4.25.0
+imageio==2.37.3
+imageio-ffmpeg==0.6.0
+av==13.1.0
+decord==0.6.0
+einops==0.8.2
+pytest

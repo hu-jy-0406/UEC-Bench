@@ -1,0 +1,595 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "EZpeL_WigOw_s00006_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Man",
+   "description": "Man with short tousled dark hair, a mustache, a short beard and dark tattoo bands on his right upper arm."
+  },
+  "1": {
+   "label": "location",
+   "name": "Kitchen dining area",
+   "description": "Kitchen dining area."
+  },
+  "2": {
+   "label": "object",
+   "name": "Doorway",
+   "description": "Dark doorway."
+  },
+  "3": {
+   "label": "object",
+   "name": "Kitchen table",
+   "description": "White kitchen table with a pale tabletop."
+  },
+  "4": {
+   "label": "object",
+   "name": "Chairs",
+   "description": "Chairs."
+  },
+  "5": {
+   "label": "object",
+   "name": "Striped blind",
+   "description": "Broad gray striped blind."
+  },
+  "6": {
+   "label": "object",
+   "name": "Cabinet doors",
+   "description": "Pale cabinet doors."
+  },
+  "7": {
+   "label": "object",
+   "name": "Extractor hood",
+   "description": "Black extractor hood."
+  },
+  "8": {
+   "label": "object",
+   "name": "Backsplash",
+   "description": "Tiled backsplash reflecting warm light."
+  },
+  "9": {
+   "label": "object",
+   "name": "Paper packet",
+   "description": "Large, flat, creased brown paper packet in a folded paper form, with a wrinkled surface bearing the handwritten words “Don't open” in thin dark strokes."
+  },
+  "10": {
+   "label": "object",
+   "name": "Foreground edge",
+   "description": "Pale edge."
+  },
+  "11": {
+   "label": "object",
+   "name": "Man's shirt",
+   "description": "Gray shirt worn by the Man."
+  },
+  "12": {
+   "label": "object",
+   "name": "Man's trousers",
+   "description": "Dark trousers worn by the Man."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "view through a dark doorway into the kitchen dining area",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    11,
+    12
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      2
+     ],
+     "expected": "The doorway is dark with deep shadows.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-app-2",
+     "entities": [
+      1
+     ],
+     "expected": "The kitchen dining area is softly lit.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-app-3",
+     "entities": [
+      1,
+      2
+     ],
+     "expected": "The room is brighter than the shadowed doorway.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      3,
+      1
+     ],
+     "expected": "The table is in the kitchen dining area.",
+     "predicate": "inside",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      3,
+      5
+     ],
+     "expected": "The table is beneath the blind.",
+     "predicate": "beneath",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "His hands are near the table surface as he leans forward.",
+     "predicate": "hands_near_surface",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "He sits at the table.",
+     "predicate": "seated_position",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "He looks down.",
+     "predicate": "gaze",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      4,
+      1
+     ],
+     "expected": "The chairs are in the kitchen dining area.",
+     "predicate": "inside",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      4,
+      5
+     ],
+     "expected": "The chairs are beneath the blind.",
+     "predicate": "beneath",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "He enters from the right of the view.",
+     "predicate": "enters",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "He approaches the table.",
+     "predicate": "approaches",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "He leans forward.",
+     "predicate": "leans",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "He sits down.",
+     "predicate": "sits",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "low frontal medium close view; a blurred pale foreground edge partly obscures the left side",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "His brow is furrowed.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "He looks downward.",
+     "predicate": "gaze",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      6,
+      0
+     ],
+     "expected": "The cabinet doors are behind the man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      7,
+      0
+     ],
+     "expected": "The extractor hood is behind the man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      0,
+      9
+     ],
+     "expected": "He looks at the packet to study it.",
+     "predicate": "examines",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      9,
+      0
+     ],
+     "expected": "The packet is held across his lower chest.",
+     "predicate": "held_position",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      10
+     ],
+     "expected": "The edge is in the foreground and partly obscures the left side of the view.",
+     "predicate": "foreground_occlusion",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      0,
+      9
+     ],
+     "expected": "He raises the packet into view with both hands.",
+     "predicate": "raises",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      0,
+      9
+     ],
+     "expected": "He adjusts the packet's angle.",
+     "predicate": "adjusts_angle",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": "close view",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    3,
+    9
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      9
+     ],
+     "expected": "Its surface bears the clearly readable words “Don't open”.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      9
+     ],
+     "expected": "The packet fills the view.",
+     "predicate": "frame_occupancy",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      9,
+      3
+     ],
+     "expected": "The packet is above the tabletop.",
+     "predicate": "above",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0,
+      9
+     ],
+     "expected": "Hands hold the packet's edges.",
+     "predicate": "grip",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      0,
+      9
+     ],
+     "expected": "The right thumb rests against the packet's front.",
+     "predicate": "thumb_contact",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      9
+     ],
+     "expected": "The warning remains visible during the angle adjustment.",
+     "predicate": "warning_exposure",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      9
+     ],
+     "expected": "The packet's contents are concealed from view.",
+     "predicate": "contents_concealed",
+     "coordinate_frame": "camera",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0,
+      9
+     ],
+     "expected": "The hands subtly adjust the packet's angle.",
+     "predicate": "adjusts_angle",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    1
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    6,
+    7,
+    8,
+    9,
+    11
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "His brow is furrowed during the glance.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      0,
+      9
+     ],
+     "expected": "He holds the packet across his lower chest.",
+     "predicate": "held_position",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "He looks down.",
+     "predicate": "gaze",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "He ends upright.",
+     "predicate": "upright_pose",
+     "coordinate_frame": "world",
+     "quantifier": "end"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "He ends with his back to the viewer.",
+     "predicate": "back_to_viewer",
+     "coordinate_frame": "camera",
+     "quantifier": "end"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "He glances toward screen right.",
+     "predicate": "glances",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      0,
+      9
+     ],
+     "expected": "He adjusts the packet between his hands.",
+     "predicate": "adjusts",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "He turns away.",
+     "predicate": "turns_away",
+     "coordinate_frame": "none",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": [
+  {
+   "id": "X-1",
+   "shot_ids": [
+    "Shot2",
+    "Shot4"
+   ],
+   "dimension": "spatial",
+   "entities": [
+    0
+   ],
+   "expected": "Shot4 is back in the same kitchen view as the earlier frontal view of Shot2.",
+   "predicate": "same_view_as",
+   "coordinate_frame": "camera",
+   "quantifier": "cross_shot"
+  }
+ ]
+}

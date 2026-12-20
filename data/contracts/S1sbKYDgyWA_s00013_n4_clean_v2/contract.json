@@ -1,0 +1,727 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "S1sbKYDgyWA_s00013_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Gray-sweater man",
+   "description": "A light-skinned man with tousled dark hair."
+  },
+  "1": {
+   "label": "character",
+   "name": "Gray-vest man",
+   "description": "A lean dark-skinned man."
+  },
+  "2": {
+   "label": "character",
+   "name": "Black-hooded man",
+   "description": "A muscular man."
+  },
+  "3": {
+   "label": "character",
+   "name": "Bearded plaid-shirt man",
+   "description": "An older dark-skinned man with short hair and a graying beard."
+  },
+  "4": {
+   "label": "location",
+   "name": "Institutional washroom",
+   "description": "The same dim, hazy institutional washroom across all four shots, with beige tiles."
+  },
+  "5": {
+   "label": "object",
+   "name": "Washbasin rows",
+   "description": "Parallel rows of white washbasins."
+  },
+  "6": {
+   "label": "object",
+   "name": "Washroom mirrors",
+   "description": "Rectangular mirrors."
+  },
+  "7": {
+   "label": "object",
+   "name": "Fluorescent lights",
+   "description": "Cold fluorescent lights."
+  },
+  "8": {
+   "label": "object",
+   "name": "Exposed conduit",
+   "description": "Exposed conduit."
+  },
+  "9": {
+   "label": "object",
+   "name": "Washroom door",
+   "description": "The washroom door."
+  },
+  "10": {
+   "label": "object",
+   "name": "White urinal",
+   "description": "A white urinal."
+  },
+  "11": {
+   "label": "object",
+   "name": "Numbered plumbing fixtures",
+   "description": "A group of numbered plumbing fixtures."
+  },
+  "12": {
+   "label": "object",
+   "name": "Right partition",
+   "description": "A partition of the washroom."
+  },
+  "13": {
+   "label": "object",
+   "name": "Gray-sweater man's sweater",
+   "description": "Gray sweater worn by the gray-sweater man."
+  },
+  "14": {
+   "label": "object",
+   "name": "Gray-sweater man's trousers",
+   "description": "Dark trousers worn by the gray-sweater man."
+  },
+  "15": {
+   "label": "object",
+   "name": "Gray-vest man's head covering",
+   "description": "Black head covering worn by the gray-vest man."
+  },
+  "16": {
+   "label": "object",
+   "name": "Gray-vest man's vest",
+   "description": "Open light-gray sleeveless hooded vest worn by the gray-vest man."
+  },
+  "17": {
+   "label": "object",
+   "name": "Gray-vest man's tank top",
+   "description": "White tank top worn by the gray-vest man beneath the vest."
+  },
+  "18": {
+   "label": "object",
+   "name": "Gray-vest man's trousers",
+   "description": "Red trousers worn by the gray-vest man."
+  },
+  "19": {
+   "label": "object",
+   "name": "Black-hooded man's hood",
+   "description": "Black hood worn by the black-hooded man."
+  },
+  "20": {
+   "label": "object",
+   "name": "Black-hooded man's outfit",
+   "description": "Sleeveless black outfit with red shoulder accents worn by the black-hooded man."
+  },
+  "21": {
+   "label": "object",
+   "name": "Black-hooded man's wristbands",
+   "description": "Dark wristbands worn by the black-hooded man."
+  },
+  "22": {
+   "label": "object",
+   "name": "Bearded man's plaid shirt",
+   "description": "Open dark red plaid shirt worn by the bearded plaid-shirt man, over a pale undershirt."
+  },
+  "23": {
+   "label": "object",
+   "name": "Bearded man's undershirt",
+   "description": "Pale undershirt worn by the bearded plaid-shirt man beneath the plaid shirt."
+  },
+  "24": {
+   "label": "object",
+   "name": "Bearded man's trousers",
+   "description": "Gray trousers worn by the bearded plaid-shirt man."
+  },
+  "25": {
+   "label": "object",
+   "name": "Washroom tiled walls",
+   "description": "Tiled wall of the washroom."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    4
+   ],
+   "shot_description": {
+    "camera_view": "Wide composition",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    13,
+    14,
+    15,
+    16,
+    18,
+    19,
+    20,
+    21
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      5
+     ],
+     "expected": "The washbasins form parallel rows.",
+     "predicate": "parallel_rows",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      4
+     ],
+     "expected": "The washroom aisle is narrow.",
+     "predicate": "narrow_aisle",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      0,
+      1,
+      2,
+      4
+     ],
+     "expected": "The three specified men stand along the washroom aisle.",
+     "predicate": "stand_along_aisle",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      0,
+      5
+     ],
+     "expected": "The gray-sweater man is at the left sinks.",
+     "predicate": "at_left_sinks",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      0
+     ],
+     "expected": "His hands are near his abdomen.",
+     "predicate": "hands_near_abdomen",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      1
+     ],
+     "expected": "The gray-vest man is in the right foreground.",
+     "predicate": "right_foreground",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      2,
+      4
+     ],
+     "expected": "The black-hooded man is farther down the aisle.",
+     "predicate": "farther_down_aisle",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-8",
+     "entities": [
+      2
+     ],
+     "expected": "He holds his hands together at his chest.",
+     "predicate": "hands_together_at_chest",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "The gray-sweater man turns toward the gray-vest man.",
+     "predicate": "turn_toward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "The gray-vest man makes a small stance adjustment.",
+     "predicate": "adjust_stance",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "The gray-vest man dips his gaze.",
+     "predicate": "dip_gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    4
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    4,
+    8,
+    9,
+    10,
+    15,
+    16,
+    17,
+    18,
+    25
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "He maintains an intent expression.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      1,
+      4
+     ],
+     "expected": "The gray-vest man stands near the washroom's entrance corner.",
+     "predicate": "stand_near_entrance_corner",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      17,
+      16
+     ],
+     "expected": "His tank top is visible beneath his vest.",
+     "predicate": "tank_top_beneath_vest",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      1,
+      15
+     ],
+     "expected": "His head covering trails behind his neck.",
+     "predicate": "covering_behind_neck",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "His arms hang low.",
+     "predicate": "arms_low",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      1
+     ],
+     "expected": "He maintains his look toward frame-left.",
+     "predicate": "look_left",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      8,
+      25
+     ],
+     "expected": "The conduit runs down the wall.",
+     "predicate": "runs_down_wall",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-7",
+     "entities": [
+      9
+     ],
+     "expected": "The door is at frame-left.",
+     "predicate": "left_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-8",
+     "entities": [
+      10
+     ],
+     "expected": "The urinal's edge is visible at frame-right.",
+     "predicate": "edge_at_right",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "He shifts his weight slightly.",
+     "predicate": "shift_weight",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "He moves his mouth.",
+     "predicate": "move_mouth",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      9
+     ],
+     "expected": "The door slowly swings toward closed, without requiring full closure.",
+     "predicate": "swing_toward_closed",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    4
+   ],
+   "shot_description": {
+    "camera_view": "Framing in which the two men's upper bodies fill the view",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    4,
+    5,
+    6,
+    13,
+    19
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The gray-sweater man fills the left foreground.",
+     "predicate": "left_foreground",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "The gray-sweater man is seen in profile.",
+     "predicate": "profile_view",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      2,
+      0
+     ],
+     "expected": "The black-hooded man faces the gray-sweater man.",
+     "predicate": "face_other_man",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      2,
+      5
+     ],
+     "expected": "The black-hooded man is beside the right-hand sinks.",
+     "predicate": "beside_right_sinks",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      2,
+      6
+     ],
+     "expected": "The black-hooded man is beside the mirrors.",
+     "predicate": "beside_mirrors",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The men remain engaged in the raised-arm struggle at the shot's end.",
+     "predicate": "raised_arm_struggle",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      4,
+      0,
+      2
+     ],
+     "expected": "The tiled washroom is visible behind the two men at the shot's end.",
+     "predicate": "tiled_washroom_behind_men",
+     "coordinate_frame": "camera",
+     "quantifier": "end"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The gray-sweater man turns toward the black-hooded man.",
+     "predicate": "turn_toward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      2
+     ],
+     "expected": "The black-hooded man lowers his clasped hands from his chest.",
+     "predicate": "lower_clasped_hands",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      2,
+      0
+     ],
+     "expected": "The black-hooded man closes the distance to the gray-sweater man.",
+     "predicate": "close_distance",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      2,
+      0
+     ],
+     "expected": "The black-hooded man's arm comes across toward the gray-sweater man's head; contact with the head is not required.",
+     "predicate": "arm_across_toward_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "The gray-sweater man ducks.",
+     "predicate": "duck",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-6",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The gray-sweater man brings both forearms up against the black-hooded man's extended arm.",
+     "predicate": "raise_both_forearms_against_arm",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    4
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": "Gentle leftward following pan that keeps his upper body in view",
+    "style": null
+   },
+   "presence": [
+    3,
+    4,
+    11,
+    12,
+    22,
+    23,
+    24
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      3,
+      11
+     ],
+     "expected": "The bearded man is beside the numbered plumbing fixtures.",
+     "predicate": "beside_fixtures",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      12
+     ],
+     "expected": "The partition is at the right.",
+     "predicate": "right_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      22,
+      23
+     ],
+     "expected": "His plaid shirt is worn over his undershirt.",
+     "predicate": "shirt_over_undershirt",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      3
+     ],
+     "expected": "Both hands are at his waistband during his movement.",
+     "predicate": "hands_at_waistband",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      3
+     ],
+     "expected": "The bearded plaid-shirt man looks toward his own left and front.",
+     "predicate": "look_left_front",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      4,
+      3
+     ],
+     "expected": "The numbered tiles are behind the bearded man.",
+     "predicate": "tiles_behind_man",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      3,
+      12
+     ],
+     "expected": "The bearded man comes into view from the right partition.",
+     "predicate": "come_into_view",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      3
+     ],
+     "expected": "He moves a short distance toward his own left.",
+     "predicate": "move_left",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      3
+     ],
+     "expected": "The bearded man's small movement is slow.",
+     "predicate": "move_slowly",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

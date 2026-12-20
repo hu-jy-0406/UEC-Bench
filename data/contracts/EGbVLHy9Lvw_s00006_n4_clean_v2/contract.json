@@ -1,0 +1,925 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "EGbVLHy9Lvw_s00006_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Tall robed figure",
+   "description": "Tall figure with a stark white face with dark eye surrounds."
+  },
+  "1": {
+   "label": "character",
+   "name": "Lavender-coated figure",
+   "description": "Lavender-coated figure."
+  },
+  "2": {
+   "label": "character",
+   "name": "White-overalled figure",
+   "description": "Shaggy dark-haired figure."
+  },
+  "3": {
+   "label": "location",
+   "name": "Vast hall",
+   "description": "Vast hall."
+  },
+  "4": {
+   "label": "object",
+   "name": "Long scythe",
+   "description": "Long scythe with a curved gray shaft."
+  },
+  "5": {
+   "label": "object",
+   "name": "Monumental staircase",
+   "description": "Monumental pale staircase with broad curved lower steps."
+  },
+  "6": {
+   "label": "object",
+   "name": "Luminous mist",
+   "description": "Luminous mist."
+  },
+  "7": {
+   "label": "object",
+   "name": "Statue rows",
+   "description": "Rows of large, pale, human-shaped statues; the rows are one collection."
+  },
+  "8": {
+   "label": "object",
+   "name": "Statue pedestals",
+   "description": "Square pedestals supporting the statues."
+  },
+  "9": {
+   "label": "object",
+   "name": "Column bases",
+   "description": "Enormous, massive column bases; the bases are one collection."
+  },
+  "10": {
+   "label": "object",
+   "name": "Magenta glow",
+   "description": "Small, soft-edged magenta glow."
+  },
+  "11": {
+   "label": "object",
+   "name": "Tall figure's robe",
+   "description": "Black hooded robe worn by the Tall robed figure."
+  },
+  "12": {
+   "label": "object",
+   "name": "Tall figure's apron",
+   "description": "Lavender ruffled apron worn by the Tall robed figure."
+  },
+  "13": {
+   "label": "object",
+   "name": "Tall figure's hat",
+   "description": "Broad lavender hat with a small flower worn by the Tall robed figure."
+  },
+  "14": {
+   "label": "object",
+   "name": "Lavender-coated figure's coat",
+   "description": "Oversized lavender double-breasted coat worn by the Lavender-coated figure."
+  },
+  "15": {
+   "label": "object",
+   "name": "Lavender-coated figure's hat",
+   "description": "Small hat matching the coat, worn by the Lavender-coated figure."
+  },
+  "16": {
+   "label": "object",
+   "name": "Lavender-coated figure's shirt",
+   "description": "Yellow shirt with green plaid collar and cuffs worn by the Lavender-coated figure."
+  },
+  "17": {
+   "label": "object",
+   "name": "White-overalled figure's hat",
+   "description": "Broad pale lavender hat worn by the White-overalled figure."
+  },
+  "18": {
+   "label": "object",
+   "name": "White-overalled figure's overalls",
+   "description": "White bib overalls worn by the White-overalled figure."
+  },
+  "19": {
+   "label": "object",
+   "name": "White-overalled figure's layers",
+   "description": "Red and tan layers worn by the White-overalled figure."
+  },
+  "20": {
+   "label": "object",
+   "name": "Hall floor",
+   "description": "Pale floor of the vast hall, softly lit."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "Viewed from slightly above",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      20
+     ],
+     "expected": "The hall floor is softly lit.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0,
+      1,
+      2,
+      20
+     ],
+     "expected": "All three figures stand on the hall floor.",
+     "predicate": "standing_on",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0,
+      1,
+      2
+     ],
+     "expected": "The three figures stand close together.",
+     "predicate": "grouped",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "Tall robed figure is at screen left.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      1
+     ],
+     "expected": "Lavender-coated figure is at screen center.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      1,
+      0,
+      2
+     ],
+     "expected": "Lavender-coated figure stands slightly forward of the other two figures.",
+     "predicate": "forward_offset",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      2
+     ],
+     "expected": "White-overalled figure is at screen right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "Tall robed figure holds the scythe by its shaft.",
+     "predicate": "holding",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-8",
+     "entities": [
+      4
+     ],
+     "expected": "The scythe is upright.",
+     "predicate": "orientation",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-9",
+     "entities": [
+      0,
+      1,
+      2
+     ],
+     "expected": "All three figures look upward.",
+     "predicate": "gaze",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      2
+     ],
+     "expected": "White-overalled figure turns toward the center of the group.",
+     "predicate": "turn",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      2
+     ],
+     "expected": "White-overalled figure redirects their gaze upward.",
+     "predicate": "redirect_gaze",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-3",
+     "entities": [
+      0,
+      1,
+      2
+     ],
+     "expected": "The figures retain their positions.",
+     "predicate": "position_steady",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S1-mot-4",
+     "entities": [
+      0,
+      1,
+      2
+     ],
+     "expected": "The figures make only small natural facial changes.",
+     "predicate": "facial_changes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-5",
+     "entities": [
+      0,
+      1,
+      2
+     ],
+     "expected": "The figures make only small natural head changes.",
+     "predicate": "head_changes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "Symmetrical extreme-wide view",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    11,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      3
+     ],
+     "expected": "The light is soft and washed-out.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      5
+     ],
+     "expected": "The staircase fills a symmetrical composition.",
+     "predicate": "composition",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      5,
+      6
+     ],
+     "expected": "The staircase rises into the luminous mist.",
+     "predicate": "rises_into",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      7,
+      5
+     ],
+     "expected": "Rows of statues border the ascent.",
+     "predicate": "border_in_rows",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      7,
+      8
+     ],
+     "expected": "The statues stand on the pedestals.",
+     "predicate": "supported_by",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      9
+     ],
+     "expected": "Column bases are at the edges of the view.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      0,
+      1,
+      2
+     ],
+     "expected": "The trio is at bottom center.",
+     "predicate": "group_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-7",
+     "entities": [
+      0,
+      1,
+      2,
+      5
+     ],
+     "expected": "The trio appears tiny against the monumental architecture.",
+     "predicate": "relative_scale",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-8",
+     "entities": [
+      0,
+      1,
+      2
+     ],
+     "expected": "All three figures stand.",
+     "predicate": "pose",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-9",
+     "entities": [
+      0,
+      1,
+      2,
+      5
+     ],
+     "expected": "The trio faces the stairs.",
+     "predicate": "facing",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-10",
+     "entities": [
+      2
+     ],
+     "expected": "White-overalled figure is on the left.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-11",
+     "entities": [
+      1
+     ],
+     "expected": "Lavender-coated figure is in the middle.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-12",
+     "entities": [
+      0
+     ],
+     "expected": "Tall robed figure is on the right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-13",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "Tall robed figure holds the scythe.",
+     "predicate": "holding",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-14",
+     "entities": [
+      4
+     ],
+     "expected": "The scythe is upright.",
+     "predicate": "orientation",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      0,
+      1,
+      2
+     ],
+     "expected": "The trio retains its positions.",
+     "predicate": "position_steady",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": "Steeply downward view along the staircase",
+    "camera_movement": "Architectural view kept steady",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    5,
+    7,
+    9,
+    10,
+    11,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      10
+     ],
+     "expected": "At its left-of-center appearance, the glow is smaller than at its lower-view appearance.",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-app-2",
+     "entities": [
+      10
+     ],
+     "expected": "At upper center, the glow is smaller still than at its left-of-center appearance.",
+     "quantifier": "end"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0,
+      1,
+      2
+     ],
+     "expected": "The trio appears distant.",
+     "predicate": "distance",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0,
+      1,
+      2
+     ],
+     "expected": "The trio is at upper center.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0,
+      1,
+      2,
+      20
+     ],
+     "expected": "The trio stands on the floor.",
+     "predicate": "standing_on",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      0,
+      1,
+      2
+     ],
+     "expected": "The trio remains grouped together.",
+     "predicate": "grouped",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      5
+     ],
+     "expected": "The steps fill the foreground.",
+     "predicate": "foreground",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      7,
+      5
+     ],
+     "expected": "Statues border the steps.",
+     "predicate": "border",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      9,
+      5,
+      7
+     ],
+     "expected": "Column bases lie beyond the foreground steps and bordering statues.",
+     "predicate": "beyond",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-8",
+     "entities": [
+      0,
+      1
+     ],
+     "expected": "Tall robed figure is screen-left of Lavender-coated figure.",
+     "predicate": "left_of",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-9",
+     "entities": [
+      2,
+      1
+     ],
+     "expected": "White-overalled figure is screen-right of Lavender-coated figure.",
+     "predicate": "right_of",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-10",
+     "entities": [
+      10
+     ],
+     "expected": "The glow appears near lower center.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-11",
+     "entities": [
+      10
+     ],
+     "expected": "The glow appears left of center.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-12",
+     "entities": [
+      10
+     ],
+     "expected": "The glow's final appearance is near upper center.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "end"
+    },
+    {
+     "id": "S3-spa-13",
+     "entities": [
+      10,
+      0,
+      1,
+      2
+     ],
+     "expected": "The final glow is below the trio.",
+     "predicate": "below",
+     "coordinate_frame": "screen",
+     "quantifier": "end"
+    },
+    {
+     "id": "S3-spa-14",
+     "entities": [
+      10,
+      0,
+      1,
+      2
+     ],
+     "expected": "The glow remains spatially separated from the trio at the end.",
+     "predicate": "separated",
+     "coordinate_frame": "screen",
+     "quantifier": "end"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      10
+     ],
+     "expected": "The glow shifts toward the lower right.",
+     "predicate": "shift",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0,
+      1,
+      2
+     ],
+     "expected": "The trio remains in place.",
+     "predicate": "position_steady",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    3
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      2
+     ],
+     "expected": "White-overalled figure's lips are slightly parted.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      0,
+      1,
+      2,
+      20
+     ],
+     "expected": "All three figures stand on the hall floor.",
+     "predicate": "standing_on",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "Tall robed figure stands at screen left.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      1
+     ],
+     "expected": "Lavender-coated figure stands at screen center.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      1,
+      0,
+      2
+     ],
+     "expected": "Lavender-coated figure stands slightly forward of the other two figures.",
+     "predicate": "forward_offset",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      2
+     ],
+     "expected": "White-overalled figure stands at screen right.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "Tall robed figure holds the scythe.",
+     "predicate": "holding",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      4
+     ],
+     "expected": "The scythe is upright.",
+     "predicate": "orientation",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-8",
+     "entities": [
+      0,
+      1,
+      2
+     ],
+     "expected": "All three figures look upward.",
+     "predicate": "gaze",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-9",
+     "entities": [
+      1
+     ],
+     "expected": "Lavender-coated figure keeps both arms low.",
+     "predicate": "arm_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "throughout"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      0,
+      1,
+      2
+     ],
+     "expected": "The trio remains nearly motionless.",
+     "predicate": "nearly_motionless",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      0,
+      1,
+      2
+     ],
+     "expected": "The figures make small natural facial changes.",
+     "predicate": "facial_changes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

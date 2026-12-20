@@ -1,0 +1,736 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "qX12wNUuKHs_s00023_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Man",
+   "description": "Man with short brown hair."
+  },
+  "1": {
+   "label": "character",
+   "name": "Woman",
+   "description": "Blonde woman with short side-parted hair."
+  },
+  "2": {
+   "label": "location",
+   "name": "Woodland stopping place",
+   "description": "Green woodland, the place where the SUV has stopped."
+  },
+  "3": {
+   "label": "object",
+   "name": "SUV",
+   "description": "Boxy metallic green SUV."
+  },
+  "4": {
+   "label": "object",
+   "name": "Roof rails",
+   "description": "Roof rails of the SUV."
+  },
+  "5": {
+   "label": "object",
+   "name": "Mirrors",
+   "description": "Black mirrors of the SUV."
+  },
+  "6": {
+   "label": "object",
+   "name": "Windshield",
+   "description": "The SUV's windshield."
+  },
+  "7": {
+   "label": "object",
+   "name": "Low branches",
+   "description": "Low, leafy woodland branches."
+  },
+  "8": {
+   "label": "object",
+   "name": "Face mask",
+   "description": "Curved yellow face mask with a pale yellow surface, branching black cracks, dark eye openings, round red cheeks and red lips; in Shot1 it is described only as a pale curved item."
+  },
+  "9": {
+   "label": "object",
+   "name": "Mask strap",
+   "description": "A thin dark strap of the mask."
+  },
+  "10": {
+   "label": "object",
+   "name": "Undergrowth",
+   "description": "The woodland undergrowth."
+  },
+  "11": {
+   "label": "object",
+   "name": "Open side window",
+   "description": "The SUV's open side window."
+  },
+  "12": {
+   "label": "object",
+   "name": "Front seat",
+   "description": "Gray front seat of the SUV."
+  },
+  "13": {
+   "label": "object",
+   "name": "Steering wheel",
+   "description": "The SUV's steering wheel."
+  },
+  "14": {
+   "label": "object",
+   "name": "Dashboard",
+   "description": "Dark dashboard of the SUV."
+  },
+  "15": {
+   "label": "object",
+   "name": "Opposite window",
+   "description": "The SUV window opposite the viewing side window."
+  },
+  "16": {
+   "label": "object",
+   "name": "Sun visor",
+   "description": "Gray sun visor of the SUV."
+  },
+  "17": {
+   "label": "object",
+   "name": "Man's plaid shirt",
+   "description": "Open red-and-black checked (plaid) shirt worn by the man."
+  },
+  "18": {
+   "label": "object",
+   "name": "Man's T-shirt",
+   "description": "Pale graphic T-shirt worn by the man."
+  },
+  "19": {
+   "label": "object",
+   "name": "Man's jeans",
+   "description": "Light blue jeans worn by the man."
+  },
+  "20": {
+   "label": "object",
+   "name": "Man's shoes",
+   "description": "Dark shoes worn by the man."
+  },
+  "21": {
+   "label": "object",
+   "name": "Woman's denim jacket",
+   "description": "Faded blue denim jacket worn by the woman."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": "Gentle reframing to the left to reveal the man",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    17,
+    18,
+    19,
+    20,
+    21
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      6
+     ],
+     "expected": "The windshield is layered with tree reflections.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-app-2",
+     "entities": [
+      2
+     ],
+     "expected": "The woodland is dappled.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      3
+     ],
+     "expected": "The SUV fills the right foreground.",
+     "predicate": "framing",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      4,
+      3
+     ],
+     "expected": "The rails are on the SUV's roof.",
+     "predicate": "mounted_on",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      5,
+      3
+     ],
+     "expected": "The mirrors belong to the SUV.",
+     "predicate": "attached_to",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      1,
+      3
+     ],
+     "expected": "The woman sits inside the SUV.",
+     "predicate": "seated_inside",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The man is beside the SUV.",
+     "predicate": "beside",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      7
+     ],
+     "expected": "The branches are low.",
+     "predicate": "low_position",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-7",
+     "entities": [
+      0,
+      8
+     ],
+     "expected": "He looks down at the item.",
+     "predicate": "gaze",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-8",
+     "entities": [
+      0,
+      8
+     ],
+     "expected": "He holds the item near his waist.",
+     "predicate": "holds_near_waist",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "The man takes a few steps to his own left toward the low branches.",
+     "predicate": "steps_left",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "The man stops walking.",
+     "predicate": "stops",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Medium view",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    7,
+    8,
+    9,
+    17
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "The man is among the low leafy branches.",
+     "predicate": "among",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      7,
+      2
+     ],
+     "expected": "The low branches are beside the SUV's woodland stopping place.",
+     "predicate": "branch_position",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      0,
+      8
+     ],
+     "expected": "The mask stays on his face as he lowers his hands, turns and begins walking away.",
+     "predicate": "keeps_mask_on",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      7
+     ],
+     "expected": "The branches are low.",
+     "predicate": "low_position",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      0,
+      8
+     ],
+     "expected": "He lifts the face mask from his hands.",
+     "predicate": "lifts_mask",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      0,
+      8
+     ],
+     "expected": "He places the mask over his face.",
+     "predicate": "puts_on_mask",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      0,
+      9
+     ],
+     "expected": "He pulls the strap over his head.",
+     "predicate": "pulls_strap",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-4",
+     "entities": [
+      0,
+      8
+     ],
+     "expected": "He adjusts the mask's edges with both hands.",
+     "predicate": "adjusts_mask",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-5",
+     "entities": [
+      0
+     ],
+     "expected": "He lowers his hands.",
+     "predicate": "lowers_hands",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-6",
+     "entities": [
+      0
+     ],
+     "expected": "The man turns to his own left.",
+     "predicate": "turns_left",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-7",
+     "entities": [
+      0
+     ],
+     "expected": "He begins walking out of view; a completed exit is not required.",
+     "predicate": "begins_exit",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Wider, frontal view",
+    "camera_movement": "Hold on the SUV after the man's departure",
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    8,
+    10,
+    17
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      6
+     ],
+     "expected": "The windshield has dense reflections of leaves and sky.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-app-2",
+     "entities": [
+      2
+     ],
+     "expected": "The woodland is sun-dappled.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      3
+     ],
+     "expected": "The SUV is seen frontally.",
+     "predicate": "frontal_view",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      3,
+      2
+     ],
+     "expected": "Woodland surrounds the SUV.",
+     "predicate": "surrounded_by",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "The man is at the far left.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      0,
+      8
+     ],
+     "expected": "The man wears the mask while departing.",
+     "predicate": "wears_mask",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      1,
+      6
+     ],
+     "expected": "The woman remains seated behind the windshield.",
+     "predicate": "seated_behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      1,
+      6
+     ],
+     "expected": "The windshield reflections overlay the view of the woman.",
+     "predicate": "reflection_overlay",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0,
+      10
+     ],
+     "expected": "He steps high through the undergrowth.",
+     "predicate": "high_steps",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He walks out of frame to the left.",
+     "predicate": "exits_left",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "She makes a small head movement.",
+     "predicate": "head_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Seen through the SUV's open side window",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    1,
+    2,
+    3,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    21
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      2
+     ],
+     "expected": "The visible woodland is softly lit.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      11,
+      3
+     ],
+     "expected": "The SUV's side window is open.",
+     "predicate": "window_state",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      1,
+      11
+     ],
+     "expected": "The woman is seen through the open side window.",
+     "predicate": "viewed_through",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      1,
+      12
+     ],
+     "expected": "The woman sits in the front seat.",
+     "predicate": "seated_in",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      13,
+      1
+     ],
+     "expected": "The steering wheel is ahead of the woman.",
+     "predicate": "ahead_of",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      14,
+      1
+     ],
+     "expected": "The dashboard is ahead of the woman.",
+     "predicate": "ahead_of",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      2,
+      15
+     ],
+     "expected": "Woodland is visible through the opposite window.",
+     "predicate": "visible_through",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      15,
+      11
+     ],
+     "expected": "The woodland-view window is opposite the viewing side window.",
+     "predicate": "opposite",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-8",
+     "entities": [
+      1
+     ],
+     "expected": "She looks upward.",
+     "predicate": "gaze",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      1,
+      14
+     ],
+     "expected": "She draws her right hand back from the central dashboard.",
+     "predicate": "withdraws_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      1,
+      12
+     ],
+     "expected": "She settles against the seat.",
+     "predicate": "settles_back",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      1,
+      16
+     ],
+     "expected": "She raises her right hand to the sun visor.",
+     "predicate": "raises_hand",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      1,
+      16
+     ],
+     "expected": "She folds the sun visor down toward the windshield; the windshield need not be visible.",
+     "predicate": "folds_visor_down",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-5",
+     "entities": [
+      1
+     ],
+     "expected": "She leans forward slightly.",
+     "predicate": "leans_forward",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

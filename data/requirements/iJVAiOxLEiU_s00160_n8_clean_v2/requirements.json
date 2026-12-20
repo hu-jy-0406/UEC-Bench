@@ -1,0 +1,4563 @@
+{
+  "schema_version": "episode_requirements_v1",
+  "episode_id": "iJVAiOxLEiU_s00160_n8_clean_v2",
+  "source_contract": "data/contracts/iJVAiOxLEiU_s00160_n8_clean_v2/contract_with_evidence.json",
+  "source_contract_sha256": "0c5022c4a0eae54958cd40ac260ef78e36a743d72d44b1f77c67f015e29e68b6",
+  "model_contract_sha256": "de1022587f3daa12302069cd8fa54ac30e404a2bccb188e7860a938487a1f966",
+  "compiler": {
+    "episode_requirements.py": "bef238091e4db0317027eecafdf221128da6d88ffca624b817fd15c95767b4b6",
+    "vl_vv_branch_common.py": "fd4b96f8ccf12c7754f05eea44b2429700fc767982cfbfbdba11b764c679cacf",
+    "vl_vv_requirement_answers.py": "9387a348a74913a362c60a139a9cd477c4e3991aae870d431a57421c7fa266c3",
+    "episode_contract.py": "2eb6036da28bd4c53d960d1ebb27853ee25a4709d30e5f6f886e3f91e37b8058",
+    "run_vl_vv_detection.py": "1a1fef5ea0f2e6179d7928d56549c7c0eade1c1d536178d7a49851d0f7aee26c"
+  },
+  "shot_ids": [
+    "Shot1",
+    "Shot2",
+    "Shot3",
+    "Shot4",
+    "Shot5",
+    "Shot6",
+    "Shot7",
+    "Shot8"
+  ],
+  "template": [
+    {
+      "row_id": "EN:4@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "4",
+      "name": "Fibrous material",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-4",
+          "kind": "entity_description",
+          "text": "Pink, wet, layered fibrous material with fine pale strands."
+        },
+        {
+          "item_id": "S1-pre-4",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Fibrous material: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "4"
+          ]
+        },
+        {
+          "item_id": "S1-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "reveal_strands",
+          "expected": "The material's slight shift reveals strands.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "4"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:5@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "5",
+      "name": "Metal edges",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-5",
+          "kind": "entity_description",
+          "text": "Reflective metal edges."
+        },
+        {
+          "item_id": "S1-pre-5",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Metal edges: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:6@Shot1",
+      "kind": "entity",
+      "shot_id": "Shot1",
+      "entity_label": "6",
+      "name": "Pale surface",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S1-des-6",
+          "kind": "entity_description",
+          "text": "Pale surface."
+        },
+        {
+          "item_id": "S1-pre-6",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Pale surface: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "6"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot1",
+      "kind": "relations",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "against",
+          "expected": "The material is against the metal edges.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "4",
+            "5"
+          ]
+        },
+        {
+          "item_id": "S1-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "above",
+          "expected": "The material and metal-edge arrangement is above the pale surface.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "4",
+            "5",
+            "6"
+          ]
+        },
+        {
+          "item_id": "S1-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "reveal_surface",
+          "expected": "The shifting material reveals a little more of the pale surface.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "4",
+            "6"
+          ]
+        },
+        {
+          "item_id": "S1-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "shift",
+          "expected": "The material shifts slightly against the metal.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "4",
+            "5"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot1",
+      "kind": "camera",
+      "shot_id": "Shot1",
+      "items": [
+        {
+          "item_id": "S1-cam-view",
+          "kind": "camera",
+          "text": "Extreme macro insert in very shallow focus"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "0",
+      "name": "Bruised man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-0",
+          "kind": "entity_description",
+          "text": "Man with tousled short dark hair, a short beard, purple bruising around his right eye, and small pale strips beneath it."
+        },
+        {
+          "item_id": "S2-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Bruised man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated",
+          "expected": "The man is sitting.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "head_pose",
+          "expected": "His head is bowed.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "gaze",
+          "expected": "His eyes are lowered.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "composition",
+          "expected": "His upper body is centered in the view.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "shoulder_pose",
+          "expected": "His shoulders remain low.",
+          "quantifier": "throughout",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lip_motion",
+          "expected": "His lips move subtly.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S2-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "jaw_motion",
+          "expected": "His jaw moves subtly.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "2",
+      "name": "Light-walled interior",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-2",
+          "kind": "entity_description",
+          "text": "Plain interior."
+        },
+        {
+          "item_id": "S2-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Light-walled interior: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:13@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "13",
+      "name": "Bruised man's white shirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-13",
+          "kind": "entity_description",
+          "text": "White shirt with an open white collar worn by the bruised man."
+        },
+        {
+          "item_id": "S2-pre-13",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Bruised man's white shirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "13"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:14@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "14",
+      "name": "Bruised man's tie",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-14",
+          "kind": "entity_description",
+          "text": "Dark blue tie hanging loose, worn by the bruised man."
+        },
+        {
+          "item_id": "S2-pre-14",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Bruised man's tie: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "14"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:19@Shot2",
+      "kind": "entity",
+      "shot_id": "Shot2",
+      "entity_label": "19",
+      "name": "Interior walls",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S2-des-19",
+          "kind": "entity_description",
+          "text": "Light-colored walls of the plain interior."
+        },
+        {
+          "item_id": "S2-pre-19",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Interior walls: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "19"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot2",
+      "kind": "camera",
+      "shot_id": "Shot2",
+      "items": [
+        {
+          "item_id": "S2-cam-view",
+          "kind": "camera",
+          "text": "Upper-body view"
+        },
+        {
+          "item_id": "S2-cam-move",
+          "kind": "camera",
+          "text": "Camera holds the view steady"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot1->Shot2",
+      "kind": "transition",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S2-cut",
+          "kind": "transition",
+          "text": "Shot1->Shot2: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "0",
+      "name": "Bruised man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-0",
+          "kind": "entity_description",
+          "text": "Man with tousled short dark hair, a short beard, purple bruising around his right eye, and small pale strips beneath it."
+        },
+        {
+          "item_id": "S3-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Bruised man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Purple bruising around his right eye is clearly visible.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Small pale strips beneath his right eye are clearly visible.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-app-3",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "He holds his lips closed.",
+          "quantifier": "exists",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "face_composition",
+          "expected": "His face fills the view.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "face_angle",
+          "expected": "His face is seen at a slight angle.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "lowered_face",
+          "expected": "His face is initially lowered.",
+          "quantifier": "start",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "gaze",
+          "expected": "He fixes his eyes forward, slightly toward screen right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "dip_face",
+          "expected": "He dips his lowered face.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S3-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lift_head",
+          "expected": "He lifts his head.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:2@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "2",
+      "name": "Light-walled interior",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-2",
+          "kind": "entity_description",
+          "text": "Plain interior."
+        },
+        {
+          "item_id": "S3-pre-2",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Light-walled interior: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:7@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "7",
+      "name": "Brown furnishing",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-7",
+          "kind": "entity_description",
+          "text": "Brown furnishing of unspecified type."
+        },
+        {
+          "item_id": "S3-pre-7",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Brown furnishing: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "7"
+          ]
+        },
+        {
+          "item_id": "S3-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "screen_position",
+          "expected": "The furnishing is to screen right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "7"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:13@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "13",
+      "name": "Bruised man's white shirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-13",
+          "kind": "entity_description",
+          "text": "White shirt with an open white collar worn by the bruised man."
+        },
+        {
+          "item_id": "S3-pre-13",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Bruised man's white shirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "13"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:14@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "14",
+      "name": "Bruised man's tie",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-14",
+          "kind": "entity_description",
+          "text": "Dark blue tie hanging loose, worn by the bruised man."
+        },
+        {
+          "item_id": "S3-pre-14",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Bruised man's tie: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "14"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:19@Shot3",
+      "kind": "entity",
+      "shot_id": "Shot3",
+      "entity_label": "19",
+      "name": "Interior walls",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S3-des-19",
+          "kind": "entity_description",
+          "text": "Light-colored walls of the plain interior."
+        },
+        {
+          "item_id": "S3-pre-19",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Interior walls: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "19"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot3",
+      "kind": "relations",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "collar_composition",
+          "expected": "His collar remains at the lower edge of the view.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0",
+            "13"
+          ]
+        },
+        {
+          "item_id": "S3-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "tie_composition",
+          "expected": "His tie remains at the lower edge of the view.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "0",
+            "14"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot3",
+      "kind": "camera",
+      "shot_id": "Shot3",
+      "items": [
+        {
+          "item_id": "S3-cam-view",
+          "kind": "camera",
+          "text": "A brown furnishing to the right is softly blurred."
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot2->Shot3",
+      "kind": "transition",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S3-cut",
+          "kind": "transition",
+          "text": "Shot2->Shot3: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "XS:X-1",
+      "kind": "cross_shot",
+      "shot_id": "Shot3",
+      "shot_ids": [
+        "Shot2",
+        "Shot3"
+      ],
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "X-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "closer_view_than",
+          "expected": "Shot3 shows a closer view than Shot2.",
+          "quantifier": "cross_shot",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "2"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "0",
+      "name": "Bruised man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-0",
+          "kind": "entity_description",
+          "text": "Man with tousled short dark hair, a short beard, purple bruising around his right eye, and small pale strips beneath it."
+        },
+        {
+          "item_id": "S4-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Bruised man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "His eyes stay mostly closed.",
+          "quantifier": "throughout",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-app-3",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Cold blue-purple light catches his face.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "mouth_motion",
+          "expected": "His mouth shifts slightly.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "3",
+      "name": "Night alley",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-3",
+          "kind": "entity_description",
+          "text": "Narrow alley at night, coldly lit."
+        },
+        {
+          "item_id": "S4-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Night alley: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        },
+        {
+          "item_id": "S4-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "width",
+          "expected": "The alley is narrow.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:8@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "8",
+      "name": "Alley wall lamps",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-8",
+          "kind": "entity_description",
+          "text": "Bright wall lamps along the alley passage."
+        },
+        {
+          "item_id": "S4-pre-8",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Alley wall lamps: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:9@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "9",
+      "name": "Pale vapor",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-9",
+          "kind": "entity_description",
+          "text": "Pale vapor."
+        },
+        {
+          "item_id": "S4-pre-9",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Pale vapor: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "9"
+          ]
+        },
+        {
+          "item_id": "S4-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "drift",
+          "expected": "The vapor drifts.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "9"
+          ]
+        },
+        {
+          "item_id": "S4-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "disperse",
+          "expected": "The vapor thins.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "9"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:13@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "13",
+      "name": "Bruised man's white shirt",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-13",
+          "kind": "entity_description",
+          "text": "White shirt with an open white collar worn by the bruised man."
+        },
+        {
+          "item_id": "S4-pre-13",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Bruised man's white shirt: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "13"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:15@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "15",
+      "name": "Bruised man's outer layer",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-15",
+          "kind": "entity_description",
+          "text": "Dark outer layer worn over the white shirt by the bruised man."
+        },
+        {
+          "item_id": "S4-pre-15",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Bruised man's outer layer: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "15"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:20@Shot4",
+      "kind": "entity",
+      "shot_id": "Shot4",
+      "entity_label": "20",
+      "name": "Alley wall",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S4-des-20",
+          "kind": "entity_description",
+          "text": "Rough wall on the right side of the alley."
+        },
+        {
+          "item_id": "S4-pre-20",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Alley wall: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "20"
+          ]
+        },
+        {
+          "item_id": "S4-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "screen_position",
+          "expected": "The wall is on the right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot4",
+      "kind": "relations",
+      "shot_id": "Shot4",
+      "items": [
+        {
+          "item_id": "S4-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "His outer layer is dark.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "0",
+            "15"
+          ]
+        },
+        {
+          "item_id": "S4-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "head_support",
+          "expected": "The man rests the side of his head against the wall.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "20"
+          ]
+        },
+        {
+          "item_id": "S4-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "clothing_layering",
+          "expected": "He wears the dark outer layer over his white shirt.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "15",
+            "13"
+          ]
+        },
+        {
+          "item_id": "S4-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "placement",
+          "expected": "The wall lamps extend down the passage to screen left.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "8",
+            "3"
+          ]
+        },
+        {
+          "item_id": "S4-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beside",
+          "expected": "The vapor is beside the man.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "9",
+            "0"
+          ]
+        },
+        {
+          "item_id": "S4-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "slumped_pose",
+          "expected": "The man remains slumped against the wall.",
+          "quantifier": "throughout",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot4",
+      "kind": "camera",
+      "shot_id": "Shot4",
+      "items": [
+        {
+          "item_id": "S4-cam-view",
+          "kind": "camera",
+          "text": "Bright wall lamps blur down the passage to the left."
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot3->Shot4",
+      "kind": "transition",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S4-cut",
+          "kind": "transition",
+          "text": "Shot3->Shot4: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "3",
+      "name": "Night alley",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-3",
+          "kind": "entity_description",
+          "text": "Narrow alley at night, coldly lit."
+        },
+        {
+          "item_id": "S5-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Night alley: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        },
+        {
+          "item_id": "S5-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "width",
+          "expected": "The alley is narrow.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:8@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "8",
+      "name": "Alley wall lamps",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-8",
+          "kind": "entity_description",
+          "text": "Bright wall lamps along the alley passage."
+        },
+        {
+          "item_id": "S5-pre-8",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Alley wall lamps: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "8"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:10@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "10",
+      "name": "Green apple",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-10",
+          "kind": "entity_description",
+          "text": "Glossy green apple with a short dark stem and a rounded top."
+        },
+        {
+          "item_id": "S5-pre-10",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Green apple: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "10"
+          ]
+        },
+        {
+          "item_id": "S5-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Cool highlights trace its rounded top.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "10"
+          ]
+        },
+        {
+          "item_id": "S5-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "screen_position",
+          "expected": "The apple sits left of center.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "10"
+          ]
+        },
+        {
+          "item_id": "S5-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "stationary",
+          "expected": "The apple remains still.",
+          "quantifier": "throughout",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:21@Shot5",
+      "kind": "entity",
+      "shot_id": "Shot5",
+      "entity_label": "21",
+      "name": "Alley pavement",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S5-des-21",
+          "kind": "entity_description",
+          "text": "Gritty, dark pavement of the alley."
+        },
+        {
+          "item_id": "S5-pre-21",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Alley pavement: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot5",
+      "kind": "relations",
+      "shot_id": "Shot5",
+      "items": [
+        {
+          "item_id": "S5-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "ground_support",
+          "expected": "The apple sits on the alley ground.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "10",
+            "21"
+          ]
+        },
+        {
+          "item_id": "S5-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "background_relation",
+          "expected": "The alley recedes behind the apple.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "3",
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot5",
+      "kind": "camera",
+      "shot_id": "Shot5",
+      "items": [
+        {
+          "item_id": "S5-cam-view",
+          "kind": "camera",
+          "text": "Pavement-level camera height; the alley behind dissolves into blue-gray blur and bright lamp bokeh."
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot4->Shot5",
+      "kind": "transition",
+      "shot_id": "Shot5",
+      "from_shot": "Shot4",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S5-cut",
+          "kind": "transition",
+          "text": "Shot4->Shot5: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:0@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "0",
+      "name": "Bruised man",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-0",
+          "kind": "entity_description",
+          "text": "Man with tousled short dark hair, a short beard, purple bruising around his right eye, and small pale strips beneath it."
+        },
+        {
+          "item_id": "S6-pre-0",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Bruised man: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "0"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "1",
+      "name": "Gray-hooded person",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-1",
+          "kind": "entity_description",
+          "text": "Person. The person's hand is marked with dark writing-like marks."
+        },
+        {
+          "item_id": "S6-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Gray-hooded person: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S6-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "enter",
+          "expected": "The person steps in from screen left.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S6-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "kneel",
+          "expected": "The person lowers onto one knee.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "3",
+      "name": "Night alley",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-3",
+          "kind": "entity_description",
+          "text": "Narrow alley at night, coldly lit."
+        },
+        {
+          "item_id": "S6-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Night alley: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        },
+        {
+          "item_id": "S6-spa-11",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "width",
+          "expected": "The alley is narrow.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:10@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "10",
+      "name": "Green apple",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-10",
+          "kind": "entity_description",
+          "text": "Glossy green apple with a short dark stem and a rounded top."
+        },
+        {
+          "item_id": "S6-pre-10",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Green apple: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "10"
+          ]
+        },
+        {
+          "item_id": "S6-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "composition",
+          "expected": "The apple is near the foreground center.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:11@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "11",
+      "name": "Dark case",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-11",
+          "kind": "entity_description",
+          "text": "Open dark case."
+        },
+        {
+          "item_id": "S6-pre-11",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Dark case: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "11"
+          ]
+        },
+        {
+          "item_id": "S6-spa-12",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "screen_position",
+          "expected": "The case lies to screen left.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "11"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:12@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "12",
+      "name": "White papers",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-12",
+          "kind": "entity_description",
+          "text": "Collection of white papers."
+        },
+        {
+          "item_id": "S6-pre-12",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "White papers: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "12"
+          ]
+        },
+        {
+          "item_id": "S6-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "distribution",
+          "expected": "The papers are scattered.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "12"
+          ]
+        },
+        {
+          "item_id": "S6-spa-13",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "screen_position",
+          "expected": "The papers lie to screen left.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "12"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:16@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "16",
+      "name": "Gray-hooded person's hood",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-16",
+          "kind": "entity_description",
+          "text": "Raised light gray hood worn by the gray-hooded person."
+        },
+        {
+          "item_id": "S6-pre-16",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Gray-hooded person's hood: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "16"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:17@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "17",
+      "name": "Gray-hooded person's trousers",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-17",
+          "kind": "entity_description",
+          "text": "Loose trousers matching the hood, worn by the gray-hooded person."
+        },
+        {
+          "item_id": "S6-pre-17",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Gray-hooded person's trousers: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "17"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:18@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "18",
+      "name": "Gray-hooded person's shoes",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-18",
+          "kind": "entity_description",
+          "text": "White shoes with green panels worn by the gray-hooded person."
+        },
+        {
+          "item_id": "S6-pre-18",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Gray-hooded person's shoes: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:20@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "20",
+      "name": "Alley wall",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-20",
+          "kind": "entity_description",
+          "text": "Rough wall on the right side of the alley."
+        },
+        {
+          "item_id": "S6-pre-20",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Alley wall: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "20"
+          ]
+        },
+        {
+          "item_id": "S6-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "screen_position",
+          "expected": "The wall is on the right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "20"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:21@Shot6",
+      "kind": "entity",
+      "shot_id": "Shot6",
+      "entity_label": "21",
+      "name": "Alley pavement",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S6-des-21",
+          "kind": "entity_description",
+          "text": "Gritty, dark pavement of the alley."
+        },
+        {
+          "item_id": "S6-pre-21",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Alley pavement: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot6",
+      "kind": "relations",
+      "shot_id": "Shot6",
+      "items": [
+        {
+          "item_id": "S6-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "relative_depth",
+          "expected": "The case lies farther back than the foreground apple.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "11",
+            "10"
+          ]
+        },
+        {
+          "item_id": "S6-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "relative_depth",
+          "expected": "The papers lie farther back than the foreground apple.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "12",
+            "10"
+          ]
+        },
+        {
+          "item_id": "S6-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "seated_support",
+          "expected": "The man remains seated against the wall.",
+          "quantifier": "throughout",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "20"
+          ]
+        },
+        {
+          "item_id": "S6-spa-7",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "leg_pose",
+          "expected": "The man's legs are stretched along the pavement.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "0",
+            "21"
+          ]
+        },
+        {
+          "item_id": "S6-spa-8",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "beside",
+          "expected": "The person kneels beside the apple.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "10"
+          ]
+        },
+        {
+          "item_id": "S6-spa-9",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hand_above",
+          "expected": "At the end, the person's hand is still above the apple.",
+          "quantifier": "end",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1",
+            "10"
+          ]
+        },
+        {
+          "item_id": "S6-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "reach",
+          "expected": "The person reaches toward the apple.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot6",
+      "kind": "camera",
+      "shot_id": "Shot6",
+      "items": [
+        {
+          "item_id": "S6-cam-view",
+          "kind": "camera",
+          "text": "Low wide view looking down the alley"
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot5->Shot6",
+      "kind": "transition",
+      "shot_id": "Shot6",
+      "from_shot": "Shot5",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S6-cut",
+          "kind": "transition",
+          "text": "Shot5->Shot6: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot7",
+      "kind": "entity",
+      "shot_id": "Shot7",
+      "entity_label": "1",
+      "name": "Gray-hooded person",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S7-des-1",
+          "kind": "entity_description",
+          "text": "Person. The person's hand is marked with dark writing-like marks."
+        },
+        {
+          "item_id": "S7-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Gray-hooded person: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S7-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "kneeling",
+          "expected": "The person kneels.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S7-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "screen_position",
+          "expected": "The person is on screen right.",
+          "quantifier": "exists",
+          "coordinate_frame": "screen",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S7-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "extend_hand",
+          "expected": "The person slowly extends the marked hand downward.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot7",
+      "kind": "entity",
+      "shot_id": "Shot7",
+      "entity_label": "3",
+      "name": "Night alley",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S7-des-3",
+          "kind": "entity_description",
+          "text": "Narrow alley at night, coldly lit."
+        },
+        {
+          "item_id": "S7-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Night alley: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        },
+        {
+          "item_id": "S7-spa-6",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "width",
+          "expected": "The alley is narrow.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:10@Shot7",
+      "kind": "entity",
+      "shot_id": "Shot7",
+      "entity_label": "10",
+      "name": "Green apple",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S7-des-10",
+          "kind": "entity_description",
+          "text": "Glossy green apple with a short dark stem and a rounded top."
+        },
+        {
+          "item_id": "S7-pre-10",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Green apple: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:16@Shot7",
+      "kind": "entity",
+      "shot_id": "Shot7",
+      "entity_label": "16",
+      "name": "Gray-hooded person's hood",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S7-des-16",
+          "kind": "entity_description",
+          "text": "Raised light gray hood worn by the gray-hooded person."
+        },
+        {
+          "item_id": "S7-pre-16",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Gray-hooded person's hood: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "16"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:18@Shot7",
+      "kind": "entity",
+      "shot_id": "Shot7",
+      "entity_label": "18",
+      "name": "Gray-hooded person's shoes",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S7-des-18",
+          "kind": "entity_description",
+          "text": "White shoes with green panels worn by the gray-hooded person."
+        },
+        {
+          "item_id": "S7-pre-18",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Gray-hooded person's shoes: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "18"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:21@Shot7",
+      "kind": "entity",
+      "shot_id": "Shot7",
+      "entity_label": "21",
+      "name": "Alley pavement",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S7-des-21",
+          "kind": "entity_description",
+          "text": "Gritty, dark pavement of the alley."
+        },
+        {
+          "item_id": "S7-pre-21",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Alley pavement: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot7",
+      "kind": "relations",
+      "shot_id": "Shot7",
+      "items": [
+        {
+          "item_id": "S7-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The raised hood shades the face.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "1",
+            "16"
+          ]
+        },
+        {
+          "item_id": "S7-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "torso_pose",
+          "expected": "The person's torso is bent toward the apple.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "10"
+          ]
+        },
+        {
+          "item_id": "S7-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "ground_support",
+          "expected": "The apple remains on the pavement, including when grasped.",
+          "quantifier": "throughout",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "10",
+            "21"
+          ]
+        },
+        {
+          "item_id": "S7-spa-5",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "shoe_arm_relation",
+          "expected": "The shoe shows behind the arm.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "1",
+            "18"
+          ]
+        },
+        {
+          "item_id": "S7-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "grasp",
+          "expected": "The person settles the fingers around the apple's upper sides.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot6->Shot7",
+      "kind": "transition",
+      "shot_id": "Shot7",
+      "from_shot": "Shot6",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S7-cut",
+          "kind": "transition",
+          "text": "Shot6->Shot7: cut"
+        }
+      ]
+    },
+    {
+      "row_id": "EN:1@Shot8",
+      "kind": "entity",
+      "shot_id": "Shot8",
+      "entity_label": "1",
+      "name": "Gray-hooded person",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S8-des-1",
+          "kind": "entity_description",
+          "text": "Person. The person's hand is marked with dark writing-like marks."
+        },
+        {
+          "item_id": "S8-pre-1",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Gray-hooded person: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S8-app-1",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "Visible marks on the hand resemble writing.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S8-app-2",
+          "kind": "requirement",
+          "dimension": "appearance",
+          "predicate": null,
+          "expected": "The hand's marks are dark.",
+          "quantifier": "when_visible",
+          "coordinate_frame": null,
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S8-spa-1",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hand_pose",
+          "expected": "The person's hand initially hangs open.",
+          "quantifier": "start",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1"
+          ]
+        },
+        {
+          "item_id": "S8-mot-1",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lower_hand",
+          "expected": "The hand lowers.",
+          "quantifier": "exists",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:3@Shot8",
+      "kind": "entity",
+      "shot_id": "Shot8",
+      "entity_label": "3",
+      "name": "Night alley",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S8-des-3",
+          "kind": "entity_description",
+          "text": "Narrow alley at night, coldly lit."
+        },
+        {
+          "item_id": "S8-pre-3",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Night alley: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "3"
+          ]
+        },
+        {
+          "item_id": "S8-spa-4",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "width",
+          "expected": "The alley is narrow.",
+          "quantifier": "when_visible",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "3"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:10@Shot8",
+      "kind": "entity",
+      "shot_id": "Shot8",
+      "entity_label": "10",
+      "name": "Green apple",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S8-des-10",
+          "kind": "entity_description",
+          "text": "Glossy green apple with a short dark stem and a rounded top."
+        },
+        {
+          "item_id": "S8-pre-10",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Green apple: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:16@Shot8",
+      "kind": "entity",
+      "shot_id": "Shot8",
+      "entity_label": "16",
+      "name": "Gray-hooded person's hood",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S8-des-16",
+          "kind": "entity_description",
+          "text": "Raised light gray hood worn by the gray-hooded person."
+        },
+        {
+          "item_id": "S8-pre-16",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Gray-hooded person's hood: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "16"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "EN:21@Shot8",
+      "kind": "entity",
+      "shot_id": "Shot8",
+      "entity_label": "21",
+      "name": "Alley pavement",
+      "ledger_entity_ids": [],
+      "items": [
+        {
+          "item_id": "S8-des-21",
+          "kind": "entity_description",
+          "text": "Gritty, dark pavement of the alley."
+        },
+        {
+          "item_id": "S8-pre-21",
+          "kind": "requirement",
+          "dimension": "presence",
+          "predicate": "present",
+          "expected": "Alley pavement: visible in this shot.",
+          "quantifier": "exists",
+          "coordinate_frame": "none",
+          "entity_labels": [
+            "21"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "RL:Shot8",
+      "kind": "relations",
+      "shot_id": "Shot8",
+      "items": [
+        {
+          "item_id": "S8-spa-2",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "hand_above",
+          "expected": "The open hand initially hangs above the apple.",
+          "quantifier": "start",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "1",
+            "10"
+          ]
+        },
+        {
+          "item_id": "S8-spa-3",
+          "kind": "requirement",
+          "dimension": "spatial",
+          "predicate": "vacated_patch",
+          "expected": "The apple's former patch of pavement is empty at the end.",
+          "quantifier": "end",
+          "coordinate_frame": "world",
+          "entity_labels": [
+            "10",
+            "21"
+          ]
+        },
+        {
+          "item_id": "S8-mot-2",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "grasp",
+          "expected": "The fingers curl around the apple.",
+          "quantifier": "exists",
+          "coordinate_frame": "entity",
+          "entity_labels": [
+            "1",
+            "10"
+          ]
+        },
+        {
+          "item_id": "S8-mot-3",
+          "kind": "requirement",
+          "dimension": "motion",
+          "predicate": "lift",
+          "expected": "The hand lifts the apple upward out of view.",
+          "quantifier": "exists",
+          "coordinate_frame": "camera",
+          "entity_labels": [
+            "1",
+            "10"
+          ]
+        }
+      ]
+    },
+    {
+      "row_id": "CM:Shot8",
+      "kind": "camera",
+      "shot_id": "Shot8",
+      "items": [
+        {
+          "item_id": "S8-cam-view",
+          "kind": "camera",
+          "text": "Extreme close-up at ground level, against a softly blurred background."
+        }
+      ]
+    },
+    {
+      "row_id": "TR:Shot7->Shot8",
+      "kind": "transition",
+      "shot_id": "Shot8",
+      "from_shot": "Shot7",
+      "required": "cut",
+      "items": [
+        {
+          "item_id": "S8-cut",
+          "kind": "transition",
+          "text": "Shot7->Shot8: cut"
+        }
+      ]
+    }
+  ],
+  "requirements": [
+    {
+      "requirement_id": "S1-pre-4",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "predicate": "present",
+      "expected": "Fibrous material: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-4",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "text": "Pink, wet, layered fibrous material with fine pale strands."
+    },
+    {
+      "requirement_id": "S1-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "4"
+      ],
+      "predicate": "reveal_strands",
+      "expected": "The material's slight shift reveals strands.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S1-pre-5",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "predicate": "present",
+      "expected": "Metal edges: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-5",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "5"
+      ],
+      "text": "Reflective metal edges."
+    },
+    {
+      "requirement_id": "S1-pre-6",
+      "kind": "presence",
+      "shot_id": "Shot1",
+      "entities": [
+        "6"
+      ],
+      "predicate": "present",
+      "expected": "Pale surface: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S1-des-6",
+      "kind": "description",
+      "shot_id": "Shot1",
+      "entities": [
+        "6"
+      ],
+      "text": "Pale surface."
+    },
+    {
+      "requirement_id": "S1-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "4",
+        "5"
+      ],
+      "predicate": "against",
+      "expected": "The material is against the metal edges.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "4",
+        "5",
+        "6"
+      ],
+      "predicate": "above",
+      "expected": "The material and metal-edge arrangement is above the pale surface.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S1-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot1",
+      "entities": [
+        "4",
+        "6"
+      ],
+      "predicate": "reveal_surface",
+      "expected": "The shifting material reveals a little more of the pale surface.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S1-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot1",
+      "entities": [
+        "4",
+        "5"
+      ],
+      "predicate": "shift",
+      "expected": "The material shifts slightly against the metal.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S1-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot1",
+      "entities": [],
+      "text": "Extreme macro insert in very shallow focus"
+    },
+    {
+      "requirement_id": "S2-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Bruised man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-0",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "text": "Man with tousled short dark hair, a short beard, purple bruising around his right eye, and small pale strips beneath it."
+    },
+    {
+      "requirement_id": "S2-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "seated",
+      "expected": "The man is sitting.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S2-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "head_pose",
+      "expected": "His head is bowed.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "gaze",
+      "expected": "His eyes are lowered.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "composition",
+      "expected": "His upper body is centered in the view.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S2-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "shoulder_pose",
+      "expected": "His shoulders remain low.",
+      "quantifier": "throughout",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "lip_motion",
+      "expected": "His lips move subtly.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot2",
+      "entities": [
+        "0"
+      ],
+      "predicate": "jaw_motion",
+      "expected": "His jaw moves subtly.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S2-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Light-walled interior: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-2",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "2"
+      ],
+      "text": "Plain interior."
+    },
+    {
+      "requirement_id": "S2-pre-13",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "13"
+      ],
+      "predicate": "present",
+      "expected": "Bruised man's white shirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-13",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "13"
+      ],
+      "text": "White shirt with an open white collar worn by the bruised man."
+    },
+    {
+      "requirement_id": "S2-pre-14",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "14"
+      ],
+      "predicate": "present",
+      "expected": "Bruised man's tie: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-14",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "14"
+      ],
+      "text": "Dark blue tie hanging loose, worn by the bruised man."
+    },
+    {
+      "requirement_id": "S2-pre-19",
+      "kind": "presence",
+      "shot_id": "Shot2",
+      "entities": [
+        "19"
+      ],
+      "predicate": "present",
+      "expected": "Interior walls: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S2-des-19",
+      "kind": "description",
+      "shot_id": "Shot2",
+      "entities": [
+        "19"
+      ],
+      "text": "Light-colored walls of the plain interior."
+    },
+    {
+      "requirement_id": "S2-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot2",
+      "entities": [],
+      "text": "Upper-body view"
+    },
+    {
+      "requirement_id": "S2-cam-move",
+      "kind": "camera_movement",
+      "shot_id": "Shot2",
+      "entities": [],
+      "text": "Camera holds the view steady"
+    },
+    {
+      "requirement_id": "S2-cut",
+      "kind": "cut",
+      "shot_id": "Shot2",
+      "from_shot": "Shot1",
+      "entities": [],
+      "text": "Shot1->Shot2: cut"
+    },
+    {
+      "requirement_id": "S3-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Bruised man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-0",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "text": "Man with tousled short dark hair, a short beard, purple bruising around his right eye, and small pale strips beneath it."
+    },
+    {
+      "requirement_id": "S3-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": null,
+      "expected": "Purple bruising around his right eye is clearly visible.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S3-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": null,
+      "expected": "Small pale strips beneath his right eye are clearly visible.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S3-app-3",
+      "kind": "appearance",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": null,
+      "expected": "He holds his lips closed.",
+      "quantifier": "exists",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S3-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "face_composition",
+      "expected": "His face fills the view.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "face_angle",
+      "expected": "His face is seen at a slight angle.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S3-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "lowered_face",
+      "expected": "His face is initially lowered.",
+      "quantifier": "start",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "gaze",
+      "expected": "He fixes his eyes forward, slightly toward screen right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "dip_face",
+      "expected": "He dips his lowered face.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot3",
+      "entities": [
+        "0"
+      ],
+      "predicate": "lift_head",
+      "expected": "He lifts his head.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S3-pre-2",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "2"
+      ],
+      "predicate": "present",
+      "expected": "Light-walled interior: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-2",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "2"
+      ],
+      "text": "Plain interior."
+    },
+    {
+      "requirement_id": "S3-pre-7",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "7"
+      ],
+      "predicate": "present",
+      "expected": "Brown furnishing: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-7",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "7"
+      ],
+      "text": "Brown furnishing of unspecified type."
+    },
+    {
+      "requirement_id": "S3-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "7"
+      ],
+      "predicate": "screen_position",
+      "expected": "The furnishing is to screen right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-pre-13",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "13"
+      ],
+      "predicate": "present",
+      "expected": "Bruised man's white shirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-13",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "13"
+      ],
+      "text": "White shirt with an open white collar worn by the bruised man."
+    },
+    {
+      "requirement_id": "S3-pre-14",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "14"
+      ],
+      "predicate": "present",
+      "expected": "Bruised man's tie: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-14",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "14"
+      ],
+      "text": "Dark blue tie hanging loose, worn by the bruised man."
+    },
+    {
+      "requirement_id": "S3-pre-19",
+      "kind": "presence",
+      "shot_id": "Shot3",
+      "entities": [
+        "19"
+      ],
+      "predicate": "present",
+      "expected": "Interior walls: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S3-des-19",
+      "kind": "description",
+      "shot_id": "Shot3",
+      "entities": [
+        "19"
+      ],
+      "text": "Light-colored walls of the plain interior."
+    },
+    {
+      "requirement_id": "S3-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "13"
+      ],
+      "predicate": "collar_composition",
+      "expected": "His collar remains at the lower edge of the view.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot3",
+      "entities": [
+        "0",
+        "14"
+      ],
+      "predicate": "tie_composition",
+      "expected": "His tie remains at the lower edge of the view.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S3-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot3",
+      "entities": [],
+      "text": "A brown furnishing to the right is softly blurred."
+    },
+    {
+      "requirement_id": "S3-cut",
+      "kind": "cut",
+      "shot_id": "Shot3",
+      "from_shot": "Shot2",
+      "entities": [],
+      "text": "Shot2->Shot3: cut"
+    },
+    {
+      "requirement_id": "X-1",
+      "kind": "cross_shot",
+      "shot_id": "Shot3",
+      "shot_ids": [
+        "Shot2",
+        "Shot3"
+      ],
+      "dimension": "spatial",
+      "entities": [
+        "2"
+      ],
+      "predicate": "closer_view_than",
+      "expected": "Shot3 shows a closer view than Shot2.",
+      "quantifier": "cross_shot",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S4-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Bruised man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-0",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "text": "Man with tousled short dark hair, a short beard, purple bruising around his right eye, and small pale strips beneath it."
+    },
+    {
+      "requirement_id": "S4-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": null,
+      "expected": "His eyes stay mostly closed.",
+      "quantifier": "throughout",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S4-app-3",
+      "kind": "appearance",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": null,
+      "expected": "Cold blue-purple light catches his face.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S4-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "0"
+      ],
+      "predicate": "mouth_motion",
+      "expected": "His mouth shifts slightly.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Night alley: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-3",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "3"
+      ],
+      "text": "Narrow alley at night, coldly lit."
+    },
+    {
+      "requirement_id": "S4-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "3"
+      ],
+      "predicate": "width",
+      "expected": "The alley is narrow.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-pre-8",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "8"
+      ],
+      "predicate": "present",
+      "expected": "Alley wall lamps: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-8",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "8"
+      ],
+      "text": "Bright wall lamps along the alley passage."
+    },
+    {
+      "requirement_id": "S4-pre-9",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "9"
+      ],
+      "predicate": "present",
+      "expected": "Pale vapor: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-9",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "9"
+      ],
+      "text": "Pale vapor."
+    },
+    {
+      "requirement_id": "S4-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "9"
+      ],
+      "predicate": "drift",
+      "expected": "The vapor drifts.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot4",
+      "entities": [
+        "9"
+      ],
+      "predicate": "disperse",
+      "expected": "The vapor thins.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S4-pre-13",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "13"
+      ],
+      "predicate": "present",
+      "expected": "Bruised man's white shirt: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-13",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "13"
+      ],
+      "text": "White shirt with an open white collar worn by the bruised man."
+    },
+    {
+      "requirement_id": "S4-pre-15",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "15"
+      ],
+      "predicate": "present",
+      "expected": "Bruised man's outer layer: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-15",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "15"
+      ],
+      "text": "Dark outer layer worn over the white shirt by the bruised man."
+    },
+    {
+      "requirement_id": "S4-pre-20",
+      "kind": "presence",
+      "shot_id": "Shot4",
+      "entities": [
+        "20"
+      ],
+      "predicate": "present",
+      "expected": "Alley wall: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S4-des-20",
+      "kind": "description",
+      "shot_id": "Shot4",
+      "entities": [
+        "20"
+      ],
+      "text": "Rough wall on the right side of the alley."
+    },
+    {
+      "requirement_id": "S4-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "20"
+      ],
+      "predicate": "screen_position",
+      "expected": "The wall is on the right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot4",
+      "entities": [
+        "0",
+        "15"
+      ],
+      "predicate": null,
+      "expected": "His outer layer is dark.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S4-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "0",
+        "20"
+      ],
+      "predicate": "head_support",
+      "expected": "The man rests the side of his head against the wall.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "0",
+        "15",
+        "13"
+      ],
+      "predicate": "clothing_layering",
+      "expected": "He wears the dark outer layer over his white shirt.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "8",
+        "3"
+      ],
+      "predicate": "placement",
+      "expected": "The wall lamps extend down the passage to screen left.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S4-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "9",
+        "0"
+      ],
+      "predicate": "beside",
+      "expected": "The vapor is beside the man.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot4",
+      "entities": [
+        "0",
+        "20"
+      ],
+      "predicate": "slumped_pose",
+      "expected": "The man remains slumped against the wall.",
+      "quantifier": "throughout",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S4-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot4",
+      "entities": [],
+      "text": "Bright wall lamps blur down the passage to the left."
+    },
+    {
+      "requirement_id": "S4-cut",
+      "kind": "cut",
+      "shot_id": "Shot4",
+      "from_shot": "Shot3",
+      "entities": [],
+      "text": "Shot3->Shot4: cut"
+    },
+    {
+      "requirement_id": "S5-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Night alley: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-3",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "3"
+      ],
+      "text": "Narrow alley at night, coldly lit."
+    },
+    {
+      "requirement_id": "S5-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "3"
+      ],
+      "predicate": "width",
+      "expected": "The alley is narrow.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S5-pre-8",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "8"
+      ],
+      "predicate": "present",
+      "expected": "Alley wall lamps: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-8",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "8"
+      ],
+      "text": "Bright wall lamps along the alley passage."
+    },
+    {
+      "requirement_id": "S5-pre-10",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "10"
+      ],
+      "predicate": "present",
+      "expected": "Green apple: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-10",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "10"
+      ],
+      "text": "Glossy green apple with a short dark stem and a rounded top."
+    },
+    {
+      "requirement_id": "S5-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot5",
+      "entities": [
+        "10"
+      ],
+      "predicate": null,
+      "expected": "Cool highlights trace its rounded top.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S5-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "10"
+      ],
+      "predicate": "screen_position",
+      "expected": "The apple sits left of center.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S5-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot5",
+      "entities": [
+        "10"
+      ],
+      "predicate": "stationary",
+      "expected": "The apple remains still.",
+      "quantifier": "throughout",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S5-pre-21",
+      "kind": "presence",
+      "shot_id": "Shot5",
+      "entities": [
+        "21"
+      ],
+      "predicate": "present",
+      "expected": "Alley pavement: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S5-des-21",
+      "kind": "description",
+      "shot_id": "Shot5",
+      "entities": [
+        "21"
+      ],
+      "text": "Gritty, dark pavement of the alley."
+    },
+    {
+      "requirement_id": "S5-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "10",
+        "21"
+      ],
+      "predicate": "ground_support",
+      "expected": "The apple sits on the alley ground.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S5-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot5",
+      "entities": [
+        "3",
+        "10"
+      ],
+      "predicate": "background_relation",
+      "expected": "The alley recedes behind the apple.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S5-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot5",
+      "entities": [],
+      "text": "Pavement-level camera height; the alley behind dissolves into blue-gray blur and bright lamp bokeh."
+    },
+    {
+      "requirement_id": "S5-cut",
+      "kind": "cut",
+      "shot_id": "Shot5",
+      "from_shot": "Shot4",
+      "entities": [],
+      "text": "Shot4->Shot5: cut"
+    },
+    {
+      "requirement_id": "S6-pre-0",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "0"
+      ],
+      "predicate": "present",
+      "expected": "Bruised man: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-0",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "0"
+      ],
+      "text": "Man with tousled short dark hair, a short beard, purple bruising around his right eye, and small pale strips beneath it."
+    },
+    {
+      "requirement_id": "S6-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Gray-hooded person: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-1",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "1"
+      ],
+      "text": "Person. The person's hand is marked with dark writing-like marks."
+    },
+    {
+      "requirement_id": "S6-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot6",
+      "entities": [
+        "1"
+      ],
+      "predicate": "enter",
+      "expected": "The person steps in from screen left.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S6-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot6",
+      "entities": [
+        "1"
+      ],
+      "predicate": "kneel",
+      "expected": "The person lowers onto one knee.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S6-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Night alley: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-3",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "3"
+      ],
+      "text": "Narrow alley at night, coldly lit."
+    },
+    {
+      "requirement_id": "S6-spa-11",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "3"
+      ],
+      "predicate": "width",
+      "expected": "The alley is narrow.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S6-pre-10",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "10"
+      ],
+      "predicate": "present",
+      "expected": "Green apple: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-10",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "10"
+      ],
+      "text": "Glossy green apple with a short dark stem and a rounded top."
+    },
+    {
+      "requirement_id": "S6-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "10"
+      ],
+      "predicate": "composition",
+      "expected": "The apple is near the foreground center.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S6-pre-11",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "11"
+      ],
+      "predicate": "present",
+      "expected": "Dark case: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-11",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "11"
+      ],
+      "text": "Open dark case."
+    },
+    {
+      "requirement_id": "S6-spa-12",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "11"
+      ],
+      "predicate": "screen_position",
+      "expected": "The case lies to screen left.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S6-pre-12",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "12"
+      ],
+      "predicate": "present",
+      "expected": "White papers: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-12",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "12"
+      ],
+      "text": "Collection of white papers."
+    },
+    {
+      "requirement_id": "S6-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "12"
+      ],
+      "predicate": "distribution",
+      "expected": "The papers are scattered.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S6-spa-13",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "12"
+      ],
+      "predicate": "screen_position",
+      "expected": "The papers lie to screen left.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S6-pre-16",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "16"
+      ],
+      "predicate": "present",
+      "expected": "Gray-hooded person's hood: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-16",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "16"
+      ],
+      "text": "Raised light gray hood worn by the gray-hooded person."
+    },
+    {
+      "requirement_id": "S6-pre-17",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "17"
+      ],
+      "predicate": "present",
+      "expected": "Gray-hooded person's trousers: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-17",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "17"
+      ],
+      "text": "Loose trousers matching the hood, worn by the gray-hooded person."
+    },
+    {
+      "requirement_id": "S6-pre-18",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "18"
+      ],
+      "predicate": "present",
+      "expected": "Gray-hooded person's shoes: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-18",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "18"
+      ],
+      "text": "White shoes with green panels worn by the gray-hooded person."
+    },
+    {
+      "requirement_id": "S6-pre-20",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "20"
+      ],
+      "predicate": "present",
+      "expected": "Alley wall: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-20",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "20"
+      ],
+      "text": "Rough wall on the right side of the alley."
+    },
+    {
+      "requirement_id": "S6-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "20"
+      ],
+      "predicate": "screen_position",
+      "expected": "The wall is on the right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S6-pre-21",
+      "kind": "presence",
+      "shot_id": "Shot6",
+      "entities": [
+        "21"
+      ],
+      "predicate": "present",
+      "expected": "Alley pavement: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S6-des-21",
+      "kind": "description",
+      "shot_id": "Shot6",
+      "entities": [
+        "21"
+      ],
+      "text": "Gritty, dark pavement of the alley."
+    },
+    {
+      "requirement_id": "S6-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "11",
+        "10"
+      ],
+      "predicate": "relative_depth",
+      "expected": "The case lies farther back than the foreground apple.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S6-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "12",
+        "10"
+      ],
+      "predicate": "relative_depth",
+      "expected": "The papers lie farther back than the foreground apple.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S6-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "0",
+        "20"
+      ],
+      "predicate": "seated_support",
+      "expected": "The man remains seated against the wall.",
+      "quantifier": "throughout",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-spa-7",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "0",
+        "21"
+      ],
+      "predicate": "leg_pose",
+      "expected": "The man's legs are stretched along the pavement.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-spa-8",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "1",
+        "10"
+      ],
+      "predicate": "beside",
+      "expected": "The person kneels beside the apple.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-spa-9",
+      "kind": "spatial",
+      "shot_id": "Shot6",
+      "entities": [
+        "1",
+        "10"
+      ],
+      "predicate": "hand_above",
+      "expected": "At the end, the person's hand is still above the apple.",
+      "quantifier": "end",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S6-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot6",
+      "entities": [
+        "1",
+        "10"
+      ],
+      "predicate": "reach",
+      "expected": "The person reaches toward the apple.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S6-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot6",
+      "entities": [],
+      "text": "Low wide view looking down the alley"
+    },
+    {
+      "requirement_id": "S6-cut",
+      "kind": "cut",
+      "shot_id": "Shot6",
+      "from_shot": "Shot5",
+      "entities": [],
+      "text": "Shot5->Shot6: cut"
+    },
+    {
+      "requirement_id": "S7-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot7",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Gray-hooded person: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S7-des-1",
+      "kind": "description",
+      "shot_id": "Shot7",
+      "entities": [
+        "1"
+      ],
+      "text": "Person. The person's hand is marked with dark writing-like marks."
+    },
+    {
+      "requirement_id": "S7-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot7",
+      "entities": [
+        "1"
+      ],
+      "predicate": "kneeling",
+      "expected": "The person kneels.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S7-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot7",
+      "entities": [
+        "1"
+      ],
+      "predicate": "screen_position",
+      "expected": "The person is on screen right.",
+      "quantifier": "exists",
+      "coordinate_frame": "screen"
+    },
+    {
+      "requirement_id": "S7-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot7",
+      "entities": [
+        "1"
+      ],
+      "predicate": "extend_hand",
+      "expected": "The person slowly extends the marked hand downward.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S7-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot7",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Night alley: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S7-des-3",
+      "kind": "description",
+      "shot_id": "Shot7",
+      "entities": [
+        "3"
+      ],
+      "text": "Narrow alley at night, coldly lit."
+    },
+    {
+      "requirement_id": "S7-spa-6",
+      "kind": "spatial",
+      "shot_id": "Shot7",
+      "entities": [
+        "3"
+      ],
+      "predicate": "width",
+      "expected": "The alley is narrow.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S7-pre-10",
+      "kind": "presence",
+      "shot_id": "Shot7",
+      "entities": [
+        "10"
+      ],
+      "predicate": "present",
+      "expected": "Green apple: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S7-des-10",
+      "kind": "description",
+      "shot_id": "Shot7",
+      "entities": [
+        "10"
+      ],
+      "text": "Glossy green apple with a short dark stem and a rounded top."
+    },
+    {
+      "requirement_id": "S7-pre-16",
+      "kind": "presence",
+      "shot_id": "Shot7",
+      "entities": [
+        "16"
+      ],
+      "predicate": "present",
+      "expected": "Gray-hooded person's hood: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S7-des-16",
+      "kind": "description",
+      "shot_id": "Shot7",
+      "entities": [
+        "16"
+      ],
+      "text": "Raised light gray hood worn by the gray-hooded person."
+    },
+    {
+      "requirement_id": "S7-pre-18",
+      "kind": "presence",
+      "shot_id": "Shot7",
+      "entities": [
+        "18"
+      ],
+      "predicate": "present",
+      "expected": "Gray-hooded person's shoes: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S7-des-18",
+      "kind": "description",
+      "shot_id": "Shot7",
+      "entities": [
+        "18"
+      ],
+      "text": "White shoes with green panels worn by the gray-hooded person."
+    },
+    {
+      "requirement_id": "S7-pre-21",
+      "kind": "presence",
+      "shot_id": "Shot7",
+      "entities": [
+        "21"
+      ],
+      "predicate": "present",
+      "expected": "Alley pavement: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S7-des-21",
+      "kind": "description",
+      "shot_id": "Shot7",
+      "entities": [
+        "21"
+      ],
+      "text": "Gritty, dark pavement of the alley."
+    },
+    {
+      "requirement_id": "S7-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot7",
+      "entities": [
+        "1",
+        "16"
+      ],
+      "predicate": null,
+      "expected": "The raised hood shades the face.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S7-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot7",
+      "entities": [
+        "1",
+        "10"
+      ],
+      "predicate": "torso_pose",
+      "expected": "The person's torso is bent toward the apple.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S7-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot7",
+      "entities": [
+        "10",
+        "21"
+      ],
+      "predicate": "ground_support",
+      "expected": "The apple remains on the pavement, including when grasped.",
+      "quantifier": "throughout",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S7-spa-5",
+      "kind": "spatial",
+      "shot_id": "Shot7",
+      "entities": [
+        "1",
+        "18"
+      ],
+      "predicate": "shoe_arm_relation",
+      "expected": "The shoe shows behind the arm.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S7-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot7",
+      "entities": [
+        "1",
+        "10"
+      ],
+      "predicate": "grasp",
+      "expected": "The person settles the fingers around the apple's upper sides.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S7-cut",
+      "kind": "cut",
+      "shot_id": "Shot7",
+      "from_shot": "Shot6",
+      "entities": [],
+      "text": "Shot6->Shot7: cut"
+    },
+    {
+      "requirement_id": "S8-pre-1",
+      "kind": "presence",
+      "shot_id": "Shot8",
+      "entities": [
+        "1"
+      ],
+      "predicate": "present",
+      "expected": "Gray-hooded person: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S8-des-1",
+      "kind": "description",
+      "shot_id": "Shot8",
+      "entities": [
+        "1"
+      ],
+      "text": "Person. The person's hand is marked with dark writing-like marks."
+    },
+    {
+      "requirement_id": "S8-app-1",
+      "kind": "appearance",
+      "shot_id": "Shot8",
+      "entities": [
+        "1"
+      ],
+      "predicate": null,
+      "expected": "Visible marks on the hand resemble writing.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S8-app-2",
+      "kind": "appearance",
+      "shot_id": "Shot8",
+      "entities": [
+        "1"
+      ],
+      "predicate": null,
+      "expected": "The hand's marks are dark.",
+      "quantifier": "when_visible",
+      "coordinate_frame": null
+    },
+    {
+      "requirement_id": "S8-spa-1",
+      "kind": "spatial",
+      "shot_id": "Shot8",
+      "entities": [
+        "1"
+      ],
+      "predicate": "hand_pose",
+      "expected": "The person's hand initially hangs open.",
+      "quantifier": "start",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S8-mot-1",
+      "kind": "motion",
+      "shot_id": "Shot8",
+      "entities": [
+        "1"
+      ],
+      "predicate": "lower_hand",
+      "expected": "The hand lowers.",
+      "quantifier": "exists",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S8-pre-3",
+      "kind": "presence",
+      "shot_id": "Shot8",
+      "entities": [
+        "3"
+      ],
+      "predicate": "present",
+      "expected": "Night alley: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S8-des-3",
+      "kind": "description",
+      "shot_id": "Shot8",
+      "entities": [
+        "3"
+      ],
+      "text": "Narrow alley at night, coldly lit."
+    },
+    {
+      "requirement_id": "S8-spa-4",
+      "kind": "spatial",
+      "shot_id": "Shot8",
+      "entities": [
+        "3"
+      ],
+      "predicate": "width",
+      "expected": "The alley is narrow.",
+      "quantifier": "when_visible",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S8-pre-10",
+      "kind": "presence",
+      "shot_id": "Shot8",
+      "entities": [
+        "10"
+      ],
+      "predicate": "present",
+      "expected": "Green apple: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S8-des-10",
+      "kind": "description",
+      "shot_id": "Shot8",
+      "entities": [
+        "10"
+      ],
+      "text": "Glossy green apple with a short dark stem and a rounded top."
+    },
+    {
+      "requirement_id": "S8-pre-16",
+      "kind": "presence",
+      "shot_id": "Shot8",
+      "entities": [
+        "16"
+      ],
+      "predicate": "present",
+      "expected": "Gray-hooded person's hood: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S8-des-16",
+      "kind": "description",
+      "shot_id": "Shot8",
+      "entities": [
+        "16"
+      ],
+      "text": "Raised light gray hood worn by the gray-hooded person."
+    },
+    {
+      "requirement_id": "S8-pre-21",
+      "kind": "presence",
+      "shot_id": "Shot8",
+      "entities": [
+        "21"
+      ],
+      "predicate": "present",
+      "expected": "Alley pavement: visible in this shot.",
+      "quantifier": "exists",
+      "coordinate_frame": "none"
+    },
+    {
+      "requirement_id": "S8-des-21",
+      "kind": "description",
+      "shot_id": "Shot8",
+      "entities": [
+        "21"
+      ],
+      "text": "Gritty, dark pavement of the alley."
+    },
+    {
+      "requirement_id": "S8-spa-2",
+      "kind": "spatial",
+      "shot_id": "Shot8",
+      "entities": [
+        "1",
+        "10"
+      ],
+      "predicate": "hand_above",
+      "expected": "The open hand initially hangs above the apple.",
+      "quantifier": "start",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S8-spa-3",
+      "kind": "spatial",
+      "shot_id": "Shot8",
+      "entities": [
+        "10",
+        "21"
+      ],
+      "predicate": "vacated_patch",
+      "expected": "The apple's former patch of pavement is empty at the end.",
+      "quantifier": "end",
+      "coordinate_frame": "world"
+    },
+    {
+      "requirement_id": "S8-mot-2",
+      "kind": "motion",
+      "shot_id": "Shot8",
+      "entities": [
+        "1",
+        "10"
+      ],
+      "predicate": "grasp",
+      "expected": "The fingers curl around the apple.",
+      "quantifier": "exists",
+      "coordinate_frame": "entity"
+    },
+    {
+      "requirement_id": "S8-mot-3",
+      "kind": "motion",
+      "shot_id": "Shot8",
+      "entities": [
+        "1",
+        "10"
+      ],
+      "predicate": "lift",
+      "expected": "The hand lifts the apple upward out of view.",
+      "quantifier": "exists",
+      "coordinate_frame": "camera"
+    },
+    {
+      "requirement_id": "S8-cam-view",
+      "kind": "camera_view",
+      "shot_id": "Shot8",
+      "entities": [],
+      "text": "Extreme close-up at ground level, against a softly blurred background."
+    },
+    {
+      "requirement_id": "S8-cut",
+      "kind": "cut",
+      "shot_id": "Shot8",
+      "from_shot": "Shot7",
+      "entities": [],
+      "text": "Shot7->Shot8: cut"
+    }
+  ],
+  "prompt_registry_sha256": "ee18291cd351b5066f913bd0896366dc8f36036857944ceaf1261ac3de9f186b",
+  "narrative_sha256": "10f6eb8c5c4fbd0cdf146cccb02d3c4ef127eba425675fec5214e6c978537df2"
+}

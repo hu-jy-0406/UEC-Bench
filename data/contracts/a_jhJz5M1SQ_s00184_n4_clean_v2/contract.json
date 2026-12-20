@@ -1,0 +1,604 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "a_jhJz5M1SQ_s00184_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Bearded man",
+   "description": "An adult man with medium brown skin, a dark beard and mustache flecked with gray, and short dark hair threaded with gray."
+  },
+  "1": {
+   "label": "character",
+   "name": "Masked man",
+   "description": "A broad-shouldered man."
+  },
+  "2": {
+   "label": "location",
+   "name": "Dry scrub hillside",
+   "description": "A dry scrub hillside."
+  },
+  "3": {
+   "label": "object",
+   "name": "Black knit cap",
+   "description": "A black, openwork knit cap."
+  },
+  "4": {
+   "label": "object",
+   "name": "Dry stems",
+   "description": "Pale, dry stems."
+  },
+  "5": {
+   "label": "object",
+   "name": "Hillside shrubs",
+   "description": "Dark shrubs forming dark-green scrub."
+  },
+  "6": {
+   "label": "object",
+   "name": "Overcast sky",
+   "description": "An overcast gray sky."
+  },
+  "7": {
+   "label": "object",
+   "name": "Handgun",
+   "description": "A handgun with a dark slide and a brown-olive grip."
+  },
+  "8": {
+   "label": "object",
+   "name": "Bearded man's top",
+   "description": "Black high-collared top worn by the Bearded man."
+  },
+  "9": {
+   "label": "object",
+   "name": "Bearded man's shoulder strap",
+   "description": "Shoulder strap worn by the Bearded man with the black top."
+  },
+  "10": {
+   "label": "object",
+   "name": "Masked man's head covering",
+   "description": "Fitted black head covering worn by the Masked man."
+  },
+  "11": {
+   "label": "object",
+   "name": "Masked man's cloth wrap",
+   "description": "Black cloth wrap concealing the Masked man's nose, mouth and neck."
+  },
+  "12": {
+   "label": "object",
+   "name": "Masked man's shirt",
+   "description": "Black buttoned shirt worn by the Masked man."
+  },
+  "13": {
+   "label": "object",
+   "name": "Hillside ground",
+   "description": "Tan, stony earth and dirt ground of the hillside."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Tight close-up.",
+    "camera_movement": "The camera holds a tight close-up (static camera).",
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    8,
+    9,
+    13
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The Bearded man is on the hillside.",
+     "predicate": "located_on",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The Bearded man wears the cap on his head.",
+     "predicate": "wears",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "His gaze stays lowered toward screen-left.",
+     "predicate": "gaze_direction",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      5,
+      0
+     ],
+     "expected": "The shrubs are behind the Bearded man.",
+     "predicate": "behind",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-5",
+     "entities": [
+      4,
+      5
+     ],
+     "expected": "Pale stems break up the shrubs visually.",
+     "predicate": "interspersed",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-spa-6",
+     "entities": [
+      13,
+      5
+     ],
+     "expected": "Exposed patches of earth break up the shrubs visually.",
+     "predicate": "interspersed_patches",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "His lips move subtly.",
+     "predicate": "moves_lips",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "His head shifts a little.",
+     "predicate": "shifts_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Low vantage beside the Bearded man.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    2,
+    3,
+    6,
+    10,
+    11,
+    12
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S2-app-1",
+     "entities": [
+      1
+     ],
+     "expected": "His brow is furrowed as he fixes his eyes downward.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The Bearded man is on the same hillside.",
+     "predicate": "located_on",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      1,
+      6
+     ],
+     "expected": "The sky forms the background behind the Masked man.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      1,
+      11
+     ],
+     "expected": "His cloth wrap conceals his nose, mouth and neck.",
+     "predicate": "concealment",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "The Bearded man's cropped profile remains at the left edge of the image.",
+     "predicate": "cropped_profile_position",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S2-spa-5",
+     "entities": [
+      3
+     ],
+     "expected": "The cap remains at the left edge of the image.",
+     "predicate": "screen_position",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S2-spa-6",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "The cap is worn by the Bearded man.",
+     "predicate": "wears",
+     "coordinate_frame": "entity",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S2-spa-7",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The Masked man holds the forward-leaning close posture toward the Bearded man.",
+     "predicate": "holds_close_posture",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The Masked man bends his head forward toward the Bearded man.",
+     "predicate": "bends_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "The Masked man bends his upper body forward toward the Bearded man.",
+     "predicate": "bends_upper_body",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "The Masked man fixes his eyes downward.",
+     "predicate": "fixes_gaze",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": null,
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    3,
+    5,
+    8
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      8
+     ],
+     "expected": "His black collar remains visible during the cap-removal gesture.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "His beard remains visible during the gesture.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The Bearded man looks upward.",
+     "predicate": "gaze_direction",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0,
+      2
+     ],
+     "expected": "The same scrub hillside forms the background behind the Bearded man.",
+     "predicate": "background",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "He holds the removed cap beside his head.",
+     "predicate": "holds_beside_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "His chin rises.",
+     "predicate": "raises_chin",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He tilts his head.",
+     "predicate": "tilts_head",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "He brings a hand over the cap.",
+     "predicate": "brings_hand_over",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      0,
+      3
+     ],
+     "expected": "He pulls the cap completely off his head, revealing his hair.",
+     "predicate": "removes_cap",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    2
+   ],
+   "shot_description": {
+    "camera_view": "Steep downward close view.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    2,
+    3,
+    7,
+    8,
+    13
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "The Bearded man is bareheaded.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      0
+     ],
+     "expected": "The Bearded man has a bent leg.",
+     "predicate": "leg_pose",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      0,
+      13
+     ],
+     "expected": "The Bearded man and his bent leg are beside the stony ground.",
+     "predicate": "beside_ground",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      7,
+      0
+     ],
+     "expected": "The Handgun is at the Bearded man's lap or waist when he reaches for it.",
+     "predicate": "draw_origin",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      7,
+      0,
+      8
+     ],
+     "expected": "The Bearded man ends holding the Handgun low beside his black clothing.",
+     "predicate": "held_low_beside",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      7
+     ],
+     "expected": "The Handgun's barrel is directed toward screen-left at the end.",
+     "predicate": "barrel_direction",
+     "coordinate_frame": "screen",
+     "quantifier": "end"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      3,
+      13
+     ],
+     "expected": "The cap rests on the dirt at the end.",
+     "predicate": "rests_on",
+     "coordinate_frame": "world",
+     "quantifier": "end"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      3,
+      0
+     ],
+     "expected": "The cap rests nearby, beside the Bearded man, at the end.",
+     "predicate": "rests_nearby",
+     "coordinate_frame": "entity",
+     "quantifier": "end"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      0,
+      3,
+      13
+     ],
+     "expected": "The Bearded man lowers the removed cap onto the dirt beside him.",
+     "predicate": "lowers_cap_onto_ground",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "His hand reaches to the Handgun.",
+     "predicate": "reaches_for",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "His hand closes around the Handgun's grip.",
+     "predicate": "grasps_grip",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-4",
+     "entities": [
+      0,
+      7
+     ],
+     "expected": "He draws the Handgun clear from his lap or waist.",
+     "predicate": "draws_clear",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}

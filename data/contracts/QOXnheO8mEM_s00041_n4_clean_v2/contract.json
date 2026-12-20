@@ -1,0 +1,824 @@
+{
+ "schema_version": "episode_contract_v2",
+ "episode_id": "QOXnheO8mEM_s00041_n4_clean_v2",
+ "entity_descriptions": {
+  "0": {
+   "label": "character",
+   "name": "Balding man",
+   "description": "Light-skinned, middle-aged man with very short receding light hair and short stubble."
+  },
+  "1": {
+   "label": "character",
+   "name": "Red-jacketed man",
+   "description": "Older, heavyset, light-skinned man with swept-back gray hair."
+  },
+  "2": {
+   "label": "character",
+   "name": "White-shirted worker",
+   "description": "Light-skinned man with very short hair."
+  },
+  "3": {
+   "label": "character",
+   "name": "Dark-clad hatch person",
+   "description": "Person with dark hair gathered back."
+  },
+  "4": {
+   "label": "location",
+   "name": "Diner window booth",
+   "description": "Amber-lit diner booth by a window, with dark wood paneling."
+  },
+  "5": {
+   "label": "location",
+   "name": "Dim aisle",
+   "description": "Dim aisle."
+  },
+  "6": {
+   "label": "location",
+   "name": "Green-lit kitchen",
+   "description": "Green-lit kitchen."
+  },
+  "7": {
+   "label": "object",
+   "name": "Booth upholstery",
+   "description": "Warm upholstery."
+  },
+  "8": {
+   "label": "object",
+   "name": "Pale table",
+   "description": "Pale table."
+  },
+  "9": {
+   "label": "object",
+   "name": "Booth windows",
+   "description": "Wood-framed windows."
+  },
+  "10": {
+   "label": "object",
+   "name": "Wall sconces",
+   "description": "Wall sconces with warm, amber light."
+  },
+  "11": {
+   "label": "object",
+   "name": "Front green mug",
+   "description": "Green mug."
+  },
+  "12": {
+   "label": "object",
+   "name": "Rear green mug",
+   "description": "Green mug, separate from the front green mug."
+  },
+  "13": {
+   "label": "object",
+   "name": "Napkin",
+   "description": "Napkin."
+  },
+  "14": {
+   "label": "object",
+   "name": "Cutlery",
+   "description": "Cutlery."
+  },
+  "15": {
+   "label": "object",
+   "name": "Service hatch",
+   "description": "Wooden service hatch with a low opening into the kitchen."
+  },
+  "16": {
+   "label": "object",
+   "name": "Service counter",
+   "description": "Warm counter at the service hatch."
+  },
+  "17": {
+   "label": "object",
+   "name": "Takeout container",
+   "description": "Pale clamshell takeout container."
+  },
+  "18": {
+   "label": "object",
+   "name": "Stacked dark cups",
+   "description": "Stacked dark cups."
+  },
+  "19": {
+   "label": "object",
+   "name": "Plates",
+   "description": "Plates."
+  },
+  "20": {
+   "label": "object",
+   "name": "Service bell",
+   "description": "Small metal service bell."
+  },
+  "21": {
+   "label": "object",
+   "name": "Balding man's jacket",
+   "description": "Loose tan jacket worn by the balding man."
+  },
+  "22": {
+   "label": "object",
+   "name": "Balding man's shirt",
+   "description": "Dark shirt with red at the collar worn by the balding man."
+  },
+  "23": {
+   "label": "object",
+   "name": "Red-jacketed man's glasses",
+   "description": "Thin metal-framed glasses worn by the red-jacketed man."
+  },
+  "24": {
+   "label": "object",
+   "name": "Red-jacketed man's jacket",
+   "description": "Bright red jacket worn by the red-jacketed man."
+  },
+  "25": {
+   "label": "object",
+   "name": "Red-jacketed man's shirt",
+   "description": "Multicolored plaid shirt worn by the red-jacketed man."
+  },
+  "26": {
+   "label": "object",
+   "name": "White-shirted worker's shirt",
+   "description": "White short-sleeved shirt worn by the white-shirted worker."
+  },
+  "27": {
+   "label": "object",
+   "name": "White-shirted worker's apron",
+   "description": "White apron with a dark strap fitting worn by the white-shirted worker."
+  },
+  "28": {
+   "label": "object",
+   "name": "Dark-clad hatch person's top",
+   "description": "Dark long-sleeved top worn by the hatch person."
+  }
+ },
+ "shots": [
+  {
+   "shot_id": "Shot1",
+   "locations": [
+    4
+   ],
+   "shot_description": {
+    "camera_view": "Tight view; background softly blurred.",
+    "camera_movement": "tight view is held",
+    "style": null
+   },
+   "presence": [
+    0,
+    4,
+    7,
+    21,
+    22
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S1-app-1",
+     "entities": [
+      0
+     ],
+     "expected": "Amber light catches his scalp and cheek.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-app-2",
+     "entities": [
+      0
+     ],
+     "expected": "He has deep facial shadows.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S1-app-3",
+     "entities": [
+      4
+     ],
+     "expected": "Red light is visible in the booth background.",
+     "quantifier": "exists"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S1-spa-1",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "Balding man is in the diner booth.",
+     "predicate": "in_booth",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-2",
+     "entities": [
+      0
+     ],
+     "expected": "Balding man leans forward.",
+     "predicate": "forward_lean",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "His eyes remain directed slightly upward toward screen left.",
+     "predicate": "gaze",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S1-spa-4",
+     "entities": [
+      4,
+      7
+     ],
+     "expected": "Woodwork and upholstery occupy the background.",
+     "predicate": "background_position",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S1-mot-1",
+     "entities": [
+      0
+     ],
+     "expected": "His lips move subtly.",
+     "predicate": "lip_movement",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S1-mot-2",
+     "entities": [
+      0
+     ],
+     "expected": "He blinks.",
+     "predicate": "blink",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot2",
+   "locations": [
+    4
+   ],
+   "shot_description": {
+    "camera_view": "Soft focus on the foreground.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    4,
+    5,
+    8,
+    9,
+    10,
+    23,
+    24,
+    25
+   ],
+   "absent": [],
+   "appearance": [],
+   "spatial": [
+    {
+     "id": "S2-spa-1",
+     "entities": [
+      1,
+      4
+     ],
+     "expected": "Red-jacketed man is at the booth.",
+     "predicate": "at_booth",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-2",
+     "entities": [
+      0,
+      1,
+      8
+     ],
+     "expected": "Balding man is across the table from Red-jacketed man.",
+     "predicate": "across_table",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-spa-3",
+     "entities": [
+      0
+     ],
+     "expected": "His shoulder and head remain in the right foreground.",
+     "predicate": "foreground_position",
+     "coordinate_frame": "screen",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S2-spa-4",
+     "entities": [
+      9,
+      10,
+      5
+     ],
+     "expected": "Windows and sconces recede into depth beside the aisle.",
+     "predicate": "receding_arrangement",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S2-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "He turns toward screen left.",
+     "predicate": "turn_left",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-2",
+     "entities": [
+      1,
+      8
+     ],
+     "expected": "He braces a hand on the table.",
+     "predicate": "brace_hand",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-3",
+     "entities": [
+      1
+     ],
+     "expected": "He shifts his torso upward.",
+     "predicate": "torso_rise",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-4",
+     "entities": [
+      1,
+      0
+     ],
+     "expected": "He turns back toward Balding man.",
+     "predicate": "turn_back",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S2-mot-5",
+     "entities": [
+      1,
+      4
+     ],
+     "expected": "One arm reaches behind him toward the booth.",
+     "predicate": "reach_behind",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot3",
+   "locations": [
+    4
+   ],
+   "shot_description": {
+    "camera_view": "medium-wide view",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    0,
+    1,
+    4,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    21,
+    24
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S3-app-1",
+     "entities": [
+      9
+     ],
+     "expected": "The windows are dark.",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-app-2",
+     "entities": [
+      9
+     ],
+     "expected": "The windows carry soft red reflections.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S3-spa-1",
+     "entities": [
+      0,
+      4
+     ],
+     "expected": "Balding man is in the same booth.",
+     "predicate": "in_booth",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-2",
+     "entities": [
+      0,
+      10
+     ],
+     "expected": "Balding man sits under the wall sconce.",
+     "predicate": "under_sconce",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-3",
+     "entities": [
+      1,
+      24
+     ],
+     "expected": "His red fabric obscures the view.",
+     "predicate": "occludes_view",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-4",
+     "entities": [
+      0
+     ],
+     "expected": "Balding man remains seated.",
+     "predicate": "seated",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-spa-5",
+     "entities": [
+      0,
+      8
+     ],
+     "expected": "His other hand stays on the table during the forehead gesture.",
+     "predicate": "other_hand_on_table",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-spa-6",
+     "entities": [
+      11
+     ],
+     "expected": "Front mug's handle is to the right.",
+     "predicate": "handle_orientation",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-7",
+     "entities": [
+      12,
+      11
+     ],
+     "expected": "Rear mug is behind Front mug.",
+     "predicate": "rear_mug_depth",
+     "coordinate_frame": "camera",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-8",
+     "entities": [
+      11,
+      8
+     ],
+     "expected": "Front mug is near the table's left-center.",
+     "predicate": "table_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-9",
+     "entities": [
+      12,
+      8
+     ],
+     "expected": "Rear mug is near the table's left-center.",
+     "predicate": "table_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-10",
+     "entities": [
+      11,
+      12,
+      13
+     ],
+     "expected": "The mugs are beside a napkin.",
+     "predicate": "beside_napkin",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-11",
+     "entities": [
+      11,
+      12,
+      14
+     ],
+     "expected": "The mugs are beside cutlery.",
+     "predicate": "beside_cutlery",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S3-spa-12",
+     "entities": [
+      12,
+      11
+     ],
+     "expected": "Rear mug is slightly screen-left of Front mug.",
+     "predicate": "rear_mug_left_position",
+     "coordinate_frame": "screen",
+     "quantifier": "when_visible"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S3-mot-1",
+     "entities": [
+      1
+     ],
+     "expected": "Red-jacketed man passes close across the foreground.",
+     "predicate": "foreground_passage",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-2",
+     "entities": [
+      1
+     ],
+     "expected": "He clears the frame.",
+     "predicate": "exits_frame",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-3",
+     "entities": [
+      0
+     ],
+     "expected": "He raises his right hand to his forehead.",
+     "predicate": "forehead_gesture",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-4",
+     "entities": [
+      0
+     ],
+     "expected": "He lowers his eyes.",
+     "predicate": "lowers_eyes",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S3-mot-5",
+     "entities": [
+      11
+     ],
+     "expected": "Front mug remains stationary.",
+     "predicate": "stationary",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    },
+    {
+     "id": "S3-mot-6",
+     "entities": [
+      12
+     ],
+     "expected": "Rear mug remains stationary.",
+     "predicate": "stationary",
+     "coordinate_frame": "world",
+     "quantifier": "throughout"
+    }
+   ]
+  },
+  {
+   "shot_id": "Shot4",
+   "locations": [
+    6
+   ],
+   "shot_description": {
+    "camera_view": "Soft focus on the foreground.",
+    "camera_movement": null,
+    "style": null
+   },
+   "presence": [
+    2,
+    3,
+    6,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    26,
+    27,
+    28
+   ],
+   "absent": [],
+   "appearance": [
+    {
+     "id": "S4-app-1",
+     "entities": [
+      16,
+      6
+     ],
+     "expected": "The counter has a warm appearance contrasting with the kitchen's green lighting.",
+     "quantifier": "when_visible"
+    }
+   ],
+   "spatial": [
+    {
+     "id": "S4-spa-1",
+     "entities": [
+      15,
+      6
+     ],
+     "expected": "The service hatch opens into the kitchen.",
+     "predicate": "opens_into",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-2",
+     "entities": [
+      2,
+      15
+     ],
+     "expected": "White-shirted worker is at the service hatch.",
+     "predicate": "at_hatch",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-3",
+     "entities": [
+      17,
+      16
+     ],
+     "expected": "The container rests on the counter.",
+     "predicate": "rests_on",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-4",
+     "entities": [
+      17,
+      2
+     ],
+     "expected": "The container is in front of the worker.",
+     "predicate": "in_front_of_worker",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-5",
+     "entities": [
+      18
+     ],
+     "expected": "The cups are stacked.",
+     "predicate": "stacked",
+     "coordinate_frame": "world",
+     "quantifier": "when_visible"
+    },
+    {
+     "id": "S4-spa-6",
+     "entities": [
+      18,
+      17
+     ],
+     "expected": "The cups are to the left of the container.",
+     "predicate": "left_of_container",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-7",
+     "entities": [
+      19,
+      17
+     ],
+     "expected": "The plates are to the right of the container.",
+     "predicate": "right_of_container",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-8",
+     "entities": [
+      20,
+      17
+     ],
+     "expected": "The service bell is to the right of the container.",
+     "predicate": "right_of_container",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-9",
+     "entities": [
+      2,
+      17
+     ],
+     "expected": "The worker initially has a hand at the container.",
+     "predicate": "hand_at_container",
+     "coordinate_frame": "world",
+     "quantifier": "start"
+    },
+    {
+     "id": "S4-spa-10",
+     "entities": [
+      3
+     ],
+     "expected": "They are in the right foreground.",
+     "predicate": "foreground_position",
+     "coordinate_frame": "screen",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-spa-11",
+     "entities": [
+      3,
+      15
+     ],
+     "expected": "The hatch person partially blocks the opening.",
+     "predicate": "partial_occlusion",
+     "coordinate_frame": "camera",
+     "quantifier": "exists"
+    }
+   ],
+   "motion": [
+    {
+     "id": "S4-mot-1",
+     "entities": [
+      2,
+      15
+     ],
+     "expected": "He leans his face down into the hatch opening.",
+     "predicate": "leans_down",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-2",
+     "entities": [
+      3,
+      2
+     ],
+     "expected": "The hatch person bends toward the worker.",
+     "predicate": "bends_toward_worker",
+     "coordinate_frame": "entity",
+     "quantifier": "exists"
+    },
+    {
+     "id": "S4-mot-3",
+     "entities": [
+      3
+     ],
+     "expected": "The hatch person begins to straighten, without requiring completed straightening.",
+     "predicate": "begins_straightening",
+     "coordinate_frame": "world",
+     "quantifier": "exists"
+    }
+   ]
+  }
+ ],
+ "cross_shot": []
+}
