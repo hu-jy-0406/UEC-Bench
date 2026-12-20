@@ -40,12 +40,12 @@ SCRIPTS = ROOT / 'scripts'
 sys.path.insert(0, str(SCRIPTS))
 import episode_contract as contract_io  # noqa: E402
 import episode_shot_segments as shot_segments  # noqa: E402
-API = SCRIPTS / 'openai_api_env.sh'
+import model_config  # noqa: E402
 DETECTION = SCRIPTS / 'run_vl_vv_detection.py'
 # Model transport shared by every stage; hashed so a run records the image
 # labelling code it used (shot/frame labels before each image, default on).
 TRANSPORT = (SCRIPTS / 'eec_api_codex_shim.py', SCRIPTS / 'gs_prompt_binding.py',
-             SCRIPTS / 'run_wedetect_shot_entities.py', SCRIPTS / 'episode_contract.py')
+             SCRIPTS / 'run_wedetect_shot_entities.py', SCRIPTS / 'episode_contract.py', SCRIPTS / 'model_config.py')
 DISCOVERY = SCRIPTS / 'run_vl_vv_issue_discovery.py'
 REVIEW = SCRIPTS / 'run_vl_vv_issue_review.py'
 SCORING = SCRIPTS / 'run_vl_vv_episode_scoring.py'
@@ -310,7 +310,7 @@ def build_plan(case, output, mode, gpu=None, gpu_uuid=None, shot_workers=3,
                discovery_protocol=DEFAULT_DISCOVERY_PROTOCOL, allow_legacy_keyframes=False,
                review_protocol=None, allow_v1_contract=False, frontend_device='cuda', dino_deferred=False,
                vl_format=None, vv_detection_mode=None, background_frontend=None, unspecified_plugin=None,
-               reuse_detections=None):
+               reuse_detections=None, models=None):
     case, output, shots, frames = validate_case(case, output, mode, gpu, gpu_uuid, allow_legacy_keyframes,
                                                 discovery_protocol, allow_v1_contract, frontend_device, dino_deferred)
     legacy = ['--allow-legacy-nominal-keyframes'] if allow_legacy_keyframes else []
@@ -338,9 +338,15 @@ def build_plan(case, output, mode, gpu=None, gpu_uuid=None, shot_workers=3,
         if not (reuse_detections / 'run.json').is_file() or read(reuse_detections / 'run.json').get('model') != 'wedetect':
             raise ValueError(f'{reuse_detections} is not a WeDetect run')
     unspecified_plugin = resolve_plugin(discovery_protocol, unspecified_plugin)
+    models = models or model_config.resolve()
+    if discovery_protocol not in BRANCH_PROTOCOLS and any(
+            (models[group]['model'], models[group]['reasoning']) != (model_config.DEFAULT_MODEL, model_config.DEFAULT_REASONING)
+            for group in ('frontend', 'evaluation')):
+        raise ValueError(f'Discovery protocol {discovery_protocol} is a historical chain pinned to GPT-6 Luna low; '
+                         'other evaluator models need chain v6 (default) or v5')
     py = str(Path(python).resolve())
     gpu_py = str(Path(gpu_python).resolve())
-    api = [str(API), py]
+    api = [py]  # model-calling stages; each gets the environment of its stage group (model_config.stage_env)
     detection = [py, str(DETECTION)]
     gpu_detection = [gpu_py, str(DETECTION)]
     stages = []
@@ -425,7 +431,9 @@ def build_plan(case, output, mode, gpu=None, gpu_uuid=None, shot_workers=3,
                 python=py, gpu_python=gpu_py,
                 frontend_device=frontend_device if mode == 'full' else None,
                 dino='deferred' if (mode == 'full' and frontend_device == 'cpu') or dino_deferred else None,
-                shot_count=shots, keyframe_count=frames, model='gpt-6-luna', reasoning='low',
+                shot_count=shots, keyframe_count=frames,
+                model=models['evaluation']['model'], reasoning=models['evaluation']['reasoning'],
+                evaluator_config=models['config'], models=models,
                 discovery_protocol=discovery_protocol, review_protocol=review_protocol,
                 vl_format=vl_format if discovery_protocol in BRANCH_PROTOCOLS else None,
                 **({'vv_detection_mode': vv_detection_mode} if vv_detection_mode else {}),
@@ -434,8 +442,9 @@ def build_plan(case, output, mode, gpu=None, gpu_uuid=None, shot_workers=3,
                 allow_legacy_nominal_keyframes=allow_legacy_keyframes, allow_v1_contract=allow_v1_contract,
                 discovery_prompt=shown(files['discovery_prompt']), review_prompt=shown(files['review_prompt']),
                 scoring_skill=shown(files['scoring_prompt']), scoring_protocol=files['scoring_protocol'],
-                stages=[dict(name=name, command=command, branch=STAGE_BRANCH.get(name))
-                        if discovery_protocol in BRANCH_PROTOCOLS else dict(name=name, command=command)
+                stages=[dict(name=name, command=command, branch=STAGE_BRANCH.get(name), role=model_config.stage_role(name))
+                        if discovery_protocol in BRANCH_PROTOCOLS
+                        else dict(name=name, command=command, role=model_config.stage_role(name))
                         for name, command in stages])
 
 
@@ -500,6 +509,8 @@ def execute(plan):
         raise RuntimeError('Run the pipeline inside an existing Slurm allocation; --dry-run is safe on a login node')
     if plan['mode'] == 'full' and os.environ.get('EECBENCH_ALLOW_SHARED_GPU') == '1':
         raise RuntimeError('Full VL/VV pipeline requires an idle GPU; shared-GPU mode is not allowed')
+    models = plan.get('models') or model_config.resolve()
+    model_config.check_keys(models)  # a missing API key stops the run before any work
     case, output = Path(plan['case']), Path(plan['output'])
     discovery_protocol = plan.get('discovery_protocol', 'v1')
     # Plans written before review v3 existed ran the per-discovery review.
@@ -541,8 +552,11 @@ def execute(plan):
         log = output / 'logs' / f'{name}.log'
         start = time.time()
         print(f'{name}: starting', flush=True)
+        env = os.environ.copy()
+        if stage.get('role'):
+            env.update(model_config.stage_env(models[stage['role']]))
         with log.open('w') as stream:
-            result = subprocess.run(command, stdout=stream, stderr=subprocess.STDOUT, check=False)
+            result = subprocess.run(command, stdout=stream, stderr=subprocess.STDOUT, check=False, env=env)
         row = dict(name=name, seconds=time.time() - start, exit_code=result.returncode, log=str(log),
                    started=start)
         with lock:
@@ -664,6 +678,7 @@ def main():
                         help='Full mode: an existing WeDetect run of the same keyframes; the first detection pass '
                              'clusters it instead of running WeDetect (frame coverage and image hashes are checked)')
     parser.add_argument('--dry-run', action='store_true', help='Validate inputs and print commands only')
+    model_config.add_arguments(parser)
     args = parser.parse_args()
     plan = build_plan(args.case, args.output, args.mode, args.gpu, args.gpu_uuid,
                       args.shot_workers, gpu_python=args.gpu_python,
@@ -674,7 +689,7 @@ def main():
                       vl_format=args.vl_format, vv_detection_mode=args.vv_detection_mode,
                       background_frontend=None if args.background_frontend is None else args.background_frontend == 'on',
                       unspecified_plugin=None if args.unspecified_plugin is None else args.unspecified_plugin == 'on',
-                      reuse_detections=args.reuse_detections)
+                      reuse_detections=args.reuse_detections, models=model_config.from_args(args))
     plan['allow_unlabeled_images'] = args.allow_unlabeled_images
     if args.dry_run:
         print(json.dumps(plan, ensure_ascii=False, indent=2))

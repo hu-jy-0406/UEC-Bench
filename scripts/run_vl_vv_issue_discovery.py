@@ -87,7 +87,7 @@ def save(path, value):
 
 def require_api(model):
     if os.environ.get('EECBENCH_CODEX_BACKEND') != 'api':
-        raise RuntimeError('Run through scripts/openrouter_env.sh (or scripts/openai_api_env.sh); discovery uses the configured API transport')
+        raise RuntimeError('Run through scripts/run_vl_vv_pipeline.py (it sets EECBENCH_CODEX_BACKEND=api); discovery uses the configured API transport')
     if os.environ.get('EECBENCH_API_MODEL', MODEL) != model:
         raise RuntimeError(f'Discovery is pinned to {model}; set EECBENCH_API_MODEL={model}')
 

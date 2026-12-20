@@ -21,6 +21,8 @@ and turns the confirmed ones into three scores and their average, the UEC score.
 
 This repository contains the benchmark data (200 multi-shot episodes with prompts and contracts) and the complete
 evaluator. Point it at a folder of generated videos and an API key, and it returns per-episode and per-model scores.
+The evaluator runs with the paper's GPT-6 Luna or Gemini configurations, or with any model behind an OpenAI-compatible
+API.
 
 ## Contents
 
@@ -49,19 +51,89 @@ sudo apt-get install -y ffmpeg
 bash scripts/setup_models.sh     # WeDetect code + weights, Grounding DINO, BERT text encoder, DINOv2 (all pinned)
 ```
 
-## API key
+## API and evaluator model
 
-Every vision-language call goes through the OpenAI Responses API, either via [OpenRouter](https://openrouter.ai)
-(default) or directly. Set one key:
+By default every vision-language call uses **GPT-6 Luna at low reasoning effort through the OpenAI API**, the
+configuration of the paper's results. Other APIs and models can be chosen per run; the configuration is recorded in
+`runs/<name>/evaluator_config.json`, and one runs folder keeps one configuration.
+
+| `--provider` | API | Key (environment variable, or one line in the file) |
+|---|---|---|
+| `openai` (default) | OpenAI Responses API | `OPENAI_API_KEY`, `~/.config/uec-bench/openai.key` |
+| `openrouter` | OpenRouter, routed only to OpenAI | `OPENROUTER_API_KEY`, `~/.config/uec-bench/openrouter.key` |
+| `google` | Google's OpenAI-compatible endpoint for Gemini, as in the paper's Gemini run | `GEMINI_API_KEY`, `~/.config/uec-bench/gemini.key` |
+| `compatible` | any OpenAI-compatible Chat Completions API (hosted services, vLLM, SGLang, ...) | `UEC_API_KEY` or the variable named by `--api-key-env`, `~/.config/uec-bench/api.key` |
+
+The evaluator has two groups of model calls: the **frontend** (entity discovery: shot clustering, prompt binding,
+background objects, cross-shot matching) and the **evaluation stages** (video-prompt and intra-video detection, the
+unspecified-object check, verification, severity scoring). Each group can use its own API and model.
+
+### Paper configurations
+
+| `--preset` | Frontend | Evaluation stages | Reported in the paper |
+|---|---|---|---|
+| `paper` (default) | GPT-6 Luna, low | GPT-6 Luna, low | all results; human agreement ρ 0.75 |
+| `paper-luna-medium` | GPT-6 Luna, low | GPT-6 Luna, medium | human agreement ρ 0.76 (Table 5; supp. D) |
+| `paper-gemini` | GPT-6 Luna, low | Gemini 3.8 Flash, medium (`google`) | human agreement ρ 0.75 (Table 5; supp. D) |
+
+GPT-6 Luna runs through `--provider openai` or `--provider openrouter`. In the paper, the two variants reused the
+entity ledgers of the Luna-low run and reran only the evaluation stages. `--frontend-from` does the same (no GPU
+needed):
 
 ```bash
-export OPENROUTER_API_KEY=...      # default provider
-# or
-export OPENAI_API_KEY=...          # then pass --provider openai
+# 1. paper configuration
+python evaluate.py --videos videos --model-name "My Model" --runs runs/my_model --gpu 0
+# 2. Gemini evaluation stages on the same entity ledgers (needs GEMINI_API_KEY)
+python evaluate.py --frontend-from runs/my_model --model-name "My Model" --runs runs/my_model_gemini --preset paper-gemini
 ```
 
-A key can also be stored on one line in `~/.config/uec-bench/openrouter.key` (or `openai.key`). The evaluator is
-pinned to GPT-6 Luna at low reasoning effort, the configuration of the paper, so that scores stay comparable.
+Model outputs vary from run to run, so a rerun reproduces the paper's numbers up to that variation (supp. D reports
+it). Scores also depend on the evaluator model: on the paper's 120-video rerun set, mean UEC is 82.6 with Luna low,
+77.0 with Luna medium and 70.2 with Gemini, which is stricter; Gemini orders the five models exactly as Luna low
+does, and Luna medium swaps two of them. Compare generation models only under one evaluator configuration.
+
+### Other APIs and models
+
+```bash
+# every stage on Gemini
+python evaluate.py ... --provider google --model gemini-3.8-flash --reasoning medium
+# a model behind an OpenAI-compatible API, here a local vLLM server (it accepts any key)
+export UEC_API_KEY=EMPTY
+python evaluate.py ... --provider compatible --base-url http://localhost:8000/v1 --model <served model name>
+# different models for the two groups
+python evaluate.py ... --provider compatible --base-url https://api.example.com/v1 --model my-vlm \
+    --frontend-provider openai --frontend-model gpt-6-luna --frontend-reasoning low
+```
+
+`--reasoning` sets the effort (`none` sends no `reasoning_effort`, for models without it); `--max-output-tokens`
+sets `max_tokens`. Any setting other than a preset is labelled custom in the outputs: its scores are not comparable
+with the paper's tables. Cost is estimated from list prices of GPT-6 Luna and Gemini 3.8 Flash
+(`scripts/model_config.py`); for another model set `EECBENCH_PRICE_USD_PER_M="uncached,cached,output"` (USD per
+million tokens), otherwise only tokens are reported.
+
+A model needs image input with many images per request: a call can carry every keyframe of an episode (six per shot,
+up to 48) with shot/frame labels; for a four-shot episode such a call has about 60,000 input tokens (Gemini's
+count).
+
+### Structured output compatibility
+
+Every stage asks for JSON that follows a strict JSON schema, and checks the reply against it. Errors go back to the
+model for up to eight repair rounds; if the reply is still invalid, the stage and that episode fail (rerunning
+resumes). APIs differ in how much of JSON schema they enforce, so `--structured-output` chooses how the schema is sent
+with `--provider compatible`:
+
+| `--structured-output` | Request | Use when |
+|---|---|---|
+| `json_schema` (default) | strict schema in `response_format` | the API supports OpenAI structured outputs |
+| `json_schema_array` | as above, with the keyed answer and verdict maps sent as arrays of rows | the API rejects schemas with many properties or `$ref` (as Google's does) |
+| `json_object` | JSON mode; the schema is appended to the request as text | the API has JSON mode but no schema support |
+| `prompt_only` | no `response_format`; the schema is appended as text and the JSON is taken from the reply | the API has neither |
+
+The paper's results used strict schemas (GPT-6 Luna) and the array form (Gemini). With `json_object` or
+`prompt_only` nothing forces the format while the model writes, so expect more repair rounds, and more failed stages
+with weaker models; the appended schema text is also a change to the request the paper's models received. Some APIs
+also reject a parameter (for example `reasoning_effort` or image `detail`); the error message from the API is in the
+stage log under `runs/<name>/<task>/logs/` and `results/logs/`.
 
 ## Generate videos
 
@@ -106,8 +178,10 @@ checks before each GPU stage). Results:
   (`vl_review/`, `vv_review/`) and the scores (`episode_scoring/result.json`).
 
 With the paper's configuration one episode costs about USD 0.12 at GPT-6 Luna list prices and takes about 15
-minutes of wall time with three episodes per GPU. `summary_scores.json` reports the billed amount when the provider
-returns it (OpenRouter does), otherwise a list-price estimate, marked as such.
+minutes of wall time with three episodes per GPU. The paper's Gemini evaluation stages cost about USD 1.5 per episode
+at Google's list price. With Gemini 3.8 Flash (medium) on every stage, a four-shot test episode took 80 calls, about
+USD 2.8 at list price and 27 minutes alone on one GPU. `summary_scores.json` reports the billed amount when the provider returns it (OpenRouter
+does), otherwise a list-price estimate, marked as such.
 
 ## Scores
 

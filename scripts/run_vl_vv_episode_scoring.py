@@ -61,7 +61,7 @@ def sha(path):
 
 def require_api(model, reasoning):
     if os.environ.get('EECBENCH_CODEX_BACKEND') != 'api':
-        raise RuntimeError('Run through scripts/openrouter_env.sh (or scripts/openai_api_env.sh)')
+        raise RuntimeError('Run through scripts/run_vl_vv_pipeline.py (it sets EECBENCH_CODEX_BACKEND=api)')
     if model != MODEL or os.environ.get('EECBENCH_API_MODEL', MODEL) != MODEL:
         raise RuntimeError(f'Scoring is pinned to {MODEL}')
     if reasoning != REASONING:

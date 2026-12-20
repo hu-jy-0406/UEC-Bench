@@ -47,9 +47,9 @@ import run_vl_vv_issue_discovery as issue_discovery
 import episode_shot_segments as shot_segments
 import episode_contract as contract_io
 from gs_consistency_contract import arr, enum, obj, S
+import model_config
 
-MODEL = 'gpt-6-luna'
-REASONING = 'low'
+MODEL, REASONING = model_config.stage_model()  # frontend model (scripts/model_config.py; default GPT-6 Luna, low)
 PROTOCOL = 'vl_vv_detection_v1'
 EPISODE_SCHEMA = ROOT / 'schemas/vl-vv-episode-entities-v1.schema.json'
 # Simplified ledger written by matching v2 (2026-11-01); matching v1 keeps the v1 ledger.
@@ -163,9 +163,7 @@ def normalize_contract(contract, shots):
 
 def require_api():
     if os.environ.get('EECBENCH_CODEX_BACKEND') != 'api':
-        raise RuntimeError('Run under scripts/openrouter_env.sh (or scripts/openai_api_env.sh); this frontend requires the configured API transport')
-    if os.environ.get('EECBENCH_API_MODEL', MODEL) != MODEL:
-        raise RuntimeError(f'This frontend is pinned to {MODEL}; set EECBENCH_API_MODEL={MODEL}')
+        raise RuntimeError('Run through scripts/run_vl_vv_pipeline.py (it sets EECBENCH_CODEX_BACKEND=api); this frontend requires the configured API transport')
 
 
 def extract_six(video_index, frames_out, manifest_out):

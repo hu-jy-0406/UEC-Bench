@@ -38,9 +38,10 @@ import vl_vv_repair_loop as repair_loop  # noqa: E402
 import run_vl_vv_issue_discovery as discovery_v4  # noqa: E402
 import run_vl_vv_branch_detection as det  # noqa: E402
 import episode_contract as contract_io  # noqa: E402
+import model_config  # noqa: E402
 
 PROTOCOL = 'vl_vv_entity_table_v1'
-MODEL, REASONING = 'gpt-6-luna', 'low'
+MODEL, REASONING = model_config.stage_model()  # scripts/model_config.py
 PROMPT = ROOT / 'prompts/vl_vv_entity_table_v1.txt'
 SPECIFIED_COLOR, UNSPECIFIED_COLOR = (30, 110, 255), (255, 140, 0)  # as in matching v2
 S = dict(type='string')

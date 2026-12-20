@@ -70,7 +70,7 @@ def save(path, value):
 
 def require_api(model, reasoning):
     if os.environ.get('EECBENCH_CODEX_BACKEND') != 'api':
-        raise RuntimeError('Run through scripts/openrouter_env.sh (or scripts/openai_api_env.sh); issue review requires the configured API transport')
+        raise RuntimeError('Run through scripts/run_vl_vv_pipeline.py (it sets EECBENCH_CODEX_BACKEND=api); issue review requires the configured API transport')
     if model != MODEL or os.environ.get('EECBENCH_API_MODEL', MODEL) != MODEL:
         raise RuntimeError(f'Issue review is pinned to {MODEL}')
     if reasoning != REASONING:

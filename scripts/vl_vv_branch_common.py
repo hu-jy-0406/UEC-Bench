@@ -30,6 +30,7 @@ from functools import lru_cache
 from pathlib import Path
 
 import episode_contract as contract_io
+import model_config
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIG_PATH = ROOT / 'configs/vl-vv-branch-v1.json'          # chain v5
@@ -39,8 +40,8 @@ REPAIR_PROMPT = ROOT / 'prompts/vl_vv_validation_repair_v2.txt'
 RECORDS_SCHEMA = ROOT / 'schemas/vl-vv-branch-records-v1.schema.json'
 RECORDS_SCHEMA_V2 = ROOT / 'schemas/vl-vv-branch-records-v2.schema.json'
 SCHEMA_BUILDER = ROOT / 'scripts/build_vl_vv_branch_schemas.py'
-MODEL = 'gpt-6-luna'
-REASONING = 'low'
+# Model and reasoning effort of the running stage (scripts/model_config.py; default GPT-6 Luna, low).
+MODEL, REASONING = model_config.stage_model()
 
 BRANCHES = ('vl', 'vv')
 LABEL = {'vl': 'v_l', 'vv': 'v_v'}
@@ -696,24 +697,29 @@ def require_records(value, where, schema_path=RECORDS_SCHEMA):
 
 
 def estimated_cost(usage):
-    # GPT-6 Luna standard API prices, USD per million tokens; an estimate, not a bill.
+    # Standard API price of the stage's model (model_config.PRICES), USD per million tokens; an estimate, not a bill.
     uncached = sum(max(0, int(row.get('input_tokens', 0)) - int(row.get('cached_input_tokens', 0))) for row in usage)
     cached = sum(int(row.get('cached_input_tokens', 0)) for row in usage)
     output = sum(int(row.get('output_tokens', 0)) for row in usage)
+    known = model_config.price(MODEL)
+    if known is None:
+        return dict(uncached_input_tokens=uncached, cached_input_tokens=cached, output_tokens=output, api_calls=len(usage),
+                    estimated_usd=None, pricing_basis=f'no price known for {MODEL}; set EECBENCH_PRICE_USD_PER_M')
+    p_in, p_cached, p_out, basis = known
     return dict(uncached_input_tokens=uncached, cached_input_tokens=cached, output_tokens=output, api_calls=len(usage),
-                estimated_usd=round(uncached / 1_000_000 * 0.10 + cached / 1_000_000 * 0.01 + output / 1_000_000 * 0.50, 9),
-                pricing_basis='GPT-6 Luna standard API estimate: USD 0.10/M uncached input, 0.01/M cached input, '
-                              '0.50/M output; cached input is a subset of input; estimate, not billed amount.')
+                estimated_usd=round(uncached / 1_000_000 * p_in + cached / 1_000_000 * p_cached + output / 1_000_000 * p_out, 9),
+                pricing_basis=f'{basis}: USD {p_in:.2f}/M uncached input, {p_cached:g}/M cached input, '
+                              f'{p_out:.2f}/M output; cached input is a subset of input; estimate, not billed amount.')
 
 
 def require_api(model, reasoning, stage):
     import os
     if os.environ.get('EECBENCH_CODEX_BACKEND') != 'api':
-        raise RuntimeError(f'Run through scripts/openrouter_env.sh (or scripts/openai_api_env.sh); {stage} uses the configured API transport')
+        raise RuntimeError(f'Run through scripts/run_vl_vv_pipeline.py (it sets EECBENCH_CODEX_BACKEND=api); {stage} uses the configured API transport')
     if model != MODEL or os.environ.get('EECBENCH_API_MODEL', MODEL) != MODEL:
-        raise RuntimeError(f'{stage} is pinned to {MODEL}')
+        raise RuntimeError(f'{stage}: model {model} differs from EECBENCH_API_MODEL {MODEL}')
     if reasoning != REASONING:
-        raise RuntimeError(f'{stage} is pinned to reasoning={REASONING}')
+        raise RuntimeError(f'{stage}: reasoning {reasoning} differs from EECBENCH_API_REASONING {REASONING}')
 
 
 def deep(value):

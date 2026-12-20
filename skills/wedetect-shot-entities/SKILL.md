@@ -21,10 +21,12 @@ before detector launch it checks that the chosen GPU is idle (utilization, memor
 resident processes). Use an explicit physical GPU index. Default detector parameters and seed match the prior WeDetect study.
 
 ```
-scripts/openrouter_env.sh python scripts/run_wedetect_shot_entities.py \
+EECBENCH_CODEX_BACKEND=api EECBENCH_API_PROVIDER=openai EECBENCH_API_MODEL=gpt-6-luna \
+python scripts/run_wedetect_shot_entities.py \
   --manifest /absolute/manifest.json --output /absolute/new-run --gpu 0 \
   --model gpt-6-luna --reasoning low
 ```
+(The evaluation pipeline sets these variables itself; see scripts/model_config.py.)
 
 The runner first detects all frames, then reviews shots in parallel with at most
 `--shot-workers 3` independent calls (default); use `--shot-workers 1` for serial execution.

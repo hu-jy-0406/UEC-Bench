@@ -125,14 +125,6 @@ def test_api_key_from_environment(monkeypatch, tmp_path):
         shim.key()
 
 
-def test_inner_loader_keeps_openrouter(tmp_path):
-    env = dict(os.environ, EECBENCH_API_PROVIDER='openrouter', OPENROUTER_API_KEY='x')
-    env.pop('OPENAI_API_KEY', None)
-    out = subprocess.run(['bash', str(SCRIPTS / 'openai_api_env.sh'), 'bash', '-c', 'echo $EECBENCH_API_PROVIDER'],
-                         env=env, capture_output=True, text=True, check=True)
-    assert out.stdout.strip() == 'openrouter'
-
-
 @pytest.mark.parametrize('discovery', ['v6', 'v5'])
 @pytest.mark.parametrize('vl_format', ['answers', 'checks', 'answers_no_contract'])
 def test_chain_source_files_exist(discovery, vl_format):

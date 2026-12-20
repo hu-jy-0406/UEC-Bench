@@ -6,8 +6,10 @@
 Steps: build the worklist (scripts/build_worklist.py; see it for the two accepted video layouts), run every episode
 through the evaluator (scripts/run_server_eval.py: keyframes, entity frontend, V-L and V-V detection, verification,
 scoring), then print mean scores and API cost (scripts/summarize_runs.py). Rerunning the same command resumes.
-All model calls go through the API key of --provider (OPENROUTER_API_KEY or OPENAI_API_KEY, see README).
-Options not listed here are passed on to scripts/run_server_eval.py (e.g. --slots-per-gpu 3, --cpu-frontend 2).
+Evaluator models: the paper's configuration by default (GPT-6 Luna, low effort, through OPENAI_API_KEY); see the README
+and scripts/model_config.py for --preset, --provider, --model and the other model options.
+Options not listed here are passed on to scripts/run_server_eval.py (e.g. --slots-per-gpu 3, --cpu-frontend 2,
+--preset paper-gemini --frontend-from runs/my_model).
 """
 import argparse
 import subprocess
@@ -19,8 +21,11 @@ SCRIPTS = ROOT / 'scripts'
 
 
 def main():
-    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument('--videos', type=Path, required=True, help='One sub-folder per benchmark episode ID')
+    p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter,
+                                allow_abbrev=False)  # --model belongs to run_server_eval.py, not to --model-name
+    p.add_argument('--videos', type=Path, help='One sub-folder per benchmark episode ID '
+                                               '(not needed with --frontend-from)')
+    p.add_argument('--frontend-from', type=Path, help='Runs folder whose finished frontend is reused (passed on)')
     p.add_argument('--model-name', required=True)
     p.add_argument('--model-id', help='Short ID for task names (default: from the model name)')
     p.add_argument('--runs', type=Path, required=True, help='Output folder (reuse it to resume)')
@@ -28,7 +33,15 @@ def main():
     p.add_argument('--allow-missing', action='store_true', help='Skip episodes without a video folder')
     a, rest = p.parse_known_args()
     worklist = a.runs / 'worklist.jsonl'
-    if not worklist.is_file():
+    if a.frontend_from:
+        rest += ['--frontend-from', str(a.frontend_from)]
+    if not worklist.is_file() and a.frontend_from and not a.videos:
+        a.runs.mkdir(parents=True, exist_ok=True)
+        worklist.write_text((a.frontend_from / 'worklist.jsonl').read_text())
+        print(f'Using the worklist of {a.frontend_from}')
+    elif not worklist.is_file():
+        if not a.videos:
+            p.error('--videos is required (or --frontend-from)')
         cmd = [sys.executable, SCRIPTS / 'build_worklist.py', '--videos', a.videos, '--model-name', a.model_name,
                '--output', worklist]
         cmd += ['--model-id', a.model_id] if a.model_id else []

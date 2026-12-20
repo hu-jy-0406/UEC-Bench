@@ -39,10 +39,10 @@ import run_vl_vv_branch_detection as det  # noqa: E402
 import run_vl_vv_entity_table as table  # noqa: E402
 
 PROTOCOL = 'vl_vv_unspecified_plugin_v1'
-MODEL = 'gpt-6-luna'
+MODEL = common.MODEL  # the evaluation-stage model (scripts/model_config.py)
 # Reasoning low for U1 and U3, as every other stage (owner, 2026-11-12: "把U1，U2和U3的推理档位都设置成low"; medium/high
 # were assistant choices of the 2026-11-10 experiment). U2 is a rule and makes no model call.
-EFFORT = dict(u1='low', u3='low', identity='low')
+EFFORT = dict(u1=common.REASONING, u3=common.REASONING, identity=common.REASONING)
 PROMPT = dict(u1=ROOT / 'prompts/vl_vv_unspecified_plugin_u1_v1.txt', u3=ROOT / 'prompts/vl_vv_unspecified_plugin_u3_v2.txt',
               identity=ROOT / 'prompts/vl_vv_unspecified_plugin_identity_v1.txt')
 # Protocol strings of the validated experiment, kept so that the model sees the same input.

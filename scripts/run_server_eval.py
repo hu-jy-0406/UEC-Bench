@@ -5,7 +5,12 @@ Per task (one model x one episode), in its own folder <runs>/<task_id>/:
   prepare   scripts/prepare_case.py: keyframes at the recorded shot ranges,
             the episode's current contract and its compiled requirement package -> prepare/case
   pipeline  scripts/run_vl_vv_pipeline.py --mode full on that case (default chain v6, unspecified-object check on),
-            all model calls through the API loader (default scripts/openrouter_env.sh) -> results/
+            model calls with the evaluator configuration of the runs folder (scripts/model_config.py; default the
+            paper's GPT-6 Luna low through OpenAI) -> results/
+
+--frontend-from <runs folder> skips prepare and the frontend: each task's pipeline runs in --mode from-registry on the
+finished case of the same task in that folder (as the paper's Luna-medium and Gemini runs reused the Luna-low entity
+ledgers). The configuration is written to <runs>/evaluator_config.json; a runs folder keeps one configuration.
 
 Each video holds one GPU slot for its whole pipeline. With --slots-per-gpu above 1, several videos share a GPU and
 the per-GPU lock (EECBENCH_GPU_LOCK_DIR) lets one GPU stage run at a time; the idle check still runs inside the lock,
@@ -31,6 +36,7 @@ PREPARE = SCRIPTS / 'prepare_case.py'
 PIPELINE = SCRIPTS / 'run_vl_vv_pipeline.py'
 sys.path.insert(0, str(SCRIPTS))
 import gpu_platform  # noqa: E402
+import model_config  # noqa: E402
 
 LOCK = threading.Lock()
 
@@ -58,12 +64,11 @@ def move_aside(path):
         path.rename(path.with_name(f'{path.name}.interrupted_{time.strftime("%Y%m%d_%H%M%S")}'))
 
 
-def run(base, name, cmd, env, loader=None):
+def run(base, name, cmd, env):
     (base / 'logs').mkdir(parents=True, exist_ok=True)
     start = time.time()
     with open(base / 'logs' / f'{name}.log', 'w') as h:
-        rc = subprocess.call(([str(loader)] if loader else []) + [str(c) for c in cmd], stdout=h,
-                             stderr=subprocess.STDOUT, cwd=str(ROOT), env=env)
+        rc = subprocess.call([str(c) for c in cmd], stdout=h, stderr=subprocess.STDOUT, cwd=str(ROOT), env=env)
     return rc, round(time.time() - start, 1)
 
 
@@ -83,6 +88,8 @@ def evaluate(task, worklist, args, gpus, env):
     if args.no_new_after and time.time() > args.no_new_after and not done(base, 'pipeline'):
         return 'not started: --no-new-after passed (allocation ending)'
     work, out = base / 'prepare', base / 'results'
+    if args.frontend_from:
+        return evaluate_from_frontend(task, args, base, out, env)
     if not done(base, 'pipeline') and any(base.glob('results*')):
         # an interrupted pipeline writes detection output into the prepared case: prepare again (zero model calls)
         (base / 'stages' / 'prepare.done').unlink(missing_ok=True)
@@ -101,8 +108,8 @@ def evaluate(task, worklist, args, gpus, env):
             device = ['--frontend-device', 'cpu'] if args.cpu_frontend else [
                 '--gpu', gpu[0], '--gpu-uuid', gpu[1], '--gpu-python', args.gpu_python]
             rc, sec = run(base, 'pipeline', [args.python, PIPELINE, '--case', work / 'case', '--output', out, '--mode',
-                                             'full', *device, '--shot-workers', str(args.shot_workers)],
-                          env, loader=args.loader)
+                                             'full', *device, '--shot-workers', str(args.shot_workers),
+                                             '--evaluator-config', args.config_path], env)
         finally:
             gpus.put(gpu)
         append(status, dict(task=task['task_id'], stage='pipeline', gpu=gpu[0], exit_code=rc, seconds=sec))
@@ -114,6 +121,53 @@ def evaluate(task, worklist, args, gpus, env):
                                                 model=task['model_name'], scores=result.get('scores'),
                                                 usage=result.get('usage')))
     return 'success'
+
+
+def evaluate_from_frontend(task, args, base, out, env):
+    """Evaluation stages only, on the finished case of the same task in --frontend-from (the case stays unchanged)."""
+    source = args.frontend_from / task['task_id']
+    case = source / 'prepare' / 'case'
+    if not done(source, 'pipeline') or not (case / 'episode_entities.json').is_file():
+        return f'not started: no finished frontend in {source}'
+    if not done(base, 'pipeline'):
+        move_aside(out)
+        rc, sec = run(base, 'pipeline', [args.python, PIPELINE, '--case', case, '--output', out, '--mode',
+                                         'from-registry', '--evaluator-config', args.config_path], env)
+        append(args.runs / 'status.jsonl', dict(task=task['task_id'], stage='pipeline', exit_code=rc, seconds=sec,
+                                                frontend_from=str(source)))
+        if rc:
+            return 'failed at pipeline'
+        mark(base, 'pipeline', seconds=sec, frontend_from=str(source))
+        result = json.loads((out / 'episode_scoring/result.json').read_text())
+        append(args.runs / 'scores.jsonl', dict(task=task['task_id'], episode_id=task['episode_id'],
+                                                model=task['model_name'], scores=result.get('scores'),
+                                                usage=result.get('usage')))
+    return 'success'
+
+
+def evaluator_config(args):
+    """Resolve the models once, record them in the runs folder and refuse a folder made with other models."""
+    config = model_config.from_args(args)
+    if args.frontend_from:
+        args.frontend_from = args.frontend_from.resolve()
+        earlier = args.frontend_from / 'evaluator_config.json'
+        if earlier.is_file():
+            old = json.loads(earlier.read_text())['frontend']
+            if (old['model'], old['reasoning']) != (config['frontend']['model'], config['frontend']['reasoning']):
+                raise SystemExit(f"--frontend-from {args.frontend_from} used frontend {model_config.describe(old)}, "
+                                 f"not {model_config.describe(config['frontend'])}")
+        config = dict(config, frontend_from=str(args.frontend_from))
+    path = args.runs / 'evaluator_config.json'
+    if path.is_file():
+        old = json.loads(path.read_text())
+        if old != config:
+            raise SystemExit(f'{args.runs} was evaluated with another configuration ({old.get("description")}); '
+                             f'use a new --runs folder')
+    else:
+        write(path, config)
+    args.config_path = str(path)
+    model_config.check_keys(config)
+    return config
 
 
 def main():
@@ -130,18 +184,23 @@ def main():
     p.add_argument('--python', default=sys.executable, help='Python of the pipeline environment')
     p.add_argument('--gpu-python', default=os.environ.get('EECBENCH_GPU_PYTHON') or sys.executable,
                    help='Python for the DINO and Grounding DINO GPU stages')
-    p.add_argument('--provider', choices=('openrouter', 'openai'), default='openrouter')
+    p.add_argument('--frontend-from', type=Path, metavar='RUNS',
+                   help='Reuse the finished frontend (entity ledger) of each task in another runs folder and run only '
+                        'the evaluation stages; no GPU needed')
+    p.add_argument('--workers', type=int, default=4, help='With --frontend-from: tasks at a time')
     p.add_argument('--limit', type=int, help='Only the first N tasks (smoke test)')
     p.add_argument('--no-new-after', type=float, help='Unix time after which no new task starts (before an allocation ends)')
     p.add_argument('--task-id', action='append', help='Only these task IDs')
+    model_config.add_arguments(p)
     args = p.parse_args()
-    if not args.cpu_frontend and gpu_platform.platform() not in ('cuda', 'rocm'):
+    if not (args.cpu_frontend or args.frontend_from) and gpu_platform.platform() not in ('cuda', 'rocm'):
         raise SystemExit('GPU mode needs nvidia-smi (CUDA) or rocm-smi (ROCm cluster)')
-    if not args.cpu_frontend and not args.gpu:
-        raise SystemExit('--gpu required unless --cpu-frontend')
-    args.loader = SCRIPTS / ('openrouter_env.sh' if args.provider == 'openrouter' else 'openai_api_env.sh')
+    if not (args.cpu_frontend or args.frontend_from) and not args.gpu:
+        raise SystemExit('--gpu required unless --cpu-frontend or --frontend-from')
     args.runs = args.runs.resolve()
     args.runs.mkdir(parents=True, exist_ok=True)
+    config = evaluator_config(args)
+    print(f"Evaluator: {config['description']}" + (f"\n{config['note']}" if config['note'] else ''), flush=True)
     rows = []
     for wl in args.worklist:
         rows += [(r, wl.resolve()) for r in task_rows([wl])]
@@ -150,7 +209,9 @@ def main():
     if args.limit:
         rows = rows[:args.limit]
     gpus = queue.Queue()
-    if args.cpu_frontend:
+    if args.frontend_from:
+        workers = args.workers
+    elif args.cpu_frontend:
         for _ in range(args.cpu_frontend):
             gpus.put(('cpu', None))
         workers = args.cpu_frontend
@@ -166,8 +227,7 @@ def main():
         workers = len(args.gpu) * args.slots_per_gpu
     env = os.environ.copy()
     env.update(OMP_NUM_THREADS='4', MKL_NUM_THREADS='4', TOKENIZERS_PARALLELISM='false',
-               EECBENCH_REVIEW_PYTHON=args.python, EECBENCH_GPU_PYTHON=args.gpu_python,
-               EECBENCH_API_MODEL=env.get('EECBENCH_API_MODEL', 'gpt-6-luna'))
+               EECBENCH_REVIEW_PYTHON=args.python, EECBENCH_GPU_PYTHON=args.gpu_python)
     if args.cpu_frontend:
         env.update(ROCR_VISIBLE_DEVICES='-1', CUDA_VISIBLE_DEVICES='', HIP_VISIBLE_DEVICES='')
     elif args.slots_per_gpu > 1:
@@ -175,7 +235,7 @@ def main():
         Path(env['EECBENCH_GPU_LOCK_DIR']).mkdir(parents=True, exist_ok=True)
     write(args.runs / f'driver_{time.strftime("%Y%m%d_%H%M%S")}.json', dict(
         argv=sys.argv, tasks=len(rows), gpus=args.gpu, slots_per_gpu=args.slots_per_gpu, cpu_frontend=args.cpu_frontend,
-        platform=gpu_platform.platform(), provider=args.provider))
+        platform=gpu_platform.platform(), evaluator=config['config'], frontend_from=config.get('frontend_from')))
     results = {}
     with ThreadPoolExecutor(max_workers=workers) as pool:
         futures = {pool.submit(evaluate, r, wl, args, gpus, env): r['task_id'] for r, wl in rows}

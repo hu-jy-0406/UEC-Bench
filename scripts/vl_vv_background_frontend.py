@@ -31,8 +31,9 @@ sys.path.insert(0, str(ROOT / 'scripts'))
 import gs_prompt_binding as gpb  # noqa: E402
 import gpu_lock  # noqa: E402
 import gpu_platform  # noqa: E402
+import model_config  # noqa: E402
 
-MODEL, REASONING = 'gpt-6-luna', 'low'
+MODEL, REASONING = model_config.stage_model()  # frontend model (scripts/model_config.py)
 DISCOVERY_PROMPT = ROOT / 'prompts/vl_vv_background_discovery_v0.txt'
 BOXCHOICE_PROMPT = ROOT / 'prompts/vl_vv_background_boxchoice_v0.txt'
 GROUNDING = ROOT / 'scripts/gs_grounding_recovery.py'

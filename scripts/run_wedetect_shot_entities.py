@@ -764,7 +764,7 @@ def main():
     p.add_argument('--prepare-only', action='store_true')
     p.add_argument('--reuse-reviews', type=Path, help='Explicitly reuse completed reviews with identical context; missing shots get fresh calls')
     p.add_argument('--model', default='gpt-6-astra')
-    p.add_argument('--reasoning', choices=['low', 'medium', 'high', 'xhigh', 'max', 'ultra'], default='medium')
+    p.add_argument('--reasoning', choices=['none', 'minimal', 'low', 'medium', 'high', 'xhigh', 'max', 'ultra'], default='medium')
     p.add_argument('--codex-bin', default='codex')
     p.add_argument('--timeout', type=int, default=1200)
     p.add_argument('--detector-timeout', type=int, default=1800)
