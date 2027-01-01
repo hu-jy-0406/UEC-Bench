@@ -7,14 +7,14 @@
   <meta name="description" content="UEC-Bench evaluates whether video models preserve people, objects and settings within and across shots, including details the prompt never mentions. Explore examples and results from eight models.">
   <meta name="author" content="Jinyuan Hu, Yifan Shen, Yichang Jian, Peiyuan Zhu, Yuxin Wang, Guangyi Chen, Kun Zhang">
   <meta property="og:title" content="UEC-Bench: Benchmarking Unspecified Entity Consistency in Multi-Shot Video Generation">
-  <meta property="og:description" content="What happens to the details that a video model adds on its own? Compare shots and explore results from 1,600 videos.">
+  <meta property="og:description" content="UEC-Bench follows unspecified entities across cuts. Explore three examples and measurements from eight video models.">
   <meta property="og:type" content="website">
   <link rel="canonical" href="https://hu-jy-0406.github.io/UEC-Bench/">
   <meta property="og:url" content="https://hu-jy-0406.github.io/UEC-Bench/">
   <meta property="og:image" content="https://hu-jy-0406.github.io/UEC-Bench/assets/overview.jpg">
   <meta property="og:image:width" content="1920">
   <meta property="og:image:height" content="960">
-  <meta property="og:image:alt" content="UEC-Bench. What happens to a pair of glasses after a cut?">
+  <meta property="og:image:alt" content="UEC-Bench. Three filmstrips show generated scenes behind the paper title. The words Unspecified Entity are highlighted.">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="citation_title" content="UEC-Bench: Benchmarking Unspecified Entity Consistency in Multi-Shot Video Generation">
   <meta name="citation_author" content="Jinyuan Hu">
@@ -27,7 +27,95 @@
   <meta name="citation_pdf_url" content="https://arxiv.org/pdf/2611.39393">
   <meta name="theme-color" content="#ffffff">
   <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=889bb752159f">
+  <style>/* The three pieces of negative form the site's title and the movie's opening. */
+.cinema {
+  --gold: #ffd470;
+  container-type: size;
+  width: 100%; height: clamp(438px, 39vw, 650px);
+  position: relative; isolation: isolate; overflow: hidden;
+  color: #fff; background: #110f11; text-align: center;
+}
+.reels, .cinema::after, .poster-copy { position: absolute; inset: 0 }
+.reels { display: grid; grid-template-rows: repeat(3, minmax(0, 1fr)); pointer-events: none; user-select: none }
+.roll { position: relative; overflow: hidden; background: #0b0b0d }
+.film-track { display: flex; position: absolute; inset: 0 auto 0 0; will-change: transform;
+  transform: translate3d(-15%,0,0); contain: layout style }
+.film-cycle {
+  position: relative; height: 100%; flex: none; width: var(--period, max(289cqh, 51cqw));
+  background: #0a0b0e;
+}
+.film-cycle::before, .film-cycle::after {
+  content: ""; position: absolute; inset-inline: 0; height: 8.5%;
+  background: url("data:image/svg+xml,%3Csvg width='30' height='18' viewBox='0 0 30 18' preserveAspectRatio='none' xmlns='http://www.w3.org/2000/svg'%3E%3Crect x='7' y='4' width='16' height='10' rx='2.35' fill='%23ebdfc5'/%3E%3C/svg%3E") center / calc(100% / 78) 100% repeat-x;
+  opacity: .72;
+}
+.film-cycle::before { top: 0 }
+.film-cycle::after { bottom: 0 }
+.film-windows { position: absolute; inset: 8.5% 0; overflow: hidden }
+.film-windows img { width: 100%; height: 100%; display: block; max-width: none }
+.film-windows::after {
+  content: ""; position: absolute; inset: 0;
+  background-image: linear-gradient(90deg, #090a0c 0 1.55%, transparent 1.65% 98.35%, #090a0c 98.45%);
+  background-size: calc(100% / 6) 100%;
+  box-shadow: inset 0 0 12px #09090633;
+}
+.cinema::after {
+  content: ""; pointer-events: none;
+  background: radial-gradient(ellipse 55% 81% at 50% 48%, #050810ee 0%, #050912b8 46%, #04081150 86%, #04081133 100%),
+              linear-gradient(180deg, #02040a29, #03040c08 34%, #03050c14 68%, #02040a45);
+}
+.poster-copy {
+  z-index: 1; display: flex; flex-direction: column; align-items: center;
+  justify-content: center; padding: 0 3%; pointer-events: none;
+}
+.cinema h1 {
+  font: inherit; margin: 0; padding: 0; width: 100%; max-width: none;
+  text-align: center; color: inherit; text-shadow: 0 2px 14px #04050a80;
+}
+.cinema .name {
+  display: block; font-weight: 775; font-size: min(7.2cqw, 17cqh);
+  line-height: 1.04; letter-spacing: -.032em; margin: 0 auto 3.4cqh;
+}
+.cinema .paper-title {
+  display: block; font-size: min(3.15cqw, 7.7cqh); font-weight: 530;
+  line-height: 1.2; text-wrap: balance; letter-spacing: -.016em;
+}
+.cinema .term { font-weight: 730; color: var(--gold); white-space: nowrap }
+.cinema .title-line { display: block }
+.cinema .keep { white-space: nowrap }
+#watch, .no-js .film-file {
+  pointer-events: auto; display: inline-flex; align-items: center; justify-content: center;
+  gap: 11px; color: #111b29; background: #fff; min-height: 49px; border-radius: 34px;
+  margin-top: clamp(25px, 6.3cqh, 44px); padding: 0 23px 0 19px;
+  font-size: 16px; line-height: 1; font-weight: 660; box-shadow: 0 4px 23px #06081344;
+  text-decoration: none; letter-spacing: -.012em;
+}
+#watch .icon { width: 20px; height: 20px }
+#watch .time { font-weight: 510; font-size: .89em; color: #475161; border-left: 1px solid #c4c7ca; padding-left: 12px; font-variant-numeric: tabular-nums }
+#watch:hover, #watch:focus-visible { background: var(--gold); transform: translateY(-2px) }
+#watch:focus-visible { outline-color: #fff }
+@media(max-width: 900px) {
+  .cinema { height: clamp(375px,52vw,445px) }
+  .cinema .name { font-size: min(9cqw, 17cqh) }
+  .cinema .paper-title { font-size: 3.94cqw }
+  .cinema::after { background: radial-gradient(ellipse 70% 73%, #03050bd9 12%, #04060c9c 65%, #03070f50) }
+}
+@media(max-width: 620px) {
+  .cinema { height: clamp(356px, 97vw, 430px) }
+  .cinema::after { background: linear-gradient(0deg, #03081068, #04070dd5 42%, #040810ba 67%, #0506104f) }
+  .cinema .name { font-size: clamp(40px, 12.1cqw, 60px); margin-bottom: 4.3cqh }
+  .cinema .paper-title { max-width: 435px; margin: auto; font-size: clamp(18px,5.05cqw,26px); line-height: 1.24; font-weight: 540 }
+  .cinema .phrase, .cinema .title-line { display: block }
+  .cinema .term { white-space: nowrap }
+  #watch, .no-js .film-file { font-size: 14px; min-height: 43px; padding: 0 17px; gap: 9px; margin-top: 6.3cqh }
+  #watch .icon { width: 17px; height: 17px }
+}
+@media(prefers-reduced-motion: reduce) {
+  .film-track { will-change: auto }
+  #watch:hover, #watch:focus-visible { transform: none }
+}
+</style>
 </head>
 <body id="top">
   <svg width="0" height="0" class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
@@ -48,56 +136,17 @@
   </svg>
   <a href="#examples" class="skip">Skip to examples</a>
   <header class="masthead">
-    <svg class="masthead-mark" viewBox="0 0 594 96" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <g id="reel" stroke="#17304b" stroke-width="2.6" fill="#d8eafb">
-          <circle r="19.5"/>
-          <path fill="none" stroke="#fff" d="M-14-4A15 15 0 0 1-2-15"/>
-          <g fill="#17304b" stroke="none"><circle cx="-8" cy="4" r="3.8"/><circle cx="-4" cy="-8" r="3.8"/><circle cx="8" cy="-4" r="3.8"/><circle cx="4" cy="8" r="3.8"/></g>
-        </g>
-        <g id="drawing-room">
-          <path d="M3 52h119" stroke="#284058" stroke-width="1.9"/>
-          <path d="M13 18v33m-5 0h10" stroke="#223c55" stroke-width="2.5"/>
-          <path d="M6 6h14l5 14H1z" fill="#ffbe5c"/>
-          <path d="M85 4h27v22H85z" fill="#fffdfa"/><path d="M86 21l9-9 8 7 4-3 4 5" fill="#81b1c3" stroke-width="1.2"/>
-          <circle cx="104" cy="10" r="2.8" fill="#f37942" stroke="none"/>
-          <path d="M34 36V25q0-7 7-7h33q7 0 7 7v11" fill="#6998bc"/>
-          <path d="M32 47v5m51-5v5" stroke-width="3"/>
-          <path d="M29 34a5 5 0 0 1 10 0v4h37v-4a5 5 0 0 1 10 0v12H29z" fill="#6e9ec9"/>
-          <path d="M57 19v18" stroke-width="1.5"/>
-          <path d="M101 51l-2-10h14l-2 10z" fill="#d46644"/>
-          <path d="M106 41q-14-3-13-13 10 0 13 13 0-14 11-15 0 10-11 15z" fill="#61a797"/>
-        </g>
-        <path id="star-mark" d="M0-8Q.5-.5 7 0 .5.5 0 8-.5.5-7 0-.5-.5 0-8" fill="#ef7847" stroke="none"/>
-      </defs>
-      <g fill="none" stroke="#17304b" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5">
-        <path d="M2 77c17-17 33 10 39-5 6-13-21-5-4 8 9 7 23 1 28-5" stroke-width="1.8"/>
-        <path d="M130 59l51-38v61z" fill="#ffe5a5" stroke="none"/>
-        <use href="#reel" x="68" y="25"/><use href="#reel" x="108" y="25"/>
-        <path d="M57 45h60v32H57zM117 55l16-8v26l-16-8z" fill="#275c91"/>
-        <path d="M45 50h12v20H45zM84 77l-9 15m17-15 9 15" fill="#17304b"/>
-        <circle cx="70" cy="61" r="6" fill="#ff8052"/><path d="M85 57h21M85 64h14" stroke="#fff5dd"/>
-        <g transform="translate(175 6)">
-          <rect width="280" height="84" rx="6" fill="#17304b" stroke="none"/>
-          <path d="M10 6h263M10 78h263" stroke="#fff" stroke-width="4" stroke-dasharray="5 11"/>
-          <rect x="9" y="13" width="128" height="58" rx="2" fill="#ffefce" stroke="none"/>
-          <rect x="143" y="13" width="128" height="58" rx="2" fill="#ffefce" stroke="none"/>
-          <g stroke-width="1.95"><use href="#drawing-room" x="12" y="14"/><use href="#drawing-room" x="146" y="14"/></g>
-          <path d="M185 42l5-5 5 5 5-5m9 5 5-5 5 5 5-5M185 48l5-5 5 5 5-5m9 5 5-5 5 5 5-5" stroke="#ffe4a0" stroke-width="2"/>
-        </g>
-        <g transform="translate(479 46) rotate(-9)" stroke-width="4">
-          <path d="M3 6l9-16q3-5 10-3M85 6l-9-16q-3-5-10-3" stroke-width="3.4"/>
-          <path d="M2 2q18-5 35 0l-2 15q-1 8-11 9h-6Q6 27 4 16zM50 2q18-5 35 0l-2 15q-1 8-11 9h-6q-12 1-14-10z" fill="#cbe8f3"/>
-          <path d="M37 7q7-6 13 0M0 3h6m75 0h6"/>
-          <path d="M11 14l6-7m41 7 6-7" stroke="white" stroke-width="3.5"/>
-        </g>
-        <use href="#star-mark" x="147" y="22"/><use href="#star-mark" x="573" y="15"/><use href="#star-mark" x="465" y="75"/>
-        <path d="M575 58l7 3m-15 8 4 6m11-26 7-1M20 28l-7-4m15-5-2-7m-8 28-9 2" stroke="#4e87b7"/>
-        <circle cx="476" cy="17" r="3.6" fill="#ffcca4" stroke="none"/>
-        <circle cx="143" cy="83" r="3.9" fill="#98bed2" stroke="none"/>
-      </g>
-    </svg>
-    <h1><span class="name">UEC-Bench<span class="visually-hidden">:</span></span> <span class="paper-title">Benchmarking Unspecified Entity Consistency <span class="title-line">in <span class="keep">Multi-Shot</span> Video Generation</span></span></h1>
+    <div id="overview" class="cinema">
+      <div aria-hidden="true" class="reels"><div class="roll" data-case="lamp"><div class="film-track"><div class="film-cycle"><div class="film-windows"><img alt="" width="2808" height="270" src="assets/reel-lamp.webp" draggable="false" fetchpriority="high"></div></div><div class="film-cycle"><div class="film-windows"><img alt="" width="2808" height="270" src="assets/reel-lamp.webp" draggable="false" fetchpriority="high"></div></div><div class="film-cycle"><div class="film-windows"><img alt="" width="2808" height="270" src="assets/reel-lamp.webp" draggable="false" fetchpriority="high"></div></div><div class="film-cycle"><div class="film-windows"><img alt="" width="2808" height="270" src="assets/reel-lamp.webp" draggable="false" fetchpriority="high"></div></div></div></div><div class="roll" data-case="glasses"><div class="film-track"><div class="film-cycle"><div class="film-windows"><img alt="" width="2808" height="270" src="assets/reel-glasses.webp" draggable="false" fetchpriority="high"></div></div><div class="film-cycle"><div class="film-windows"><img alt="" width="2808" height="270" src="assets/reel-glasses.webp" draggable="false" fetchpriority="high"></div></div><div class="film-cycle"><div class="film-windows"><img alt="" width="2808" height="270" src="assets/reel-glasses.webp" draggable="false" fetchpriority="high"></div></div><div class="film-cycle"><div class="film-windows"><img alt="" width="2808" height="270" src="assets/reel-glasses.webp" draggable="false" fetchpriority="high"></div></div></div></div><div class="roll" data-case="sofa"><div class="film-track"><div class="film-cycle"><div class="film-windows"><img alt="" width="2808" height="270" src="assets/reel-sofa.webp" draggable="false" fetchpriority="high"></div></div><div class="film-cycle"><div class="film-windows"><img alt="" width="2808" height="270" src="assets/reel-sofa.webp" draggable="false" fetchpriority="high"></div></div><div class="film-cycle"><div class="film-windows"><img alt="" width="2808" height="270" src="assets/reel-sofa.webp" draggable="false" fetchpriority="high"></div></div><div class="film-cycle"><div class="film-windows"><img alt="" width="2808" height="270" src="assets/reel-sofa.webp" draggable="false" fetchpriority="high"></div></div></div></div></div>
+      <div class="poster-copy">
+        <h1><span class="name">UEC-Bench<span class="visually-hidden">:</span></span> <span class="paper-title">Benchmarking <span class="phrase"><span class="term">Unspecified Entity</span> Consistency</span> <span class="title-line">in <span class="keep">Multi-Shot</span> Video Generation</span></span></h1>
+        <button id="watch" type="button" class="js-only" aria-haspopup="dialog" aria-label="Play the UEC-Bench film, 1 minute 4 seconds">
+          <svg class="icon" aria-hidden="true"><use href="#play"></use></svg><span class="video-label">Watch video</span><span class="time">1:04</span>
+        </button>
+        <a class="film-file fallback" href="assets/uec-bench-overview.mp4?v=c4d61cdd6ea3"><svg class="icon" aria-hidden="true"><use href="#play"></use></svg>Watch video (1:04)</a>
+      </div>
+    </div>
+    <div class="byline">
     <p class="authors">
       <span>Jinyuan Hu<sup>1</sup></span>
       <span>Yifan Shen<sup>1</sup></span>
@@ -119,36 +168,26 @@
       <a href="https://github.com/hu-jy-0406/UEC-Bench/tree/main/data" target="_blank" rel="noopener" title="Episode prompts, contracts, and evaluation requirements"><svg class="icon" aria-hidden="true"><use href="#data"></use></svg>Dataset</a>
       <a href="#bibtex"><svg class="icon" aria-hidden="true"><use href="#quote"></use></svg>BibTeX</a>
     </nav>
+    </div>
   </header>
   <main>
-    <section id="overview" class="intro wrap" aria-label="Project overview">
-      <div class="player">
-        <video id="film" width="1920" height="960" controls playsinline preload="none" poster="assets/overview.jpg" src="assets/uec-bench-overview.mp4" aria-label="UEC-Bench project overview, 64 seconds, silent with English text">
-          <track kind="captions" srclang="en" label="English descriptions" src="data:text/vtt;base64,V0VCVlRUCgowMDowMDowMC4wMDAgLS0+IDAwOjAwOjA0LjUwMApVRUMtQmVuY2guIFdoZXJlIGRpZCBoaXMgZ2xhc3NlcyBnbz8gQ2xvc2UtdXBzIG9mIHRoZSBzYW1lIG1hbiBpbiBTaG90cyAyIGFuZCA0LCB3aXRoIGFuZCB3aXRob3V0IGdsYXNzZXMuCgowMDowMDowNC41MDAgLS0+IDAwOjAwOjA4LjUwMApJbiBTaG90IDIsIGEgbWFuIGluIGEgYmxhY2sgc2hpcnQgdHVybnMgdG93YXJkIHVzLiBIZSBpcyB3ZWFyaW5nIGxhcmdlIGdsYXNzZXMuCgowMDowMDowOC41MDAgLS0+IDAwOjAwOjEyLjUwMApJbiBTaG90IDQsIHRoZSBzYW1lIG1hbiBubyBsb25nZXIgd2VhcnMgZ2xhc3Nlcy4gVGhlIG1hbiBvcHBvc2l0ZSBoaW0gZG9lcy4KCjAwOjAwOjEyLjUwMCAtLT4gMDA6MDA6MTguNTAwClRoZSBwcm9tcHQgZ2l2ZXMgZ2xhc3NlcyB0byB0aGUgb3RoZXIgbWFuLiBUaGUgbW9kZWwgYWRkZWQgYSBwYWlyIHRvIHRoZSBtYW4gaW4gYmxhY2ssIHRoZW4gbG9zdCB0aGVtIHdpdGhvdXQgc2hvd2luZyBoaW0gdGFrZSB0aGVtIG9mZi4KCjAwOjAwOjE4LjUwMCAtLT4gMDA6MDA6MjMuNTAwCkJlaGluZCBhIHNlYXRlZCBjb3VwbGUsIHRoZSBuZWFybHkgcGxhaW4gc29mYSBpbiBTaG90IDQgaGFzIGEgYm9sZCBwYXR0ZXJuIGluIFNob3QgNi4KCjAwOjAwOjIzLjUwMCAtLT4gMDA6MDA6MjguNTAwClRoZSBwcm9tcHQgbGVhdmVzIHRoZSBzb2ZhIHRvIHRoZSBtb2RlbC4gVmlld2VycyBzdGlsbCBleHBlY3QgaXRzIHVwaG9sc3RlcnkgdG8gc3RheSB0aGUgc2FtZS4KCjAwOjAwOjI4LjUwMCAtLT4gMDA6MDA6MzQuNTAwClRoZSBwcm9tcHQgc3BlY2lmaWVzIHRoZSB3YXNocm9vbSB3YWxsLiBJdCBpcyB0aWxlZCBpbiBTaG90IDMgYW5kIHNtb290aCBhcm91bmQgdGhlIG1pcnJvciBpbiBTaG90IDQuCgowMDowMDozNC41MDAgLS0+IDAwOjAwOjQwLjUwMApUaGUgZXZhbHVhdG9yIHNhbXBsZXMgc2l4IGZyYW1lcyBwZXIgc2hvdCBhbmQgbGlua3MgbWF0Y2hpbmcgZW50aXRpZXMgYWNyb3NzIGRpZmZlcmVudCB2aWV3cy4KCjAwOjAwOjQwLjUwMCAtLT4gMDA6MDA6NDYuNTAwCkJsdXIgYW5kIGEgdHVybmVkIGhlYWQgY2FuIGhpZGUgdGhlIGdsYXNzZXMuIFZlcmlmaWNhdGlvbiB1c2VzIGNsZWFyIHZpZXdzIHRvIGNoZWNrIHRoZSBwcm9wb3NlZCBlcnJvci4KCjAwOjAwOjQ2LjUwMCAtLT4gMDA6MDA6NTIuNTAwCkFjcm9zcyAyMDAgZXBpc29kZXMgYW5kIGVpZ2h0IG1vZGVscywgVUVDIGF2ZXJhZ2VzIHByb21wdCBhbGlnbm1lbnQsIGludHJhLXNob3QgY29uc2lzdGVuY3kgYW5kIGludGVyLXNob3QgY29uc2lzdGVuY3kuCgowMDowMDo1Mi41MDAgLS0+IDAwOjAwOjU4LjUwMApBdCBsZWFzdCBvbmUgdW5zcGVjaWZpZWQgZW50aXR5IHdhcyBhIHN1YmplY3QgaW4gMSw1MTQgb2YgNSwyNTAgY29uZmlybWVkIGludHJhLXZpZGVvIGNvbnNpc3RlbmN5IGlzc3Vlcywgb3IgMjguOCBwZXJjZW50LgoKMDA6MDA6NTguNTAwIC0tPiAwMDowMTowNC4wMDAKVUVDLUJlbmNoLiBUaGUgcGFwZXIsIGJlbmNobWFyayBkYXRhIGFuZCBjb2RlIGFyZSBhdmFpbGFibGUgdGhyb3VnaCB0aGUgcHJvamVjdCBwYWdlLgoK">
-          <a href="assets/uec-bench-overview.mp4" download>Download the English video</a>
-        </video>
-        <button id="watch" class="js-only" aria-label="Play the project overview, 1 minute 4 seconds">
-          <span class="circle"><svg class="icon" aria-hidden="true"><use href="#play"></use></svg></span>
-          <span class="video-label">Project overview</span>
-        </button>
-      </div>
-      <p class="lede"><strong>UEC-Bench</strong> tests whether a video model keeps track of the details it adds on its own, within a shot and across cuts.</p>
+    <section class="intro wrap" aria-label="Video resources">
       <div class="watch-more">
-        <a href="assets/uec-bench-overview.mp4" download="UEC-Bench-overview.mp4"><svg class="icon" aria-hidden="true"><use href="#download"></use></svg><span>Download video</span> (1:04)</a>
+        <a href="assets/uec-bench-overview.mp4?v=c4d61cdd6ea3" download="UEC-Bench-overview.mp4"><svg class="icon" aria-hidden="true"><use href="#download"></use></svg><span>Download video</span> (1:04)</a>
         <details class="transcript">
           <summary>Video transcript</summary>
-          <ol><li><time>0:00</time> <span>UEC-Bench. Where did his glasses go? Close-ups of the same man in Shots 2 and 4, with and without glasses.</span></li>
-<li><time>0:04</time> <span>In Shot 2, a man in a black shirt turns toward us. He is wearing large glasses.</span></li>
-<li><time>0:08</time> <span>In Shot 4, the same man no longer wears glasses. The man opposite him does.</span></li>
-<li><time>0:12</time> <span>The prompt gives glasses to the other man. The model added a pair to the man in black, then lost them without showing him take them off.</span></li>
-<li><time>0:18</time> <span>Behind a seated couple, the nearly plain sofa in Shot 4 has a bold pattern in Shot 6.</span></li>
-<li><time>0:23</time> <span>The prompt leaves the sofa to the model. Viewers still expect its upholstery to stay the same.</span></li>
-<li><time>0:28</time> <span>The prompt specifies the washroom wall. It is tiled in Shot 3 and smooth around the mirror in Shot 4.</span></li>
-<li><time>0:34</time> <span>The evaluator samples six frames per shot and links matching entities across different views.</span></li>
-<li><time>0:40</time> <span>Blur and a turned head can hide the glasses. Verification uses clear views to check the proposed error.</span></li>
-<li><time>0:46</time> <span>Across 200 episodes and eight models, UEC averages prompt alignment, intra-shot consistency and inter-shot consistency.</span></li>
-<li><time>0:52</time> <span>At least one unspecified entity was a subject in 1,514 of 5,250 confirmed intra-video consistency issues, or 28.8 percent.</span></li>
-<li><time>0:58</time> <span>UEC-Bench. The paper, benchmark data and code are available through the project page.</span></li></ol>
+          <ol><li><time>0:00</time> <span>UEC-Bench. Benchmarking Unspecified Entity Consistency in Multi-Shot Video Generation. Three filmstrips move behind the title.</span></li>
+<li><time>0:05</time> <span>An unspecified entity is a person, object or place that a video model adds without being asked. The bedroom prompt leaves out the bedside lamp.</span></li>
+<li><time>0:11</time> <span>A lamp stands beside the window in Shots 1 and 6 of the same bedroom scene.</span></li>
+<li><time>0:15</time> <span>The lamp has a pale ceramic base in Shot 1 and a dark teal base in Shot 6.</span></li>
+<li><time>0:21</time> <span>Only the man at the far right in Shot 4 has glasses in the prompt. The model adds a second pair.</span></li>
+<li><time>0:25</time> <span>The man in black wears glasses in Shot 2. In Shot 4, he is on the left and his glasses are gone.</span></li>
+<li><time>0:31</time> <span>The prompt places two people by a window. The model adds a sofa behind them.</span></li>
+<li><time>0:35</time> <span>The sofa has plain fabric in Shot 4. A geometric pattern appears on it in Shot 6.</span></li>
+<li><time>0:41</time> <span>UEC-Bench samples six frames per shot. It links recurring entities across shots, including those the prompt leaves out.</span></li>
+<li><time>0:47</time> <span>The evaluator verifies potential issues and averages three scores for prompt alignment, intra-shot consistency and inter-shot consistency.</span></li>
+<li><time>0:53</time> <span>Across 1,600 generated videos from eight models, 1,514 of 5,250 confirmed consistency issues involved at least one unspecified entity. That is 28.8%.</span></li>
+<li><time>0:59</time> <span>UEC-Bench. Explore the cases, paper and code at hu-jy-0406.github.io/UEC-Bench/.</span></li></ol>
         </details>
       </div>
       <p class="status" id="media-message" role="status"></p>
@@ -156,47 +195,55 @@
     <section id="abstract" class="band" aria-labelledby="abstract-title">
       <div class="wrap">
         <h2 id="abstract-title">Abstract</h2>
-        <p class="copy">A prompt might put two people by a window without saying what they sit on. If a video model adds a sofa, viewers expect the same sofa to be there after a cut. We call details like this <strong>unspecified entities</strong>. A model can follow every written instruction and still change them.</p>
-        <p class="copy">UEC-Bench measures prompt alignment and tracks entities both within and across shots. The benchmark contains <strong>200 episodes</strong> with <strong>1,000 shots</strong>. Across 1,600 videos from eight models, <strong class="accent">28.8% of confirmed consistency issues</strong> involved at least one unspecified entity (1,514 of 5,250).</p>
+        <p class="copy">A prompt can describe a bedroom without mentioning the lamp beside the bed. Once a video model adds that lamp, we expect it to look the same after a cut. We call people, objects, and places that the model adds on its own <strong class="concept">unspecified entities</strong>.</p>
+        <p class="copy">UEC-Bench checks whether a video follows its prompt and whether the same entities stay consistent within and across shots. We evaluated eight models on 200 episodes spanning 1,000 shots.</p>
+        <p class="copy finding">Of the 5,250 consistency issues confirmed across 1,600 generated videos, <strong class="accent">28.8%</strong> involved at least one <strong class="concept">unspecified entity</strong>.</p>
       </div>
     </section>
-    <section id="method" aria-labelledby="method-title" class="wrap section">
-      <h2 id="method-title">Evaluation pipeline</h2>
-      <p class="copy">We turn each prompt into a list of requirements, then sample six frames per shot. The evaluator links the same people and objects across views. It checks what the prompt asks for and looks for changes in identity, appearance, and spatial relationships.</p>
-      <figure class="method">
-        <a href="assets/pipeline.webp" id="zoom" aria-label="Enlarge the evaluation pipeline figure">
-          <img src="assets/pipeline.webp" width="2043" height="910" loading="lazy" alt="Evaluation pipeline from Figure 3. Sampled frames and prompt requirements feed entity discovery, issue detection, verification, and scoring.">
-          <span><svg class="icon" aria-hidden="true"><use href="#expand"></use></svg>Enlarge</span>
-        </a>
-        <figcaption>Figure 3. A separate verification step checks whether an action, occlusion, or change of viewpoint can explain a reported inconsistency.</figcaption>
-      </figure>
-      <p class="copy note">The evaluator can miss brief changes between sampled frames. It can also overlook objects or match the wrong ones across shots.</p>
-      <details class="more-figure">
-        <summary>See how a four-shot prompt becomes a set of requirements</summary>
-        <figure>
-          <a href="assets/contract.webp" target="_blank" rel="noopener">
-            <img src="assets/contract.webp" width="1365" height="1063" loading="lazy" alt="Example evaluation contract describing 17 entities and the requirements for each of four shots.">
-          </a>
-          <figcaption>Figure 2. The episode description identifies recurring entities and the requirements across shots. Each shot has its own list of requirements.</figcaption>
-        </figure>
-      </details>
-    </section>
-    <section id="examples" aria-labelledby="examples-title" class="band">
+    <section id="examples" aria-labelledby="examples-title" class="section">
       <div class="wrap">
-        <h2 id="examples-title">What changes across cuts?</h2>
-        <p class="subhead">Pick a detail, compare the highlighted frames, or play the two shots together.</p>
-        <div class="tabs js-only" role="tablist" aria-label="Choose an example">
-          <button role="tab" id="tab-glasses" aria-controls="glasses" aria-selected="true">Glasses</button>
+        <h2 id="examples-title"><span class="concept">Unspecified entities</span> across cuts</h2>
+        <p class="subhead">Follow the gold outlines to see what changes between shots.</p>
+        <div class="tabs js-only" role="tablist" aria-label="Choose an unspecified entity">
+          <button role="tab" id="tab-lamp" aria-controls="lamp" aria-selected="true">Bedside lamp</button>
+          <button role="tab" id="tab-glasses" aria-controls="glasses" aria-selected="false" tabindex="-1">Glasses</button>
           <button role="tab" id="tab-sofa" aria-controls="sofa" aria-selected="false" tabindex="-1">Sofa</button>
-          <button role="tab" id="tab-wall" aria-controls="wall" aria-selected="false" tabindex="-1">Wall</button>
         </div>
-        <article role="tabpanel" id="glasses" aria-labelledby="tab-glasses" tabindex="0">
+        <article role="tabpanel" id="lamp" aria-labelledby="tab-lamp" tabindex="0" style="--zoom:1.76">
+          <h3 class="fallback">Bedside lamp</h3>
+          <div class="comparison"><figure>
+            <div class="still">
+              <div class="image-layer">
+                <img loading="lazy" src="assets/lamp-s1-f0.jpg" alt="A pale lamp with floral details stands beside the bedroom window." width="832" height="480">
+                <span class="highlight" aria-hidden="true" style="left:66.707%;top:26.042%;width:13.942%;height:42.917%"></span>
+              </div>
+              <video preload="none" muted playsinline src="assets/lamp-s1.mp4" aria-label="Bedside lamp, shot 1, silent" width="832" height="480"></video>
+            </div>
+            <figcaption><span>Shot 1</span>Pale ceramic base</figcaption>
+          </figure><figure>
+            <div class="still">
+              <div class="image-layer">
+                <img loading="lazy" src="assets/lamp-s6-f0.jpg" alt="A lamp with a glossy dark teal base now stands beside the same window." width="832" height="480">
+                <span class="highlight" aria-hidden="true" style="left:5.168%;top:11.875%;width:17.788%;height:52.083%"></span>
+              </div>
+              <video preload="none" muted playsinline src="assets/lamp-s6.mp4" aria-label="Bedside lamp, shot 6, silent" width="832" height="480"></video>
+            </div>
+            <figcaption><span>Shot 6</span>Dark teal base</figcaption>
+          </figure></div>
+          <p class="case-copy">The prompt describes the bedroom but leaves out the lamp. Its pale ceramic base turns dark teal when the camera returns to the bedside.</p>
+          <p class="source"><span>StoryMem-A14B · Episode 131</span></p>
+          <details class="prompt">
+            <summary>Shot 1 prompt excerpt</summary>
+            <p><q>A five-second wide shot in a peach-walled, ornate bedroom with a checkerboard floor, carved oval vanity mirror, and a bright traceried window.</q></p>
+          </details>
+        </article>
+        <article role="tabpanel" id="glasses" aria-labelledby="tab-glasses" tabindex="0" style="--zoom:2.6">
           <h3 class="fallback">Glasses</h3>
           <div class="comparison"><figure>
             <div class="still">
               <div class="image-layer">
-                <img loading="lazy" src="assets/glasses-s2-f4.jpg" alt="A man in a black shirt faces the camera wearing large glasses." width="832" height="480">
-                <span class="highlight" aria-hidden="true" style="left:34.495%;top:11.458%;width:15.865%;height:18.333%"></span>
+                <img loading="lazy" src="assets/glasses-s2-f4.jpg" alt="The man in black wears large glasses." width="832" height="480">
+                <span class="highlight" aria-hidden="true" style="left:34.615%;top:11.250%;width:16.226%;height:18.750%"></span>
               </div>
               <video preload="none" muted playsinline src="assets/glasses-s2.mp4" aria-label="Glasses, shot 2, silent" width="832" height="480"></video>
             </div>
@@ -204,26 +251,27 @@
           </figure><figure>
             <div class="still">
               <div class="image-layer">
-                <img loading="lazy" src="assets/glasses-s4-f3.jpg" alt="The same man, at left, faces another man. Only the other man wears glasses." width="832" height="480">
-                <span class="highlight" aria-hidden="true" style="left:22.837%;top:17.292%;width:16.466%;height:17.292%"></span>
+                <img loading="lazy" src="assets/glasses-s4-f3.jpg" alt="The same man, on the left, wears no glasses. Only the other man wears a pair." width="832" height="480">
+                <span class="highlight" aria-hidden="true" style="left:22.115%;top:16.250%;width:17.308%;height:19.167%"></span>
               </div>
               <video preload="none" muted playsinline src="assets/glasses-s4.mp4" aria-label="Glasses, shot 4, silent" width="832" height="480"></video>
             </div>
-            <figcaption><span>Shot 4</span>Glasses missing</figcaption>
+            <figcaption><span>Shot 4</span>Glasses gone</figcaption>
           </figure></div>
-          <p class="source"><strong>Unspecified entity</strong><span>StoryMem-A14B · Episode 101 · Figure 4</span></p>
-          <div class="case-notes">
-            <p class="prompt"><b>Shot 4 prompt excerpt</b><q>Reverse to the Dark-shirted man beside the washroom mirror, with the Bespectacled man&#x27;s cropped glasses, cheek, and dark jacket in the right foreground.</q></p>
-            <p class="case-copy"><b>What changed?</b>The prompt assigns glasses to the man on the right. The model also gives a pair to the man in black in Shot 2. By Shot 4, his glasses are gone, with no sign that he took them off.</p>
-          </div>
+          <p class="case-copy">The prompt gives glasses to the man on the right. The model adds a pair to the man in black, too. His pair disappears between shots.</p>
+          <p class="source"><span>StoryMem-A14B · Episode 101</span></p>
+          <details class="prompt">
+            <summary>Shot 4 prompt excerpt</summary>
+            <p><q>Reverse to the Dark-shirted man beside the washroom mirror, with the Bespectacled man&#x27;s cropped glasses, cheek, and dark jacket in the right foreground.</q></p>
+          </details>
         </article>
-        <article role="tabpanel" id="sofa" aria-labelledby="tab-sofa" tabindex="0">
+        <article role="tabpanel" id="sofa" aria-labelledby="tab-sofa" tabindex="0" style="--zoom:2.55">
           <h3 class="fallback">Sofa</h3>
           <div class="comparison"><figure>
             <div class="still">
               <div class="image-layer">
-                <img loading="lazy" src="assets/sofa-s4-f0.jpg" alt="A plain, light-colored sofa behind a couple." width="832" height="480">
-                <span class="highlight" aria-hidden="true" style="left:47.236%;top:72.917%;width:15.024%;height:21.875%"></span>
+                <img loading="lazy" src="assets/sofa-s4-f0.jpg" alt="Nearly plain, cream-colored upholstery behind a seated couple." width="832" height="480">
+                <span class="highlight" aria-hidden="true" style="left:47.356%;top:73.125%;width:16.466%;height:24.583%"></span>
               </div>
               <video preload="none" muted playsinline src="assets/sofa-s4.mp4" aria-label="Sofa, shot 4, silent" width="832" height="480"></video>
             </div>
@@ -231,45 +279,19 @@
           </figure><figure>
             <div class="still">
               <div class="image-layer">
-                <img loading="lazy" src="assets/sofa-s6-f0.jpg" alt="A geometric motif covers the sofa behind the same couple." width="832" height="480">
-                <span class="highlight" aria-hidden="true" style="left:53.726%;top:71.875%;width:16.587%;height:20.833%"></span>
+                <img loading="lazy" src="assets/sofa-s6-f0.jpg" alt="A geometric pattern covers the same sofa behind them." width="832" height="480">
+                <span class="highlight" aria-hidden="true" style="left:53.846%;top:70.208%;width:18.750%;height:27.500%"></span>
               </div>
               <video preload="none" muted playsinline src="assets/sofa-s6.mp4" aria-label="Sofa, shot 6, silent" width="832" height="480"></video>
             </div>
             <figcaption><span>Shot 6</span>Patterned fabric</figcaption>
           </figure></div>
-          <p class="source"><strong>Unspecified entity</strong><span>Wan2.1-T2V-1.3B · Episode 004 · Figure 1</span></p>
-          <div class="case-notes">
-            <p class="prompt"><b>Shot 4 prompt excerpt</b><q>A medium close reverse view finds Young man in yellow looking toward Woman in blue beside the same window.</q></p>
-            <p class="case-copy"><b>What changed?</b>The prompt places the couple by a window and leaves the furniture to the model. The sofa between them is nearly plain in Shots 4 and 5. A geometric pattern appears in Shot 6.</p>
-          </div>
-        </article>
-        <article role="tabpanel" id="wall" aria-labelledby="tab-wall" tabindex="0">
-          <h3 class="fallback">Wall</h3>
-          <div class="comparison"><figure>
-            <div class="still">
-              <div class="image-layer">
-                <img loading="lazy" src="assets/wall-s3-f2.jpg" alt="Grout lines on the wall by the washroom door form a square grid." width="832" height="480">
-                <span class="highlight" aria-hidden="true" style="left:88.822%;top:28.542%;width:10.096%;height:24.375%"></span>
-              </div>
-              <video preload="none" muted playsinline src="assets/wall-s3.mp4" aria-label="Wall, shot 3, silent" width="832" height="480"></video>
-            </div>
-            <figcaption><span>Shot 3</span>Small white tiles</figcaption>
-          </figure><figure>
-            <div class="still">
-              <div class="image-layer">
-                <img loading="lazy" src="assets/wall-s4-f2.jpg" alt="The wall next to the mirror is smooth, with no tile joints." width="832" height="480">
-                <span class="highlight" aria-hidden="true" style="left:47.356%;top:28.333%;width:11.779%;height:24.375%"></span>
-              </div>
-              <video preload="none" muted playsinline src="assets/wall-s4.mp4" aria-label="Wall, shot 4, silent" width="832" height="480"></video>
-            </div>
-            <figcaption><span>Shot 4</span>Smooth white wall</figcaption>
-          </figure></div>
-          <p class="source"><strong>Specified entity</strong><span>Wan2.1-T2V-1.3B · Episode 101 · Figure 4</span></p>
-          <div class="case-notes">
-            <p class="prompt"><b>Shot 3 prompt excerpt</b><q>Look past the Dark-shirted man&#x27;s back and left shoulder toward the Bespectacled man in the same white-tiled washroom.</q></p>
-            <p class="case-copy"><b>What changed?</b>The prompt calls for a tiled washroom. In Shot 3, small white tiles form a grid beside the door. After the camera reverses, the wall around the mirror looks smooth.</p>
-          </div>
+          <p class="case-copy">The prompt places the couple by a window and leaves the furniture to the model. The plain sofa between them acquires a geometric pattern.</p>
+          <p class="source"><span>Wan2.1-T2V-1.3B · Episode 004</span></p>
+          <details class="prompt">
+            <summary>Shot 4 prompt excerpt</summary>
+            <p><q>A medium close reverse view finds Young man in yellow looking toward Woman in blue beside the same window.</q></p>
+          </details>
         </article>
         <div class="clip-tools js-only">
           <button id="compare" type="button"><svg class="icon" aria-hidden="true"><use href="#play"></use></svg><span>Play both shots</span></button>
@@ -277,25 +299,38 @@
           <button id="focus-rects" type="button" aria-pressed="true"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/><circle cx="12" cy="12" r="3.25"/></svg><span>Highlights</span></button>
         </div>
         <p class="status" role="status" id="case-status"></p>
+      </div>
+    </section>
+    <section id="method" aria-labelledby="method-title" class="band">
+      <div class="wrap">
+        <h2 id="method-title">Evaluation pipeline</h2>
+        <p class="copy">UEC-Bench samples six frames per shot and links recurring entities across views. It checks the prompt’s requirements and separately looks for changes in the video, including changes to <strong class="concept">unspecified entities</strong>.</p>
+        <figure class="method">
+          <a href="assets/uec-pipeline.svg" id="zoom" aria-label="Enlarge the evaluation pipeline">
+            <img class="pipeline-wide" src="assets/uec-pipeline.svg" width="1216" height="500" loading="lazy" alt="The video, prompt and contract feed entity discovery, then separate video-prompt and intra-video checks. Verification feeds prompt alignment, intra-shot and inter-shot scores, whose mean is UEC.">
+            <img class="pipeline-narrow" src="assets/uec-pipeline-mobile.svg" width="390" height="770" loading="lazy" alt="Discover entities from video and prompt, check the prompt and consistency separately, verify candidate issues and average the three scores.">
+            <span><svg class="icon" aria-hidden="true"><use href="#expand"></use></svg>Enlarge diagram</span>
+          </a>
+          <figcaption>A verifier checks whether an action, occlusion, or change of viewpoint explains a difference. The final score averages prompt alignment, intra-shot consistency, and inter-shot consistency.</figcaption>
+        </figure>
+        <p class="note">Brief changes between sampled frames can go undetected. The evaluator can also miss objects or link the wrong ones across shots.</p>
         <details class="more-figure">
-          <summary>Compare three models on the same episode</summary>
+          <summary>See the requirements for a four-shot prompt</summary>
           <figure>
-            <a href="assets/qualitative.webp" target="_blank" rel="noopener">
-              <img src="assets/qualitative.webp" loading="lazy" width="2055" height="1007" alt="Wan2.1, CineTrans-DiT and StoryMem outputs for shots 2 through 4 of the washroom episode, with five issues and per-video scores.">
-            </a>
-            <figcaption>Figure 4. In Episode 101, Wan2.1 changes the wall and mirror. CineTrans-DiT misses two framing requirements. StoryMem loses the glasses it added to the man in black.</figcaption>
+            <a href="assets/contract.webp" target="_blank" rel="noopener"><img src="assets/contract.webp" width="1365" height="1063" loading="lazy" alt="An evaluation contract describing 17 entities and the requirements for each of four shots."></a>
+            <figcaption>Figure 2 of the paper shows how the contract records recurring entities, requirements for each shot, and requirements that span several shots.</figcaption>
           </figure>
         </details>
       </div>
     </section>
     <section class="section" id="results" aria-labelledby="results-title">
       <div class="wrap">
-        <h2 id="results-title">Leaderboard</h2>
-        <p class="copy">We evaluated eight models on the same 200 episodes. <strong>StoryMem-A14B</strong> leads overall and on prompt alignment. <strong>ShotStream-1.3B</strong> scores highest within shots, while <strong>HoloCine-A14B</strong> leads across cuts.</p>
+        <h2 id="results-title">Results on eight video models</h2>
+        <p class="copy">The models show different strengths on the same 200 episodes. Among these eight, <strong>StoryMem-A14B</strong> has the highest overall score. <strong>ShotStream-1.3B</strong> scores highest within shots and <strong>HoloCine-A14B</strong> across cuts.</p>
         <div class="table-top"><span>Table 4 &nbsp;·&nbsp; Higher is better</span><a href="assets/results.csv" download="UEC-Bench-results.csv"><svg class="icon" aria-hidden="true"><use href="#download"></use></svg>Results CSV</a></div>
         <div class="scroll-table" tabindex="0" role="region" aria-label="Scrollable benchmark scores">
           <table>
-            <caption class="visually-hidden">UEC-Bench scores for eight models. Select a column heading to sort. Column leaders are shown in bold.</caption>
+            <caption class="visually-hidden">UEC-Bench scores for eight models. Select a column heading to sort. The highest score in each column is shown in bold.</caption>
             <thead><tr>
               <th scope="col"><button>Model</button></th>
               <th scope="col" aria-sort="descending"><button>UEC</button></th>
@@ -313,7 +348,7 @@
 <tr><th scope="row">CineTrans-DiT-1.3B</th><td>67.4</td><td>21.7</td><td>95.0</td><td>85.5</td></tr></tbody>
           </table>
         </div>
-        <p class="note results-note"><span class="scroll-hint">Scroll sideways for all scores. </span>UEC averages the three component scores. Scores range from 0 to 100. Select a column to sort. Bold values mark the leaders. The CSV also reports how often unspecified entities appear and how often they are involved in confirmed issues.</p>
+        <p class="note results-note"><span class="scroll-hint">Scroll sideways for all scores. </span>UEC averages the three component scores. Scores range from 0 to 100. Select a column to sort. Bold values mark the highest score in each column. The CSV also reports how often unspecified entities appear and how often they are involved in confirmed issues.</p>
       </div>
     </section>
     <section id="human" class="band" aria-labelledby="human-title">
@@ -362,14 +397,57 @@
   </main>
   <footer class="wrap">
     <span>UEC-Bench &nbsp;·&nbsp; 2026</span>
-    <a href="assets/uec-bench-brief.pdf" target="_blank" rel="noopener" id="brief">Project brief</a>
-    <a id="credits" href="assets/CREDITS.txt" target="_blank" rel="noopener">Credits</a>
+    <a href="assets/uec-bench-brief.pdf?v=105084145040" target="_blank" rel="noopener" id="brief">Project brief</a>
+    <a id="credits" href="assets/CREDITS.txt?v=ae28e10743a6" target="_blank" rel="noopener">Credits</a>
     <a href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="#up"></use></svg></a>
   </footer>
+  <dialog id="movie" aria-label="UEC-Bench film">
+    <div class="movie-caption"><span>UEC-Bench</span><button type="button" id="close-movie" aria-label="Close video"><svg class="icon" aria-hidden="true"><use href="#x"></use></svg></button></div>
+    <video id="film" width="1920" height="960" controls playsinline preload="none" poster="assets/overview.jpg?v=bd54364b3c66" src="assets/uec-bench-overview.mp4?v=c4d61cdd6ea3" aria-label="UEC-Bench overview with English titles, 64 seconds">
+      <track kind="captions" srclang="en" label="English descriptions" src="data:text/vtt;base64,V0VCVlRUCgowMDowMDowMC4wMDAgLS0+IDAwOjAwOjA1LjAwMApVRUMtQmVuY2guIEJlbmNobWFya2luZyBVbnNwZWNpZmllZCBFbnRpdHkgQ29uc2lzdGVuY3kgaW4gTXVsdGktU2hvdCBWaWRlbyBHZW5lcmF0aW9uLiBUaHJlZSBmaWxtc3RyaXBzIG1vdmUgYmVoaW5kIHRoZSB0aXRsZS4KCjAwOjAwOjA1LjAwMCAtLT4gMDA6MDA6MTEuMDAwCkFuIHVuc3BlY2lmaWVkIGVudGl0eSBpcyBhIHBlcnNvbiwgb2JqZWN0IG9yIHBsYWNlIHRoYXQgYSB2aWRlbyBtb2RlbCBhZGRzIHdpdGhvdXQgYmVpbmcgYXNrZWQuIFRoZSBiZWRyb29tIHByb21wdCBsZWF2ZXMgb3V0IHRoZSBiZWRzaWRlIGxhbXAuCgowMDowMDoxMS4wMDAgLS0+IDAwOjAwOjE1LjUwMApBIGxhbXAgc3RhbmRzIGJlc2lkZSB0aGUgd2luZG93IGluIFNob3RzIDEgYW5kIDYgb2YgdGhlIHNhbWUgYmVkcm9vbSBzY2VuZS4KCjAwOjAwOjE1LjUwMCAtLT4gMDA6MDA6MjEuMDAwClRoZSBsYW1wIGhhcyBhIHBhbGUgY2VyYW1pYyBiYXNlIGluIFNob3QgMSBhbmQgYSBkYXJrIHRlYWwgYmFzZSBpbiBTaG90IDYuCgowMDowMDoyMS4wMDAgLS0+IDAwOjAwOjI1LjUwMApPbmx5IHRoZSBtYW4gYXQgdGhlIGZhciByaWdodCBpbiBTaG90IDQgaGFzIGdsYXNzZXMgaW4gdGhlIHByb21wdC4gVGhlIG1vZGVsIGFkZHMgYSBzZWNvbmQgcGFpci4KCjAwOjAwOjI1LjUwMCAtLT4gMDA6MDA6MzEuMDAwClRoZSBtYW4gaW4gYmxhY2sgd2VhcnMgZ2xhc3NlcyBpbiBTaG90IDIuIEluIFNob3QgNCwgaGUgaXMgb24gdGhlIGxlZnQgYW5kIGhpcyBnbGFzc2VzIGFyZSBnb25lLgoKMDA6MDA6MzEuMDAwIC0tPiAwMDowMDozNS41MDAKVGhlIHByb21wdCBwbGFjZXMgdHdvIHBlb3BsZSBieSBhIHdpbmRvdy4gVGhlIG1vZGVsIGFkZHMgYSBzb2ZhIGJlaGluZCB0aGVtLgoKMDA6MDA6MzUuNTAwIC0tPiAwMDowMDo0MS4wMDAKVGhlIHNvZmEgaGFzIHBsYWluIGZhYnJpYyBpbiBTaG90IDQuIEEgZ2VvbWV0cmljIHBhdHRlcm4gYXBwZWFycyBvbiBpdCBpbiBTaG90IDYuCgowMDowMDo0MS4wMDAgLS0+IDAwOjAwOjQ3LjAwMApVRUMtQmVuY2ggc2FtcGxlcyBzaXggZnJhbWVzIHBlciBzaG90LiBJdCBsaW5rcyByZWN1cnJpbmcgZW50aXRpZXMgYWNyb3NzIHNob3RzLCBpbmNsdWRpbmcgdGhvc2UgdGhlIHByb21wdCBsZWF2ZXMgb3V0LgoKMDA6MDA6NDcuMDAwIC0tPiAwMDowMDo1My4wMDAKVGhlIGV2YWx1YXRvciB2ZXJpZmllcyBwb3RlbnRpYWwgaXNzdWVzIGFuZCBhdmVyYWdlcyB0aHJlZSBzY29yZXMgZm9yIHByb21wdCBhbGlnbm1lbnQsIGludHJhLXNob3QgY29uc2lzdGVuY3kgYW5kIGludGVyLXNob3QgY29uc2lzdGVuY3kuCgowMDowMDo1My4wMDAgLS0+IDAwOjAwOjU5LjAwMApBY3Jvc3MgMSw2MDAgZ2VuZXJhdGVkIHZpZGVvcyBmcm9tIGVpZ2h0IG1vZGVscywgMSw1MTQgb2YgNSwyNTAgY29uZmlybWVkIGNvbnNpc3RlbmN5IGlzc3VlcyBpbnZvbHZlZCBhdCBsZWFzdCBvbmUgdW5zcGVjaWZpZWQgZW50aXR5LiBUaGF0IGlzIDI4LjglLgoKMDA6MDA6NTkuMDAwIC0tPiAwMDowMTowNC4wMDAKVUVDLUJlbmNoLiBFeHBsb3JlIHRoZSBjYXNlcywgcGFwZXIgYW5kIGNvZGUgYXQgaHUtanktMDQwNi5naXRodWIuaW8vVUVDLUJlbmNoLy4KCg==">
+      <a href="assets/uec-bench-overview.mp4?v=c4d61cdd6ea3" download>Download the English video</a>
+    </video>
+  </dialog>
   <dialog id="figure" aria-label="Enlarged evaluation pipeline">
     <div><b>Evaluation pipeline</b><button aria-label="Close figure"><svg class="icon" aria-hidden="true"><use href="#x"></use></svg></button></div>
-    <div class="figure-scroll" tabindex="0"><img src="assets/pipeline.webp" loading="lazy" alt="Full-resolution pipeline from the paper, Figure 3."></div>
+    <div class="figure-scroll" tabindex="0"><img src="assets/uec-pipeline.svg" loading="lazy" alt="Enlarged schematic of the four evaluation stages."></div>
   </dialog>
-  <script src="app.js"></script>
+  <script>// Each track holds four identical reels. The phase wraps on one whole reel.
+function mountReels(stage, interactive = true) {
+  const tracks = Array.from(stage.querySelectorAll('.film-track'));
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const phases = [.035, .215, .625];
+  let period = 0, pending = 0;
+  function move(distance) {
+    tracks.forEach((track, i) => {
+      const shift = phases[i] * period + (i % 2 ? -1 : 1) * distance;
+      const x = -((shift % period + period) % period);
+      track.style.transform = 'translate3d(' + x.toFixed(3) + 'px,0,0)';
+    });
+  }
+  function refresh() {
+    pending = 0;
+    move(interactive && !reduced.matches ? Math.max(0, window.scrollY) * .99 : 0);
+  }
+  function layout() {
+    const w = stage.clientWidth, h = stage.clientHeight;
+    // Each photographic panel has a 26:15 aspect ratio inside the perforations.
+    period = Math.ceil(Math.max(h * .83 * 10.4 / 3, w * .51) / 6) * 6;
+    stage.style.setProperty('--period', period + 'px');
+    refresh();
+  }
+  layout();
+  if (interactive) {
+    function requestUpdate() { if (!pending) pending = requestAnimationFrame(refresh); }
+    window.addEventListener('scroll', requestUpdate, {passive:true});
+    window.addEventListener('pageshow', layout);
+    window.addEventListener('resize', layout, {passive:true});
+    reduced.addEventListener?.('change', refresh);
+    if (typeof ResizeObserver !== 'undefined') new ResizeObserver(layout).observe(stage);
+  }
+  return {move, layout};
+}
+</script>
+  <script src="app.js?v=45c01e80d1e0"></script>
 </body>
 </html>

@@ -44,35 +44,44 @@
     $('.cite-tools a').href = URL.createObjectURL(new Blob([$('#citation').textContent+'\n'], {type: 'text/plain'}));
   }
 
-  function restoreCover() {
-    film.controls = false;
-    watch.hidden = false;
-    film.load();
+  mountReels(document.querySelector('.cinema'));
+  const movie = $('#movie');
+  let ticket = 0;
+  function closeFilm() {
+    ticket += 1;
+    film.pause();
+    if (film.readyState) film.currentTime = 0;
+    if (movie.open) movie.close();
+    watch.disabled = false;
+    watch.querySelector('.video-label').textContent = 'Watch video';
   }
   watch.addEventListener('click', async () => {
     resetPair();
     message.textContent = '';
-    watch.disabled = true;
-    const label = watch.querySelector('.video-label');
-    label.textContent = 'Loading video…';
+    if (typeof movie.showModal !== 'function') {
+      window.open(film.src, '_blank', 'noopener');
+      return;
+    }
+    const current = ++ticket;
+    movie.showModal();
     try {
-      await prepareVideo(film);
-      watch.hidden = true;
-      film.controls = true;
+      // Keep the play call within the click gesture on phones. Native range
+      // playback is available on Pages. The fallback server may return a blob.
+      if (location.hostname === '127.0.0.1' || location.hostname === 'localhost') await prepareVideo(film);
+      if (current !== ticket || !movie.open) return;
       await film.play();
-      film.focus({preventScroll: true});
+      film.focus({preventScroll:true});
     } catch (error) {
-      if (error.name === 'AbortError') return;
-      restoreCover();
-      message.textContent = 'The video could not play here. Use the video download or read the transcript.';
-    } finally {
-      watch.disabled = false;
-      label.textContent = 'Project overview';
+      if (current !== ticket || error.name === 'AbortError' || error.name === 'NotAllowedError') return;
+      closeFilm();
+      message.textContent = 'This browser could not play the video. You can download it or open the transcript below.';
     }
   });
-  film.addEventListener('ended', restoreCover);
-  film.addEventListener('play', () => resetPair());
-  film.controls = false;
+  $('#close-movie').addEventListener('click',closeFilm);
+  movie.addEventListener('click',e=>{ if (e.target === movie) closeFilm(); });
+  movie.addEventListener('cancel',e=>{e.preventDefault();closeFilm();});
+  film.addEventListener('ended',closeFilm);
+  film.addEventListener('play',resetPair);
 
   // Use the original keyframes for comparison. All marks disappear during playback.
   function markState(on) {
@@ -86,7 +95,8 @@
     magnify.querySelector('span').textContent = on ? 'Zoom out' : 'Zoom in';
   }
   for (const box of $$('.highlight')) {
-    const at = (pos,size) => Math.max(0,Math.min(100, (2.45 * (parseFloat(pos) + parseFloat(size)/2) - 50) / 1.45));
+    const scale = Number(box.closest('article').style.getPropertyValue('--zoom'));
+    const at = (pos,size) => Math.max(0, Math.min(100, (scale*(parseFloat(pos)+parseFloat(size)/2)-50)/(scale-1)));
     box.parentElement.style.setProperty('--center', at(box.style.left,box.style.width)+'% '+at(box.style.top,box.style.height)+'%');
   }
   highlights.addEventListener('click', () => markState(highlights.getAttribute('aria-pressed') !== 'true'));
@@ -121,20 +131,26 @@
       document.getElementById(button.getAttribute('aria-controls')).hidden = !chosen;
     });
   }
+  function choose(tab) {
+    select(tab);
+    // Keep copied links in sync without jumping the reader to a different height.
+    try { history.replaceState(null, '', '#' + tab.getAttribute('aria-controls')); } catch { /* local file restrictions */ }
+  }
   tabs.forEach((tab,index) => {
-    tab.addEventListener('click', () => select(tab));
+    tab.addEventListener('click', () => choose(tab));
     tab.addEventListener('keydown', event => {
       const dest = {ArrowLeft:(index+tabs.length-1)%tabs.length, ArrowRight:(index+1)%tabs.length,
                     Home:0, End:tabs.length-1}[event.key];
       if (dest === undefined) return;
       event.preventDefault();
-      select(tabs[dest]);
+      choose(tabs[dest]);
       tabs[dest].focus();
     });
   });
   // A shared case URL (including a PDF link) should open the corresponding tab.
   function activateCaseFromURL() {
-    const tab = tabs.find(el => el.getAttribute('aria-controls') === location.hash.slice(1));
+    const requested = location.hash === '#wall' ? 'lamp' : location.hash.slice(1);
+    const tab = tabs.find(el => el.getAttribute('aria-controls') === requested);
     if (!tab) return;
     select(tab);
     requestAnimationFrame(() => examples.scrollIntoView({block: 'start', behavior: 'instant'}));
@@ -153,7 +169,7 @@
     playbackState(true);
     const timer = setTimeout(() => { if (active === run) status.textContent = 'Loading both shots…'; }, 600);
     try {
-      await Promise.all(videos.map(prepareVideo));
+      if (location.hostname === '127.0.0.1' || location.hostname === 'localhost') await Promise.all(videos.map(prepareVideo));
       if (active !== run) return;
       // Start both muted videos together after both sources are ready.
       await Promise.all(videos.map(v => { v.muted = true; return v.play(); }));

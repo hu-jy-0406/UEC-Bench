@@ -47,24 +47,15 @@ img, video { display: block; max-width: 100%; height: auto }
 .wrap { width: min(var(--width), 100% - 2 * var(--gutter)); margin-inline: auto }
 strong { font-weight: 700; color: var(--ink) }
 .accent { color: var(--brand) }
-.masthead {
-  padding: clamp(22px, 2.4vw, 36px) var(--gutter) 0;
-  text-align: center;
-}
-.masthead-mark { display: block; margin: 0 auto 10px; width: min(474px, 86%); height: auto; overflow: visible }
-h1 { margin: 0 auto; max-width: 1110px; font-size: clamp(25px, 2.86vw, 38px); line-height: 1.16;
-  letter-spacing: -.017em; font-weight: 520; color: #222d3a }
-h1 .name { display: block; color: #142c46; font-size: clamp(50px, 4.8vw, 67px); font-weight: 795;
-  line-height: 1.04; letter-spacing: -.036em; margin-bottom: 9px; white-space: nowrap }
-h1 .title-line { display: block }
-h1 .keep { white-space: nowrap }
+.masthead { text-align: center }
+.byline { padding: 0 var(--gutter) }
 .institutions .short { display: none }
 .authors, .institutions, .links {
   display: flex; flex-wrap: wrap; justify-content: center; align-items: baseline;
   margin-inline: auto;
 }
 .authors {
-  gap: 3px 18px; margin-top: 18px; line-height: 1.4;
+  gap: 3px 19px; margin-top: clamp(25px, 2.85vw, 42px); line-height: 1.4;
   color: var(--link); font-size: clamp(17px, 1.59vw, 20px); font-weight: 520;
   letter-spacing: -.018em;
 }
@@ -76,42 +67,30 @@ sup { font-size: .62em; line-height: 0; font-weight: 550; vertical-align: .64em 
   line-height: 1.5; letter-spacing: -.012em; color: #444c58;
 }
 .institutions sup { margin-right: .2em }
-.links { margin: 21px auto 30px; align-items: center; gap: 10px }
+.links { margin: 23px auto 0; align-items: center; gap: 10px }
 .links a {
   display: inline-flex; gap: .49em; align-items: center; justify-content: center;
-  padding: 0 19px; min-height: 43px; background: #272b31; color: white;
+  padding: 0 19px; min-height: 43px; background: #172432; color: white;
   border-radius: 30px; font-size: 16px; font-weight: 550; line-height: 1.25;
 }
 .links a:hover { background: var(--brand); transform: translateY(-2px); text-decoration: none }
 .links .icon { width: 19px; height: 19px }
 .links a:nth-child(3) .icon { width: 20px; height: 20px }
-.intro { margin-bottom: calc(var(--space) * .72) }
-.player {
-  isolation: isolate; position: relative; overflow: hidden; width: 100%; aspect-ratio: 2;
-  border-radius: 12px; background: #15283b; color: white; box-shadow: 0 4px 18px #172b3e15;
+.intro { margin-bottom: clamp(30px, 3.5vw, 46px) }
+#movie {
+  padding: 0; margin: auto; border: 0; border-radius: 12px; overflow: hidden;
+  background: #10151c; color: #fff; width: min(94vw, 156vh, 1600px); max-width: none; max-height: 96vh;
+  box-shadow: 0 12px 70px #0007;
 }
-.player video { width: 100%; height: 100% }
-#watch {
-  position: absolute; inset: 0; width: 100%; display: grid; place-items: center;
-  background: transparent; color: #fff;
-}
-#watch:focus-visible { outline-offset: -5px; outline-color: white; border-radius: inherit }
-.circle {
-  display: grid; place-items: center; border-radius: 50%;
-  position: absolute; top: 40%; translate: 0 -50%; width: clamp(48px, 7.6%, 76px); aspect-ratio: 1;
-  color: white; background: #12263d96; border: 2px solid white;
-  box-shadow: 0 4px 20px #0002; backdrop-filter: blur(5px);
-  transition: transform .2s ease, background .2s ease, color .2s;
-}
-.circle .icon { width: 44%; height: 44%; margin-left: 5% }
-#watch:hover .circle, #watch:focus-visible .circle { transform: scale(1.065); background: white; color: #15171a }
-.video-label { position: absolute; top: 53%; font-size: clamp(12px, 1.3vw, 17px); background: #071422bd;
-  border-radius: 24px; padding: 4px 12px }
-#watch:not(:disabled) .video-label { display: none }
-#watch:disabled .circle { opacity: .8 }
-.lede {
-  max-width: 855px; margin: 24px auto 0; color: #303640; text-wrap: balance; text-align: center;
-  font-size: clamp(18px, 1.8vw, 22px); letter-spacing: -.02em; line-height: 1.5;
+#movie::backdrop { background: #06090eea }
+#movie video { width: 100%; height: auto; max-height: 83vh; background: black }
+.movie-caption { display: flex; align-items: center; justify-content: space-between; height: 50px; padding-inline: 20px 6px; font-size: 17px; font-weight: 660 }
+.movie-caption button { width: 42px; height: 42px; color: #dce1e6; border-radius: 50% }
+.movie-caption button:hover { background: #ffffff19; color: white }
+html:has(dialog[open]) { overflow: hidden }
+@media(orientation: landscape) and (max-height: 550px) {
+  #movie { width: min(96vw, 164vh) }
+  .movie-caption { height: 38px; font-size: 15px }
 }
 .watch-more {
   display: flex; align-items: baseline; justify-content: center; flex-wrap: wrap;
@@ -146,7 +125,7 @@ h3 { font-size: 23px; margin-bottom: 12px }
 .still video { position: absolute; inset: 0; opacity: 0; pointer-events: none }
 .playing .still video { opacity: 1 }
 .image-layer { position: absolute; inset: 0; transform-origin: var(--center,center); transition: transform .25s ease }
-.detail .image-layer { transform: scale(2.45) }
+.detail .image-layer { transform: scale(var(--zoom)) }
 .detail .highlight { border-width: 1px; box-shadow: 0 0 0 .4px #15171a66; border-radius: 4px }
 .playing .image-layer { visibility: hidden }
 .highlight { position: absolute; border: 2px solid #ffe18b; border-radius: 6px;
@@ -156,15 +135,12 @@ h3 { font-size: 23px; margin-bottom: 12px }
   font-size: 17px; color: #171a21; letter-spacing: -.015em; font-weight: 580 }
 .comparison figcaption span { display: inline-flex; align-items: center; color: var(--muted); font-size: .91em; font-weight: 450; gap: 13px }
 .comparison figcaption span::after { content: ""; height: 1em; width: 1px; background: #c9cfd7 }
-.case-notes { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 46px; text-align: left;
-  color: #364250; padding-top: 21px; border-top: 1px solid #d9e1ea; font-size: 17px; line-height: 1.55;
-  margin: 21px auto 0; text-wrap: pretty }
-.case-notes b { display: block; font-weight: 670; margin-bottom: 5px; color: var(--ink) }
-.prompt q { color: #4a5867 }
-.prompt q::before, .prompt q::after { font-weight: 630; color: var(--brand) }
-.source { font-size: 15px; margin: 22px auto 0; color: var(--muted); display: flex; gap: 5px 10px; justify-content: center; flex-wrap: wrap }
-.source strong { color: var(--brand); font-weight: 620 }
-.source strong::after { content: "·"; color: var(--muted); margin-left: 10px }
+.case-copy { margin: 20px auto 0; max-width: 755px; text-align: center; text-wrap: balance; color: #2e3b4a; line-height: 1.5 }
+.source, .prompt { margin: 9px 0 0; color: var(--muted); font-size: 15px; display: inline-block }
+.prompt summary { color: var(--link); font-weight: 550; margin-left: 12px }
+.prompt[open] { display: block; width: 100% }
+.prompt[open] summary { margin: 0 auto; width: fit-content }
+.prompt p { max-width: 730px; margin: 8px auto; font-style: italic }
 .clip-tools { display: flex; align-items: center; gap: 19px; justify-content: center; margin-top: 22px }
 .clip-tools button, .cite-tools button { display: inline-flex; gap: 8px; justify-content: center; align-items: center; font-weight: 580; font-size: 15px; min-height: 42px }
 #compare { background: #23262e; color: white; border-radius: 26px; padding: 0 18px }
@@ -234,6 +210,22 @@ footer span { margin-right: auto }
 footer a { color: inherit }
 
 #abstract .copy + .copy { margin-top: .8em }
+#abstract .copy, #method .copy, #results .copy, #human .copy { text-wrap: balance }
+#abstract .finding { text-wrap: balance }
+.concept { color: #154779; font-weight: 735; background: linear-gradient(transparent 71%, #ffe7a3 71% 95%, transparent 95%); box-decoration-break: clone; -webkit-box-decoration-break: clone }
+h2 .concept { color: var(--ink); white-space: nowrap }
+#results .copy strong { white-space: nowrap }
+.method { margin-top: 22px }
+.method a { display:block }
+.method .pipeline-narrow { display: none }
+#method .wrap { width: min(1150px, 100% - 2 * var(--gutter)) }
+#method .method a img { max-width:100% }
+#method .method figcaption { margin-top: 14px }
+#method .more-figure { margin-top: 20px }
+@media(max-width: 815px) {
+  .method .pipeline-wide { display: none }
+  .method .pipeline-narrow { display: block; max-width: min(470px,100%) !important; margin: 0 auto }
+}
 .more-figure { text-align: center; margin: 26px auto 0; max-width: 838px }
 .more-figure summary { font-size: 16px; font-weight: 580; color: var(--link); margin: auto; width: fit-content }
 .more-figure figure { margin: 24px auto 0 }
@@ -255,56 +247,58 @@ footer a { color: inherit }
   .institutions { font-size: clamp(14px, 1.64vw, 16.4px); column-gap: 14px }
 }
 @media (max-width: 815px) {
-  h1 { font-size: clamp(23px, 3.9vw, 30px) }
-  .masthead-mark { width: min(394px, 83%) }
+
+
   .authors { max-width: 560px; font-size: 18px; margin-top: 19px; display: block; text-wrap: balance; line-height: 1.55 }
   .authors > span { display: inline-block; margin-inline: .27em }
   .scroll-hint { display: inline; font-weight: 550 }
   .institutions { max-width: 530px; font-size: 15px; column-gap: 16px }
   .institutions span:first-child { width: 100% }
-  .links { gap: 8px; margin-top: 21px; margin-bottom: 25px }
+  .links { gap: 8px; margin-top: 21px; margin-bottom: 0 }
   .links a { padding: 0 14px; min-height: 40px; font-size: 15px }
   .links .icon, .links a:nth-child(3) .icon { width: 17px; height: 17px }
-  .player { border-radius: 11px }
+
   .copy { font-size: 18px }
-  .case-notes { font-size: 16px; gap: 24px }
+
   .comparison figcaption { font-size: 15px }
   .comparison { gap: 12px }
   .method a span { position: static; opacity: 1; width: fit-content; margin: 12px auto 0; padding: 4px 12px; color: var(--brand); background: #edf3fd }
 }
 @media (max-width: 630px) {
   :root { --space: 40px }
-  .masthead { padding-top: 21px }
-  .masthead-mark { margin-bottom: 11px; width: min(330px, 91%) }
-  h1 { font-size: clamp(20px, 5.45vw, 28px); line-height: 1.19; max-width: 470px; text-wrap: balance; font-weight: 560 }
-  h1 .name { font-size: clamp(39px, 11vw, 53px); margin-bottom: 8px }
-  h1 .title-line { display: block }
-  .authors { font-size: clamp(14px, 3.95vw, 17px); gap: 3px 13px; margin-top: 17px; max-width: 410px }
+
+
+
+
+
+  .authors { font-size: clamp(14px, 3.95vw, 17px); gap: 3px 13px; margin-top: 22px; max-width: 410px }
   .institutions { font-size: clamp(12px, 3.32vw, 14px); gap: 2px 10px; margin-top: 10px; max-width: 400px; line-height: 1.45 }
   .institutions abbr { text-decoration: none }
   .institutions .long { display: none }
   .institutions .short { display: inline }
   .institutions span:first-child { width: auto }
-  .links { max-width: 358px; column-gap: 7px; row-gap: 8px; margin: 19px auto 22px }
+  .links { max-width: 358px; column-gap: 7px; row-gap: 8px; margin: 19px auto 0 }
   .links a { padding: 0 15px; min-height: 39px; font-size: 14px; gap: 6px }
-  .circle { width: clamp(34px, 10.5%, 49px); border-width: 1.5px }
-  .lede { margin-top: 18px; font-size: 17px; line-height: 1.5; text-wrap: pretty }
+
+
   .watch-more { margin-top: 13px; gap: 5px 14px; font-size: 13px }
-  .intro { margin-bottom: 38px }
+  .intro { margin-bottom: 27px }
   .transcript li { font-size: 14px; gap: 10px }
   h2 { font-size: clamp(26px,6.9vw,32px) }
   .subhead { font-size: 16px; line-height: 1.48 }
   .tabs { margin: 21px auto 23px; gap: 3px; padding: 4px }
-  .tabs button { min-width: 78px; padding: 7px 16px; font-size: 15px }
+  .tabs button { min-width: 62px; padding: 7px 12px; font-size: 14px }
   .comparison { gap: 9px }
   .comparison figcaption { flex-direction: column; gap: 0; margin-top: 7px; font-size: 14px; line-height: 1.42 }
   .comparison figcaption span::after { display: none }
   .still { border-radius: 7px }
   .highlight { border-width: 1.5px; border-radius: 3px }
-  .source { flex-direction: column; gap: 2px; font-size: 13px }
-  .source strong::after { display: none }
-  .case-notes { margin-top: 16px; grid-template-columns: 1fr; gap: 14px; padding-top: 16px; font-size: 15.5px }
-  .case-notes b { margin-bottom: 1px }
+  .source, .prompt { display: block; font-size: 13px; margin-top: 8px }
+  .prompt summary { margin: 0 auto }
+  .case-copy { font-size: 16px; margin-top: 16px; text-wrap: pretty }
+
+
+
   .copy { margin-top: 19px; font-size: 16.5px; line-height: 1.53 }
   .clip-tools { margin-top: 18px; gap: 4px 12px }
   #compare { padding-inline: 13px }
@@ -359,6 +353,7 @@ footer a { color: inherit }
   .watch-more, .clip-tools, #watch, .tabs, footer, .cite-tools > div, .table-top a, .highlight { display: none !important }
   .section, .band { padding-block: 22px }
   .comparison, figure, table, pre { break-inside: avoid }
+  .cinema { print-color-adjust: exact; -webkit-print-color-adjust: exact }
   .band { background: white }
   table { min-width: 0; font-size: 12px }
 }
